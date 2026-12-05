@@ -292,6 +292,38 @@ WRITINGS = [
         ('Cultivating Mindfulness in Daily Life', 'essay', 'cultivating-mindfulness-in-daily-life/'),
     ]),
 ]
+# Handouts as web pages (D, 5 Dec 2026): slug, title as on the handout, original PDF, words for "Read more about this
+# in The Mind Illuminated" (None: no link), year of the original. A page is made only when redesign/handouts/<slug>.html
+# exists; every link to the original PDF then opens the page, which still offers the original. Not made: the three slide
+# decks, Offering the Mandala (one image) and Leigh Brasington's instructions (his, not Culadasa's).
+HANDOUT_PAGES = [
+    ('beginning-meditation', 'Initial Meditation Instructions', 'beginning-meditation-handout.pdf', 'posture', 2012),
+    ('preparation-for-practice', 'Preparation for Practice', 'preparation-for-practice.pdf', 'preparation', 2011),
+    ('reading-list', 'Recommended Book List', 'reading-list-20130813-1.pdf', None, 2013),
+    ('meditation-manual', 'Meditation Manual for Tranquility and Insight', 'LightOnMeditationHandout.pdf', 'the ten stages', 2010),
+    ('satipatthana-sutta', 'Commentary on the Satipaṭṭhāna Sutta', 'Satipatthana-Retreat-Handout-Culadasa.pdf', 'mindfulness', 2013),
+    ('jhanas-and-mindfulness', 'The Jhānas – The Original Practice of Mindfulness and Insight', 'jhanas-and-mindfulness-handout.pdf', 'jhana', 2011),
+    ('ten-stages-of-samatha', 'An Introduction to the Practice of the Ten Stages of Samatha', 'Cape-Ann-Retreat-for-Peace-Handout-.pdf', 'the ten stages', 2011),
+    ('magic-of-mindfulness', 'The Magic of Mindfulness – Seeing Things as They Really Are', 'Magic-of-Mindfulness-Handout.pdf', 'mindfulness', 2011),
+    ('awakening-in-daily-life', 'The Path to Awakening in Daily Life', 'Awakening-in-Daily-Life-Handout.pdf', 'daily life', 2010),
+    ('what-is-enlightenment', 'What Is Enlightenment and Why Should I Care?', 'What-Is-Enlightenment-Handout.pdf', 'awakening', 2010),
+    ('meditation-and-insight-1', 'Meditation and Insight I', 'Meditation-and-Insight-I.pdf', 'insight', 2012),
+    ('meditation-and-insight-2', 'Meditation and Insight II', 'Meditation-and-Insight-II.pdf', 'insight', 2012),
+    ('meditation-and-insight-3', 'Meditation and Insight III', 'Meditation-and-Insight-III.pdf', 'insight', 2012),
+    ('what-the-buddha-thought', 'Introduction to What the Buddha Thought', '20130322-what-the-buddha-thought-handout.pdf', None, 2013),
+    ('buddhadharma-west-1', 'When Buddhadharma Comes to the West – Part I: Future History in the Making', 'BuddhadharmaWestPartI.pdf', None, 2012),
+    ('buddhadharma-west-2-3', 'When Buddhadharma Comes to the West – Part II & III: What the Buddha Taught & Wisdom and Virtue', 'BuddhadharmaWestPartsIIandIII.pdf', None, 2012),
+    ('joy-and-meditation', 'Joy & Meditation – More Than Just a Happy Feeling', 'Meditation-and-Joy-Handout.pdf', 'joy', 2010),
+]
+HANDOUT_PAGES = [h for h in HANDOUT_PAGES if (ROOT / 'redesign' / 'handouts' / f'{h[0]}.html').exists()]
+HANDOUT_OF = {h[2]: h[0] for h in HANDOUT_PAGES}
+
+
+def doc_href(r, name):
+    """A handout's page where it has one, else the original PDF."""
+    return f'{r}handouts/{HANDOUT_OF[name]}/' if name in HANDOUT_OF else f'{r}{UP}{name}'
+
+
 PDF_PAGES = {}
 for d in topics['docs']:
     if d['type'] == 'Handout':
@@ -302,8 +334,8 @@ def doc_link(title, kind, target, r):
     if kind == 'pdf':
         words = len(PDF_PAGES.get(target, {}).get('text', '').split())
         mins = max(1, round(words / 230)) if words else None
-        meta = f'PDF{f" · {mins} min read" if mins else ""}'
-        return f'<li><a href="{r}{UP}{target}"><span>{esc(title)}</span><span class="kind">{meta}</span></a></li>'
+        meta = f'{"Handout" if target in HANDOUT_OF else "PDF"}{f" · {mins} min read" if mins else ""}'
+        return f'<li><a href="{doc_href(r, target)}"><span>{esc(title)}</span><span class="kind">{meta}</span></a></li>'
     return f'<li><a href="{r}{target}"><span>{esc(title)}</span><span class="kind">Essay</span></a></li>'
 
 
@@ -897,7 +929,7 @@ def build():
     # text), and In The Mind Illuminated (the chapter and pages, linked to a search of the book) (D, 4 Dec 2026).
     # Videos chosen by Claude for now; the teachers approve Start here (docs/VOLUNTEER_TASKS.md section 9).
     nq = str(sum(len(s_['items']) for s_ in topics['qna']))
-    pdf = lambda name, label: f'<a href="{r}{UP}{name}">{label} (PDF)</a>'
+    pdf = lambda name, label: f'<a href="{doc_href(r, name)}">{label}{"" if name in HANDOUT_OF else " (PDF)"}</a>'
     pg = lambda name, label: f'<a href="{r}{name}">{label}</a>'
     steps = [
         ('Read the beginning meditation handout', 'Posture, the breath at the nose, and what to do when the mind wanders.',
@@ -941,30 +973,30 @@ def build():
     tracks = [
         ('The basics', 'teal', [
             ('What meditation trains', 'Attention and peripheral awareness, and how they work together.', qlink('peripheral awareness')),
-            ('Posture and preparation', 'Sitting comfortably and the six preparations.', f'{r}{UP}preparation-for-practice.pdf'),
+            ('Posture and preparation', 'Sitting comfortably and the six preparations.', doc_href(r, 'preparation-for-practice.pdf')),
             ('Mind-wandering', 'Why the mind wanders, and why noticing it is a success, not a failure.', f'{r}learn/topics/mind-wandering/'),
             ('Dullness', 'Mindful awareness versus dullness: his essay.', f'{r}mindful-awareness-vs-dullness/'),
         ]),
         ('The method', 'gold', [
             ('The ten stages', 'Novice, skilled, transition and adept: the map in his book, with his talks on each stage.', f'{r}ten-stages/'),
             ('Introduction to the manual', 'Concentration and mindful awareness to a minimum level, the first step towards awakening.', f'{r}meditation-manual-introduction/'),
-            ('An introduction to the ten stages of samatha', 'His retreat handout on the stages.', f'{r}{UP}Cape-Ann-Retreat-for-Peace-Handout-.pdf'),
-            ('Jhāna', 'The original practice of mindfulness and insight.', f'{r}{UP}jhanas-and-mindfulness-handout.pdf'),
+            ('An introduction to the ten stages of samatha', 'His retreat handout on the stages.', doc_href(r, 'Cape-Ann-Retreat-for-Peace-Handout-.pdf')),
+            ('Jhāna', 'The original practice of mindfulness and insight.', doc_href(r, 'jhanas-and-mindfulness-handout.pdf')),
         ]),
         ('The science of mind', 'ink', [
             ('The mind-system model', 'His model of the mind as many sub-minds, from the book and the AMA videos.', f'{r}learn/topics/mind-system/'),
             ('Consciousness', 'What consciousness is, discussed across his talks and handouts.', qlink('consciousness')),
-            ('Meditation and insight', 'Three handouts and slides on how insight arises.', f'{r}{UP}Meditation-and-Insight-I.pdf'),
-            ('What the Buddha thought', 'An introduction to the Buddha’s teaching, with slides.', f'{r}{UP}20130322-what-the-buddha-thought-handout.pdf'),
+            ('Meditation and insight', 'Three handouts and slides on how insight arises.', doc_href(r, 'Meditation-and-Insight-I.pdf')),
+            ('What the Buddha thought', 'An introduction to the Buddha’s teaching, with slides.', doc_href(r, '20130322-what-the-buddha-thought-handout.pdf')),
         ]),
         ('Going deeper', 'teal', [
-            ('Insight and awakening', 'What enlightenment is and why it matters.', f'{r}{UP}What-Is-Enlightenment-Handout.pdf'),
+            ('Insight and awakening', 'What enlightenment is and why it matters.', doc_href(r, 'What-Is-Enlightenment-Handout.pdf')),
             ('Stream entry', 'His conversation with Michael Taft on stream entry.', 'https://deconstructingyourself.com/culadasa-stream-entry.html'),
-            ('The Satipaṭṭhāna Sutta', 'His commentary on the foundations of mindfulness.', f'{r}{UP}Satipatthana-Retreat-Handout-Culadasa.pdf'),
-            ('Joy', 'Joy and meditation: more than just a happy feeling.', f'{r}{UP}Meditation-and-Joy-Handout.pdf'),
+            ('The Satipaṭṭhāna Sutta', 'His commentary on the foundations of mindfulness.', doc_href(r, 'Satipatthana-Retreat-Handout-Culadasa.pdf')),
+            ('Joy', 'Joy and meditation: more than just a happy feeling.', doc_href(r, 'Meditation-and-Joy-Handout.pdf')),
         ]),
         ('Daily life', 'gold', [
-            ('The path to awakening in daily life', 'His handout on practice off the cushion.', f'{r}{UP}Awakening-in-Daily-Life-Handout.pdf'),
+            ('The path to awakening in daily life', 'His handout on practice off the cushion.', doc_href(r, 'Awakening-in-Daily-Life-Handout.pdf')),
             ('Cultivating mindfulness in daily life', 'An essay from the discussion board.', f'{r}cultivating-mindfulness-in-daily-life/'),
             ('Craving', 'Recognising craving and what to do next.', f'{r}learn/topics/craving/'),
             ('Compassion', 'Compassion in his talks and answers.', qlink('compassion')),
@@ -1052,19 +1084,19 @@ def build():
     # ---------------------------------------------------------------- handouts as web pages (D, 5 Dec 2026)
     # The handout's text word for word, in the site's design, with a designed PDF made from this page
     # (tools/make_handout_pdf.js) to download. The original PDF keeps its address and is offered too.
-    HANDOUT_PAGES = [('beginning-meditation', 'Initial Meditation Instructions', 'beginning-meditation-handout.pdf', 'posture')]
-    for hslug, htitle, orig, bq in HANDOUT_PAGES:
+    for hslug, htitle, orig, bq, hyear in HANDOUT_PAGES:
         src = re.sub(r'<!--.*?-->', '', (ROOT / 'redesign' / 'handouts' / f'{hslug}.html').read_text(), flags=re.S)
         rh = '../../'
         made = (ROOT / 'redesign' / 'assets' / 'handouts' / f'{hslug}.pdf').exists()
         bw = (ROOT / 'redesign' / 'assets' / 'handouts' / f'{hslug}-bw.pdf').exists()
         dl = ((f'<a class="btn" href="{rh}assets/handouts/{hslug}.pdf" download>Download this handout (PDF)</a>' if made else '')
               + (f' <a class="btn ghost" href="{rh}assets/handouts/{hslug}-bw.pdf" download>Black-and-white version for printing (PDF)</a>' if bw else ''))   # colour to read on screen, black and white to print (D, 5 Dec 2026)
-        body = f'''<header class="banner panel"><div class="wrap measure"><p class="label">Handout</p><h1>{esc(htitle)}</h1></div></header>
+        hmins = max(1, round(len(re.sub(r'<[^>]+>', ' ', src).split()) / 230))
+        body = f'''<header class="banner panel"><div class="wrap measure"><p class="label">Handout · {hmins} min read</p><h1>{esc(htitle)}</h1></div></header>
 <article class="section handout"><div class="wrap measure">
-<div class="ho-actions">{dl}<p class="small muted">Or the <a href="{rh}{UP}{orig}">original handout (PDF, 2012)</a>. The words are the same.</p></div>
+<div class="ho-actions">{dl}<p class="small muted">Or the <a href="{rh}{UP}{orig}">original handout (PDF, {hyear})</a>. The words are the same.</p></div>
 {in_book(rh, bq)}
-<div class="ho-text">{src}</div>
+<div class="ho-text prose">{src}</div>
 <p class="ho-print-foot">The teachings of Culadasa are offered freely under a Creative Commons Attribution 4.0 license.</p>
 <p class="ho-print-head" aria-hidden="true"><em>The Mind Illuminated</em> · Upasaka Culadasa</p><p class="ho-print-url" aria-hidden="true">culadasa.com</p>
 </div></article>'''
@@ -1086,7 +1118,7 @@ def build():
         hs = [(u, hmap[u]) for u in a_.get('links', []) if u in hmap]
         if hs:
             parts.append('<p class="small"><strong>Handouts:</strong> ' + ' · '.join(
-                f'<a href="{r}../{esc(p_)}">{esc(p_.rsplit("/", 1)[-1].replace("-", " ").replace(".pdf", ""))}</a>' for u, p_ in hs) + '</p>')
+                f'<a href="{doc_href(r, p_.rsplit("/", 1)[-1]) if p_.rsplit("/", 1)[-1] in HANDOUT_OF else r + "../" + esc(p_)}">{esc(p_.rsplit("/", 1)[-1].replace("-", " ").replace(".pdf", ""))}</a>' for u, p_ in hs) + '</p>')
         parts.append(f'<p class="rr-open"><a href="{esc(a_["url"])}" rel="noopener">Listen on SoundCloud →</a></p>')
         return ''.join(parts)
     def dur(d):
@@ -1573,6 +1605,14 @@ def build():
         pub = dict(teachers, teachers=[t for t in teachers['teachers'] if t.get('profile') != 'sample'])   # samples stay private (D, 27 Nov 2026)
         pub['note'] = teachers['note'].split(' The twelve')[0]
         (OUT / 'data' / 'topic_pages.json').unlink(missing_ok=True)   # used only by the build
+        # search results for a handout open its page (which offers the original PDF too); the data's links are relative to
+        # the one-level-deep pages that search from it (topics/, writings/)
+        tj = json.loads((D / 'topics.json').read_text())
+        for d_ in tj['docs']:
+            nm = d_['url'].rsplit('/', 1)[-1]
+            if d_['type'] == 'Handout' and nm in HANDOUT_OF and 'wp-content/uploads/' in d_['url']:
+                d_['url'] = f'../handouts/{HANDOUT_OF[nm]}/'
+        (OUT / 'data' / 'topics.json').write_text(json.dumps(tj, ensure_ascii=False, separators=(',', ':')))
         (OUT / 'data' / 'teachers.json').write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     # ---------------------------------------------------------------- Library front page (D, 27 Nov 2026: "let's try it")
     n_talks = sum(1 for i in {v['id'] for v in _tr} | {v['id'] for v in videos} if i not in {s_['video'] for s_ in qna if s_.get('video')})
