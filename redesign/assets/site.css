@@ -799,3 +799,10 @@ main p.small{max-width:var(--measure)}
 .book-chapters strong{font-weight:600}
 
 .wn-title{margin:0 0 var(--space-5)}   /* Where next heads the four categories below it (D, 4 Dec 2026) */
+/* Start here: each step has Watch (or Listen), Read and In The Mind Illuminated (D, 4 Dec 2026) */
+.steps .step-kind{margin:var(--space-5) 0 8px}
+.steps .video-card{margin:0}
+.step-links{margin:var(--space-5) 0 0;padding:0}
+.step-links dt{margin:14px 0 2px}
+.step-links dd{margin:0}
+.step-links dd a{display:inline-block;padding:6px 0}

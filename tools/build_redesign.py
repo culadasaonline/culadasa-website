@@ -893,17 +893,44 @@ def build():
 
     # ---------------------------------------------------------------- start here
     r = '../'
+    # Each step: Watch (a video, the easiest and most compelling way in for most people), Read (a simple handout or
+    # text), and In The Mind Illuminated (the chapter and pages, linked to a search of the book) (D, 4 Dec 2026).
+    # Videos chosen by Claude for now; the teachers approve Start here (docs/VOLUNTEER_TASKS.md section 9).
+    nq = str(sum(len(s_['items']) for s_ in topics['qna']))
+    pdf = lambda name, label: f'<a href="{r}{UP}{name}">{label} (PDF)</a>'
+    pg = lambda name, label: f'<a href="{r}{name}">{label}</a>'
     steps = [
-        ('Read the beginning meditation handout', 'Two pages on posture, the breath at the nose, and what to do when the mind wanders.', f'<a class="btn ghost" href="{r}{UP}beginning-meditation-handout.pdf">Open the handout (PDF)</a>'),
-        ('Prepare for each sit', 'His six preparations: motivation, goals, expectations, diligence, distractions and posture.', f'<a class="btn ghost" href="{r}{UP}preparation-for-practice.pdf">Preparation for Practice (PDF)</a>'),
-        ('Sit with a guided meditation', 'Follow his voice. Start with one of the shorter recordings and sit daily, even briefly.', sc_player('playlists', '282960661', 300, False)),
-        ('Learn the map', 'The ten stages show where you are and what to work on next. Read the introduction to the meditation manual, then the stages.', f'<div class="actions"><a class="btn ghost" href="{r}meditation-manual-introduction/">Introduction to the manual</a><a class="btn ghost" href="{r}ten-stages/">The ten stages</a></div>'),
-        ('Understand attention and awareness', 'The two kinds of knowing the whole method trains. His essay on dullness explains why vividness matters.', f'<a class="btn ghost" href="{r}mindful-awareness-vs-dullness/">Mindful Awareness vs Dullness</a>'),
-        ('Take it into daily life', 'Practice does not end when you stand up. His handout and essays on daily life.', f'<div class="actions"><a class="btn ghost" href="{r}{UP}Awakening-in-Daily-Life-Handout.pdf">The Path to Awakening in Daily Life (PDF)</a><a class="btn ghost" href="{r}daily-life-practice/">Maintaining practice in daily life</a></div>'),
-        ('Ask your question', 'Someone has probably asked it already. Search his ' + str(sum(len(s_['items']) for s_ in topics['qna'])) + ' recorded questions and everything he says in about 100 videos, and jump to his answer.', f'<a class="btn" href="{r}topics/">Search the teachings</a>'),
+        ('Read the beginning meditation handout', 'Posture, the breath at the nose, and what to do when the mind wanders.',
+         ('GVoIxju59lc', 'Mind-Wandering in Meditation'), pdf('beginning-meditation-handout.pdf', 'Beginning Meditation Handout'),
+         ('Stage One: Establishing a Practice, pp. 42–63', 'posture')),
+        ('Prepare for each sit', 'His six preparations: motivation, goals, expectations, diligence, distractions and posture.',
+         ('Zk2XQFwESIk', 'Creating the Optimal State of Mind for Meditation'), pdf('preparation-for-practice.pdf', 'Preparation for Practice'),
+         ('Stage One, pp. 42–63: Six Point Preparation for Meditation', 'preparation')),
+        ('Sit with a guided meditation', 'Follow his voice. Start with one of the shorter recordings and sit daily, even briefly.',
+         None, pdf('LightOnMeditationHandout.pdf', 'Meditation Manual for Tranquility and Insight'),
+         ('Stage One, pp. 42–63: A Gradual Four-Step Transition to the Meditation Object', 'four-step transition')),
+        ('Learn the map', 'The ten stages show where you are and what to work on next.',
+         ('xrUlWLRqQEM', 'Why Teach Meditation in Stages'), pg('meditation-manual-introduction/', 'Introduction to the Meditation Manual') + ' · ' + pg('ten-stages/', 'The ten stages'),
+         ('An Overview of the Ten Stages, pp. 2–17', 'ten stages')),
+        ('Understand attention and awareness', 'The two kinds of knowing the whole method trains, and why vividness matters.',
+         ('MAY3lh-4xIE', 'Attention, Awareness & Mindfulness'), pg('mindful-awareness-vs-dullness/', 'Mindful Awareness vs Dullness'),
+         ('First Interlude: Conscious Experience and the Objectives of Meditation, pp. 20–39', 'peripheral awareness')),
+        ('Take it into daily life', 'Practice does not end when you stand up.',
+         ('NndWvacogTk', 'Practice Advice for Everyday Life'), pdf('Awakening-in-Daily-Life-Handout.pdf', 'The Path to Awakening in Daily Life') + ' · ' + pg('daily-life-practice/', 'Maintaining practice in daily life'),
+         ('Third Interlude: How Mindfulness Works, pp. 114–120', 'daily life')),
+        ('Ask your question', f'Someone has probably asked it already. Search his {nq} recorded questions and everything he says in about 100 videos, and jump to his answer.',
+         ('3ZM2Hq-wiwU', 'April 2018 Catch-Up Q&amp;A: 17 questions answered'), '<a href="#asked">What people asked him most ↓</a> · ' + pg('topics/', 'Search the teachings'),
+         ('Look your question up in the book', '')),
     ]
+    def step_html(title, desc, vid, read, book):
+        media = (f'<p class="step-kind label">Watch</p>' + video_tile({'id': vid[0], 'title': vid[1]}, r).replace(f'<h3>{esc(vid[1])}</h3>', f'<p class="small"><a href="{r}videos/{vid[0]}/">{vid[1]}: the video page, with its transcript →</a></p>')
+                 if vid else '<p class="step-kind label">Listen</p>' + sc_player('playlists', '282960661', 300, False))
+        btext, bq = book
+        bhref = f'{r}topics/?type=book' + (f'&amp;q={urllib.parse.quote(bq)}' if bq else '')
+        return (f'<li><div><h3>{title}</h3><p>{desc}</p>{media}<dl class="step-links"><dt class="label">Read</dt><dd>{read}</dd>'
+                f'<dt class="label">In <em>The Mind Illuminated</em></dt><dd><a href="{bhref}">{btext} →</a></dd></dl></div></li>')
     body = banner('New to meditation', 'Start here', 'Seven steps from your first sit to the focus, resilience and calm of a daily practice.', 'teal') + f'''
-<section class="section"><div class="wrap measure"><h2 class="sr">Seven steps</h2><ol class="steps">{''.join(f'<li><div><h3>{t}</h3><p>{d}</p>{a}</div></li>' for t, d, a in steps)}</ol></div></section>
+<section class="section"><div class="wrap measure"><h2 class="sr">Seven steps</h2><ol class="steps">{''.join(step_html(*s_) for s_ in steps)}</ol></div></section>
 <section class="section band-panel" id="asked"><div class="wrap measure"><p class="label">Frequently asked</p><h2>What people asked him most</h2>
 <p class="muted">From the 441 questions put to him in his AMA videos, 2017–2021. Each link opens his answers, most-discussed first.</p>
 <ul class="doclist">{''.join(f'<li><a href="{r}topics/?q={urllib.parse.quote(f["q"])}&amp;type=Q%26A"><span>{esc(f["label"])}</span><span class="kind">{f["n"]} questions</span></a></li>' for f in content['faq'])}</ul></div></section>'''
