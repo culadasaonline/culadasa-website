@@ -817,18 +817,33 @@ main p.small{max-width:var(--measure)}
 .ho-sub{list-style:lower-alpha;margin:0 0 0 50px;padding:0 0 0 1.1em}
 .ho-sub>li{margin:0 0 .9em;padding-left:.3em}
 .ho-sub>li::marker{color:var(--label);font-weight:600}
-.ho-print-foot{display:none}
+.ho-print-foot,.ho-print-head,.ho-print-url{display:none}
 @media (max-width:600px){.ho-sub{margin-left:0}}
 @media print{
+  /* the page is full bleed (margin 0) so the colour version is cream to the edge; the margins are padding on body,
+     repeated on every page (box-decoration-break), with the running head and culadasa.com fixed on every page */
+  @page{size:Letter;margin:0}
+  body{padding:0.9in 0.9in 0.85in;-webkit-box-decoration-break:clone;box-decoration-break:clone}
   .masthead,.nav,.preview-bar,.footer,.signup,.ho-actions,.handout .book-link,.skip,.cubes{display:none!important}
-  body{background:#fff}
-  .banner{background:none!important;padding:0 0 10px;border-bottom:1px solid var(--line)}
-  .banner::before,.banner::after{display:none!important}
   .banner .wrap,.handout .wrap{max-width:none;padding:0}
   .handout{padding:0}
+  .banner.panel{min-height:0!important}
   .ho-text{margin-top:14px;font-size:11.5pt;line-height:1.45}
   .ho-steps>li{margin:0 0 10px;break-inside:auto}
   .ho-steps>li>h2{font-size:16pt;margin:0 0 8px;break-after:avoid}
   .ho-sub>li{margin:0 0 .45em;break-inside:avoid}
   .ho-print-foot{display:block;margin-top:14px;break-inside:avoid;padding-top:8px;border-top:1px solid var(--line);font-size:9pt;color:var(--muted)}
+  .ho-print-head,.ho-print-url{display:block;position:fixed;left:0.9in;right:0.9in;font:500 8pt/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--label)}
+  .ho-print-head{top:0.4in}
+  .ho-print-head em{text-transform:none;letter-spacing:.02em;font-size:10pt}
+  .ho-print-url{bottom:0.38in}
+  /* black and white, for printing (also what printing the page gives) */
+  html:not(.pdf-colour) body{background:#fff}
+  html:not(.pdf-colour) .banner{background:none!important;padding:0 0 10px;border-bottom:1px solid #999}
+  html:not(.pdf-colour) .banner::before,html:not(.pdf-colour) .banner::after{display:none!important}
+  html:not(.pdf-colour) *,html:not(.pdf-colour) *::before,html:not(.pdf-colour) *::marker{color:#000!important;border-color:#777!important}
+  html:not(.pdf-colour) .ho-print-foot{color:#444!important}
+  /* colour, for reading on screen: the site's own colours (D, 5 Dec 2026) */
+  html.pdf-colour,html.pdf-colour body{background:var(--ground)!important}
+  html.pdf-colour .banner{padding:22px 24px 18px!important;border-radius:2px}
 }

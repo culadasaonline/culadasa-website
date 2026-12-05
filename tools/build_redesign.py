@@ -1057,13 +1057,16 @@ def build():
         src = re.sub(r'<!--.*?-->', '', (ROOT / 'redesign' / 'handouts' / f'{hslug}.html').read_text(), flags=re.S)
         rh = '../../'
         made = (ROOT / 'redesign' / 'assets' / 'handouts' / f'{hslug}.pdf').exists()
-        dl = (f'<a class="btn" href="{rh}assets/handouts/{hslug}.pdf" download>Download this handout (PDF)</a>' if made else '')
+        bw = (ROOT / 'redesign' / 'assets' / 'handouts' / f'{hslug}-bw.pdf').exists()
+        dl = ((f'<a class="btn" href="{rh}assets/handouts/{hslug}.pdf" download>Download this handout (PDF)</a>' if made else '')
+              + (f' <a class="btn ghost" href="{rh}assets/handouts/{hslug}-bw.pdf" download>Black-and-white version for printing (PDF)</a>' if bw else ''))   # colour to read on screen, black and white to print (D, 5 Dec 2026)
         body = f'''<header class="banner panel"><div class="wrap measure"><p class="label">Handout</p><h1>{esc(htitle)}</h1></div></header>
 <article class="section handout"><div class="wrap measure">
 <div class="ho-actions">{dl}<p class="small muted">Or the <a href="{rh}{UP}{orig}">original handout (PDF, 2012)</a>. The words are the same.</p></div>
 {in_book(rh, bq)}
 <div class="ho-text">{src}</div>
-<p class="ho-print-foot">Culadasa · culadasa.com · The teachings of Culadasa are offered freely under a Creative Commons Attribution 4.0 license.</p>
+<p class="ho-print-foot">The teachings of Culadasa are offered freely under a Creative Commons Attribution 4.0 license.</p>
+<p class="ho-print-head" aria-hidden="true"><em>The Mind Illuminated</em> · Upasaka Culadasa</p><p class="ho-print-url" aria-hidden="true">culadasa.com</p>
 </div></article>'''
         page(f'handouts/{hslug}/', htitle, body, description=f'{htitle}: a handout by Culadasa, to read here or download.')
 
