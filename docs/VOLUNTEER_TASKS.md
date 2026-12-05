@@ -39,7 +39,7 @@ The transcripts are YouTube's automatic captions with Pāli terms corrected by r
 |---|---|
 | Compare each essay on the new site with the original page, word for word | 3 |
 | Check each handout opens and is the right file | 2 |
-| List typos inside the handout PDFs for the group to decide on (the PDFs themselves are not edited) | 3 |
+| Check the handout pages against the original PDFs for anything the conversion missed (typing slips are already corrected and listed in `docs/HANDOUT_CORRECTIONS.md`; the PDFs themselves are not edited) | 3 |
 
 ## 5. The Mind Illuminated index (2015 final draft, 478 pages) — about 35 hours
 
@@ -77,7 +77,7 @@ The transcripts are YouTube's automatic captions with Pāli terms corrected by r
 | Click through both sites on a phone, a tablet and a computer, in two browsers, and report anything odd | 3 |
 | Read `docs/SEO_AUDIT.md` and choose which recommendations to do | 2 |
 
-## 9. For teachers: checking and recommending — about 106 hours
+## 9. For teachers: checking and recommending — about 110 hours
 
 Jobs that need a certified teacher's judgement: checking what the site says against the teaching, and choosing what students should see first.
 
@@ -97,6 +97,7 @@ Jobs that need a certified teacher's judgement: checking what the site says agai
 | Check the glossary meanings against his own glossary and teaching, and add missing terms | 4 |
 | Check the topic chosen for each essay and video page, which decides its "Where next", and choose a better one where needed (`docs/WHERE_NEXT_PAGES.md`) | 4 |
 | Check the videos, recordings and book chapters listed under "Where next" for each topic, replace any that are not really about it, and say whether three mentions is the right minimum (`docs/WHERE_NEXT.md`) | 8 |
+| Review the typing slips corrected in his handouts (129, tick each one) and decide the 40 possible slips left as they are, most of them Pāli, Sanskrit or names, or inside quotations (`docs/HANDOUT_CORRECTIONS.md`) | 4 |
 
 ## Totals
 
@@ -110,7 +111,7 @@ Jobs that need a certified teacher's judgement: checking what the site says agai
 | 6. Pāli, Sanskrit and topics | about 12 |
 | 7. Teachers | about 19 |
 | 8. The website as a whole | about 20 |
-| 9. For teachers | about 106 |
-| **Total** | **about 507 hours** |
+| 9. For teachers | about 110 |
+| **Total** | **about 511 hours** |
 
 The single biggest task is proofreading the transcripts (225 hours). Split across 20 people, that is about 11 hours each.

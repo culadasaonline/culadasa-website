@@ -78,7 +78,7 @@ def doc():
            '**What was not:** Pāli, Sanskrit, Tibetan and other Asian-language words, names, transliteration variants, British spellings, the author\'s own terms and style, and web addresses. '
            'Missing words with more than one possible fix, and slips inside quotations or translations, are left for a teacher.', '',
            '**How they were checked:** a dictionary pass, a scan for doubled words and stray punctuation, three readers through every handout (each slip confirmed in the original PDF), '
-           'then three independent reviewers who tried to prove each correction wrong; only corrections that survived were made. The original PDFs are unchanged and still linked from each page. '
+           'then three independent reviewers who tried to prove each correction wrong, and a final read of every surviving correction (which moved five more to a teacher and made seven plain English slips inside quotations, such as “Knowedge”); only corrections that survived were made. Undoing every correction gives back the converted text exactly, so nothing else was changed. The original PDFs are unchanged and still linked from each page. '
            'Code and record: `tools/handout_corrections.py`, `redesign/handouts/corrections.json`.', '',
            '**For the reviewing teacher:** tick each correction you agree with, and for each item to decide, write the spelling or wording to use (or "leave"). '
            'A correction can be undone by swapping its "after" back to its "before" in `redesign/handouts/<slug>.html`.', '']

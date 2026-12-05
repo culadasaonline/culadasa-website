@@ -1,0 +1,1596 @@
+{
+ "corrections": [
+  {
+   "slug": "satipatthana-sutta",
+   "before": "Ii is awareness with intensity",
+   "after": "It is awareness with intensity",
+   "kind": "wrong word",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "\"Ii\" for \"It\"",
+   "review": "conversion? no, PDF has 'Ii' too; plain typo"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "before": "influence on the nature our reality",
+   "after": "influence on the nature of our reality",
+   "kind": "missing word",
+   "pdf_page": 24,
+   "in_quotation": false,
+   "reason": "missing \"of\"",
+   "review": "missing of; only one fits"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "before": "lives independent” in this discourse",
+   "after": "lives independent’ in this discourse",
+   "kind": "punctuation",
+   "pdf_page": 9,
+   "in_quotation": false,
+   "reason": "the refrain opens with a single quote (‘internally…) but closes with a double quote",
+   "review": "mismatched quote marks; closing should be ’"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "before": "vinnana) of ‘mind. Mental status",
+   "after": "vinnana) of ‘mind’. Mental status",
+   "kind": "punctuation",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "single quote opened before mind is never closed",
+   "review": "closes the unclosed single quote"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "before": "“Buddhism is a Western word coined",
+   "after": "“Buddhism” is a Western word coined",
+   "kind": "punctuation",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "opening quotation mark is never closed",
+   "review": "closing quote after Buddhism"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "before": "involved many generations monks and scholars",
+   "after": "involved many generations of monks and scholars",
+   "kind": "missing word",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "missing \"of\"",
+   "review": "missing of"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "before": "that we must do so</p>",
+   "after": "that we must do so.</p>",
+   "kind": "punctuation",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "missing full stop at end of paragraph",
+   "review": "missing full stop at paragraph end"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "before": "That Buddhism has become religion wherever",
+   "after": "That Buddhism has become a religion wherever",
+   "kind": "missing word",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "missing \"a\"",
+   "review": "missing a"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "before": "asked the Buddha,“Is it true",
+   "after": "asked the Buddha, “Is it true",
+   "kind": "run together",
+   "pdf_page": 5,
+   "in_quotation": true,
+   "reason": "missing space after comma before the quotation mark",
+   "review": "spacing only"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "before": "Buddha answered,“No, Ananda",
+   "after": "Buddha answered, “No, Ananda",
+   "kind": "run together",
+   "pdf_page": 5,
+   "in_quotation": true,
+   "reason": "missing space after comma before the quotation mark",
+   "review": "spacing only"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "our own deep and through investigation",
+   "after": "our own deep and thorough investigation",
+   "kind": "wrong word",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "\"through\" for \"thorough\"",
+   "review": "thorough"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "Wisdom constitute both the beginning",
+   "after": "Wisdom constitutes both the beginning",
+   "kind": "wrong word",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "singular subject, verb missing -s",
+   "review": "constitutes"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "conditioned phenomena focuses on the unconditioned",
+   "after": "conditioned phenomena and focuses on the unconditioned",
+   "kind": "missing word",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "missing \"and\" between the two verbs",
+   "review": "'and' is the only plain fit"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "realized and craving cease in the same moment",
+   "after": "realized and craving ceases in the same moment",
+   "kind": "wrong word",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "\"cease\" for \"ceases\"",
+   "review": "ceases"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "realized as the state of perfect peace</p>",
+   "after": "realized as the state of perfect peace.</p>",
+   "kind": "punctuation",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "missing full stop",
+   "review": "full stop at paragraph end"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "This accomplished by the training in Virtue",
+   "after": "This is accomplished by the training in Virtue",
+   "kind": "missing word",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "missing \"is\"",
+   "review": "missing is"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "The pillar of Wisdom consists of Right View and Right Intention</p>",
+   "after": "The pillar of Wisdom consists of Right View and Right Intention.</p>",
+   "kind": "punctuation",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "missing full stop",
+   "review": "full stop at paragraph end"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "each of is living in our own world",
+   "after": "each of us is living in our own world",
+   "kind": "missing word",
+   "pdf_page": 7,
+   "in_quotation": false,
+   "reason": "\"us\" missing",
+   "review": "us"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "consciousness of visual objects tactile objects",
+   "after": "consciousness of visual objects, tactile objects",
+   "kind": "punctuation",
+   "pdf_page": 7,
+   "in_quotation": false,
+   "reason": "missing comma in a list",
+   "review": "list comma"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "anything that that is not impermanent",
+   "after": "anything that is not impermanent",
+   "kind": "doubled word",
+   "pdf_page": 7,
+   "in_quotation": false,
+   "reason": "doubled \"that\"",
+   "review": "doubled that"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "might lie on the other side this existential abyss",
+   "after": "might lie on the other side of this existential abyss",
+   "kind": "missing word",
+   "pdf_page": 8,
+   "in_quotation": false,
+   "reason": "missing \"of\"",
+   "review": "missing of"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "incumbent upon us endeavor to refrain",
+   "after": "incumbent upon us to endeavor to refrain",
+   "kind": "missing word",
+   "pdf_page": 14,
+   "in_quotation": false,
+   "reason": "missing \"to\"",
+   "review": "missing to"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "before": "<p>Virtue is the vehicle for liberation</p>",
+   "after": "<p>Virtue is the vehicle for liberation.</p>",
+   "kind": "punctuation",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "missing full stop (the two lines above end with one)",
+   "review": "siblings end with full stops"
+  },
+  {
+   "slug": "beginning-meditation",
+   "before": "<li>Breath through your nose as naturally",
+   "after": "<li>Breathe through your nose as naturally",
+   "kind": "wrong word",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "noun \"Breath\" for verb \"Breathe\"",
+   "review": "imperative Breathe; same slip in PDF"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "an enlightenmet experience is defined",
+   "after": "an enlightenment experience is defined",
+   "kind": "spelling",
+   "pdf_page": 10,
+   "in_quotation": false,
+   "reason": "misspelt word",
+   "review": "misspelling, in PDF"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "essential tp the spiritual journey",
+   "after": "essential to the spiritual journey",
+   "kind": "wrong word",
+   "pdf_page": 21,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "tp typo, in PDF"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "Ultimate, and least as far as the human",
+   "after": "Ultimate, and at least as far as the human",
+   "kind": "missing word",
+   "pdf_page": 16,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"at\" fits"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "is described consistently described as conscious",
+   "after": "is described consistently as conscious",
+   "kind": "doubled word",
+   "pdf_page": 16,
+   "in_quotation": false,
+   "reason": "doubled or stray word",
+   "review": "doubled word, in PDF"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "permanently altered base on this",
+   "after": "permanently altered based on this",
+   "kind": "spelling",
+   "pdf_page": 12,
+   "in_quotation": false,
+   "reason": "misspelt word",
+   "review": "base->based"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "by their having overcoming the fetter",
+   "after": "by their having overcome the fetter",
+   "kind": "wrong word",
+   "pdf_page": 7,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "overcoming->overcome"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "being due the failure to do so",
+   "after": "being due to the failure to do so",
+   "kind": "missing word",
+   "pdf_page": 9,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"to\" fits"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "is able to acts as",
+   "after": "is able to act as",
+   "kind": "wrong word",
+   "pdf_page": 19,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "able to act"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "ess. With the cessation all mental formations, cra",
+   "after": "ess. With the cessation of all mental formations, cra",
+   "kind": "missing word",
+   "pdf_page": 11,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"of\" fits"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "the US) not withstanding: Some degree",
+   "after": "the US) notwithstanding: Some degree",
+   "kind": "run together",
+   "pdf_page": 8,
+   "in_quotation": false,
+   "reason": "one word written as two",
+   "review": "\"notwithstanding\" is one word"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "experiencer of formless realms.”",
+   "after": "experiencer of formless realms.",
+   "kind": "punctuation",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "stray closing quote; item has no opening quote and siblings end plainly"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "before": "restlessness associated the experience of",
+   "after": "restlessness associated with the experience of",
+   "kind": "missing word",
+   "pdf_page": 19,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"with\" fits"
+  },
+  {
+   "slug": "magic-of-mindfulness",
+   "before": "on the other, hand is holistic",
+   "after": "on the other hand is holistic",
+   "kind": "punctuation",
+   "pdf_page": 2,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "stray comma"
+  },
+  {
+   "slug": "magic-of-mindfulness",
+   "before": "the objects of greatest importance,.",
+   "after": "the objects of greatest importance.",
+   "kind": "punctuation",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "comma before full stop"
+  },
+  {
+   "slug": "magic-of-mindfulness",
+   "before": "because it is combined a more powerful",
+   "after": "because it is combined with a more powerful",
+   "kind": "missing word",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"with\" fits"
+  },
+  {
+   "slug": "magic-of-mindfulness",
+   "before": "you won’t be able achieve powerful",
+   "after": "you won’t be able to achieve powerful",
+   "kind": "missing word",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"to\" fits"
+  },
+  {
+   "slug": "magic-of-mindfulness",
+   "before": "peripheral awareness compared and attention.",
+   "after": "peripheral awareness and attention.",
+   "kind": "wrong word",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "delete stray \"compared\"; reads \"between X and Y\""
+  },
+  {
+   "slug": "meditation-manual",
+   "before": "progress through <em>finess</em> rather than",
+   "after": "progress through <em>finesse</em> rather than",
+   "kind": "spelling",
+   "pdf_page": 19,
+   "in_quotation": false,
+   "reason": "misspelt word",
+   "review": "finesse"
+  },
+  {
+   "slug": "meditation-manual",
+   "before": "the development of full-minded awareness for sake of rapid",
+   "after": "the development of full-minded awareness for the sake of rapid",
+   "kind": "missing word",
+   "pdf_page": 2,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "\"the sake of\""
+  },
+  {
+   "slug": "meditation-manual",
+   "before": "it tends to slip into <strong><em>strong dullness</em></strong></p>",
+   "after": "it tends to slip into <strong><em>strong dullness</em></strong>.</p>",
+   "kind": "punctuation",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "prose paragraph missing full stop; in PDF"
+  },
+  {
+   "slug": "meditation-manual",
+   "before": "longer or shorter than those that have preceded it</p>",
+   "after": "longer or shorter than those that have preceded it.</p>",
+   "kind": "punctuation",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "prose sentence missing full stop; in PDF"
+  },
+  {
+   "slug": "meditation-manual",
+   "before": "sustain concentration and awareness effortlessly (stage 7)</li>",
+   "after": "sustain concentration and awareness effortlessly (stage 7).</li>",
+   "kind": "punctuation",
+   "pdf_page": 17,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "sibling list items end with full stops"
+  },
+  {
+   "slug": "meditation-manual",
+   "before": "<p>”Calming the body formations while breathing in",
+   "after": "<p>“Calming the body formations while breathing in",
+   "kind": "punctuation",
+   "pdf_page": 7,
+   "in_quotation": true,
+   "reason": "closing quote mark used where an opening one is needed",
+   "review": "closing quote mark used as opening; other paragraphs open with a curly open quote"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "reflects the Buddha’s own teachings.” On the one hand",
+   "after": "reflects the Buddha’s own teachings?” On the one hand",
+   "kind": "punctuation",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "quoted question ends with a full stop",
+   "review": "quoted question needs question mark"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "our conditioned ways seeing and reacting",
+   "after": "our conditioned ways of seeing and reacting",
+   "kind": "missing word",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"of\" fits"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "pronouncing some sort greater truth",
+   "after": "pronouncing some sort of greater truth",
+   "kind": "missing word",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"of\" fits"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "the Buddha repeatedly us warned against.",
+   "after": "the Buddha repeatedly warned us against.",
+   "kind": "wrong word",
+   "pdf_page": 9,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "word order"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "provided a solid rational for behaving morally",
+   "after": "provided a solid rationale for behaving morally",
+   "kind": "spelling",
+   "pdf_page": 12,
+   "in_quotation": false,
+   "reason": "misspelt word",
+   "review": "rationale"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "even automatic ones, ultimate originate in conscious",
+   "after": "even automatic ones, ultimately originate in conscious",
+   "kind": "wrong word",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "ultimately"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "the same Samsaric cyclic.",
+   "after": "the same Samsaric cycle.",
+   "kind": "wrong word",
+   "pdf_page": 17,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "cycle"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "</em>), also know as the Five Aggregates",
+   "after": "</em>), also known as the Five Aggregates",
+   "kind": "spelling",
+   "pdf_page": 16,
+   "in_quotation": false,
+   "reason": "misspelt word",
+   "review": "known"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "but to rebirth as new person following",
+   "after": "but to rebirth as a new person following",
+   "kind": "missing word",
+   "pdf_page": 17,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"a\" fits"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "a.</p>\n<p>The practice that lead to understanding Dependent",
+   "after": "a.</p>\n<p>The practice that leads to understanding Dependent",
+   "kind": "wrong word",
+   "pdf_page": 18,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "leads"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "the different ways the Buddha use it",
+   "after": "the different ways the Buddha uses it",
+   "kind": "wrong word",
+   "pdf_page": 11,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "uses"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "before": "shift that has taken place: Nirvana, has been",
+   "after": "shift that has taken place: Nirvana has been",
+   "kind": "punctuation",
+   "pdf_page": 13,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "stray comma"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "all but a special subset meditative absorptions?",
+   "after": "all but a special subset of meditative absorptions?",
+   "kind": "missing word",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"of\" fits"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "many different degrees mental absorption are possible",
+   "after": "many different degrees of mental absorption are possible",
+   "kind": "missing word",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "small word missing",
+   "review": "only \"of\" fits"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "thoughts are kept in entirely in abeyance.",
+   "after": "thoughts are kept entirely in abeyance.",
+   "kind": "doubled word",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "doubled or stray word",
+   "review": "stray \"in\""
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "'Lite, 'Light', and 'Deep'",
+   "after": "'Lite', 'Light', and 'Deep'",
+   "kind": "punctuation",
+   "pdf_page": 14,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "missing closing quote"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "At least in the ‘Lite” and ‘Deep’ forms",
+   "after": "At least in the ‘Lite’ and ‘Deep’ forms",
+   "kind": "punctuation",
+   "pdf_page": 21,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "mismatched quote"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "and so the <em>jhānas</em> tends to be dominated",
+   "after": "and so the <em>jhānas</em> tend to be dominated",
+   "kind": "wrong word",
+   "pdf_page": 14,
+   "in_quotation": false,
+   "reason": "slip for the intended word",
+   "review": "subject jhanas plural; \"tend\""
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "or “fully conscious awareness’, both of which",
+   "after": "or “fully conscious awareness”, both of which",
+   "kind": "punctuation",
+   "pdf_page": 19,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "wrong closing quote"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "is as “introspective awareness. When one has",
+   "after": "is as “introspective awareness.” When one has",
+   "kind": "punctuation",
+   "pdf_page": 21,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "missing closing quote after full stop"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "before": "in terms of ones own values, intentions",
+   "after": "in terms of one’s own values, intentions",
+   "kind": "punctuation",
+   "pdf_page": 21,
+   "in_quotation": false,
+   "reason": "punctuation slip",
+   "review": "one's"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "to refrain sexual misconduct.",
+   "after": "to refrain from sexual misconduct.",
+   "kind": "missing word",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "\"from\" missing; all other precepts have \"refrain from\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "most especially it the more difficult situations",
+   "after": "most especially in the more difficult situations",
+   "kind": "wrong word",
+   "pdf_page": 10,
+   "in_quotation": false,
+   "reason": "\"it\" for \"in\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "6 futher qualities",
+   "after": "6 further qualities",
+   "kind": "spelling",
+   "pdf_page": 10,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "free from possesiveness, compassionate",
+   "after": "free from possessiveness, compassionate",
+   "kind": "spelling",
+   "pdf_page": 11,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "several hours of every day,.",
+   "after": "several hours of every day.",
+   "kind": "punctuation",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "comma before full stop",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "what they have had to give up for sake of their practice",
+   "after": "what they have had to give up for the sake of their practice",
+   "kind": "missing word",
+   "pdf_page": 12,
+   "in_quotation": false,
+   "reason": "\"the\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "does not already have a family the may confront",
+   "after": "does not already have a family they may confront",
+   "kind": "spelling",
+   "pdf_page": 12,
+   "in_quotation": false,
+   "reason": "\"the\" for \"they\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "3.Concentration (<em>samadhi</em>)",
+   "after": "3. Concentration (<em>samadhi</em>)",
+   "kind": "punctuation",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "missing space after numeral (others have \"4. Mindful\")",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "<strong>Joy </strong>is mental state, as are",
+   "after": "<strong>Joy </strong>is a mental state, as are",
+   "kind": "missing word",
+   "pdf_page": 2,
+   "in_quotation": false,
+   "reason": "\"a\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "which has the exactly the opposite effects",
+   "after": "which has exactly the opposite effects",
+   "kind": "doubled word",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "\"the\" extra",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "So not only are they two different from each other, they can be present independently of each other</p>",
+   "after": "So not only are they two different from each other, they can be present independently of each other.</p>",
+   "kind": "punctuation",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "missing full stop at end of paragraph",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "Flow occurs in wide variety of activities",
+   "after": "Flow occurs in a wide variety of activities",
+   "kind": "missing word",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "\"a\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "are kept in entirely in abeyance",
+   "after": "are kept entirely in abeyance",
+   "kind": "doubled word",
+   "pdf_page": 7,
+   "in_quotation": false,
+   "reason": "\"in\" doubled",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "the sense of self slips away. and in which",
+   "after": "the sense of self slips away, and in which",
+   "kind": "punctuation",
+   "pdf_page": 7,
+   "in_quotation": false,
+   "reason": "full stop for comma, lower-case \"and\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "the goals are a clear, and feedback is immediate",
+   "after": "the goals are clear, and feedback is immediate",
+   "kind": "wrong word",
+   "pdf_page": 11,
+   "in_quotation": false,
+   "reason": "stray \"a\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "periods of concentration Dr. Csikszentmihalyi tells us",
+   "after": "periods of concentration. Dr. Csikszentmihalyi tells us",
+   "kind": "punctuation",
+   "pdf_page": 12,
+   "in_quotation": false,
+   "reason": "missing full stop between sentences",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "excessively self-centered centered can be an obstacle",
+   "after": "excessively self-centered can be an obstacle",
+   "kind": "doubled word",
+   "pdf_page": 12,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "almost invariable present by the 7th stage",
+   "after": "almost invariably present by the 7th stage",
+   "kind": "wrong word",
+   "pdf_page": 13,
+   "in_quotation": false,
+   "reason": "adverb needed",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "The mental state of <em>Joy</em> produces feeling of <em>happiness</em>",
+   "after": "The mental state of <em>Joy</em> produces a feeling of <em>happiness</em>",
+   "kind": "missing word",
+   "pdf_page": 13,
+   "in_quotation": false,
+   "reason": "\"a\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "a rather intense level mental activity",
+   "after": "a rather intense level of mental activity",
+   "kind": "missing word",
+   "pdf_page": 16,
+   "in_quotation": false,
+   "reason": "\"of\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "unpleasant things are experiences as neutral",
+   "after": "unpleasant things are experienced as neutral",
+   "kind": "wrong word",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "to the investigation of phenomenon in pursuit",
+   "after": "to the investigation of phenomena in pursuit",
+   "kind": "spelling",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "plural",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "follow them through to genuine Insight and Awakening</p>",
+   "after": "follow them through to genuine Insight and Awakening.</p>",
+   "kind": "punctuation",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "missing full stop at end of paragraph",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "before": "In the millennias-old meditation traditions",
+   "after": "In the millennia-old meditation traditions",
+   "kind": "spelling",
+   "pdf_page": 13,
+   "in_quotation": false,
+   "reason": "millennia is already plural",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "before": "the way this word as used in connection",
+   "after": "the way this word is used in connection",
+   "kind": "wrong word",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "\"as\" for \"is\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "before": "In ordinary usage, insight, can refer to:",
+   "after": "In ordinary usage, insight can refer to:",
+   "kind": "punctuation",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "stray comma",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "before": "insight is experienced is sudden and intuitive. Its simply because",
+   "after": "insight is experienced as sudden and intuitive. It’s simply because",
+   "kind": "wrong word",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "\"is\" for \"as\"; \"Its\" for \"It’s\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "before": "so it can takes advantage of this information",
+   "after": "so it can take advantage of this information",
+   "kind": "wrong word",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "before": "for sake of efficiency it must limit itself",
+   "after": "for the sake of efficiency it must limit itself",
+   "kind": "missing word",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "\"the\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "before": "allow themselves question it",
+   "after": "allow themselves to question it",
+   "kind": "missing word",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "\"to\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "before": "type of problem or requires verbal ability",
+   "after": "type of problem requires verbal ability",
+   "kind": "doubled word",
+   "pdf_page": 2,
+   "in_quotation": false,
+   "reason": "stray \"or\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-2",
+   "before": "and sometime being turned completely upside down",
+   "after": "and sometimes being turned completely upside down",
+   "kind": "spelling",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-2",
+   "before": "react to things the way your do.",
+   "after": "react to things the way you do.",
+   "kind": "wrong word",
+   "pdf_page": 3,
+   "in_quotation": false,
+   "reason": "\"your\" for \"they\"",
+   "review": "'your do' is a one-letter slip for 'you do' (the sentence is addressed to 'you'); 'they' is wrong"
+  },
+  {
+   "slug": "meditation-and-insight-2",
+   "before": "seems a like the long way to go",
+   "after": "seems like the long way to go",
+   "kind": "doubled word",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "stray \"a\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-2",
+   "before": "exploring the how the Progress of Insight unfolds",
+   "after": "exploring how the Progress of Insight unfolds",
+   "kind": "doubled word",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "stray \"the\"",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "completely abandon it in in favor of simply",
+   "after": "completely abandon it in favor of simply",
+   "kind": "doubled word",
+   "pdf_page": 8,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "to this sequence of experiences, that, there is no",
+   "after": "to this sequence of experiences, that there is no",
+   "kind": "punctuation",
+   "pdf_page": 4,
+   "in_quotation": false,
+   "reason": "stray comma",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "Thoughts lead to other thought, emotions, and intentions",
+   "after": "Thoughts lead to other thoughts, emotions, and intentions",
+   "kind": "spelling",
+   "pdf_page": 2,
+   "in_quotation": false,
+   "reason": "plural",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "more effortlessly sustained then ever before",
+   "after": "more effortlessly sustained than ever before",
+   "kind": "wrong word",
+   "pdf_page": 9,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "also know as the <em>Knowledge of Fear</em>",
+   "after": "also known as the <em>Knowledge of Fear</em>",
+   "kind": "spelling",
+   "pdf_page": 10,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "can be stated in the using the concepts",
+   "after": "can be stated using the concepts",
+   "kind": "doubled word",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "\"in the\" stray",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "these Insight into the facts of impermanence",
+   "after": "these Insights into the facts of impermanence",
+   "kind": "spelling",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "plural",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "to voluntary repeat this cessation",
+   "after": "to voluntarily repeat this cessation",
+   "kind": "wrong word",
+   "pdf_page": 15,
+   "in_quotation": false,
+   "reason": "adverb needed",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "before": "self-existence of any of those formation.",
+   "after": "self-existence of any of those formations.",
+   "kind": "spelling",
+   "pdf_page": 13,
+   "in_quotation": false,
+   "reason": "plural",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "a fully, awake, alert, and totally present",
+   "after": "a fully awake, alert, and totally present",
+   "kind": "punctuation",
+   "pdf_page": 1,
+   "in_quotation": false,
+   "reason": "stray comma",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "Whenever your attentions slips, redirect",
+   "after": "Whenever your attention slips, redirect",
+   "kind": "spelling",
+   "pdf_page": 5,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "calm you’re your mind",
+   "after": "calm your mind",
+   "kind": "doubled word",
+   "pdf_page": 6,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "into all sorts scenarios, both mundane",
+   "after": "into all sorts of scenarios, both mundane",
+   "kind": "missing word",
+   "pdf_page": 7,
+   "in_quotation": false,
+   "reason": "\"of\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "or warm feeling in the chest or abdomen",
+   "after": "or a warm feeling in the chest or abdomen",
+   "kind": "missing word",
+   "pdf_page": 8,
+   "in_quotation": false,
+   "reason": "\"a\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "relaxing and soothing</p>",
+   "after": "relaxing and soothing.</p>",
+   "kind": "punctuation",
+   "pdf_page": 8,
+   "in_quotation": false,
+   "reason": "missing full stop",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "for the in-breath and the out-breath</p>",
+   "after": "for the in-breath and the out-breath.</p>",
+   "kind": "punctuation",
+   "pdf_page": 9,
+   "in_quotation": false,
+   "reason": "missing full stop",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "Not only will get frustrated if you try",
+   "after": "Not only will you get frustrated if you try",
+   "kind": "missing word",
+   "pdf_page": 10,
+   "in_quotation": false,
+   "reason": "\"you\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "once you became aware that it has wandered",
+   "after": "once you become aware that it has wandered",
+   "kind": "wrong word",
+   "pdf_page": 10,
+   "in_quotation": false,
+   "reason": "",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "before": "seem like trivial detail, it often",
+   "after": "seem like a trivial detail, it often",
+   "kind": "missing word",
+   "pdf_page": 10,
+   "in_quotation": false,
+   "reason": "\"a\" missing",
+   "review": "clear error, present in PDF, find unique, minimal change"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "before": "for seven years, can expect one or the other of two fruits in this very world: either the Perfect Knowedge",
+   "after": "for seven years, can expect one or the other of two fruits in this very world: either the Perfect Knowledge",
+   "kind": "spelling",
+   "pdf_page": 42,
+   "in_quotation": true,
+   "reason": "Knowedge -> Knowledge (1 of 3)",
+   "review": "Final check: an unambiguous English misspelling or missing space inside a quotation or translation; no wording, Pāli or name changed"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "before": "half a month, can expect one or the other of two fruits in this very world: either the Perfect Knowedge",
+   "after": "half a month, can expect one or the other of two fruits in this very world: either the Perfect Knowledge",
+   "kind": "spelling",
+   "pdf_page": 42,
+   "in_quotation": true,
+   "reason": "Knowedge -> Knowledge (2 of 3)",
+   "review": "Final check: an unambiguous English misspelling or missing space inside a quotation or translation; no wording, Pāli or name changed"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "before": "for seven days, can expect one or the other of two fruits in this very world: either the Perfect Knowedge",
+   "after": "for seven days, can expect one or the other of two fruits in this very world: either the Perfect Knowledge",
+   "kind": "spelling",
+   "pdf_page": 42,
+   "in_quotation": true,
+   "reason": "Knowedge -> Knowledge (3 of 3)",
+   "review": "Final check: an unambiguous English misspelling or missing space inside a quotation or translation; no wording, Pāli or name changed"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "before": "less hierarchichal, and more democratic",
+   "after": "less hierarchical, and more democratic",
+   "kind": "spelling",
+   "pdf_page": 4,
+   "in_quotation": true,
+   "reason": "hierarchichal -> hierarchical (Lama Surya Das quotation)",
+   "review": "Final check: an unambiguous English misspelling or missing space inside a quotation or translation; no wording, Pāli or name changed"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "Berkeley:University of California Press",
+   "after": "Berkeley: University of California Press",
+   "kind": "punctuation",
+   "pdf_page": 2,
+   "in_quotation": true,
+   "reason": "missing space after colon in citation",
+   "review": "Final check: an unambiguous English misspelling or missing space inside a quotation or translation; no wording, Pāli or name changed"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "develop [theserecollections] while you are walking",
+   "after": "develop [these recollections] while you are walking",
+   "kind": "run together",
+   "pdf_page": 11,
+   "in_quotation": true,
+   "reason": "",
+   "review": "Final check: an unambiguous English misspelling or missing space inside a quotation or translation; no wording, Pāli or name changed"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "before": "(Ud 8.8,Visakha Sutta: To Visakha)",
+   "after": "(Ud 8.8, Visakha Sutta: To Visakha)",
+   "kind": "punctuation",
+   "pdf_page": 12,
+   "in_quotation": false,
+   "reason": "missing space after comma",
+   "review": "Final check: an unambiguous English misspelling or missing space inside a quotation or translation; no wording, Pāli or name changed"
+  }
+ ],
+ "to_decide": [
+  {
+   "slug": "satipatthana-sutta",
+   "text": "But this is not be achieved by wishing. This is the dissatisfaction of not getting what one wants",
+   "suggest": "But this is not to be achieved by wishing. This is the dissatisfaction of not getting what one wants",
+   "pdf_page": 35,
+   "why": "missing 'to' inside sutta translation quotation; likely 'is not to be achieved' but translator's text"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "text": "But this is not be achieved by wishing. This is the dissatisfaction of not getting what is wanted",
+   "suggest": "But this is not to be achieved by wishing. This is the dissatisfaction of not getting what is wanted",
+   "pdf_page": 35,
+   "why": "same as 4"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "text": "It effects what is attended to",
+   "suggest": "It affects what is attended to",
+   "pdf_page": 24,
+   "why": "Final check: \"effects\" (brings about) is valid English; \"affects\" is likely meant, but it changes the meaning"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "text": "and it effects how those things are perceived",
+   "suggest": "and it affects how those things are perceived",
+   "pdf_page": 24,
+   "why": "Final check: as 9"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "text": "It effects our reaction to what has been perceived",
+   "suggest": "It affects our reaction to what has been perceived",
+   "pdf_page": 24,
+   "why": "Final check: as 9"
+  },
+  {
+   "slug": "buddhadharma-west-2-3",
+   "text": "It meditation begins with the development",
+   "suggest": "This meditation begins with the development",
+   "pdf_page": 14,
+   "why": "'It meditation' could be 'This meditation' or 'It begins'; author intent"
+  },
+  {
+   "slug": "magic-of-mindfulness",
+   "text": "The unconscious conditioning emerges in meditation",
+   "suggest": "The unconscious conditioning that emerges in meditation",
+   "pdf_page": 9,
+   "why": "\"that\" or \"which\" or \"emerging\" could fit"
+  },
+  {
+   "slug": "magic-of-mindfulness",
+   "text": "are made “aware” you are no longer",
+   "suggest": "are made “aware” that you are no longer",
+   "pdf_page": 9,
+   "why": "Final check: more than one fix fits (\"that you\", or a new sentence)"
+  },
+  {
+   "slug": "meditation-manual",
+   "text": "vulnerable to worldly events,",
+   "suggest": "vulnerable to worldly events.",
+   "pdf_page": 15,
+   "why": "Final check: the sentence may have lost its end in the original; a full stop is a guess"
+  },
+  {
+   "slug": "meditation-manual",
+   "text": "“Delighting the mind glad while breathing in",
+   "suggest": "“Delighting the mind while breathing in",
+   "pdf_page": 11,
+   "why": "inside sutta quotation; translator wording (\"gladdening\") may be intended"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "text": "If I taught this Dhamma others, would not understand me",
+   "suggest": "If I taught this Dhamma, others would not understand me",
+   "pdf_page": 2,
+   "why": "inside sutta quotation"
+  },
+  {
+   "slug": "what-the-buddha-thought",
+   "text": "process as a continuously recurring in our minds",
+   "suggest": "process as continuously recurring in our minds",
+   "pdf_page": 17,
+   "why": "stray \"a\" or missing noun (e.g. \"a continuously recurring one\"); unclear"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "remains in the Sphere Infinite Space.",
+   "suggest": "remains in the Sphere of Infinite Space.",
+   "pdf_page": 11,
+   "why": "inside sutta translation; Pali-term name of jhana sphere"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "remains in the Sphere Infinite Consciousness.",
+   "suggest": "remains in the Sphere of Infinite Consciousness.",
+   "pdf_page": 11,
+   "why": "inside sutta translation; Pali-term name of jhana sphere"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "with an awareness rid of barriers. He understood, He discerned that",
+   "suggest": "with an awareness rid of barriers. He discerned that",
+   "pdf_page": 23,
+   "why": "inside sutta translation; wording may be deliberate (in PDF too)"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "text": "can be expected to successful in developing",
+   "suggest": "can be expected to be successful in developing",
+   "pdf_page": 10,
+   "why": "inside a sutta quotation (SN 45.2); missing word in a quotation"
+  },
+  {
+   "slug": "meditation-and-insight-1",
+   "text": "to avoid confronting problem.",
+   "suggest": "to avoid confronting the problem.",
+   "pdf_page": 5,
+   "why": "missing word: the/a/their could fit"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "text": "Clinging to the ever-changing aggregates (upadanakkhandha) as an abiding self is suffering (dukkha).”",
+   "suggest": "Clinging to the ever-changing aggregates (upadanakkhandha) as an abiding self is suffering (dukkha).",
+   "pdf_page": 4,
+   "why": "stray closing quote; could be removal or missing opening quote; author's intent"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "text": "traditions suggest use the sensations of rising",
+   "suggest": "traditions suggest using the sensations of rising",
+   "pdf_page": 6,
+   "why": "suggest using / suggest you use / suggest that you use all fit"
+  },
+  {
+   "slug": "ten-stages-of-samatha",
+   "text": "daily life to a at the nose. There are four phases",
+   "suggest": "daily life to a stable focus at the nose. There are four phases",
+   "pdf_page": 6,
+   "why": "several words missing; PDF has same gap; wording is a guess"
+  },
+  {
+   "slug": "buddhadharma-west-1",
+   "text": "Buddhaharma",
+   "suggest": "Buddhadharma",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. everywhere else in this handout: Buddhadharma",
+   "context": "true spirit and heart of the Buddhaharma, while not being afraid"
+  },
+  {
+   "slug": "reading-list",
+   "text": "Buddhadassa Bhikkhu",
+   "suggest": "Buddhadasa Bhikkhu",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. the same handout writes \"Buddhadasa Bhikkhu\" in the paragraph under Practical Dependent Origination and in the web addresses (Buddhadasa_Bhikkhu_Anatta_and_Rebirth, Bhikkhu_Buddhadasa_Paticcasamuppada); the headings use Buddhadassa",
+   "context": "Practical Dependent Origination — Buddhadassa Bhikkhu (4 headings)"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "text": "apana samādhi",
+   "suggest": "appanā samādhi",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. Pali term; standard spelling appanā. Occurs once.",
+   "context": "The highest form of concentration (apana samādhi) is found in the meditative absorptions"
+  },
+  {
+   "slug": "satipatthana-sutta",
+   "text": "Passadhi / passadhi",
+   "suggest": "passaddhi",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. elsewhere in this handout: Passaddhi (the heading, the sambojjhanga line, and \"arising of ... passaddhi\")",
+   "context": "Passadhi persists after one arises from meditation; arises in combination with passadhi"
+  },
+  {
+   "slug": "what-is-enlightenment",
+   "text": "Budddha",
+   "suggest": "Buddha",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. elsewhere in this handout: Buddha",
+   "context": "Kema Ananda, who taught me about the Budddha."
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "Boddhisatta",
+   "suggest": "Bodhisatta",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. only occurrence in this handout",
+   "context": "The Boddhisatta found those teachings to be unsatisfactory"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "cittas’ekaggatta",
+   "suggest": "cittas’ekaggata",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. elsewhere in this handout: ekaggata and cittas’ekaggata",
+   "context": "The unified mind is cittas’ekaggatta, meaning the mind"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "sukkha",
+   "suggest": "sukha",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. 3 occurrences (Light and Deep jhana sections); everywhere else in this handout: sukha",
+   "context": "well developed pīti and sukkha; happiness (sukkha); pīti-sukkha"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "vipasanna",
+   "suggest": "vipassana",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. elsewhere in this handout: vipassana",
+   "context": "Insight (vipasanna) resulting from mindful awareness"
+  },
+  {
+   "slug": "jhanas-and-mindfulness",
+   "text": "Mihalyi",
+   "suggest": "Mihaly",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. author of Flow; the handout gives only the surname elsewhere",
+   "context": "by Mihalyi Csikszentmihalyi."
+  },
+  {
+   "slug": "meditation-manual",
+   "text": "Anapanasati Sutta",
+   "suggest": "Anapanasatti Sutta",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. every other occurrence in this handout (about a dozen) is Anapanasatti Sutta",
+   "context": "the Buddha’s Anapanasati Sutta or in Kamalasila’s Bhavanakrama"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "text": "Mananama",
+   "suggest": "Mahanama",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. elsewhere in this handout: Mahanama (4 times); same in the PDF",
+   "context": "the Buddha advised Mananama to develop 6"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "text": "Mahana the Sakyan",
+   "suggest": "Mahanama the Sakyan",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. elsewhere: \"Mahanama the Sakyan\"; same in the PDF",
+   "context": "both Mahana the Sakyan and Jivaka"
+  },
+  {
+   "slug": "awakening-in-daily-life",
+   "text": "Anana Sutta",
+   "suggest": "Ana Sutta (AN 4.62)",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. Pali title is usually Ana Sutta; text uses \"Anana\" once; same in the PDF",
+   "context": "Anana Sutta: Debtless (AN 4.62)"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "text": "Upsaka",
+   "suggest": "Upasaka",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. other handouts: Upasaka; same in the PDF",
+   "context": "retreat with Upsaka Culadasa"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "text": "uppekkha",
+   "suggest": "upekkha",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. same handout elsewhere: upekkha (several times); same in the PDF",
+   "context": "(tranquility) and uppekkha (equanimity)"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "text": "Mihalyi",
+   "suggest": "Mihaly",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. usual spelling of the author’s first name is Mihaly; same in the PDF",
+   "context": "by Mihalyi Csikszentmihalyi"
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "text": "Vissudhimagga",
+   "suggest": "Visuddhimagga",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. used consistently twice in this handout, so possibly deliberate; same in the PDF",
+   "context": "\"(Vissudhimagga.)\" and \"according to the Vissudhimagga\""
+  },
+  {
+   "slug": "meditation-and-insight-3",
+   "text": "Paravahara Vajirinana",
+   "suggest": "Paravahera Vajiranana",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. author’s usual spelling is Paravahera Vajiranana; same in the PDF",
+   "context": "(Paravahara Vajirinana Mahathera,"
+  },
+  {
+   "slug": "joy-and-meditation",
+   "text": "dukha",
+   "suggest": "dukkha",
+   "pdf_page": null,
+   "why": "Pāli, Sanskrit or a name. other handouts spell dukkha; only one use here, consistent with the passaddhi/passadhi note, so listed for the teacher only",
+   "context": "<em>dukha</em> (unpleasant)"
+  }
+ ]
+}

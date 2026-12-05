@@ -2,7 +2,7 @@
 
 Added 5 December 2026 at the owner's request. Each handout has its own page in the site's design, with two PDFs made from that page: a colour version in the site's colours, for reading on a screen, and a black-and-white version for printing, offered as a second, lighter button (owner, 5 Dec 2026). The original PDF keeps its address (`wp-content/uploads/2021/09/…`, on the acceptance list) and the page offers it too.
 
-**Rule: the words are exactly the original's.** Only the layout changes. The text keeps the original's own spelling (for example "Breath through your nose" in the beginning handout). Each new page is checked word for word against the original PDF's text, and the designed PDF is checked again in the same way.
+**Rule: the words are the original's.** Only the layout changes, except that obvious typing slips are corrected (owner, 5 Dec 2026): every correction is listed in `docs/HANDOUT_CORRECTIONS.md` for a teacher to review, and Pāli, Sanskrit, Tibetan words and names are never changed, only listed. Each page says how many slips it corrects and links to the list. Each new page is checked word for word against the original PDF's text (with the corrections undone), and the designed PDFs are checked against the page.
 
 ## How to add one
 
@@ -44,4 +44,4 @@ Each page's title is the handout's own (the Writings list keeps the site's names
 
 **How they were checked.** `python3 tools/check_handout.py <slug> <original.pdf>` compares the page's words with the original's, in order. What it still lists is expected and was read one by one: the title (it is the page heading), running headers and footers, page and list numbers (drawn by the page), footnotes moved to the end, and words broken at a hyphen at the end of a line in the original. `python3 tools/check_handout.py <slug> x redesign/assets/handouts/<slug>.pdf` then checks each designed PDF against the page; all 34 PDFs came out with no differences, apart from one list letter the check reads as part of the next word ("c. an" as "can").
 
-**Kept as in the originals:** their own spelling and slips (for example "Breath through your nose", "Knowedge", "Budddha", "Upsaka"). **Not reproduced:** underlining (the web has no plain equivalent; a few underlined words became italic in two handouts), coloured text (bold instead), and superscript ordinals in Joy & Meditation (written as "8th").
+**Typing slips:** 129 corrected and 40 possible slips left for a teacher to decide (`docs/HANDOUT_CORRECTIONS.md`). **Not reproduced:** underlining (the web has no plain equivalent; a few underlined words became italic in two handouts), coloured text (bold instead), and superscript ordinals in Joy & Meditation (written as "8th").
