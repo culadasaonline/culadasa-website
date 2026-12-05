@@ -2,6 +2,7 @@
 """Check a handout page's words against its original PDF, in order (D, 5 Dec 2026: the words are exactly the original's).
 
 usage: python3 tools/check_handout.py <slug> <original.pdf> [designed.pdf]
+With designed.pdf, the PDF is checked against the page's text instead (anything printing lost or added).
 
 Compares the words of redesign/handouts/<slug>.html (or of a designed PDF) with the original PDF's text, in order,
 and prints every place they differ. Running headers, footers and page numbers of the original are expected to show
@@ -32,8 +33,19 @@ def main():
     slug, orig = sys.argv[1], Path(sys.argv[2])
     a = words(pdf_text(orig))
     if len(sys.argv) > 3:
-        b = words(pdf_text(Path(sys.argv[3])))
+        # a designed PDF is checked against the page it was printed from (the page is checked against the original
+        # above). Chromium's PDFs space letters after a macron apart for pdftotext ("jhā na"), so such pieces are joined.
+        a = words(html_text(ROOT / 'redesign' / 'handouts' / f'{slug}.html'))
+        vocab = set(a)
+        raw, b, i = words(pdf_text(Path(sys.argv[3]))), [], 0
+        while i < len(raw):
+            j = i + 1
+            w = raw[i]
+            while j < len(raw) and w not in vocab and w + raw[j] in vocab or (j < len(raw) and w + raw[j] in vocab and raw[j] not in vocab):
+                w += raw[j]; j += 1
+            b.append(w); i = j
         name = sys.argv[3]
+        orig = Path(f'redesign/handouts/{slug}.html')
     else:
         b = words(html_text(ROOT / 'redesign' / 'handouts' / f'{slug}.html'))
         name = f'redesign/handouts/{slug}.html'
@@ -45,6 +57,24 @@ def main():
     # list numbers and letters, and page numbers, are drawn by the page itself (<ol>), so they are not differences
     marker = re.compile(r'^(\d{1,3}|[a-z]|[ivxl]{1,5})$')
     hidden = [op for op in diffs if op[0] == 'delete' and all(marker.match(w) for w in a[op[1]:op[2]])]
+    if len(sys.argv) > 3:
+        # in a designed PDF, also: list numbers it draws, the page's heading and read time, and words that differ only
+        # in how pdftotext spaced their letters (letter-spaced headings, macrons, hyphens)
+        lab = ''.join(LABELS) + 'minread'
+        def same(op):
+            t, i1, i2, j1, j2 = op
+            x, y = ''.join(a[i1:i2]).replace("'", ''), ''.join(b[j1:j2]).replace("'", '')
+            if x == y or (t == 'insert' and i1 == 0):   # the same letters; or the page's banner (label, read time, title)
+                return True
+            if t == 'insert' and all(marker.match(w) or w in lab or w.isdigit() for w in b[j1:j2]):
+                return True
+            if t in ('insert', 'replace'):   # a running label landed inside a difference: take it out and compare again
+                yy = y
+                for piece in ('themindilluminatedupasakaculadasa', 'culadasacom', 'handout'):
+                    yy = yy.replace(piece, '')
+                return re.sub(r'\d', '', yy) == re.sub(r'\d', '', x)
+            return False
+        hidden += [op for op in diffs if op not in hidden and same(op)]
     diffs = [op for op in diffs if op not in hidden]
     if hidden:
         print(f'({len(hidden)} list or page numbers in the original not shown as words: fine)')

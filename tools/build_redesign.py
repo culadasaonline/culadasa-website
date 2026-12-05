@@ -292,27 +292,28 @@ WRITINGS = [
         ('Cultivating Mindfulness in Daily Life', 'essay', 'cultivating-mindfulness-in-daily-life/'),
     ]),
 ]
-# Handouts as web pages (D, 5 Dec 2026): slug, title as on the handout, original PDF, words for "Read more about this
-# in The Mind Illuminated" (None: no link), year of the original. A page is made only when redesign/handouts/<slug>.html
+# Handouts as web pages (D, 5 Dec 2026): slug, title as on the handout itself (the Writings list keeps the site's own
+# names), original PDF, words for "Read more about this in The Mind Illuminated" (None: no link), and the year the
+# handout gives (its footer or header), else the PDF's. A page is made only when redesign/handouts/<slug>.html
 # exists; every link to the original PDF then opens the page, which still offers the original. Not made: the three slide
 # decks, Offering the Mandala (one image) and Leigh Brasington's instructions (his, not Culadasa's).
 HANDOUT_PAGES = [
     ('beginning-meditation', 'Initial Meditation Instructions', 'beginning-meditation-handout.pdf', 'posture', 2012),
     ('preparation-for-practice', 'Preparation for Practice', 'preparation-for-practice.pdf', 'preparation', 2011),
-    ('reading-list', 'Recommended Book List', 'reading-list-20130813-1.pdf', None, 2013),
-    ('meditation-manual', 'Meditation Manual for Tranquility and Insight', 'LightOnMeditationHandout.pdf', 'the ten stages', 2010),
-    ('satipatthana-sutta', 'Commentary on the Satipaṭṭhāna Sutta', 'Satipatthana-Retreat-Handout-Culadasa.pdf', 'mindfulness', 2013),
-    ('jhanas-and-mindfulness', 'The Jhānas – The Original Practice of Mindfulness and Insight', 'jhanas-and-mindfulness-handout.pdf', 'jhana', 2011),
+    ('reading-list', 'Dharma Treasure Recommended Reading List', 'reading-list-20130813-1.pdf', None, 2013),
+    ('meditation-manual', 'The Stages of Meditation', 'LightOnMeditationHandout.pdf', 'the ten stages', 2008),
+    ('satipatthana-sutta', 'Mahāsatipatthānasuttam', 'Satipatthana-Retreat-Handout-Culadasa.pdf', 'mindfulness', 2007),
+    ('jhanas-and-mindfulness', 'The Jhanas – The Original Practice of Mindfulness and Insight', 'jhanas-and-mindfulness-handout.pdf', 'jhana', 2011),
     ('ten-stages-of-samatha', 'An Introduction to the Practice of the Ten Stages of Samatha', 'Cape-Ann-Retreat-for-Peace-Handout-.pdf', 'the ten stages', 2011),
     ('magic-of-mindfulness', 'The Magic of Mindfulness – Seeing Things as They Really Are', 'Magic-of-Mindfulness-Handout.pdf', 'mindfulness', 2011),
     ('awakening-in-daily-life', 'The Path to Awakening in Daily Life', 'Awakening-in-Daily-Life-Handout.pdf', 'daily life', 2010),
-    ('what-is-enlightenment', 'What Is Enlightenment and Why Should I Care?', 'What-Is-Enlightenment-Handout.pdf', 'awakening', 2010),
+    ('what-is-enlightenment', 'What Is Enlightenment and Why Should I Care', 'What-Is-Enlightenment-Handout.pdf', 'awakening', 2010),
     ('meditation-and-insight-1', 'Meditation and Insight I', 'Meditation-and-Insight-I.pdf', 'insight', 2012),
     ('meditation-and-insight-2', 'Meditation and Insight II', 'Meditation-and-Insight-II.pdf', 'insight', 2012),
     ('meditation-and-insight-3', 'Meditation and Insight III', 'Meditation-and-Insight-III.pdf', 'insight', 2012),
     ('what-the-buddha-thought', 'Introduction to What the Buddha Thought', '20130322-what-the-buddha-thought-handout.pdf', None, 2013),
-    ('buddhadharma-west-1', 'When Buddhadharma Comes to the West – Part I: Future History in the Making', 'BuddhadharmaWestPartI.pdf', None, 2012),
-    ('buddhadharma-west-2-3', 'When Buddhadharma Comes to the West – Part II & III: What the Buddha Taught & Wisdom and Virtue', 'BuddhadharmaWestPartsIIandIII.pdf', None, 2012),
+    ('buddhadharma-west-1', 'When Buddhadharma comes to the West', 'BuddhadharmaWestPartI.pdf', None, 2012),
+    ('buddhadharma-west-2-3', 'When Buddhadharma comes to the West', 'BuddhadharmaWestPartsIIandIII.pdf', None, 2012),
     ('joy-and-meditation', 'Joy & Meditation – More Than Just a Happy Feeling', 'Meditation-and-Joy-Handout.pdf', 'joy', 2010),
 ]
 HANDOUT_PAGES = [h for h in HANDOUT_PAGES if (ROOT / 'redesign' / 'handouts' / f'{h[0]}.html').exists()]

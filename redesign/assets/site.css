@@ -810,10 +810,13 @@ main p.small{max-width:var(--measure)}
 .ho-actions{margin:0 0 var(--space-5)}
 .ho-actions .btn{margin:0 0 10px}
 .ho-text{margin-top:var(--space-6)}
-.ho-steps{counter-reset:ho;list-style:none;padding:0;margin:0}
-.ho-steps>li{counter-increment:ho;margin:0 0 var(--space-6)}
-.ho-steps>li>h2{display:flex;gap:14px;align-items:center;font-size:clamp(22px,2.6vw,26px);margin:0 0 14px}
-.ho-steps>li>h2::before{content:counter(ho);flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--pop);display:inline-flex;align-items:center;justify-content:center;font:400 16px/1 var(--display);color:var(--pop)}
+.ho-steps{list-style:none;padding:0;margin:0}
+.ho-steps>li{margin:0 0 var(--space-6)}
+.ho-steps[type="I"]>li>h2:first-child::before{content:counter(list-item,upper-roman)}
+.ho-steps>li>h3:first-child{display:flex;gap:12px;align-items:center;margin:0 0 12px}
+.ho-text .ho-steps>li>h3:first-child::before{width:30px;height:30px;font-size:14px}
+.ho-steps>li>h2:first-child{display:flex;gap:14px;align-items:center;font-size:clamp(22px,2.6vw,26px);margin:0 0 14px}
+.ho-steps>li>h2:first-child::before,.ho-steps>li>h3:first-child::before{content:counter(list-item);flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--pop);display:inline-flex;align-items:center;justify-content:center;font:400 16px/1 var(--display);color:var(--pop)}
 .ho-sub{list-style:lower-alpha;margin:0 0 0 50px;padding:0 0 0 1.1em}
 .ho-sub>li{margin:0 0 .9em;padding-left:.3em}
 .ho-sub>li::marker{color:var(--label);font-weight:600}
