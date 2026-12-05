@@ -901,7 +901,7 @@ def build():
     pg = lambda name, label: f'<a href="{r}{name}">{label}</a>'
     steps = [
         ('Read the beginning meditation handout', 'Posture, the breath at the nose, and what to do when the mind wanders.',
-         ('GVoIxju59lc', 'Mind-Wandering in Meditation'), pdf('beginning-meditation-handout.pdf', 'Beginning Meditation Handout'),
+         ('GVoIxju59lc', 'Mind-Wandering in Meditation'), pg('handouts/beginning-meditation/', 'Beginning Meditation Handout'),
          ('Stage One: Establishing a Practice, pp. 42–63', 'posture')),
         ('Prepare for each sit', 'His six preparations: motivation, goals, expectations, diligence, distractions and posture.',
          ('Zk2XQFwESIk', 'Creating the Optimal State of Mind for Meditation'), pdf('preparation-for-practice.pdf', 'Preparation for Practice'),
@@ -1048,6 +1048,24 @@ def build():
 <article class="section"><div class="wrap measure">{in_book(r, BOOK_Q_ESSAY.get(slug))}{ESSAY_NEXT_PANEL(slug, r, "top")}</div><div class="wrap measure prose">{clean_essay(raw)}</div>{f'<div class="wrap measure">{ESSAY_NEXT_PANEL(slug, r, "end")}</div>' if ESSAY_NEXT_PANEL(slug, r, "end") else ''}</article>
 {where_next_topic(wk, r) or f'<section class="section tight"><div class="wrap measure"><p class="label">Where next</p><p>{ESSAY_NEXT(slug, r)} · <a href="{r}writings/">All writings</a> · <a href="{r}topics/">Search the teachings</a></p></div></section>'}'''
         page(slug + '/', title, body, description=f'{title}: an essay by Culadasa.')
+
+    # ---------------------------------------------------------------- handouts as web pages (D, 5 Dec 2026)
+    # The handout's text word for word, in the site's design, with a designed PDF made from this page
+    # (tools/make_handout_pdf.js) to download. The original PDF keeps its address and is offered too.
+    HANDOUT_PAGES = [('beginning-meditation', 'Initial Meditation Instructions', 'beginning-meditation-handout.pdf', 'posture')]
+    for hslug, htitle, orig, bq in HANDOUT_PAGES:
+        src = re.sub(r'<!--.*?-->', '', (ROOT / 'redesign' / 'handouts' / f'{hslug}.html').read_text(), flags=re.S)
+        rh = '../../'
+        made = (ROOT / 'redesign' / 'assets' / 'handouts' / f'{hslug}.pdf').exists()
+        dl = (f'<a class="btn" href="{rh}assets/handouts/{hslug}.pdf" download>Download this handout (PDF)</a>' if made else '')
+        body = f'''<header class="banner panel"><div class="wrap measure"><p class="label">Handout</p><h1>{esc(htitle)}</h1></div></header>
+<article class="section handout"><div class="wrap measure">
+<div class="ho-actions">{dl}<p class="small muted">Or the <a href="{rh}{UP}{orig}">original handout (PDF, 2012)</a>. The words are the same.</p></div>
+{in_book(rh, bq)}
+<div class="ho-text">{src}</div>
+<p class="ho-print-foot">Culadasa · culadasa.com · The teachings of Culadasa are offered freely under a Creative Commons Attribution 4.0 license.</p>
+</div></article>'''
+        page(f'handouts/{hslug}/', htitle, body, description=f'{htitle}: a handout by Culadasa, to read here or download.')
 
     # ---------------------------------------------------------------- audio (old path)
     # Every recording as a list of titles by year (D, 25 Nov 2026), from the public SoundCloud feed (tools/build_audio.py).
@@ -1543,7 +1561,7 @@ def build():
     page('teachers/update/', 'Update your profile', body, description='For certified teachers: update your profile.')
 
     if V2:  # assets and data come from redesign/; site.css is the one stylesheet (site2.css merged into it, 28 Nov 2026)
-        for sub in ('img', 'vendor'):
+        for sub in ('img', 'vendor', 'handouts'):
             shutil.copytree(ROOT / 'redesign' / 'assets' / sub, OUT / 'assets' / sub, dirs_exist_ok=True)
         for f in ('site.css', 'site.js', 'topics.js', 'teachers.js'):
             shutil.copy2(ROOT / 'redesign' / 'assets' / f, OUT / 'assets' / f)

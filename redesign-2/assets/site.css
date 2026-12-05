@@ -806,3 +806,29 @@ main p.small{max-width:var(--measure)}
 .step-links dt{margin:14px 0 2px}
 .step-links dd{margin:0}
 .step-links dd a{display:inline-block;padding:6px 0}
+/* Handouts as web pages (D, 5 Dec 2026): the handout's own numbering, in the Start here step style */
+.ho-actions{margin:0 0 var(--space-5)}
+.ho-actions .btn{margin:0 0 10px}
+.ho-text{margin-top:var(--space-6)}
+.ho-steps{counter-reset:ho;list-style:none;padding:0;margin:0}
+.ho-steps>li{counter-increment:ho;margin:0 0 var(--space-6)}
+.ho-steps>li>h2{display:flex;gap:14px;align-items:center;font-size:clamp(22px,2.6vw,26px);margin:0 0 14px}
+.ho-steps>li>h2::before{content:counter(ho);flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--pop);display:inline-flex;align-items:center;justify-content:center;font:400 16px/1 var(--display);color:var(--pop)}
+.ho-sub{list-style:lower-alpha;margin:0 0 0 50px;padding:0 0 0 1.1em}
+.ho-sub>li{margin:0 0 .9em;padding-left:.3em}
+.ho-sub>li::marker{color:var(--label);font-weight:600}
+.ho-print-foot{display:none}
+@media (max-width:600px){.ho-sub{margin-left:0}}
+@media print{
+  .masthead,.nav,.preview-bar,.footer,.signup,.ho-actions,.handout .book-link,.skip,.cubes{display:none!important}
+  body{background:#fff}
+  .banner{background:none!important;padding:0 0 10px;border-bottom:1px solid var(--line)}
+  .banner::before,.banner::after{display:none!important}
+  .banner .wrap,.handout .wrap{max-width:none;padding:0}
+  .handout{padding:0}
+  .ho-text{margin-top:14px;font-size:11.5pt;line-height:1.45}
+  .ho-steps>li{margin:0 0 10px;break-inside:auto}
+  .ho-steps>li>h2{font-size:16pt;margin:0 0 8px;break-after:avoid}
+  .ho-sub>li{margin:0 0 .45em;break-inside:avoid}
+  .ho-print-foot{display:block;margin-top:14px;break-inside:avoid;padding-top:8px;border-top:1px solid var(--line);font-size:9pt;color:var(--muted)}
+}
