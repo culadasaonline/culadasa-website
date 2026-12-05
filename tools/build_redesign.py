@@ -1085,6 +1085,11 @@ def build():
     # ---------------------------------------------------------------- handouts as web pages (D, 5 Dec 2026)
     # The handout's text word for word, in the site's design, with a designed PDF made from this page
     # (tools/make_handout_pdf.js) to download. The original PDF keeps its address and is offered too.
+    # typing slips corrected in the handouts (D, 5 Dec 2026), each listed for a teacher to review: docs/HANDOUT_CORRECTIONS.md
+    HO_FIX = {}
+    if (ROOT / 'redesign' / 'handouts' / 'corrections.json').exists():
+        for c_ in json.loads((ROOT / 'redesign' / 'handouts' / 'corrections.json').read_text())['corrections']:
+            HO_FIX.setdefault(c_['slug'], []).append(c_)
     for hslug, htitle, orig, bq, hyear in HANDOUT_PAGES:
         src = re.sub(r'<!--.*?-->', '', (ROOT / 'redesign' / 'handouts' / f'{hslug}.html').read_text(), flags=re.S)
         rh = '../../'
@@ -1095,7 +1100,7 @@ def build():
         hmins = max(1, round(len(re.sub(r'<[^>]+>', ' ', src).split()) / 230))
         body = f'''<header class="banner panel"><div class="wrap measure"><p class="label">Handout · {hmins} min read</p><h1>{esc(htitle)}</h1></div></header>
 <article class="section handout"><div class="wrap measure">
-<div class="ho-actions">{dl}<p class="small muted">Or the <a href="{rh}{UP}{orig}">original handout (PDF, {hyear})</a>. The words are the same.</p></div>
+<div class="ho-actions">{dl}<p class="small muted">Or the <a href="{rh}{UP}{orig}">original handout (PDF, {hyear})</a>. The words are the same{f', apart from <a href="https://github.com/culadasaonline/culadasa-website/blob/main/docs/HANDOUT_CORRECTIONS.md#{hslug}">{len(HO_FIX.get(hslug, []))} typing slip{"s" if len(HO_FIX.get(hslug, [])) != 1 else ""} corrected</a>' if HO_FIX.get(hslug) else ''}.</p></div>
 {in_book(rh, bq)}
 <div class="ho-text prose">{src}</div>
 <p class="ho-print-foot">The teachings of Culadasa are offered freely under a Creative Commons Attribution 4.0 license.</p>

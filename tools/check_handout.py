@@ -24,8 +24,17 @@ def words(t):
 def pdf_text(p):
     return subprocess.run(['pdftotext', str(p), '-'], capture_output=True, text=True).stdout
 
-def html_text(p):
-    s = re.sub(r'<!--.*?-->', ' ', p.read_text(), flags=re.S)
+def html_text(p, undo=True):
+    s = p.read_text()
+    rec = ROOT / 'redesign' / 'handouts' / 'corrections.json'
+    if undo and rec.exists():   # typing slips corrected on purpose (docs/HANDOUT_CORRECTIONS.md) are put back for the comparison
+        import json
+        for c in json.loads(rec.read_text())['corrections']:
+            if c['slug'] == p.stem:
+                if s.count(c['after']) != 1:
+                    print(f'!! correction not found once on the page: {c["after"]!r}')
+                s = s.replace(c['after'], c['before'], 1)
+    s = re.sub(r'<!--.*?-->', ' ', s, flags=re.S)
     s = re.sub(r'<(?:br|/p|/li|/h\d|/td|/th|/div|/blockquote|/dt|/dd)[^>]*>', '\n', s)
     return html.unescape(re.sub(r'<[^>]+>', ' ', s))
 
@@ -35,7 +44,7 @@ def main():
     if len(sys.argv) > 3:
         # a designed PDF is checked against the page it was printed from (the page is checked against the original
         # above). Chromium's PDFs space letters after a macron apart for pdftotext ("jhā na"), so such pieces are joined.
-        a = words(html_text(ROOT / 'redesign' / 'handouts' / f'{slug}.html'))
+        a = words(html_text(ROOT / 'redesign' / 'handouts' / f'{slug}.html', undo=False))
         vocab = set(a)
         raw, b, i = words(pdf_text(Path(sys.argv[3]))), [], 0
         while i < len(raw):
