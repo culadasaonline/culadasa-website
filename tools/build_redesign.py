@@ -857,6 +857,7 @@ def build():
 
     # ---------------------------------------------------------------- home
     cloud_top = [w for w, _ in topics['cloud'][:10]]
+    # The opening says what the book is; the Salzberg quote sits small beneath it (D, 6 Dec 2026)
     feat = [vid_by_id[i] for i in ('2LYa1YCdZH8', 'vtWoFpEHTBs') if i in vid_by_id] + [vid_by_id[qna[-1]['video']]]
     body = f'''
 <section class="lead-hero">
@@ -864,10 +865,10 @@ def build():
     <div class="portrait-frame"><img src="assets/img/culadasa-portrait.jpg" alt="Culadasa, John Yates" width="440" height="587"></div>
     <div>
       <p class="label">The Mind Illuminated Path, free for everyone</p>
-      <h1>In <em>The Mind Illuminated</em>, “Culadasa gives us the full conceptual framework together with complete instructions for putting it into play.”</h1>
-      <p class="by">- Sharon Salzberg, meditation teacher and author of <em>Real Happiness</em></p>
+      <h1><em>The Mind Illuminated</em> by Upasaka Culadasa (Dr. John Yates) is a comprehensive, step-by-step meditation manual that blends traditional Buddhist teachings with modern neuroscience and cognitive psychology.</h1>
+      <p class="hero-quote">“Culadasa gives us the full conceptual framework together with complete instructions for putting it into play.” <span>Sharon Salzberg, meditation teacher and author of <em>Real Happiness</em></span></p>
       <div class="actions"><a class="btn" href="start-here/">Start here</a><a class="btn ghost" href="topics/">Search the teachings</a></div>
-      <p class="lead">Culadasa, John Yates Ph.D., spent four decades in the Tibetan and Theravādin traditions and taught physiology and neuroscience. His book <em>The Mind Illuminated</em> joins the two. All his teachings are here, free.</p>
+      <p class="lead">He spent four decades in the Tibetan and Theravādin traditions and taught physiology and neuroscience. All his teachings are here, free.</p>
       <p class="lineage-link"><a href="lineage/">Culadasa’s Buddhist Lineage →</a></p>
     </div>
   </div>
