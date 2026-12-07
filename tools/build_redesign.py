@@ -1514,11 +1514,11 @@ def build():
     page('book-reviews/', 'Book reviews', '<section class="section"><div class="wrap"><p>The reviews are now on <a href="../the-book/#reviews">The Mind Illuminated</a> page.</p></div></section>', extra_head=redirect)
 
     # ---------------------------------------------------------------- teachers directory + map
-    PUBLIC_T = [t for t in teachers['teachers'] if not t.get('hidden') and t.get('profile') != 'sample']
+    PUBLIC_T = [t for t in teachers['teachers'] if not t.get('hidden')]   # the sample mock-ups are shown, marked as samples, so the teachers can see the map (D, 7 Dec 2026)
     HAS_PLACES = any(t.get('lat') or t.get('online') for t in PUBLIC_T)   # until teachers send their details there is nothing to map
     cards = ''
     for t in teachers['teachers']:
-        if t.get('hidden') or t.get('profile') == 'sample':   # sample profiles are kept out of the public site (D, 27 Nov 2026)
+        if t.get('hidden'):   # sample profiles shown again, marked "Sample profile", to show the teachers the map (D, 7 Dec 2026)
             continue
         initials = ''.join(w[0] for w in re.sub(r'\(.*?\)|".*?"', '', t['name']).split()[:2])
         has = t.get('profile') == 'sample'
@@ -1539,15 +1539,13 @@ def build():
   </div>
   <details class="map-wrap" id="mapbox" open{'' if HAS_PLACES else ' hidden'}><summary>Map</summary><div id="map" class="map" role="region" aria-label="Map of teachers"></div></details>
   <ul class="tgrid" id="tlist">{cards}</ul>
-  <p class="small muted">{esc(teachers['note'].split(' The twelve')[0])}</p>
+  <p class="small muted">{esc(teachers['note'])}</p>
   <hr><div class="measure small muted"><p>{esc(content['teachers_intro'][1])}</p><p>{esc(content['teachers_intro'][2])}</p><p>* 2022 graduates were certified to have completed <em>The Mind Illuminated Teacher Training Program</em> under the direct and personal guidance of Upāsaka Culadasa/John Yates PhD and graduates of the program.</p></div>
 </div></section>'''
     page('teachers/', 'Teachers', body, description='Find a teacher certified in The Mind Illuminated method.',
          extra_head=f'<link rel="stylesheet" href="{r}assets/vendor/leaflet/leaflet.css">\n' if HAS_PLACES else '',
          extra_js=(f'<script src="{r}assets/vendor/leaflet/leaflet.js" defer></script>\n' if HAS_PLACES else '') + f'<script src="{r}assets/teachers.js" defer></script>\n')
     for t in teachers['teachers']:
-        if t.get('profile') == 'sample':   # kept out of the public site (D, 27 Nov 2026); their data stays in teachers.json for the mock-up
-            continue
         rr = '../../'
         sample = t.get('profile') == 'sample'
         photo = f'<img class="framed" src="{rr}{t["photo"]}" alt="{esc(t["name"])}">' if t.get('photo') else f'<div class="initials big" aria-hidden="true">{esc("".join(w[0] for w in re.sub(r"\(.*?\)|\".*?\"", "", t["name"]).split()[:2]))}</div>'
@@ -1609,8 +1607,7 @@ def build():
             shutil.copy2(ROOT / 'redesign' / 'assets' / f, OUT / 'assets' / f)
         (OUT / 'assets' / 'site2.css').unlink(missing_ok=True)
         shutil.copytree(D, OUT / 'data', dirs_exist_ok=True)
-        pub = dict(teachers, teachers=[t for t in teachers['teachers'] if t.get('profile') != 'sample'])   # samples stay private (D, 27 Nov 2026)
-        pub['note'] = teachers['note'].split(' The twelve')[0]
+        pub = dict(teachers)   # the sample mock-ups are published too, so the map shows them (D, 7 Dec 2026)
         (OUT / 'data' / 'topic_pages.json').unlink(missing_ok=True)   # used only by the build
         # search results for a handout open its page (which offers the original PDF too); the data's links are relative to
         # the one-level-deep pages that search from it (topics/, writings/)
