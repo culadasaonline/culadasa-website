@@ -1008,7 +1008,7 @@ def build():
     for name, tone, items in tracks:
         secs.append(f'''<section class="section learn-sec" id="{slug_of(name)}"><div class="wrap"><div class="track-head {tone}"><h2>{name}</h2></div>
 <div class="grid cols-4">{''.join(f'<a class="card tone-{tone}" href="{u}"><h3>{esc(t)}</h3><p>{esc(d)}</p><span class="more">{"Search" if "topics/?q=" in u else "Open"} →</span></a>' for t, d, u in items)}</div></div></section>''')
-    # Topics and the glossary: a section of their own after The basics (D, 8 Dec 2026; they followed the ten stages from 28 Nov 2026)
+    # Topics and the glossary: a section of their own after the path, below Daily life (D, 8 Dec 2026; they followed the ten stages from 28 Nov 2026)
     _tp = json.loads((D / 'topic_pages.json').read_text())['topics'] if (D / 'topic_pages.json').exists() else []
     learn_topics = (f'<section class="section learn-sec learn-topics" id="the-questions-students-bring"><div class="wrap"><div class="track-head ink"><h2>The questions students bring</h2></div>'   # a section like the others (D, 8 Dec 2026)
                     f'<p class="measure">Each topic page gathers Culadasa’s teachings on the topic, with a video to start with. The list is a first draft for the teachers to confirm.</p><p class="topic-chips">'
@@ -1019,7 +1019,7 @@ def build():
                     f'<h2>The ten stages</h2><p class="measure">The map of the whole path in <em>The Mind Illuminated</em>. Open a stage for a video to start with, and all of Culadasa’s teachings on that stage.</p>'
                     f'<ol class="stages linked compact-grid">' + ''.join(f'<li><a href="{r}ten-stages/stage-{k + 1}/"><span><small>{lvl}</small>{esc(n)}</span></a></li>' for k, (n, lvl) in enumerate(STAGES))
                     + f'</ol><p class="actions"><a class="btn" href="{r}ten-stages/">The ten stages in his words →</a></p></div></section>')
-    body = banner('The basics, then deeper', 'Learn', 'The Mind Illuminated method: ten stages, how to progress, and the benefits in daily life.', 'ink') + learn_stages + secs[0] + learn_topics + ''.join(secs[1:])   # ten stages, the basics, then the questions students bring; no quick links, the path reads in order (D, 8 Dec 2026)
+    body = banner('The basics, then deeper', 'Learn', 'The Mind Illuminated method: ten stages, how to progress, and the benefits in daily life.', 'ink') + learn_stages + ''.join(secs) + learn_topics   # ten stages, the path (the basics to daily life), then the questions students bring; no quick links, it reads in order (D, 8 Dec 2026)
     page('learn/', 'Learn', body, description='Culadasa’s teaching arranged as a journey: basics, method, science of mind, going deeper, daily life.')
 
     # ---------------------------------------------------------------- the book
