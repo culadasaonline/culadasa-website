@@ -360,7 +360,7 @@ body[data-section="teachers"] .banner .lead{max-width:none}
 .learn-jump{margin:0}
 .learn-jump p{font-size:18px}
 .learn-sec{scroll-margin-top:90px}
-.learn-sec .track-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px}
+.learn-sec .track-head{display:flex;align-items:center;gap:14px}   /* diamond then heading, on the left like the other headings (D, 8 Dec 2026) */
 /* independent scope pills with Clear on the right (D, 25 Nov 2026) */
 .scope-clear,.filters .scope-clear{text-underline-offset:4px}
 .filters .scope-clear[disabled]{color:var(--muted);text-decoration:none;cursor:default;opacity:.6}
