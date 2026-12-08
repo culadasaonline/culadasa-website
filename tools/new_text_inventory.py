@@ -110,6 +110,9 @@ for f in pages:
     if 'learn' in f.parts and 'topics' in f.parts and f.parent.name != 'topics':   # topic pages: row titles are video, AMA, writing and recording titles
         for t in soup.select('.lrow > summary'):
             t.decompose()
+    if 'handouts' in f.parts:   # a handout page: the handout's own words (checked word for word against his PDF; the typing slips
+        for t in soup.select('.ho-text'):   # corrected in it are listed in docs/HANDOUT_CORRECTIONS.md), so only the page's own wording
+            t.decompose()
     if 'ten-stages' in f.parts or ('learn' in f.parts and 'topics' in f.parts):
         for t in soup.select('.rr-body p.tline, .rr-body .qsnip, .rr-body > p:not(.rr-open):not(.small)'):
             t.decompose()
@@ -162,19 +165,27 @@ KIND = {'h1': 'Page heading', 'h2': 'Section heading', 'h3': 'Sub-heading', 'h4'
         'em': 'Italic text', 'strong': 'Bold text', 'div': 'Text block', 'footer': 'Footer text', 'dt': 'Term', 'dd': 'Definition',
         'header': 'Text block'}
 
-TAB = [('', 'Home'), ('start-here/', 'Start here'), ('learn/', 'Learn'), ('topics/', 'Topics'),
+TAB = [('', 'Home'), ('start-here/', 'Start here'), ('learn/', 'Learn'), ('topics/', 'Search'),
        ('writings/', 'Library › Writings'), ('audio/', 'Library › Audio'), ('videos/', 'Library › Videos'),
        ('online-meetings/', 'Library › AMA videos (redirect)'), ('meditation-manual-introduction/', 'Library › Writings › essay'),
        ('mindful-awareness-vs-dullness/', 'Library › Writings › essay'), ('amount-of-concentration-needed-for-awakening/', 'Library › Writings › essay'),
        ('daily-life-practice/', 'Library › Writings › essay'), ('cultivating-mindfulness-in-daily-life/', 'Library › Writings › essay'),
        ('the-book/', 'The Book'), ('book-reviews/', 'The Book (old address, redirects)'), ('teachers/', 'Teachers'),
-       ('conversations/', 'Conversations'), ('lineage/', 'Lineage'), ('about/', 'Lineage (old About address, redirects)'),
+       ('conversations/', 'Library › Conversations'), ('library/', 'Library'), ('lineage/', 'About'), ('about/', 'About (old address, redirects)'),
        ('testimonials/', 'Footer › Testimonials'), ('student-testimonials/', 'Footer › Testimonials (old address, redirects)')]
 TABNAME = dict(TAB)
 
 def tab_of(rel):
     if rel.startswith('teachers/') and rel != 'teachers/':
         return 'Teachers › profile'
+    if rel.startswith('handouts/'):
+        return 'Library › Writings › handout pages'
+    for prefix, name in (('learn/topics/', 'Learn › Topics'), ('learn/glossary/', 'Learn › Glossary'), ('ten-stages/', 'Learn › The ten stages'),
+                         ('videos/', 'Library › Videos')):
+        if rel == prefix:
+            return name
+        if rel.startswith(prefix):
+            return name + (' › topic pages' if prefix == 'learn/topics/' else ' › stage pages' if prefix == 'ten-stages/' else ' › video pages')
     return TABNAME.get(rel, rel)
 
 def where(places):
@@ -216,7 +227,10 @@ out.append('How the list was made: `tools/new_text_inventory.py` compares each h
            'Line numbers are in the built page files and change when the site is rebuilt.\n')
 out.append('Where the text came from, when it is not Claude\'s own writing: Q&A questions and session titles come from Alex\'s Q&A index; '
            'video titles from YouTube; "Sample Teacher" entries and their details are invented examples. '
-           'The second lineage paragraph is not listed because it is the original site\'s own text, moved from the obituary.\n')
+           'The second lineage paragraph is not listed because it is the original site\'s own text, moved from the obituary. '
+           'Also not listed, because they are his own words: the text of his handouts on their pages (checked word for word against his PDFs; '
+           'the typing slips corrected in them are in `docs/HANDOUT_CORRECTIONS.md`), the video transcripts and AMA questions, and the passages '
+           'quoted on the stage and topic pages.\n')
 toc = [g for g in order + [k for k in groups if k not in order] if g in groups]
 toc = list(dict.fromkeys(toc))
 out.append('\n## Contents\n')
