@@ -595,6 +595,32 @@ def hms_(t):
     return f'{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}' if t >= 3600 else f'{t // 60}:{t % 60:02d}'
 
 
+_CHAPTERS = json.loads((D / 'chapters.json').read_text())['videos'] if (D / 'chapters.json').exists() else {}
+
+
+def stay_marks(key, val):
+    """For a stage or topic page's full list of moments (D, 29 Dec 2026; docs/CHAPTERS.md): a function that, given a video
+    and its moments, says beside which moment to note how long he stays on the subject from there. That is the first
+    moment inside each chapter tagged with the stage or topic, when at least two minutes of the chapter remain."""
+    def marks(vid, ms):
+        out, used = {}, set()
+        chs = [c for c in _CHAPTERS.get(vid, []) if c['kind'] != 'housekeeping' and val in c[key]]
+        for t, _ in ms:
+            for i, c in enumerate(chs):
+                if i not in used and c['s'] <= t < c['e']:
+                    used.add(i)
+                    if c['e'] - t >= 120:
+                        out[t] = round((c['e'] - t) / 60)
+        return out
+    return marks
+
+
+def moment_lines(ms, vid, yt, marks):
+    mk = marks(vid, ms)
+    return ''.join(f'<p class="tline">{play(yt(vid, t), hms_(t))} {sn}'
+                   + (f' <span class="stay">He stays on this for about {mk[t]} minutes.</span>' if t in mk else '') + '</p>' for t, sn in ms)
+
+
 def other_starts(pin, yt):
     """Two more places to start, from the chapters (D, 29 Dec 2026; docs/CHAPTERS.md): the video, the time, how long he stays."""
     alts = pin.get('alts') or []
@@ -651,7 +677,7 @@ def stage_pages(r):
     for st in data:
         n, (name, lvl) = st['n'], STAGES[st['n'] - 1]
         W = NUMW[n - 1]
-        moments = lambda ms, vid: ''.join(f'<p class="tline">{play(yt(vid, t), hms_(t))} {sn}</p>' for t, sn in ms)
+        moments = lambda ms, vid, _mk=stay_marks('stages', st['n']): moment_lines(ms, vid, yt, _mk)
         vrows = [row(v['title'], f"{v['n']} mention{'s' if v['n'] != 1 else ''} · {v['date']}",
                      moments(v['moments'], v['id']) + f'<p class="rr-open"><a href="{yt(v["id"])}">Open the video page →</a></p>')
                  for v in st['videos']]
@@ -790,7 +816,7 @@ def topic_pages(r):
     mentions = lambda n: f"{n} mention{'s' if n != 1 else ''}"
     titles = {t['slug']: t['title'] for t in data}
     for st in data:
-        moments = lambda ms, vid: ''.join(f'<p class="tline">{play(yt(vid, t), hms_(t))} {sn}</p>' for t, sn in ms)
+        moments = lambda ms, vid, _mk=stay_marks('topics', st['slug']): moment_lines(ms, vid, yt, _mk)
         vrows = [row(v['title'], f"{mentions(v['n'])} · {nice_date_(v['date'])}", moments(v['moments'], v['id']) + f'<p class="rr-open"><a href="{yt(v["id"])}">Open the video page →</a></p>') for v in st['videos']]
         arows = []
         for a in st['ama']:

@@ -95,6 +95,11 @@ measure above; the first choices now are chapters of 10 minutes at the median (4
 - **Search.** Which three places a video result shows, the note "Said in m of the next n minutes", and a higher place
   for videos in which he keeps to the searched words. The rule is in `docs/SEARCH_RANKING.md`. The published
   `data/transcripts.json` carries only the start and end of each part (`ch`), never the labels or summaries.
+- **The full lists on stage and topic pages** ("Where he talks about …"). Beside the first moment inside each chapter
+  tagged with that stage or topic, the page says "He stays on this for about N minutes", N being the minutes from that
+  moment to the end of the chapter, shown when at least two remain. 759 of the 5,297 moments on the thirty pages carry
+  it. The lists themselves, their order and their counts are unchanged. Code: `stay_marks()` in
+  `tools/build_redesign.py`. Chosen by Claude, 29 Dec 2026.
 - **Start here.** Two of the six videos changed after reading their chapters. Step 2, "Prepare for each sit", showed a
   71-minute talk that opens on nāma and rūpa and never reaches the six preparations; it now shows his answer on
   motivation, the first of the preparations, in the May 2020 Q&A from 40:31 (seven and a half minutes). No video
