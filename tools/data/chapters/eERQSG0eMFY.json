@@ -1,0 +1,149 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:11:58",
+    "kind": "question_and_answer",
+    "label": "Alternating attention and subtle distractions: let them be",
+    "summary": "A student finds it tiring to keep redirecting attention from every alternation, and he explains that manual correction is for forgetting and gross distraction in Stages Three and Four, that noticing more subtle distractions in Stage Five is a sign of stronger awareness, and that they should simply be allowed to be until Stage Six rather than chased like flies.",
+    "topics": ["distraction", "attention-and-awareness"],
+    "stages": [4, 5],
+    "subjects": ["alternating attention", "subtle distraction", "gross distraction", "conscious power", "introspective awareness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:11:58",
+    "end": "0:21:48",
+    "kind": "housekeeping",
+    "label": "Internet connection lost; waiting and reconnecting",
+    "summary": "His screen freezes and the connection drops for several minutes of silence, then he returns, asks where he had got to and turns his video off to steady the call.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:21:48",
+    "end": "0:25:20",
+    "kind": "question_and_answer",
+    "label": "Ready for Stage Six: overcoming subtle distractions",
+    "summary": "He tells the student that the acuity with which the movements of attention are seen suggests subtle dullness is overcome and it is time for Stage Six, using the whole body with the breath to leave attention no capacity to alternate, so that distractions of mental origin fade away.",
+    "topics": ["distraction"],
+    "stages": [6],
+    "subjects": ["subtle distraction", "experiencing the whole body with the breath", "body scan", "mental pliancy"],
+    "confidence": "medium",
+    "note": "The answer resumes at the end of the 0:21:48 line after talk about turning the video off, and is cut off by another lost connection at about 0:25:20."
+  },
+  {
+    "start": "0:25:20",
+    "end": "0:28:33",
+    "kind": "housekeeping",
+    "label": "Connection lost again; reconnecting",
+    "summary": "The call drops for a couple of minutes, then he reconnects, checks the student was satisfied with the answer and says he will start up another computer in case it happens again.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:28:33",
+    "end": "0:29:56",
+    "kind": "question_and_answer",
+    "label": "Body scan sensations unclear: start smaller and expand",
+    "summary": "Asked what to do when sensations are not clear during the body scan, he says the whole body at once is demanding too much conscious power, so begin with the torso or head and torso and expand from there, and that the student is on the boundary of Stages Five and Six.",
+    "topics": [],
+    "stages": [5, 6],
+    "subjects": ["body scan", "experiencing the whole body with the breath", "conscious power"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:29:56",
+    "end": "0:38:11",
+    "kind": "question_and_answer",
+    "label": "Breath at the nose as one location; the pause",
+    "summary": "On a breath felt in bursts with an extra out-breath where the pause should be, he says to treat the rim of the nostrils and the inside of the nose as a single expanded location, to recognise that the mind unconsciously forces the out-breath to manufacture sensation, and to find the pause by working backwards from the start of the in-breath, accepting that it may be an absence of sensation.",
+    "topics": [],
+    "stages": [3],
+    "subjects": ["sensations of the breath at the nose", "pause after the out-breath", "following the breath", "scope of attention", "sensory habituation"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:38:11",
+    "end": "0:46:10",
+    "kind": "question_and_answer",
+    "label": "What pacified senses feel like in Stage Eight",
+    "summary": "Asked for his own experience once the sensory minds are pacified, he describes the body as an empty, delicately outlined shell that is extremely comfortable and sometimes effervescent, distortions of proprioception on the way there, the inner light that can grow to fill everything and serve as an object for jhāna, the inner sound called nāda, and the rarer pleasant smells and tastes.",
+    "topics": ["piti"],
+    "stages": [8],
+    "subjects": ["pacification of the senses", "physical pliancy", "illumination phenomenon", "nāda (inner sound)", "proprioception"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:46:10",
+    "end": "0:52:04",
+    "kind": "question_and_answer",
+    "label": "Joy thinning into peace and equanimity",
+    "summary": "The questioner describes how the joyful phenomenology left after pacification grows thinner and less interesting as the spaciousness of the mind becomes more prominent, and he agrees that it does not cease but becomes less and less significant, with even the sense of a physical body no longer relevant; a comparison with Shinzen Young's 'feather-light and paper-thin' closes it.",
+    "topics": ["equanimity"],
+    "stages": [8, 9],
+    "subjects": ["meditative joy", "tranquility", "still point", "meditating on the mind", "Shinzen Young"],
+    "confidence": "high",
+    "note": "Most of this stretch is the questioner speaking, with Culadasa confirming."
+  },
+  {
+    "start": "0:52:04",
+    "end": "1:03:23",
+    "kind": "question_and_answer",
+    "label": "Exhaustion during sits: hunger, dullness or efforting",
+    "summary": "To a student whose mind tires like a muscle from the middle of each sit, he allows that hunger may play a part but asks about subtle striving, explaining that in Stages Four and Five the mind's power cannot be willed but is induced by doing practices that require it, that efforting drains the very energy being developed, and that the only effort should be the renewing of intention, relaxed but not lax.",
+    "topics": [],
+    "stages": [4, 5],
+    "subjects": ["efforting", "striving", "intention", "exhaustion", "relaxation versus laxity"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:03:23",
+    "end": "1:05:21",
+    "kind": "housekeeping",
+    "label": "Thanks to his teacher; taking a question from yesterday",
+    "summary": "The student mentions the teacher who taught him the method, whom Culadasa warmly describes as hard-driving and his expert on recognising and letting go of efforting, and he then decides to answer a question left over from the previous session instead of holding a catch-up Q&A.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "medium",
+    "note": "The thanks begin in the last words of the 1:03:23 line, and the remarks about the teacher still touch on efforting."
+  },
+  {
+    "start": "1:05:21",
+    "end": "1:08:27",
+    "kind": "question_and_answer",
+    "label": "Cultivating joy in Stages Five to Seven",
+    "summary": "Asked how to cultivate joy while doing the demanding work of these stages, he says it is still a matter of noticing the pleasant aspects of meditation, of which there are now many more as the mind unifies: less dullness, the ease with which the mind corrects itself, and even the relief of letting go of resistance to pain.",
+    "topics": [],
+    "stages": [5, 6, 7],
+    "subjects": ["joy", "satisfaction", "pleasant aspects of meditation", "achievement trap"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:08:27",
+    "end": "1:12:52",
+    "kind": "question_and_answer",
+    "label": "Effort, intention and the illusion of an agent",
+    "summary": "Picking up the question's word 'effort', he says the practices place a demand on the cognitive system so that it responds by itself, that all one does is hold an intention, and that seeing that there is no 'I' making it happen, only the mind training itself, both reduces exhaustion and dullness and prepares the mind for insight.",
+    "topics": ["insight"],
+    "stages": [5, 6],
+    "subjects": ["intention", "efforting", "sense of agency", "no-self", "subtle dullness"],
+    "confidence": "medium",
+    "note": "The turn from joy to effort falls in the last words of the 1:08:27 line, within the same answer."
+  },
+  {
+    "start": "1:12:52",
+    "end": "1:17:31",
+    "kind": "question_and_answer",
+    "label": "Correcting a slouch: how much posture matters",
+    "summary": "To someone who keeps slouching, he says to take a brief, fully mindful moment to straighten whenever it is noticed, since what is repeated becomes habit; posture is not essential to the practices but can powerfully augment them, as it did for a long-term retreatant who trained his alignment against a board, and he adds that his own kyphosis limits how straight he can sit, before saying goodbye.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["posture", "slouching", "spinal alignment", "kyphosis"],
+    "confidence": "high"
+  }
+]

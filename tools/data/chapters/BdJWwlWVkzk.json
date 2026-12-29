@@ -1,0 +1,36 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:03:42",
+    "kind": "teaching",
+    "label": "Suffering is created by the mind",
+    "summary": "He says that we try to manipulate a world of seemingly independent things to get happiness, but suffering itself is manufactured by a part of the mind that adds up conditions like an adding machine, and that happiness and unhappiness are emotions evolved to compel us to act for survival and reproduction, so the thing to change is inside.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["suffering", "dukkha", "happiness and unhappiness", "emotions", "evolution"],
+    "confidence": "medium",
+    "note": "The recording opens mid-sentence, so the subject began before the clip."
+  },
+  {
+    "start": "0:03:42",
+    "end": "0:06:51",
+    "kind": "teaching",
+    "label": "Space and time; the material world as process",
+    "summary": "He says the mind cannot help perceiving in terms of space and time and can only rarely and briefly go beyond them, but we can see that there are no self-existent things, only process: matter and energy are in continuous flux, and letting go of the need for stable things can be delightful.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["space and time", "process", "impermanence", "emptiness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:06:51",
+    "end": "0:09:41",
+    "kind": "teaching",
+    "label": "Seeing mind, self and consciousness as process in meditation",
+    "summary": "He says the same understanding of flux can be turned inward to the mind, the self and consciousness, which are not single continuous entities but many constantly changing processes, and that in meditation sensation is found to dissolve into a fine, ever-changing vibration whose repeating patterns the mind grasps to make a world.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["process", "consciousness", "self", "impermanence", "sensation as vibration"],
+    "confidence": "high"
+  }
+]

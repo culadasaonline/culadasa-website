@@ -1,0 +1,137 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:09:45",
+    "kind": "teaching",
+    "label": "Who or what are you? Nāma, rūpa and consciousness",
+    "summary": "Asking the audience who or what they are, he leads them from nāma and rūpa to seeing that they identify with mind rather than body, that thoughts, memories and impulses arrive from an unconscious mind, and that all they directly experience of themselves is a series of conscious experiences.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["nāma-rūpa", "five aggregates", "unconscious mind", "consciousness", "self"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:09:45",
+    "end": "0:11:46",
+    "kind": "teaching",
+    "label": "The unconscious mind as a revolutionary idea",
+    "summary": "He says that distinguishing attention from awareness is as revolutionary as the idea of a conscious and an unconscious mind, which everyone now takes for granted but which nobody explicitly recognised before Freud and Jung.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["unconscious mind", "Freud", "Jung"],
+    "confidence": "medium",
+    "note": "The move from the Western history of the idea to the Buddhist one is gradual; the cut is where he first turns to the word vijñāna."
+  },
+  {
+    "start": "0:11:46",
+    "end": "0:20:57",
+    "kind": "teaching",
+    "label": "Abhidhamma and Yogācāra: bhavaṅga and the storehouse consciousness",
+    "summary": "For over two thousand years viññāṇa conflated mind with consciousness, so the Abhidhamma meditators, describing what were really moments of attention, invented bhavaṅga to link them, and the Yogācārins later added the narrating manas and the ālaya-vijñāna, a storehouse of karma and conditioning that is really the unconscious mind.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Abhidhamma", "bhavaṅga", "Yogācāra", "ālaya-vijñāna", "moments of consciousness"],
+    "confidence": "medium",
+    "note": "The last minute is a recap leading back to nāma and rūpa, so the end could be put a line earlier."
+  },
+  {
+    "start": "0:20:57",
+    "end": "0:23:01",
+    "kind": "teaching",
+    "label": "Rūpa: the body is known only as sensations",
+    "summary": "Turning to rūpa, he points out that all we ever know of the body is sensations arising in the mind, from which the mind constructs a body, so everything comes back to mind and consciousness.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["nāma-rūpa", "rūpa", "consciousness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:23:01",
+    "end": "0:28:31",
+    "kind": "teaching",
+    "label": "Seekers after truth: science and looking inward",
+    "summary": "He tells how in adolescence he formed the wish to know what truly is and saw two paths to it, science and inward spiritual inquiry, so he studied the brain from the outside through neuroscience and the mind from the inside through meditation, and suggests that everyone who meditates is to some degree after the same answers.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["science and spirituality", "neuroscience", "motivation for meditation"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:28:31",
+    "end": "0:40:02",
+    "kind": "teaching",
+    "label": "His early practice: attention and awareness used interchangeably",
+    "summary": "Recounting his years with TM, Mahasi noting, yoga and visualisation practices, he says teachers spoke of mindfulness vaguely and used attention and awareness interchangeably, so he felt he was failing because he could not shut everything else out, until he intuited two separate processes and his meditation opened up when he stopped fighting against being aware of everything else.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["Transcendental Meditation", "Mahasi noting", "definition of mindfulness", "relaxed alertness"],
+    "confidence": "medium",
+    "note": "The lead-in from why we meditate to what meditation instructions say is gradual."
+  },
+  {
+    "start": "0:40:02",
+    "end": "0:43:43",
+    "kind": "teaching",
+    "label": "Cognitive science and neuroscience: two ways of knowing",
+    "summary": "Cognitive scientists were listing the characteristics of two different ways of knowing under various names, and neuroscientists found that focused tasks activate dorsal and lateral brain regions while open, vigilant awareness activates ventral and medial regions mostly on the right, which made his own meditation experience suddenly make sense.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["cognitive science", "neuroscience", "fMRI", "dorsal and ventral attention networks"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:43:43",
+    "end": "0:49:03",
+    "kind": "teaching",
+    "label": "Model of conscious experience: attention and peripheral awareness",
+    "summary": "Using slides from his book, he presents the field of conscious awareness, in which attention singles out a small part, analyses it and interprets it in relation to ourselves, while peripheral awareness stays open, holistic, inclusive and concerned with the relationships between things.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["field of conscious awareness", "peripheral awareness", "The Mind Illuminated"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:49:03",
+    "end": "0:55:07",
+    "kind": "teaching",
+    "label": "Stable attention and why we anchor attention",
+    "summary": "Stable attention means directing and sustaining attention and controlling its scope despite its three spontaneous movements (scanning, being captured and alternating), and the point of anchoring it to an object is to get it out of the way so that strong peripheral awareness can develop, which in turn stabilises attention and can be turned on the mind itself.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["stable attention", "spontaneous movements of attention", "alternating attention", "peripheral awareness", "meditation object"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:55:07",
+    "end": "0:57:40",
+    "kind": "teaching",
+    "label": "Mindfulness: optimal interaction of attention and peripheral awareness",
+    "summary": "He defines mindfulness as the optimal interaction between attention and peripheral awareness, which in meditation leads to insight and awakening and in daily life keeps the context in view so that we respond rather than react.",
+    "topics": ["mindfulness", "attention-and-awareness", "daily-life"],
+    "stages": [],
+    "subjects": ["definition of mindfulness", "responding rather than reacting"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:57:40",
+    "end": "1:05:24",
+    "kind": "teaching",
+    "label": "Characteristics of peripheral awareness and attention compared",
+    "summary": "Reviewing the two, he says everything appears in awareness before it becomes an object of attention, that awareness is a fast, lightly processed alert system like a deer's while attention is slow and serial, that awareness is other-centred and attention self-centred, and that awareness can be introspective and extrospective at once while attention cannot.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["peripheral awareness", "introspective awareness", "extrospective awareness", "serial processing"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:05:24",
+    "end": "1:10:56",
+    "kind": "teaching",
+    "label": "Using introspective awareness to overcome mind wandering and forgetting",
+    "summary": "The moment of waking up from mind wandering is spontaneous introspective awareness and should be rewarded with satisfaction instead of anger so that it happens sooner, and as introspective awareness strengthens you catch gross and then subtle distractions before forgetting, until the corrections become automatic.",
+    "topics": ["mind-wandering", "forgetting", "distraction", "attention-and-awareness"],
+    "stages": [2, 3, 4],
+    "subjects": ["introspective awareness", "positive reinforcement", "gross distraction", "subtle distraction"],
+    "confidence": "high"
+  }
+]

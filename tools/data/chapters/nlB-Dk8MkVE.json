@@ -1,0 +1,170 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:01:37",
+    "kind": "housekeeping",
+    "label": "Welcome, setting up the recording, opening the questions",
+    "summary": "He greets the group, gives a participant permission to record a backup, and opens the list of submitted questions.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:01:37",
+    "end": "0:26:19",
+    "kind": "question_and_answer",
+    "label": "The Buddhist take on free will versus determinism",
+    "summary": "He says both free will and determinism are poorly framed ideas: reality is probabilistic and the mind-brain is a self-organizing system shaped by everything before it, so each intention and each noticed consequence cumulatively shapes who we become, which is what training in meditation and Dharma is for.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["free will", "determinism", "self-organizing system", "autopoiesis", "intention"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:26:19",
+    "end": "0:34:28",
+    "kind": "question_and_answer",
+    "label": "Why some people can quit addictions and others cannot",
+    "summary": "He explains that people differ through genetic and life conditioning, that addiction is usually an escape from unresolved inner pain which is best overcome by resolving that pain, and that the Buddha's teaching of karma as intention means the potential to change is always there.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["addiction", "karma", "intention", "free will"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:34:28",
+    "end": "0:39:35",
+    "kind": "question_and_answer",
+    "label": "The brain's wanting centre, craving and taṇhā as thirst",
+    "summary": "He describes the brain's separate centres for pleasantness, unpleasantness and wanting, says craving and addiction are a hyperactive, hypersensitized wanting centre, and that overcoming craving leaves ordinary wanting, such as drinking before one gets thirsty, intact but no longer compulsive.",
+    "topics": ["craving"],
+    "stages": [],
+    "subjects": ["taṇhā", "wanting centre", "addiction", "pleasant and unpleasant"],
+    "confidence": "medium",
+    "note": "He continues the addiction answer after an inaudible thank-you from the questioner; the turn to the brain centres and craving falls within the 0:34:28 line."
+  },
+  {
+    "start": "0:39:35",
+    "end": "0:49:23",
+    "kind": "question_and_answer",
+    "label": "How stream entry usually happens: cessation, sudden or gradual",
+    "summary": "From what he has seen in students, stream entry is sometimes a datable event and sometimes noticed only afterwards, need not involve a cessation of mental formations, is always the culmination of a gradual process, and happens more often in meditation than in daily life and somewhat more often on retreat than at home.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["stream entry", "cessation", "mental formations", "retreat"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:49:23",
+    "end": "0:54:52",
+    "kind": "question_and_answer",
+    "label": "How his own stream entry happened",
+    "summary": "He recounts an early-morning sit doing a Mahāmudrā-style meditation on the mind in which there was only the pure light of consciousness with no object for a few minutes, followed by blissful joy and a lasting sense that no-self and the mind's fabrication of its world were simply obvious.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["stream entry", "cessation", "meditation on the mind", "Mahāmudrā", "no-self"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:54:52",
+    "end": "0:57:23",
+    "kind": "digression",
+    "label": "Invitation for comments; a film on David Bohm",
+    "summary": "He invites follow-up comments, a participant recommends the film Infinite Potential on the physicist David Bohm, and he recalls spending a weekend with Bohm in Calgary.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["David Bohm", "Infinite Potential", "Krishnamurti"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:57:23",
+    "end": "1:07:42",
+    "kind": "question_and_answer",
+    "label": "Is meditating selfish? How practice affects the world",
+    "summary": "He answers that because everything is interconnected, training the mind changes how one meets everyone all day and ripples outward, that others notice and are changed by it, and that a tipping point toward the dharmic worldview is humanity's only hope, so little could benefit the world more than daily meditation.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["interconnectedness", "dharmic worldview", "tipping point", "Shinzen Young"],
+    "confidence": "high",
+    "note": "The questioner's first words may fall at the very end of the 0:57:23 line or at 0:57:34."
+  },
+  {
+    "start": "1:07:42",
+    "end": "1:12:16",
+    "kind": "question_and_answer",
+    "label": "Do teachers agree on the dharmic view? Mountain analogy",
+    "summary": "He says agreement among teachers grows with their experiential realization, as climbers' views converge near the top of a mountain, but that there is really no top and every dharmic view, including the highest, is only a view.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["dharmic view", "mountain analogy", "teachers"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:12:16",
+    "end": "1:18:53",
+    "kind": "question_and_answer",
+    "label": "An insight experience on retreat that was gone by morning",
+    "summary": "To a student whose sense of deep, obvious understanding on a Goenka retreat had vanished the next morning, he says it was a real insight experience that part of the mind keeps, distinguishes insight experiences from insights that can never be un-known, and adds that one need not know whether one is a stream entrant to keep progressing.",
+    "topics": ["insight", "awakening"],
+    "stages": [],
+    "subjects": ["insight experiences", "stream entry", "four paths", "Goenka retreat"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:18:53",
+    "end": "1:21:02",
+    "kind": "question_and_answer",
+    "label": "Where to read about stream entry and the four paths",
+    "summary": "He explains that The Mind Illuminated deliberately covers only śamatha-vipassanā and that his next book is about insight, the four paths and the ten fetters, while a participant suggests Mahāsi Sayādaw's Manual of Insight, the Visuddhimagga, Anālayo and Joseph Goldstein.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["stream entry", "four paths", "ten fetters", "Mahāsi Sayādaw", "Visuddhimagga"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:21:02",
+    "end": "1:24:37",
+    "kind": "question_and_answer",
+    "label": "The three fetters that fall away at stream entry",
+    "summary": "He confirms that a stream entrant sees the self as a fiction (though the gut feeling of being a self lasts until fourth path), loses doubt that one has lived in delusion and can wake up, and sees that rites and rituals are not worthless but have no inherent power beyond being tools for cultivating the mind.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["stream entry", "three fetters", "rites and rituals", "no-self", "paṭicca samuppāda"],
+    "confidence": "medium",
+    "note": "The move from the three fetters to the precepts is gradual; the split is placed where he turns to the rules of conduct."
+  },
+  {
+    "start": "1:24:37",
+    "end": "1:29:45",
+    "kind": "teaching",
+    "label": "The five precepts as tools for seeing craving",
+    "summary": "He teaches that obeying the five precepts as mere rules only makes one better behaved, whereas using them as in the mindful review to trace harmful impulses back to craving and self-clinging weakens both each time one declines to act on them, and a participant adds that wholesome conduct comes to seem obvious rather than obligatory.",
+    "topics": ["craving"],
+    "stages": [],
+    "subjects": ["pañca sīla", "mindful review", "self-clinging", "rites and rituals", "harmlessness"],
+    "confidence": "medium"
+  },
+  {
+    "start": "1:29:45",
+    "end": "1:39:49",
+    "kind": "question_and_answer",
+    "label": "Practising virtue before stream entry: what changes afterwards",
+    "summary": "Asked whether long practice of virtue makes the rites-and-rituals shift less marked at stream entry, he says the experiential difference is losing any sense of magical power in rules and rituals and seeing their benefit purely as cause and effect, and that virtue practised from that understanding, as in the mindful review, helps progress to the higher paths.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["stream entry", "virtue", "rites and rituals", "mindful review", "sīla"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:39:49",
+    "end": "1:40:59",
+    "kind": "housekeeping",
+    "label": "Closing: remaining questions in two weeks, farewell",
+    "summary": "He ends the session after an hour and forty minutes, promises to take the remaining questions in two weeks, and wishes everyone health and a fruitful practice.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  }
+]

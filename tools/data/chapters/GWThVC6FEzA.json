@@ -1,0 +1,181 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:12:56",
+    "kind": "question_and_answer",
+    "label": "What nibbāna means: the different kinds of cessation",
+    "summary": "Reading a question on how the Stage 10 mind compares with nibbāna, he first takes the term apart: in the suttas it is the extinguishing of craving, suffering and ignorance, or the temporary cessation of mental formations; he explains nibbāna with and without remainder (parinibbāna at death and the rare nirodha samāpatti) and says the cessations of craving, suffering and ignorance that come with the paths are by far the most important.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["nibbāna", "nirodha samāpatti", "nibbāna with and without remainder", "parinibbāna", "fetters"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:12:56",
+    "end": "0:14:53",
+    "kind": "question_and_answer",
+    "label": "How Stage 10 śamatha relates to nibbāna and the paths",
+    "summary": "Stage 10 śamatha can be reached before third or fourth path, and anyone who reached it without stream entry would attain it very quickly, while with the paths the state that śamatha describes comes naturally and by third path becomes the norm.",
+    "topics": ["awakening"],
+    "stages": [10],
+    "subjects": ["śamatha", "stream entry", "third path", "path attainments"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:14:53",
+    "end": "0:21:51",
+    "kind": "question_and_answer",
+    "label": "Is there only consciousness? Idealism, materialism and non-dualism",
+    "summary": "He calls a consciousness-only view untenable, since meditation shows thoughts and sense experience arising into consciousness from outside it, and after weighing idealistic and materialistic monism says the only view he finds tenable is a non-dualism in which one stuff appears as matter from outside and as mind from inside.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["consciousness", "idealistic monism", "materialistic monism", "non-dualism", "mind-only"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:21:51",
+    "end": "0:32:34",
+    "kind": "question_and_answer",
+    "label": "Cessation is not necessary for stream entry",
+    "summary": "A cessation, or an experience of consciousness without an object, is only one way the shift in perception at a path can show itself; the suttas describe awakenings without it (the stories of Sāriputta and Moggallāna), the emphasis comes from the Visuddhimagga, and what counts is whether the first three fetters have lastingly fallen away, not whether there was an experience.",
+    "topics": ["awakening", "insight"],
+    "stages": [],
+    "subjects": ["cessation", "stream entry", "Visuddhimagga", "Sāriputta and Moggallāna", "three fetters"],
+    "confidence": "high",
+    "note": "The last twenty seconds are him asking whether the next questioner is present; too short to stand alone."
+  },
+  {
+    "start": "0:32:34",
+    "end": "0:43:04",
+    "kind": "question_and_answer",
+    "label": "Working between Stages 8 and 9: pīti settling into tranquility",
+    "summary": "To a meditator whose euphoria destabilises the mind and who calms it by merging attention with awareness, he says this is working between Stages 8 and 9: keep doing it, but also let the mind system learn to pass spontaneously from the peak of pīti into tranquility, keep some separation of attention and awareness for the sake of insight, and train several pathways to the same stable state so the brain rewires rather than exhausting itself.",
+    "topics": ["piti", "attention-and-awareness"],
+    "stages": [8, 9],
+    "subjects": ["passaddhi", "meditation on the mind", "Mahāmudrā", "euphoria", "subtle dullness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:43:04",
+    "end": "0:45:19",
+    "kind": "question_and_answer",
+    "label": "Strong energy currents arising from the lower chakras",
+    "summary": "Energy currents felt arising from the genital area are normal and valuable, and he suggests looking into the yogic chakra practices, the Tibetan practices of winds and drops, or the Asian disciplines that work with qi as a useful adjunct.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["energy currents", "chakras", "winds and drops", "nāḍīs", "qi"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:45:19",
+    "end": "0:55:26",
+    "kind": "question_and_answer",
+    "label": "Why falling back to earlier stages is a good thing",
+    "summary": "Asked how stress can bring an advanced meditator back to the early stages, he explains that the set of sub-minds taking part in consciousness changes from sit to sit with life circumstances, so slipping to a lower stage means untrained parts of the mind system are now being trained, which is how training spreads laterally and vertically and progress becomes permanent, whereas suppressing them gives pleasant sits that do not change the person.",
+    "topics": ["mind-system"],
+    "stages": [],
+    "subjects": ["sub-minds", "moving between stages", "stressful life circumstances", "repeating the ten stages"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:55:26",
+    "end": "1:01:29",
+    "kind": "question_and_answer",
+    "label": "Slipping back after stream entry and the higher paths",
+    "summary": "The same holds for insight and path attainments: a stream entrant has crossed a threshold but still has sub-minds without mature insight, so, as the seven-times returner, they fall back for a while into samsaric suffering and self-clinging and then reawaken to first path, each time bringing more of the mind system to wisdom, and likewise craving can still briefly take hold at second path.",
+    "topics": ["awakening", "mind-system"],
+    "stages": [],
+    "subjects": ["stream entry", "seven-times returner", "path attainments", "second path", "sub-minds"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:01:29",
+    "end": "1:03:23",
+    "kind": "question_and_answer",
+    "label": "Should you sit at different times of day?",
+    "summary": "Yes, at some point it helps to vary the time, or better to add a second, qualitatively different evening sit to the morning one, to bring the practice into daily life, and when possible to set aside a day for several sits and walks, so that different sets of sub-minds are trained.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["time of day for sitting", "two sits a day", "sub-minds"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:03:23",
+    "end": "1:11:32",
+    "kind": "teaching",
+    "label": "Systems thinking and the mind as a self-organizing system",
+    "summary": "Unprompted, he explains the perspective he teaches from: the mind is a complex, open, dynamic, self-organizing system whose parts are linked by positive and negative feedback loops that meditation uses to stabilise states; he recommends Capra's The Systems View of Life and Joanna Macy's book on mutual causality, calls systems thinking the next revolution in thought, and answers a question on chaos theory.",
+    "topics": ["mind-system"],
+    "stages": [],
+    "subjects": ["systems thinking", "self-organizing systems", "feedback loops", "Joanna Macy", "Fritjof Capra"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:11:32",
+    "end": "1:19:09",
+    "kind": "question_and_answer",
+    "label": "Lucid dreaming, dream yoga and waking up from consensual reality",
+    "summary": "He calls lucid dreaming and dream yoga extremely valuable and an exact parallel to awakening: dream and waking life are both mind-constructed realities, the waking one constrained by the senses and by a consensual reality imposed on us from childhood, and śamatha and vipassanā let us investigate what does not fit it and see waking life as we see a lucid dream.",
+    "topics": ["insight", "awakening"],
+    "stages": [],
+    "subjects": ["lucid dreaming", "dream yoga", "consensual reality", "mind-constructed reality", "emptiness"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:19:09",
+    "end": "1:25:40",
+    "kind": "question_and_answer",
+    "label": "Responses to trauma, and his own traumatic early life",
+    "summary": "To a questioner with a difficult past who used wine and cannabis to cope, he describes two common responses to trauma, holding on to pain and anger, which leads to addiction, or building coping mechanisms that leave the wounds unhealed, and tells how he left home at fifteen, lived on the streets, turned to spiritual seeking, and found years later in therapy that the coping mechanisms that made him successful were unhealthy.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["trauma", "coping mechanisms", "addiction", "Culadasa's early life"],
+    "confidence": "medium",
+    "note": "One long answer; split where he turns from his own story to what he recommends."
+  },
+  {
+    "start": "1:25:40",
+    "end": "1:35:09",
+    "kind": "question_and_answer",
+    "label": "Healing trauma: purification in meditation, and therapy",
+    "summary": "He recommends understanding and embracing purification, the healing that is an inevitable part of successful meditation, and treating the disturbing emotions and memories that surface in a sit as important, but says deep trauma also needs therapy, as he found with his own invisible habits of conflict avoidance and missing personal boundaries, so one should not hesitate to find someone to work with.",
+    "topics": ["purification"],
+    "stages": [],
+    "subjects": ["trauma", "therapy", "coping mechanisms", "conflict avoidance", "personal boundaries"],
+    "confidence": "medium",
+    "note": "The recommendation begins in the last words of the 1:25:40 line; the ten seconds of sign-off to the questioner at the end are included here."
+  },
+  {
+    "start": "1:35:09",
+    "end": "1:43:43",
+    "kind": "question_and_answer",
+    "label": "Is it still necessary to return to the breath?",
+    "summary": "To a meditator around Stages 7 to 9 who prefers to let go and watch everything arise and pass, he says that from Stage 8 it is no longer necessary to fix attention on a single object, because attention is as stable and penetrating on a series of objects; the breath remains useful for particular purposes such as investigating how the mind processes sensations, and the joy should be used as positive feedback without clinging to it.",
+    "topics": ["insight"],
+    "stages": [8],
+    "subjects": ["śamatha-vipassanā", "samādhi", "sensations of the breath", "clinging to joy", "emptiness"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:43:43",
+    "end": "1:45:41",
+    "kind": "question_and_answer",
+    "label": "Observing dullness arise and pass instead of overcoming it",
+    "summary": "The same meditator asks whether dullness and the mind becoming less unified can simply be witnessed rather than corrected, and he answers yes: let them arise and pass and observe them to learn where the dullness comes from and what the mind is avoiding or clinging to.",
+    "topics": ["dullness"],
+    "stages": [],
+    "subjects": ["observing dullness", "arising and passing", "unification of mind"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:45:41",
+    "end": "1:46:01",
+    "kind": "housekeeping",
+    "label": "Closing thanks and goodbye",
+    "summary": "He thanks everyone for joining, hopes to see them again in two weeks, and says the recording will be available otherwise.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  }
+]

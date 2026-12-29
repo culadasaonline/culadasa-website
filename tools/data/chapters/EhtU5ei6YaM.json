@@ -1,0 +1,159 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:01:25",
+    "kind": "housekeeping",
+    "label": "Waiting for people and choosing which question to begin with",
+    "summary": "He waits for people to arrive, compares who is present with the list of questions, and decides to begin with Nate's question and come back to Alex's if he turns up.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:01:25",
+    "end": "0:13:30",
+    "kind": "question_and_answer",
+    "label": "The two gateways from first path to second path",
+    "summary": "He says second path is entered through a deepened insight either into craving as the cause of suffering or into self-clinging as the cause of craving, that either way craving becomes the focus and its power is greatly attenuated, and that the gateway reflects personality type rather than one being superior.",
+    "topics": ["awakening", "craving", "insight"],
+    "stages": [],
+    "subjects": ["second path", "self-clinging", "dukkha", "ten fetters", "mindfulness of mental states"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:13:30",
+    "end": "0:19:50",
+    "kind": "question_and_answer",
+    "label": "Why progress beyond second path is harder: traits, not states",
+    "summary": "Answering Nate's follow-up, he says progress to the higher paths depends on having developed stable attention and metacognitive introspective awareness as lasting traits rather than temporary states, and cites the Yuganaddha Sutta on developing śamatha and vipassanā yoked together.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["third path", "Yuganaddha Sutta", "śamatha and vipassanā", "appanā samādhi", "dry vipassanā"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:19:50",
+    "end": "0:25:45",
+    "kind": "question_and_answer",
+    "label": "Deepening a no-self insight that came from dependent origination",
+    "summary": "To someone who had a weeks-long no-self experience off the cushion, he advises continuing to see how that perspective holds in daily experience while completing Stages Six and Seven so that the Stage Eight insight practices can be done with powerful attention and mindfulness.",
+    "topics": ["insight", "awakening"],
+    "stages": [],
+    "subjects": ["stream entry", "dependent origination", "interdependence", "no-self"],
+    "confidence": "high",
+    "note": "The last seconds are him calling for Mike and Kevin before Kevin's question is read."
+  },
+  {
+    "start": "0:25:45",
+    "end": "0:35:08",
+    "kind": "question_and_answer",
+    "label": "Handling multiple conscious intentions in Stage Five",
+    "summary": "He tells Kevin neither to juggle separate intentions nor to force them into one, but to start with detecting subtle dullness and let the rest come along, to do the conceptual intention-setting in the preparation for meditation, and during the sit just keep the feeling of the intention alive without grasping.",
+    "topics": ["dullness"],
+    "stages": [5],
+    "subjects": ["conscious intention", "subtle dullness", "vividness", "preparation for meditation", "moments of consciousness model"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:35:08",
+    "end": "0:46:26",
+    "kind": "question_and_answer",
+    "label": "How the sixteen parts of the Ānāpānasati Sutta match the stages",
+    "summary": "He maps the sutta's steps onto the stages: the first three up to Stage Six, steps four to six (calming the body, pīti, sukha) to Stage Eight, seven and eight to the passage into Stage Nine, the third tetrad to samādhi in Stages Nine and Ten, and the last tetrad to insight and path attainment.",
+    "topics": [],
+    "stages": [8, 9, 10],
+    "subjects": ["Ānāpānasati Sutta", "pīti and sukha", "pacification of the senses", "samādhi", "Satipaṭṭhāna"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:46:26",
+    "end": "0:51:33",
+    "kind": "question_and_answer",
+    "label": "What the opening of the guided meditations teaches",
+    "summary": "He explains that the opening period of open awareness is the first step of the four-step transition of Stage One, which brings you into the present, teaches the distinction between attention and awareness, already exercises introspective awareness, and yields more the further along the meditator is.",
+    "topics": ["attention-and-awareness"],
+    "stages": [1],
+    "subjects": ["four-step transition", "entry protocol", "introspective awareness", "guided meditations"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:51:33",
+    "end": "0:54:04",
+    "kind": "housekeeping",
+    "label": "William is muted; deciding to take absent people's questions",
+    "summary": "He cannot hear William's reply, explains how to use the chat, finds that nobody else on the list is present, and decides to go back to the questions of people who are absent.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:54:04",
+    "end": "1:03:03",
+    "kind": "question_and_answer",
+    "label": "Yoniso manasikāra: wise attention as food for sati-sampajañña",
+    "summary": "He explains manasikāra as what the mind is engaged with and yoniso as wise or appropriate, says meditation and the practice of virtue are the training of wise engagement of the mind, and that it both nourishes and is the manifestation of sati-sampajañña, which he defines as mindfulness together with awareness of the intentions behind thought, speech and action.",
+    "topics": ["mindfulness"],
+    "stages": [],
+    "subjects": ["yoniso manasikāra", "sati-sampajañña", "wise attention", "sīla"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:03:03",
+    "end": "1:11:44",
+    "kind": "question_and_answer",
+    "label": "Working with kriyas, involuntary movements and energy",
+    "summary": "On Mike's involuntary movements he suggests feeling for blockages and leading the energy through them with attention, says qigong, tai chi, aikido or yoga with a competent teacher help greatly, and admits that a somatic component for energy and emotions is a gap in his own training that he wants added to the ten stages.",
+    "topics": ["piti"],
+    "stages": [],
+    "subjects": ["kriyas", "energy movements", "qigong", "somatic practices", "kundalini yoga"],
+    "confidence": "high",
+    "note": "The first seconds are him saying he may not get through all the questions before Mike's is read."
+  },
+  {
+    "start": "1:11:44",
+    "end": "1:16:43",
+    "kind": "question_and_answer",
+    "label": "A friend with social anxiety: retreat or therapy?",
+    "summary": "He corrects the idea that retreat gains are entirely lost afterwards, then says he would be wary of a retreat for this person because its intensity could overwhelm them, and recommends therapy alongside very gentle meditation, without any stigma.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["social anxiety", "retreats", "therapy"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:16:43",
+    "end": "1:23:00",
+    "kind": "question_and_answer",
+    "label": "Body awareness and energy practices alongside the stages",
+    "summary": "He says general body-awareness methods are a good entry point but encourages going on to teachers who work directly with energy, sees such practice as complementary to the stages and best begun as early as possible, and reports mixed observations of the U Ba Khin style body scan.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["body awareness", "qigong", "yoga", "prāṇa", "body scan"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:23:00",
+    "end": "1:27:56",
+    "kind": "question_and_answer",
+    "label": "Intention: forming and holding it is all we do",
+    "summary": "He says intention lies behind everything we think, say or do, that he framed the practices of all ten stages as forming and holding appropriate intentions in order to prevent striving, and that it is as simple as intending to make a cup of tea, not something to be made complicated.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["intention", "striving", "mind-system"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:27:56",
+    "end": "1:29:48",
+    "kind": "question_and_answer",
+    "label": "Value of an instructor trained in the TMI approach; closing",
+    "summary": "He says the book was made as close to do-it-yourself as he could, but that misunderstandings are inevitable and a teacher trained in the approach can save a lot of time, and then closes the session.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["TMI-trained instructors"],
+    "confidence": "high",
+    "note": "The last 25 seconds are his closing thanks, too short for a chapter of their own."
+  }
+]
