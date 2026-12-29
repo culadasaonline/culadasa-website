@@ -7,6 +7,7 @@ Sources: the video transcripts (transcripts.json), Alex's AMA questions, the wri
 keep the two in step.
 """
 import re, json, html, pathlib
+import chapter_pick
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / 'redesign' / 'data'
@@ -175,6 +176,16 @@ for st in out:
     if best:
         (score, _), c, t = best
         st['pin'] = {'id': c['id'], 'title': c['title'], 'start': max(0, t - 5), 'moments': score, 'ama': c in st['ama']}
+    # From 29 Dec 2026 the chapters choose it (docs/CHAPTERS.md, tools/chapter_pick.py): the chapter on this stage in which he
+    # names it in the most minutes. The first choice starts the page, the next two are other places to start. The rule above
+    # stays as the fallback for a stage with no chapter.
+    times = {c['id']: [m[0] for m in c['moments']] for c in st['videos'] + st['ama']}
+    names = re.compile(r'stages?\s+(%s|%d)\b' % (WORDS[st['n'] - 1], st['n']))
+    title_of = lambda i: ama_title.get(i) or next((v['title'] for v in tr if v['id'] == i), '')
+    ch = chapter_pick.pick('stages', st['n'], times, names, title_of)
+    if ch:
+        st['pin'] = {'id': ch[0]['id'], 'title': ch[0]['title'], 'start': ch[0]['start'], 'mins': ch[0]['mins'], 'by': 'chapters',
+                     'ama': ch[0]['id'] in ama_title, 'alts': [{k: a[k] for k in ('id', 'title', 'start', 'mins')} for a in ch[1:]]}
 
 (D / 'stages.json').write_text(json.dumps({'stages': out}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 for st in out:

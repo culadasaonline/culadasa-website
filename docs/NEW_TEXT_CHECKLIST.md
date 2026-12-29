@@ -1,6 +1,6 @@
 # New text checklist: Redesign 2
 
-Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4021 items. Tick each one once it has been read and approved, changed, or removed.
+Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4053 items. Tick each one once it has been read and approved, changed, or removed.
 
 How the list was made: `tools/new_text_inventory.py` compares each heading, paragraph, list item, caption, button, page title, search description, image description and search-box hint with all the text of the original site. Original text that was edited also shows up here. Text that is the same on many pages is listed once, with a count. Line numbers are in the built page files and change when the site is rebuilt.
 
@@ -11,10 +11,10 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 
 | Section | Items |
 |---|---|
-| Every page: header, menu, newsletter box and footer | 32 |
+| Every page: header, menu, newsletter box and footer | 31 |
 | Home | 58 |
 | Start here | 54 |
-| Learn | 64 |
+| Learn | 61 |
 | Search | 9 |
 | Library › Writings | 32 |
 | Library › Audio | 1080 |
@@ -33,15 +33,15 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 | Teachers › individual profile pages | 214 |
 | Library › Writings › handout pages | 73 |
 | Learn › Glossary | 85 |
-| Learn › Topics › topic pages | 808 |
+| Learn › Topics › topic pages | 831 |
 | Learn › Topics | 24 |
 | Learn › The ten stages | 18 |
-| Learn › The ten stages › stage pages | 417 |
-| Library › Videos › video pages | 615 |
+| Learn › The ten stages › stage pages | 427 |
+| Library › Videos › video pages | 618 |
 | Messages shown by the search and map scripts | 88 |
-| **Total** | **4021** |
+| **Total** | **4053** |
 
-## Every page: header, menu, newsletter box and footer (32)
+## Every page: header, menu, newsletter box and footer (31)
 
 - [ ] **Paragraph:** "Upasaka Culadasa · John Yates, Ph.D. · 1945–2021"  
   Home (`redesign-2/index.html` line 23), in the header; also on 231 more places (232 pages)
@@ -83,30 +83,28 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Home (`redesign-2/index.html` line 133), in the footer; also on 231 more places (232 pages)
 - [ ] **Paragraph:** "The teachings of Culadasa are offered freely under a Creative Commons Attribution 4.0 license."  
   Home (`redesign-2/index.html` line 134), in the footer; also on 248 more places (232 pages)
-- [ ] **Paragraph:** "The basics · The method · The science of mind · Going deeper · Daily life"  
-  Learn (`redesign-2/learn/index.html` line 36), in the menu
 - [ ] **Link text:** "All ten stages"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), in the menu; also on 9 more places (10 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 52), in the menu; also on 9 more places (10 pages)
 - [ ] **Link text:** "Stage Two →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "← Stage Nine"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "← Stage One"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), in the menu
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 52), in the menu
 - [ ] **Link text:** "Stage Three →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "Stage Four →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "Stage Five →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "Stage Six →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "Stage Seven →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "Stage Eight →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), in the menu; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 52), in the menu; also on 1 more place (2 pages)
 - [ ] **Link text:** "Stage Ten →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), in the menu
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 52), in the menu
 
 ## Home (58)
 
@@ -167,9 +165,9 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "Talks from his YouTube channel, and the May 2021 AMA video. All videos · AMA videos"  
   Home (`redesign-2/index.html` line 72), under "From the archive"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa -The 5 ultimate insights that lead to direct awakening."  
-  Home (`redesign-2/index.html` line 74), under "From the archive"; also on 3 more places (4 pages)
+  Home (`redesign-2/index.html` line 74), under "From the archive"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Culadasa -The 5 ultimate insights that lead to direct awakening."  
-  Home (`redesign-2/index.html` line 75), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 3 more places (4 pages)
+  Home (`redesign-2/index.html` line 75), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play: How do you know whats true? - Culadasa at NY Insight"  
   Home (`redesign-2/index.html` line 77), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "How do you know whats true? - Culadasa at NY Insight"  
@@ -338,7 +336,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **List item:** "Daily life 23 questions"  
   Start here (`redesign-2/start-here/index.html` line 58), under "What people asked him most"
 
-## Learn (64)
+## Learn (61)
 
 - [ ] **Page title (browser tab):** "Learn - Culadasa"  
   Learn (`redesign-2/learn/index.html` line 6)
@@ -374,22 +372,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn (`redesign-2/learn/index.html` line 36), under "The ten stages"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "The ten stages in his words →"  
   Learn (`redesign-2/learn/index.html` line 36), under "The ten stages"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "Topics"  
-  Learn (`redesign-2/learn/index.html` line 36), under "The ten stages"; also on 21 more places (22 pages)
-- [ ] **Section heading:** "The questions students bring"  
-  Learn (`redesign-2/learn/index.html` line 36), under "The questions students bring"
-- [ ] **Paragraph:** "Each topic page gathers Culadasa’s teachings on the topic, with a video to start with. The list is a first draft for the teachers to confirm."  
-  Learn (`redesign-2/learn/index.html` line 36), under "The questions students bring"
-- [ ] **Paragraph:** "Attention and awareness Awakening and stream entry Craving Daily life The Dark Night Distraction Dullness Equanimity Forgetting Insight Jhāna Loving-kindness Metacognitive awareness The mind-system Mind-wandering Mindfulness Pain Pīti and meditative joy Purification Unification of mind"  
-  Learn (`redesign-2/learn/index.html` line 36), under "The questions students bring"
-- [ ] **Paragraph:** "All topics → Glossary →"  
-  Learn (`redesign-2/learn/index.html` line 36), under "The questions students bring"
-- [ ] **Screen-reader label (hidden):** "Sections of the path"  
-  Learn (`redesign-2/learn/index.html` line 36), under "The questions students bring"
 - [ ] **Section heading:** "The basics"  
   Learn (`redesign-2/learn/index.html` line 36), under "The basics"
-- [ ] **Link text:** "All sections ↑"  
-  Learn (`redesign-2/learn/index.html` line 36), under "The basics"; also on 4 more places
 - [ ] **Sub-heading:** "What meditation trains"  
   Learn (`redesign-2/learn/index.html` line 37), under "What meditation trains"
 - [ ] **Paragraph:** "Attention and peripheral awareness, and how they work together."  
@@ -468,6 +452,14 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn (`redesign-2/learn/index.html` line 41), under "Compassion"
 - [ ] **Paragraph:** "Compassion in his talks and answers."  
   Learn (`redesign-2/learn/index.html` line 41), under "Compassion"
+- [ ] **Section heading:** "The questions students bring"  
+  Learn (`redesign-2/learn/index.html` line 41), under "The questions students bring"
+- [ ] **Paragraph:** "Each topic page gathers Culadasa’s teachings on the topic, with a video to start with. The list is a first draft for the teachers to confirm."  
+  Learn (`redesign-2/learn/index.html` line 41), under "The questions students bring"
+- [ ] **Paragraph:** "Attention and awareness Awakening and stream entry Craving Daily life The Dark Night Distraction Dullness Equanimity Forgetting Insight Jhāna Loving-kindness Metacognitive awareness The mind-system Mind-wandering Mindfulness Pain Pīti and meditative joy Purification Unification of mind"  
+  Learn (`redesign-2/learn/index.html` line 41), under "The questions students bring"
+- [ ] **Paragraph:** "All topics → Glossary →"  
+  Learn (`redesign-2/learn/index.html` line 41), under "The questions students bring"
 
 ## Search (9)
 
@@ -4209,178 +4201,180 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Definition:** "Insight: seeing clearly how things really are. Insight → · Search →"  
   Learn › Glossary (`redesign-2/learn/glossary/index.html` line 39), under "Glossary"
 
-## Learn › Topics › topic pages (808)
+## Learn › Topics › topic pages (831)
 
 - [ ] **Page title (browser tab):** "Attention and awareness - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 6)
 - [ ] **Search description (hidden):** "Attention and awareness: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 7)
+- [ ] **Paragraph:** "Topics"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 35); also on 20 more places (21 pages)
 - [ ] **Page heading:** "Attention and awareness"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 35), under "Attention and awareness"
 - [ ] **Paragraph:** "The two ways of knowing that the whole method trains."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 35), under "Attention and awareness"
 - [ ] **Section heading:** "Start with this video"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 39), under "Start with this video"; also on 29 more places (30 pages)
-- [ ] **Screen-reader label (hidden):** "Play: Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa December 2017 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Sub-heading:** "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 42), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "3:17 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"
-- [ ] **Screen-reader label (hidden):** "Play from 3:17"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"
-- [ ] **Paragraph:** "Chosen for now as the talk named for this topic that mentions it most. The teachers will choose the video to start with."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 45), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"; also on 4 more places (5 pages)
+- [ ] **Paragraph:** "8:10 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Culadasa December 2017 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 8:10"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Culadasa December 2017 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa April 2018 Patreon Q&A at 21:10, about 13 minutes · Culadasa June 2019 Patreon Q&A at 28:00, about 11 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 45), under "Culadasa December 2017 Patreon Q&A"
+- [ ] **Paragraph:** "Chosen for now as the stretch on this topic where he names it most often. The teachers will choose the video to start with."  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 46), under "Culadasa December 2017 Patreon Q&A"; also on 19 more places (20 pages)
 - [ ] **Paragraph:** "609 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 47), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Culadasa December 2017 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage One · Stage Two · Stage Three · Stage Four"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 47), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Culadasa December 2017 Patreon Q&A"
 - [ ] **Paragraph:** "Glossary → · All topics →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 47), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"; also on 19 more places (20 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Culadasa December 2017 Patreon Q&A"; also on 19 more places (20 pages)
 - [ ] **Section heading:** "Where he talks about it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Where he talks about it"; also on 19 more places (20 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Where he talks about it"; also on 19 more places (20 pages)
 - [ ] **Paragraph:** "Select a title to see where it’s mentioned."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Where he talks about it"; also on 29 more places (30 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Where he talks about it"; also on 29 more places (30 pages)
 - [ ] **Sub-heading:** "Videos 7"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Videos 7"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Videos 7"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Videos 7"; also on 133 more places (30 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Videos 7"; also on 133 more places (30 pages)
 - [ ] **Button:** "Show all 7 in Videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Videos 7"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Videos 7"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "AMA videos 50"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 28:03"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 53:09"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:22:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 6 more places (7 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 6 more places (7 pages)
 - [ ] **Paragraph:** "In the recording:"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 507 more places (30 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 507 more places (30 pages)
 - [ ] **Paragraph:** "Open the video page: its questions and transcript →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 1098 more places (30 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 1098 more places (30 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 11:05"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 6 more places (7 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 6 more places (7 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 55:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 21:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:22:43"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 25:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 12:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 3:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 7 more places (8 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 7 more places (8 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 21:56"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:45"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:14:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 2:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 17:12"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:23:32"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:39:01"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:53:25"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 48:54"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 0:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:05:40"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 5 more places (6 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 36:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 10:32"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 2:14"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 19:49"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 51:27"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 18:39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 0:22"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 5 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 5 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:15:42"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 14:23"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 41:27"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 5 more places (6 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 50:11"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:15:25"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 38:52"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:07:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 5 more places (6 pages)
 - [ ] **Button:** "Show all 50 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "AMA videos 50"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "AMA videos 50"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Writings 8"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Writings 8"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Writings 8"; also on 2 more places (3 pages)
 - [ ] **Paragraph:** "and 71 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Writings 8"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Writings 8"
 - [ ] **Paragraph:** "and 8 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Writings 8"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Writings 8"
 - [ ] **Paragraph:** "and 3 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Writings 8"; also on 8 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Writings 8"; also on 8 more places (6 pages)
 - [ ] **Button:** "Show all 8 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Writings 8"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Writings 8"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "Audio 7"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Audio 7"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Audio 7"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "Open the recording →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Audio 7"; also on 410 more places (28 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Audio 7"; also on 410 more places (28 pages)
 - [ ] **Button:** "Show all 7 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Audio 7"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Audio 7"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "The Book 1"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"; also on 29 more places (30 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"; also on 29 more places (30 pages)
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 16 pages: 20, 21, 22, 23, 25, 26, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 14 pages: 122, 123, 124, 126, 127, 128, 129, 131, 132, 138, 140, 142, 143, 144"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 13 pages: 300, 301, 302, 303, 306, 307, 308, 311, 312, 318, 319, 320, 321"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 13 pages: 378, 379, 380, 381, 383, 384, 385, 386, 387, 389, 390, 392, 395"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 12 pages: 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 110, 111"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 12 pages: 216, 217, 218, 220, 221, 222, 223, 226, 227, 228, 229, 233"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 11 pages: 152, 153, 154, 155, 156, 157, 160, 161, 163, 164, 166"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 11 pages: 263, 264, 265, 266, 267, 268, 271, 272, 274, 275, 277"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 10 pages: 185, 195, 196, 198, 199, 200, 201, 202, 211, 212"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix A: Walking Meditation · 10 pages: 349, 351, 352, 354, 355, 356, 357, 358, 359, 360"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Five: Overcoming Subtle Dullness and Increasing Mindfulness · 8 pages: 168, 169, 170, 171, 172, 174, 177, 179"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 6 pages: 7, 8, 9, 10, 12, 15"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 4 pages: 47, 49, 50, 52"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 4 pages: 83, 86, 87, 94"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 2 pages: 293, 294"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 1 page: 332"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix B: Analytical Meditation · 1 page: 365"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 1 page: 403"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"
 - [ ] **Paragraph:** "About the book →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "The Book 1"; also on 30 more places (31 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "The Book 1"; also on 30 more places (31 pages)
 - [ ] **Page title (browser tab):** "Awakening and stream entry - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 6)
 - [ ] **Search description (hidden):** "Awakening and stream entry: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -4389,348 +4383,354 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 35), under "Awakening and stream entry"
 - [ ] **Paragraph:** "The stages of awakening, beginning with stream entry."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 35), under "Awakening and stream entry"
-- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 2 more places (3 pages)
-- [ ] **Screen-reader label (hidden):** "Play from 0:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 7 more places (8 pages)
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa June 2020 #1 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 41), under "Start with this video"
+- [ ] **Sub-heading:** "Culadasa June 2020 #1 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 42), under "Culadasa June 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "55:45 It starts where he turns to this topic. He stays on it for about 11 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa June 2020 #1 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 55:45"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa June 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa May 2020 #2 Patreon Q&A at 41:16, about 12 minutes · Culadasa 20190517 Patreon Q&A at 1:09:07, about 8 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 45), under "Culadasa June 2020 #1 Patreon Q&A"
 - [ ] **Paragraph:** "973 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 47), under "Culadasa -The 5 ultimate insights that lead to direct awakening."
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Culadasa June 2020 #1 Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Videos 16"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Videos 16"
 - [ ] **Button:** "Show all 16 in Videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Videos 16"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Videos 16"
 - [ ] **Sub-heading:** "AMA videos 55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 0:29"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 39:39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:12:27"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:29:49"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 0:10"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 45:25"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:11:54"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 15:32"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 42:07"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 0:11"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 41:29"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:11:52"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 13:55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 32:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 42:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:05:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:07:06"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:09:27"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 42:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:32"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 32:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:35:11"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:09:11"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:17:33"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:21:15"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:23:28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 55:53"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 42:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:04:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 7:51"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 20:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 55:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 6 more places (7 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 6 more places (7 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:36:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 46:28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 57:48"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 2:22"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:01:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:39:41"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 11:35"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 54:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 59:38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 0:48"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:42:53"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 22:41"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:27:37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 29:34"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 6 more places (7 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 6 more places (7 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:27:59"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 5 more places (6 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:07:43"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 0:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 30:05"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Button:** "Show all 55 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "AMA videos 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Sub-heading:** "Writings 18"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"
 - [ ] **Paragraph:** "and 38 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"
 - [ ] **Paragraph:** "and 10 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"
 - [ ] **Paragraph:** "and 9 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"; also on 13 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"; also on 13 more places (5 pages)
 - [ ] **Paragraph:** "and 4 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"; also on 2 more places (3 pages)
 - [ ] **Paragraph:** "and 2 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"; also on 4 more places (5 pages)
 - [ ] **Paragraph:** "and 1 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"; also on 2 more places (3 pages)
 - [ ] **Button:** "Show all 18 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Writings 18"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Writings 18"
 - [ ] **Sub-heading:** "Audio 51"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Audio 51"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Audio 51"
 - [ ] **Button:** "Show all 51 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Audio 51"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Audio 51"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 3 pages: 257, 258, 259"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 3 pages: 284, 286, 287"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 3 pages: 404, 406, 407"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Third Interlude: How Mindfulness Works · 2 pages: 119, 120"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Final Thoughts · 2 pages: 342, 344"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 1 page: 29"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 1 page: 42"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 1 page: 82"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 1 page: 334"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Ten: Tranquility and Equanimity · 1 page: 339"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"; also on 3 more places (4 pages)
 - [ ] **List item:** "Appendix A: Walking Meditation · 1 page: 352"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 1 page: 381"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Craving - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 6)
 - [ ] **Search description (hidden):** "Craving: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 7)
 - [ ] **Paragraph:** "Taṇhā: wanting and not-wanting, and the end of suffering."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 35), under "Craving"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa February 2018 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 41), under "Start with this video"; also on 2 more places (3 pages)
-- [ ] **Paragraph:** "36:31 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa February 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 36:31"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa February 2018 Patreon Q&A"
-- [ ] **Paragraph:** "Chosen for now as the ten minutes where he mentions it most. The teachers will choose the video to start with."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 45), under "Culadasa February 2018 Patreon Q&A"; also on 14 more places (15 pages)
-- [ ] **Paragraph:** "810 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 47), under "Culadasa February 2018 Patreon Q&A"
-- [ ] **Sub-heading:** "Videos 9"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Videos 9"; also on 2 more places (3 pages)
-- [ ] **Button:** "Show all 9 in Videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Videos 9"; also on 2 more places (3 pages)
-- [ ] **Sub-heading:** "AMA videos 45"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
-- [ ] **Screen-reader label (hidden):** "Play from 34:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2020 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 41), under "Start with this video"
+- [ ] **Paragraph:** "1:16:30 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 1:16:30"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"; also on 1 more place
+- [ ] **Paragraph:** "Other places to start: Culadasa March 2019 Patreon Q&A at 1:04:06, about 9 minutes · Culadasa August 2020 #1 Patreon Q&A at 13:09, about 15 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 45), under "Culadasa April 2020 Patreon Q&A"
+- [ ] **Paragraph:** "810 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Culadasa April 2020 Patreon Q&A"
+- [ ] **Sub-heading:** "Videos 9"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Videos 9"; also on 2 more places (3 pages)
+- [ ] **Button:** "Show all 9 in Videos"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Videos 9"; also on 2 more places (3 pages)
+- [ ] **Sub-heading:** "AMA videos 45"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
+- [ ] **Screen-reader label (hidden):** "Play from 34:46"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 36:37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:07:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:09"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:26"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:07"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 13:10"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 24:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 45:13"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 4:45"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 25:17"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 10 more places (11 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 10 more places (11 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:23:48"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:19:22"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 18:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:21:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:00:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 31:09"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 33:13"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:05:10"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 51:50"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Button:** "Show all 45 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "Writings 14"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Writings 14"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Writings 14"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "and 42 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Writings 14"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Writings 14"
 - [ ] **Paragraph:** "and 22 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Writings 14"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Writings 14"; also on 2 more places (3 pages)
 - [ ] **Paragraph:** "and 5 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Writings 14"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Writings 14"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 14 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Writings 14"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Writings 14"; also on 1 more place (2 pages)
 - [ ] **List item:** "Appendix E: Mindful Review · 6 pages: 399, 401, 404, 405, 406, 407"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 4 pages: 284, 285, 286, 294"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 3 pages: 307, 308, 309"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 3 pages: 393, 394, 395"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 1 page: 69"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Third Interlude: How Mindfulness Works · 1 page: 118"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 1 page: 189"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 1 page: 259"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Daily life - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 6)
 - [ ] **Search description (hidden):** "Daily life: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 7)
 - [ ] **Paragraph:** "Practice off the cushion: work, relationships, ordinary days."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 35), under "Daily life"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa July 2020 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa July 2020 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 42), under "Culadasa July 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "40:20 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 44), under "Culadasa July 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 40:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 44), under "Culadasa July 2020 #1 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa February 2019 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
+- [ ] **Sub-heading:** "Culadasa February 2019 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 42), under "Culadasa February 2019 Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "1:05:33 It starts where he turns to this topic. He stays on it for about 8 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 44), under "Culadasa February 2019 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 1:05:33"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 44), under "Culadasa February 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa October 2017 Patreon Q&A at 4:45, about 5 minutes · Culadasa January 2021 #2 Patreon Q&A at 42:19, about 3 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 45), under "Culadasa February 2019 Patreon Q&A"
 - [ ] **Paragraph:** "247 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 47), under "Culadasa July 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "Culadasa February 2019 Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 4"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "Videos 4"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "Videos 4"; also on 3 more places (4 pages)
 - [ ] **Sub-heading:** "AMA videos 44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:07:35"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 12:03"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 32:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 24:23"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 26:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 6 more places (7 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 6 more places (7 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 57:47"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 50:18"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"
 - [ ] **Screen-reader label (hidden):** "Play from 5:56"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 0:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:04:40"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"
 - [ ] **Screen-reader label (hidden):** "Play from 49:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 18:31"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 7 more places (8 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 7 more places (8 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 41:31"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 28:50"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"
 - [ ] **Screen-reader label (hidden):** "Play from 1:28:41"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"
 - [ ] **Button:** "Show all 44 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "AMA videos 44"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Writings 16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "Writings 16"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "Writings 16"; also on 2 more places (3 pages)
 - [ ] **Button:** "Show all 16 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "Writings 16"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "Writings 16"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "Audio 44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "Audio 44"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "Audio 44"
 - [ ] **Button:** "Show all 44 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "Audio 44"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "Audio 44"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 5 pages: 20, 28, 29, 37, 39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 4 pages: 4, 5, 13, 16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 4 pages: 66, 69, 70, 78"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Third Interlude: How Mindfulness Works · 4 pages: 114, 116, 117, 119"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 3 pages: 47, 54, 59"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 3 pages: 157, 165, 166"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 3 pages: 240, 256, 257"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 3 pages: 398, 399, 407"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 2 pages: 81, 93"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 2 pages: 201, 202"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 2 pages: 307, 309"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 1 page: 105"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 1 page: 139"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 1 page: 270"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **List item:** "Stage Ten: Tranquility and Equanimity · 1 page: 338"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix C: Loving Kindness Meditation · 1 page: 373"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "The Dark Night - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 6)
 - [ ] **Search description (hidden):** "The Dark Night: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -4741,32 +4741,38 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 35), under "The Dark Night"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "26:09 It starts where he turns to this topic. He stays on it for about 5 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 44), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
+- [ ] **Screen-reader label (hidden):** "Play from 26:09"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 44), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
+- [ ] **Paragraph:** "Other places to start: Culadasa April 2018 Patreon Q&A at 1:13:44, about 6 minutes · Culadasa January 2018 Patreon Q&A at 1:07:08, about 6 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 45), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
 - [ ] **Paragraph:** "93 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 47), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
 - [ ] **Sub-heading:** "Videos 3"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "Videos 3"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "Videos 3"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "AMA videos 11"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "AMA videos 11"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "AMA videos 11"
 - [ ] **Screen-reader label (hidden):** "Play from 2:39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "AMA videos 11"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "AMA videos 11"
 - [ ] **Screen-reader label (hidden):** "Play from 1:08:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "AMA videos 11"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "AMA videos 11"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 52:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "AMA videos 11"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "AMA videos 11"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:19:45"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "AMA videos 11"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "AMA videos 11"; also on 2 more places (3 pages)
 - [ ] **Button:** "Show all 11 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "AMA videos 11"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "AMA videos 11"
 - [ ] **Sub-heading:** "Writings 1"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "Writings 1"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "Writings 1"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "Audio 2"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "Audio 2"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "Audio 2"; also on 2 more places (3 pages)
 - [ ] **List item:** "Appendix E: Mindful Review · 2 pages: 398, 407"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 1 page: 258"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix F: Insight and the “Dark Night” · 1 page: 410"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **Page title (browser tab):** "Distraction - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 6)
 - [ ] **Search description (hidden):** "Distraction: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -4779,88 +4785,90 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 42), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
-- [ ] **Paragraph:** "1:44 It starts where he turns to this topic. Open the video page →"  
+- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 44), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 1:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 44), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 0:00"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 44), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"; also on 8 more places (8 pages)
+- [ ] **Paragraph:** "Other places to start: Culadasa May 2020 #1 Patreon Q&A at 2:55, about 9 minutes · Culadasa December 2018 Patreon Q&A at 39:38, about 8 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 45), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
 - [ ] **Paragraph:** "514 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 47), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Four · Stage Six"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 47), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 8"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "Videos 8"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "Videos 8"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 8 in Videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "Videos 8"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "Videos 8"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "AMA videos 43"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"
 - [ ] **Screen-reader label (hidden):** "Play from 0:09"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 50:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 30:37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"
 - [ ] **Screen-reader label (hidden):** "Play from 28:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 57:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:44:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 9:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 39:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 53:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:12:08"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 53:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:03:57"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"
 - [ ] **Screen-reader label (hidden):** "Play from 1:28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 23:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"
 - [ ] **Button:** "Show all 43 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "AMA videos 43"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "AMA videos 43"
 - [ ] **Sub-heading:** "Audio 25"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "Audio 25"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "Audio 25"
 - [ ] **Button:** "Show all 25 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "Audio 25"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "Audio 25"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 19 pages: 122, 123, 124, 125, 126, 127, 128, 129, 131, 132, 133, 134, 138, 139, 140, 141, 142, 145, 146"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 14 pages: 216, 217, 218, 219, 220, 221, 222, 223, 224, 226, 227, 228, 231, 233"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 12 pages: 96, 97, 98, 100, 101, 102, 103, 104, 105, 106, 108, 111"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 10 pages: 262, 263, 264, 265, 266, 269, 273, 274, 275, 277"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 9 pages: 6, 7, 8, 9, 10, 11, 12, 15, 16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 7 pages: 42, 43, 44, 45, 47, 50, 54"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Five: Overcoming Subtle Dullness and Increasing Mindfulness · 6 pages: 168, 169, 170, 172, 177, 178"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 6 pages: 190, 193, 199, 200, 201, 203"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 5 pages: 24, 26, 28, 29, 35"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 5 pages: 81, 82, 86, 87, 88"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 5 pages: 159, 160, 161, 162, 163"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 5 pages: 236, 238, 244, 247, 257"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix A: Walking Meditation · 5 pages: 353, 354, 355, 357, 358"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 4 pages: 69, 75, 76, 77"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 4 pages: 302, 303, 304, 310"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 2 pages: 379, 383"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 1 page: 329"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Dullness - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 6)
 - [ ] **Search description (hidden):** "Dullness: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -4868,107 +4876,109 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "Drowsiness and the loss of clarity, from strong dullness to subtle dullness."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 35), under "Dullness"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2018 Catch-Up Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 41), under "Start with this video"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Culadasa April 2018 Catch-Up Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 42), under "Culadasa April 2018 Catch-Up Patreon Q&A"
-- [ ] **Paragraph:** "1:23:24 It starts where he turns to this topic. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 42), under "Culadasa April 2018 Catch-Up Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "1:22:59 It starts where he turns to this topic. He stays on it for about 11 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 1:23:24"  
+- [ ] **Screen-reader label (hidden):** "Play from 1:22:59"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa November 2020 #2 Patreon Q&A at 0:46, about 10 minutes · Culadasa November 2019 - Friday the 29th Patreon Q&A at 37:11, about 9 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 45), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Paragraph:** "588 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 47), under "Culadasa April 2018 Catch-Up Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Four · Stage Five"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 47), under "Culadasa April 2018 Catch-Up Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 2"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Videos 2"; also on 7 more places (8 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "Videos 2"; also on 7 more places (8 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 0:47"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 32:02"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:12:23"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:24:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 21:02"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 44:51"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 53:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 16:55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:20:47"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:14:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:26:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:07:42"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 52:53"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:05:38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 5 more places (6 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:18:37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 30:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 58:35"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 37:31"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 30:30"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:41"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 15:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:28:31"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 13:51"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Writings 11"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Writings 11"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "Writings 11"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "and 26 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Writings 11"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "Writings 11"; also on 2 more places (3 pages)
 - [ ] **Button:** "Show all 11 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Writings 11"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "Writings 11"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Audio 28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Audio 28"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "Audio 28"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 28 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Audio 28"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "Audio 28"; also on 1 more place (2 pages)
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 10 pages: 122, 123, 131, 140, 141, 142, 143, 144, 145, 146"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Five: Overcoming Subtle Dullness and Increasing Mindfulness · 8 pages: 168, 169, 170, 171, 172, 173, 178, 179"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 7 pages: 6, 8, 9, 10, 11, 12, 15"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 6 pages: 100, 106, 108, 109, 110, 111"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 6 pages: 157, 159, 160, 164, 165, 166"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 4 pages: 226, 231, 232, 233"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 3 pages: 262, 265, 275"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 3 pages: 280, 281, 282"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 2 pages: 36, 37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 2 pages: 76, 77"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 1 page: 47"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 1 page: 94"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 1 page: 193"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 1 page: 236"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 1 page: 321"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 1 page: 383"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Equanimity - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 6)
 - [ ] **Search description (hidden):** "Equanimity: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -4977,58 +4987,58 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 35), under "Equanimity"
 - [ ] **Paragraph:** "Upekkhā: balance that is not disturbed by pleasure or pain."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 35), under "Equanimity"
-- [ ] **Screen-reader label (hidden):** "Play: What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa July 2019 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Sub-heading:** "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 42), under "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "0:32 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"
-- [ ] **Screen-reader label (hidden):** "Play from 0:32"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"
+- [ ] **Paragraph:** "0:54 It starts where he turns to this topic. He stays on it for about 9 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "Culadasa July 2019 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 0:54"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "Culadasa July 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa March 2018 Patreon Q&A at 33:04, about 9 minutes · What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa at 1:15, about 4 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 45), under "Culadasa July 2019 Patreon Q&A"
 - [ ] **Paragraph:** "231 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 47), under "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Culadasa July 2019 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Ten"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 47), under "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Culadasa July 2019 Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 31"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:06"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 38:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 22:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 51:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"
 - [ ] **Screen-reader label (hidden):** "Play from 50:57"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 12:38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:11:49"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"
 - [ ] **Button:** "Show all 31 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "AMA videos 31"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "and 12 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Writings 14"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "Writings 14"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "and 6 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Writings 14"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "Writings 14"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Audio 1"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Audio 1"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "Audio 1"; also on 4 more places (5 pages)
 - [ ] **List item:** "Appendix D: The Jhānas · 12 pages: 376, 377, 379, 380, 381, 385, 387, 390, 391, 393, 394, 395"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 8 pages: 328, 329, 330, 331, 332, 334, 335, 336"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 5 pages: 6, 12, 13, 14, 16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 4 pages: 68, 69, 70, 77"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 2 pages: 138, 139"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 2 pages: 240, 259"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Ten: Tranquility and Equanimity · 2 pages: 338, 339"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"; also on 2 more places (3 pages)
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 1 page: 284"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **Page title (browser tab):** "Forgetting - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 6)
 - [ ] **Search description (hidden):** "Forgetting: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5039,38 +5049,42 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa April 2021 #1 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 42), under "Culadasa April 2021 #1 Patreon Q&A"
-- [ ] **Paragraph:** "52:58 It starts where he turns to this topic. Open the video page →"  
+- [ ] **Paragraph:** "52:36 It starts where he turns to this topic. He stays on it for about 8 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 44), under "Culadasa April 2021 #1 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 52:36"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 44), under "Culadasa April 2021 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa November 2020 #2 Patreon Q&A at 0:46, about 10 minutes · Culadasa October 2020 #1 Patreon Q&A at 21:06, about 6 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 45), under "Culadasa April 2021 #1 Patreon Q&A"
 - [ ] **Paragraph:** "112 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 47), under "Culadasa April 2021 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "Culadasa April 2021 #1 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Three"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 47), under "Culadasa April 2021 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "Culadasa April 2021 #1 Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 23"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "AMA videos 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "AMA videos 23"
 - [ ] **Screen-reader label (hidden):** "Play from 21:13"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "AMA videos 23"; also on 7 more places (8 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "AMA videos 23"; also on 7 more places (8 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 58:40"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "AMA videos 23"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "AMA videos 23"; also on 4 more places (5 pages)
 - [ ] **Button:** "Show all 23 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "AMA videos 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "AMA videos 23"
 - [ ] **Sub-heading:** "Writings 4"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "Writings 4"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "Writings 4"; also on 4 more places (5 pages)
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 9 pages: 96, 97, 98, 99, 101, 102, 104, 105, 111"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 6 pages: 80, 81, 82, 83, 86, 93"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 4 pages: 6, 7, 8, 15"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 3 pages: 122, 123, 124"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix A: Walking Meditation · 3 pages: 352, 353, 354"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 2 pages: 75, 77"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 2 pages: 162, 163"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 1 page: 190"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **Page title (browser tab):** "Insight - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 6)
 - [ ] **Search description (hidden):** "Insight: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5079,220 +5093,232 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 35), under "Insight"
 - [ ] **Paragraph:** "Insight experiences and what they reveal about mind and self."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 35), under "Insight"
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa October 2017 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "14:08 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 44), under "Culadasa October 2017 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 14:08"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 44), under "Culadasa October 2017 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa December 2018 Patreon Q&A at 47:54, about 10 minutes · Culadasa February 2019 Patreon Q&A at 12:03, about 13 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 45), under "Culadasa October 2017 Patreon Q&A"
 - [ ] **Paragraph:** "2022 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 47), under "Culadasa -The 5 ultimate insights that lead to direct awakening."
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Culadasa October 2017 Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 14"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Videos 14"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Videos 14"
 - [ ] **Button:** "Show all 14 in Videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Videos 14"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Videos 14"
 - [ ] **Sub-heading:** "AMA videos 57"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 14:18"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 56:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 6:22"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:18:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 34:28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 19:55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 38:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 47:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 19:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 48:57"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:14:15"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 32:48"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:35:28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 11:43"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 44:52"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 56:42"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 1:06:39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 0:05"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 24:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 34:17"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 5 more places (6 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 56:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 1:17:31"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 22:45"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 1:18:03"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 15:26"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 22:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 34:18"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 50:39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:03"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:10:37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 39:43"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 48:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 1:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 48:34"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 1:24:54"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 54:40"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Screen-reader label (hidden):** "Play from 50:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Button:** "Show all 57 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "AMA videos 57"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "AMA videos 57"
 - [ ] **Sub-heading:** "Writings 21"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"
 - [ ] **Paragraph:** "and 97 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"
 - [ ] **Paragraph:** "and 94 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"
 - [ ] **Paragraph:** "and 63 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"
 - [ ] **Paragraph:** "and 28 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"
 - [ ] **Paragraph:** "and 27 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "and 11 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 21 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Writings 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Writings 21"
 - [ ] **Sub-heading:** "Audio 56"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Audio 56"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Audio 56"
 - [ ] **Button:** "Show all 56 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Audio 56"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Audio 56"
 - [ ] **List item:** "An Overview of the Ten Stages · 6 pages: 4, 5, 9, 11, 12, 14"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 6 pages: 280, 283, 284, 285, 286, 287"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix B: Analytical Meditation · 6 pages: 362, 363, 364, 365, 366, 368"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 5 pages: 128, 129, 132, 133, 145"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 5 pages: 381, 386, 388, 391, 395"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Third Interlude: How Mindfulness Works · 4 pages: 114, 118, 119, 120"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 4 pages: 253, 257, 258, 259"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 4 pages: 331, 332, 333, 334"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 3 pages: 29, 38, 39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 3 pages: 68, 77, 78"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 3 pages: 269, 270, 272"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 3 pages: 307, 319, 320"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Final Thoughts · 3 pages: 342, 343, 344"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"; also on 2 more places (3 pages)
 - [ ] **List item:** "Appendix E: Mindful Review · 3 pages: 398, 406, 407"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix F: Insight and the “Dark Night” · 3 pages: 410, 412, 413"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 2 pages: 46, 47"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 2 pages: 100, 106"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Ten: Tranquility and Equanimity · 2 pages: 339, 340"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 1 page: 226"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix A: Walking Meditation · 1 page: 355"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Jhāna - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 6)
 - [ ] **Search description (hidden):** "Jhāna: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 7)
 - [ ] **Paragraph:** "The meditative absorptions, pleasure jhānas and luminous jhānas."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 35), under "Jhāna"
-- [ ] **Paragraph:** "55:46 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 44), under "Culadasa February 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 55:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 44), under "Culadasa February 2018 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa January 2020 #1 - Sunday Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 41), under "Start with this video"
+- [ ] **Sub-heading:** "Culadasa January 2020 #1 - Sunday Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 42), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
+- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 44), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2018 Patreon Q&A at 52:33, about 10 minutes · Culadasa October 29, 2018 Patreon Q&A at 1:02:18, about 9 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 45), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
 - [ ] **Paragraph:** "1040 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 47), under "Culadasa February 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"
 - [ ] **Screen-reader label (hidden):** "Play from 1:02:21"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"
 - [ ] **Screen-reader label (hidden):** "Play from 19:32"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 52:40"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 54:37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:17:26"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 31:22"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:24:06"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"
 - [ ] **Screen-reader label (hidden):** "Play from 47:55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:30:22"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 5 more places (6 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:04:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 3 more places (4 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 23:20"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"
 - [ ] **Screen-reader label (hidden):** "Play from 1:19:57"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:24:59"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"
 - [ ] **Button:** "Show all 39 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "AMA videos 39"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "AMA videos 39"
 - [ ] **Paragraph:** "and 207 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "Writings 11"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "Writings 11"
 - [ ] **Paragraph:** "and 14 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "Writings 11"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "Writings 11"
 - [ ] **Sub-heading:** "Audio 14"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "Audio 14"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "Audio 14"
 - [ ] **Button:** "Show all 14 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "Audio 14"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "Audio 14"
 - [ ] **List item:** "Appendix D: The Jhānas · 20 pages: 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 8 pages: 304, 305, 314, 315, 320, 321, 322, 323"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 4 pages: 230, 231, 232, 233"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 4 pages: 266, 270, 271, 272"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 2 pages: 11, 12"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"; also on 1 more place (2 pages)
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 2 pages: 330, 331"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 1 page: 46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Five: Overcoming Subtle Dullness and Increasing Mindfulness · 1 page: 168"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 1 page: 295"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Metacognitive awareness - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 6)
 - [ ] **Search description (hidden):** "Metacognitive awareness: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5305,46 +5331,48 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa February 2021 #1 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 42), under "Culadasa February 2021 #1 Patreon Q&A"
-- [ ] **Paragraph:** "1:14:16 It starts where he turns to this topic. Open the video page →"  
+- [ ] **Paragraph:** "1:14:16 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 44), under "Culadasa February 2021 #1 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 1:14:16"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 44), under "Culadasa February 2021 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa June 2019 Patreon Q&A at 52:50, about 8 minutes · Culadasa April 2018 Patreon Q&A at 21:10, about 13 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 45), under "Culadasa February 2021 #1 Patreon Q&A"
 - [ ] **Paragraph:** "219 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 47), under "Culadasa February 2021 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "Culadasa February 2021 #1 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Six · Stage Seven"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 47), under "Culadasa February 2021 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "Culadasa February 2021 #1 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 39:33"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "AMA videos 44"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "AMA videos 44"
 - [ ] **Screen-reader label (hidden):** "Play from 1:17:03"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "AMA videos 44"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "AMA videos 44"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "Audio 4"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "Audio 4"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "Audio 4"; also on 1 more place (2 pages)
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 9 pages: 300, 302, 305, 306, 307, 308, 309, 311, 319"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 7 pages: 216, 226, 227, 228, 229, 232, 233"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 4 pages: 379, 380, 381, 395"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 2 pages: 10, 15"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 2 pages: 33, 38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 2 pages: 211, 212"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 2 pages: 236, 257"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix A: Walking Meditation · 2 pages: 359, 360"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 2 pages: 399, 403"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 1 page: 126"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 1 page: 164"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 1 page: 267"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 1 page: 331"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Loving-kindness - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 6)
 - [ ] **Search description (hidden):** "Loving-kindness: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5353,50 +5381,50 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 35), under "Loving-kindness"
 - [ ] **Paragraph:** "Mettā: loving-kindness practice and the brahmavihāras."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 35), under "Loving-kindness"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2020 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa March 2019 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 41), under "Start with this video"
-- [ ] **Paragraph:** "21:35 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 21:35"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"
+- [ ] **Paragraph:** "22:04 It starts where he turns to this topic. He stays on it for about 9 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 44), under "Culadasa March 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa April 2020 Patreon Q&A at 21:21, about 9 minutes · Culadasa September 2020 #1 Patreon Q&A at 1:24:03, about 7 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 45), under "Culadasa March 2019 Patreon Q&A"
 - [ ] **Paragraph:** "279 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 47), under "Culadasa April 2020 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "Culadasa March 2019 Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 29"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"
 - [ ] **Screen-reader label (hidden):** "Play from 21:38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:32:14"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"
 - [ ] **Screen-reader label (hidden):** "Play from 23:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"
 - [ ] **Screen-reader label (hidden):** "Play from 1:23:13"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:33:51"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:49:55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 29 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "AMA videos 29"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"
 - [ ] **Sub-heading:** "Writings 9"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "Writings 9"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "Writings 9"
 - [ ] **Button:** "Show all 9 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "Writings 9"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "Writings 9"
 - [ ] **List item:** "Appendix C: Loving Kindness Meditation · 5 pages: 370, 371, 372, 373, 374"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 3 pages: 402, 405, 407"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 2 pages: 69, 70"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Final Thoughts · 2 pages: 343, 344"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 1 page: 140"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 1 page: 255"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 1 page: 296"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 1 page: 324"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "The mind-system - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 6)
 - [ ] **Search description (hidden):** "The mind-system: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5405,100 +5433,104 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 35), under "The mind-system"
 - [ ] **Paragraph:** "His model of the mind as many sub-minds working together."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 35), under "The mind-system"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa November 2019 - Friday the 29th Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa November 2019 - Friday the 29th Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 42), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
-- [ ] **Paragraph:** "46:28 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 44), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa September 2020 #2 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
+- [ ] **Sub-heading:** "Culadasa September 2020 #2 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 42), under "Culadasa September 2020 #2 Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "45:19 It starts where he turns to this topic. He stays on it for about 10 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 45:19"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa September 2018 Patreon Q&A at 33:55, about 7 minutes · Culadasa October 2020 #1 Patreon Q&A at 26:38, about 5 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 45), under "Culadasa September 2020 #2 Patreon Q&A"
 - [ ] **Paragraph:** "342 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 47), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "Culadasa September 2020 #2 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 46:44"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 35:30"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 34:08"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:06:27"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 23:26"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 1:35:56"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 35:45"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 0:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 30 pages: 182, 184, 185, 186, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 209, 210, 211, 212, 213, 214"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 16 pages: 280, 281, 283, 284, 285, 286, 287, 288, 289, 290, 291, 293, 294, 295, 296, 297"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 8 pages: 305, 306, 308, 309, 310, 311, 314, 315"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 7 pages: 218, 219, 220, 221, 222, 223, 228"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 7 pages: 236, 237, 238, 241, 257, 258, 259"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 6 pages: 262, 263, 264, 265, 272, 274"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 3 pages: 330, 332, 333"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 3 pages: 381, 387, 395"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix F: Insight and the “Dark Night” · 3 pages: 410, 411, 413"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix B: Analytical Meditation · 2 pages: 363, 364"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 2 pages: 402, 406"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 1 page: 28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Mind-wandering - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 6)
 - [ ] **Search description (hidden):** "Mind-wandering: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 7)
 - [ ] **Paragraph:** "When attention drifts off the meditation object, and how to come back."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 35), under "Mind-wandering"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa October 2020 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 41), under "Start with this video"; also on 2 more places (3 pages)
-- [ ] **Sub-heading:** "Culadasa October 2020 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 42), under "Culadasa October 2020 #1 Patreon Q&A"; also on 2 more places (3 pages)
-- [ ] **Paragraph:** "21:28 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 21:28"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play: Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
+- [ ] **Sub-heading:** "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 42), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 4 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 44), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
+- [ ] **Paragraph:** "Other places to start: Culadasa October 2020 #1 Patreon Q&A at 21:06, about 6 minutes · Creating the optimal state of mind for Meditation - Culadasa at NYIMC at 1:05:24, about 6 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 45), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Paragraph:** "151 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 47), under "Culadasa October 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Paragraph:** "Belongs with: Stage Two · Stage Three"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 47), under "Culadasa October 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Sub-heading:** "AMA videos 25"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "AMA videos 25"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "AMA videos 25"
 - [ ] **Screen-reader label (hidden):** "Play from 2:34"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "AMA videos 25"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "AMA videos 25"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 15:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "AMA videos 25"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "AMA videos 25"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 25 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "AMA videos 25"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "AMA videos 25"
 - [ ] **Sub-heading:** "Audio 18"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "Audio 18"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "Audio 18"
 - [ ] **Button:** "Show all 18 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "Audio 18"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "Audio 18"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 9 pages: 80, 81, 83, 86, 88, 89, 90, 93, 94"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 6 pages: 6, 7, 8, 15, 16, 17"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 4 pages: 97, 101, 102, 111"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 3 pages: 75, 76, 77"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 2 pages: 47, 61"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix A: Walking Meditation · 2 pages: 349, 354"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 1 page: 23"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 1 page: 124"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Mindfulness - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 6)
 - [ ] **Search description (hidden):** "Mindfulness: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5511,98 +5543,100 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa September 2018 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 42), under "Culadasa September 2018 Patreon Q&A"
-- [ ] **Paragraph:** "17:05 It starts where he turns to this topic. Open the video page →"  
+- [ ] **Paragraph:** "17:15 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 44), under "Culadasa September 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 17:05"  
+- [ ] **Screen-reader label (hidden):** "Play from 17:15"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 44), under "Culadasa September 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 54:04, about 9 minutes · Culadasa April 2018 Patreon Q&A at 14:53, about 6 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 45), under "Culadasa September 2018 Patreon Q&A"
 - [ ] **Paragraph:** "1217 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 47), under "Culadasa September 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Culadasa September 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Five"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 47), under "Culadasa September 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Culadasa September 2018 Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 59"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 54:01"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:12:19"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:37"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:17:01"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:08:38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:41:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 0:12"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"; also on 4 more places (5 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 13:03"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 20:38"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:32:05"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:35:05"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Screen-reader label (hidden):** "Play from 1:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 59 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "AMA videos 59"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "AMA videos 59"
 - [ ] **Sub-heading:** "Writings 23"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Writings 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Writings 23"
 - [ ] **Paragraph:** "and 77 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Writings 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Writings 23"
 - [ ] **Paragraph:** "and 75 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Writings 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Writings 23"
 - [ ] **Paragraph:** "and 65 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Writings 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Writings 23"
 - [ ] **Paragraph:** "and 17 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Writings 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Writings 23"
 - [ ] **Paragraph:** "and 7 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Writings 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Writings 23"
 - [ ] **Button:** "Show all 23 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Writings 23"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Writings 23"
 - [ ] **Sub-heading:** "Audio 55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Audio 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Audio 55"
 - [ ] **Button:** "Show all 55 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Audio 55"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "Audio 55"
 - [ ] **List item:** "An Overview of the Ten Stages · 9 pages: 6, 9, 10, 11, 12, 13, 14, 15, 16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 9 pages: 21, 29, 30, 34, 35, 36, 37, 38, 39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 8 pages: 123, 127, 131, 132, 135, 139, 144, 146"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Third Interlude: How Mindfulness Works · 7 pages: 114, 115, 116, 117, 118, 119, 120"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Five: Overcoming Subtle Dullness and Increasing Mindfulness · 7 pages: 168, 171, 173, 174, 177, 178, 179"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 7 pages: 398, 399, 401, 402, 403, 404, 407"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 6 pages: 262, 263, 264, 266, 270, 275"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 5 pages: 43, 46, 52, 56, 63"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 5 pages: 236, 237, 240, 256, 257"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 5 pages: 280, 281, 282, 283, 293"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 4 pages: 157, 163, 164, 166"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 3 pages: 216, 226, 233"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 3 pages: 300, 307, 314"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 2 pages: 81, 87"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 2 pages: 202, 214"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 2 pages: 334, 336"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 2 pages: 379, 380"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Final Thoughts · 1 page: 344"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix A: Walking Meditation · 1 page: 351"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Pain - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 6)
 - [ ] **Search description (hidden):** "Pain: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5615,70 +5649,72 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa September 2020 #1 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 42), under "Culadasa September 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "24:56 It starts where he turns to this topic. Open the video page →"  
+- [ ] **Paragraph:** "19:46 It starts where he turns to this topic. He stays on it for about 15 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 44), under "Culadasa September 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 24:56"  
+- [ ] **Screen-reader label (hidden):** "Play from 19:46"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 44), under "Culadasa September 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa April 2021 #2 Patreon Q&A at 9:12, about 7 minutes · Culadasa October 2017 Patreon Q&A at 1:07:01, about 7 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 45), under "Culadasa September 2020 #1 Patreon Q&A"
 - [ ] **Paragraph:** "628 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 47), under "Culadasa September 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Culadasa September 2020 #1 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Four"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 47), under "Culadasa September 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Culadasa September 2020 #1 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 2:33"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 48:02"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 54:29"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 1:24:12"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 26:12"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 1:34:05"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 0:13"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 13:39"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 27:49"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Screen-reader label (hidden):** "Play from 1:37:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "AMA videos 50"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"
 - [ ] **Paragraph:** "and 31 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Writings 16"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "Writings 16"
 - [ ] **Paragraph:** "and 30 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Writings 16"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "Writings 16"
 - [ ] **Sub-heading:** "Audio 3"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Audio 3"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "Audio 3"; also on 2 more places (3 pages)
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 7 pages: 128, 129, 130, 131, 134, 135, 136"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 5 pages: 67, 68, 71, 76, 77"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 5 pages: 238, 242, 252, 253, 254"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Three: Extended Continuity of Attention and Overcoming Forgetting · 4 pages: 96, 105, 106, 107"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fourth Interlude: The Moments of Consciousness Model · 4 pages: 150, 160, 161, 162"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix E: Mindful Review · 3 pages: 399, 400, 402"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "An Overview of the Ten Stages · 2 pages: 9, 12"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 2 pages: 81, 94"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 2 pages: 314, 324"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 2 pages: 330, 335"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "First Interlude: Conscious Experience and the Objectives of Meditation · 1 page: 24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage One: Establishing A Practice · 1 page: 61"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Five: Overcoming Subtle Dullness and Increasing Mindfulness · 1 page: 170"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 1 page: 202"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Ten: Tranquility and Equanimity · 1 page: 340"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Pīti and meditative joy - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 6)
 - [ ] **Search description (hidden):** "Pīti and meditative joy: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5688,53 +5724,55 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "Joy, energy currents and the calming of meditative joy."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 35), under "Pīti and meditative joy"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa May 2018 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "12:34 It starts where he turns to this topic. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 41), under "Start with this video"; also on 2 more places (3 pages)
+- [ ] **Paragraph:** "12:24 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 12:34"  
+- [ ] **Screen-reader label (hidden):** "Play from 12:24"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa December 2020 #2 Patreon Q&A at 50:00, about 9 minutes · Culadasa November 2018 Patreon Q&A at 20:51, about 9 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 45), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Paragraph:** "338 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 47), under "Culadasa May 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Eight · Stage Nine"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 47), under "Culadasa May 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 1"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Videos 1"; also on 5 more places (6 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "Videos 1"; also on 5 more places (6 pages)
 - [ ] **Sub-heading:** "AMA videos 30"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"
 - [ ] **Screen-reader label (hidden):** "Play from 1:42:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 50:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"
 - [ ] **Screen-reader label (hidden):** "Play from 41:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"
 - [ ] **Screen-reader label (hidden):** "Play from 26:33"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 9:55"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:16:32"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"
 - [ ] **Screen-reader label (hidden):** "Play from 1:29:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"
 - [ ] **Button:** "Show all 30 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "AMA videos 30"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "AMA videos 30"
 - [ ] **Paragraph:** "and 55 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Writings 8"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "Writings 8"
 - [ ] **Sub-heading:** "Audio 21"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Audio 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "Audio 21"
 - [ ] **Button:** "Show all 21 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Audio 21"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "Audio 21"
 - [ ] **List item:** "Appendix D: The Jhānas · 13 pages: 376, 378, 379, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 11 pages: 301, 305, 307, 312, 315, 317, 318, 319, 323, 324, 325"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 6 pages: 328, 329, 330, 331, 334, 335"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 5 pages: 239, 240, 251, 252, 253"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 4 pages: 262, 266, 273, 275"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 1 page: 230"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Purification - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 6)
 - [ ] **Search description (hidden):** "Purification: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
@@ -5745,88 +5783,88 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa February 2021 #2 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 42), under "Culadasa February 2021 #2 Patreon Q&A"
-- [ ] **Paragraph:** "0:01 It starts where he turns to this topic. Open the video page →"  
+- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 13 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 44), under "Culadasa February 2021 #2 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 0:01"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 44), under "Culadasa February 2021 #2 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa June 2018 Patreon Q&A at 4:36, about 8 minutes · Culadasa September 2018 Patreon Q&A at 1:19:57, about 9 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 45), under "Culadasa February 2021 #2 Patreon Q&A"
 - [ ] **Paragraph:** "214 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 47), under "Culadasa February 2021 #2 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "Culadasa February 2021 #2 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Four · Stage Seven · Stage Eight"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 47), under "Culadasa February 2021 #2 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "Culadasa February 2021 #2 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 4:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "AMA videos 31"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "AMA videos 31"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "AMA videos 31"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "AMA videos 31"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 55:42"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "AMA videos 31"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "AMA videos 31"
 - [ ] **Sub-heading:** "Writings 6"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "Writings 6"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "Writings 6"
 - [ ] **Button:** "Show all 6 in Writings"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "Writings 6"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "Writings 6"
 - [ ] **Sub-heading:** "Audio 5"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "Audio 5"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "Audio 5"
 - [ ] **Button:** "Show all 5 in Audio"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "Audio 5"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "Audio 5"
 - [ ] **List item:** "Stage Four: Continuous Attention and Overcoming Gross Distraction and Strong Dullness · 4 pages: 122, 135, 139, 140"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 3 pages: 255, 256, 259"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 2 pages: 72, 73"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Third Interlude: How Mindfulness Works · 2 pages: 117, 118"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 2 pages: 262, 274"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 1 page: 314"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 49), under "The Book 1"
 - [ ] **Page title (browser tab):** "Unification of mind - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 6)
 - [ ] **Search description (hidden):** "Unification of mind: all of Culadasa’s teachings on the topic, from his talks, AMA videos, writings and recordings."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 7)
 - [ ] **Paragraph:** "Sub-minds coming together behind one intention."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 35), under "Unification of mind"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa November 2018 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "45:18 It starts where he turns to this topic. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 44), under "Culadasa November 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 45:18"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 44), under "Culadasa November 2018 Patreon Q&A"
+- [ ] **Paragraph:** "41:00 It starts where he turns to this topic. He stays on it for about 4 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 41:00"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa August 2020 #2 Patreon Q&A at 38:44, about 2 minutes · Culadasa December 2019 - Sunday the 15th Patreon Q&A at 1:17:23, about 11 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 45), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Paragraph:** "165 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 47), under "Culadasa November 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Seven · Stage Eight"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 47), under "Culadasa November 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "AMA videos 36"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "AMA videos 36"
 - [ ] **Screen-reader label (hidden):** "Play from 41:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "AMA videos 36"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "AMA videos 36"
 - [ ] **Button:** "Show all 36 in AMA videos"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "AMA videos 36"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "AMA videos 36"
 - [ ] **Sub-heading:** "Writings 3"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "Writings 3"; also on 2 more places (3 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "Writings 3"; also on 2 more places (3 pages)
 - [ ] **Paragraph:** "and 21 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "Writings 3"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "Writings 3"
 - [ ] **Paragraph:** "and 19 more in it"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "Writings 3"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "Writings 3"
 - [ ] **List item:** "Stage Eight: Mental Pliancy and Pacifying the Senses · 11 pages: 300, 305, 309, 310, 314, 315, 316, 317, 319, 320, 324"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Appendix D: The Jhānas · 10 pages: 376, 379, 381, 382, 383, 387, 391, 392, 393, 394"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Seven: Exclusive Attention and Unifying the Mind · 9 pages: 262, 263, 268, 270, 271, 274, 275, 276, 277"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Sixth Interlude: The Stages of an Adept · 8 pages: 236, 237, 238, 239, 240, 247, 251, 253"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 6 pages: 280, 281, 282, 283, 284, 286"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Second Interlude: The Hindrances and Problems · 3 pages: 66, 67, 69"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Six: Subduing Subtle Distractions · 2 pages: 224, 230"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Nine: Mental and Physical Pliancy and Calming the Intensity of Meditative Joy · 2 pages: 328, 331"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Stage Two: Interrupted Attention and Overcoming Mind-Wandering · 1 page: 93"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 1 page: 213"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "The Book 1"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 49), under "The Book 1"
 
 ## Learn › Topics (24)
 
@@ -5918,7 +5956,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "About The Mind Illuminated and its method →"  
   Learn › The ten stages (`redesign-2/ten-stages/index.html` line 43), under "The ten stages"; also on 10 more places (11 pages)
 
-## Learn › The ten stages › stage pages (417)
+## Learn › The ten stages › stage pages (427)
 
 - [ ] **Page title (browser tab):** "Stage One: Establishing a practice - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 6)
@@ -5932,86 +5970,88 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 35), under "Stage One: Establishing a practice"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage One, pp. 42–65 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 37), under "Stage One: Establishing a practice"
-- [ ] **Screen-reader label (hidden):** "Play: My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Sub-heading:** "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 42), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "27:24 It starts where he talks about Stage One. Open the video page →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
-- [ ] **Screen-reader label (hidden):** "Play from 27:24"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
-- [ ] **Paragraph:** "Chosen for now as the stretch where he talks about this stage longest. The teachers will choose the video to start with."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 45), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"; also on 9 more places (10 pages)
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa May 2020 #1 Patreon Q&A"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 41), under "Start with this video"
+- [ ] **Sub-heading:** "Culadasa May 2020 #1 Patreon Q&A"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 42), under "Culadasa May 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "30:13 It starts where he turns to Stage One. He stays on it for about 6 minutes. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "Culadasa May 2020 #1 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 30:13"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "Culadasa May 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 46:26, about 5 minutes · Culadasa February 2020 #2 - Sunday Patreon Q&A at 10:03, about 9 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 45), under "Culadasa May 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Chosen for now as the stretch on this stage where he names it most often. The teachers will choose the video to start with."  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 46), under "Culadasa May 2020 #1 Patreon Q&A"; also on 9 more places (10 pages)
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage One, from his talks, AMA videos, writings and recordings: 52 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 47), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 48), under "Culadasa May 2020 #1 Patreon Q&A"
 - [ ] **Paragraph:** "Related topics: Attention and awareness"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 48), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 49), under "Culadasa May 2020 #1 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage One"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Where he talks about Stage One"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Where he talks about Stage One"
 - [ ] **Expandable heading:** "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!) 4 mentions · 2021-07-27"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Videos 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Videos 4"
 - [ ] **Expandable heading:** "How do you know whats true? - Culadasa at NY Insight 1 mention · 2017-02-01"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Videos 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Videos 4"
 - [ ] **Expandable heading:** "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa 1 mention · 2011-03-31"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Videos 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Videos 4"
 - [ ] **Expandable heading:** "Positivity and Awareness in Meditation - Buddhist Wisdom meets Brain Science - C 1 mention · 2011-03-25"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Videos 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Videos 4"
 - [ ] **Sub-heading:** "AMA videos 19"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Culadasa February 2021 #2 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa February 2020 #2 - Sunday Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa January 2021 #2 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2019 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Culadasa August 2018 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Culadasa November 2020 #1 - Sunday the 1st Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Culadasa May 2020 #1 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Culadasa April 2019 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Screen-reader label (hidden):** "Play from 0:06"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Culadasa March 2019 Catch-Up Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Screen-reader label (hidden):** "Play from 15:14"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Culadasa September 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa April 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa June 2020 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa August 2020 #2 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa September 2020 #2 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa February 2020 #1 - Saturday Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa April 2020 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2019 Catch-Up Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa February 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa December 2017 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"; also on 5 more places (6 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"; also on 5 more places (6 pages)
 - [ ] **Button:** "Show all 19 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "AMA videos 19"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "AMA videos 19"
 - [ ] **Expandable heading:** "Meditation Manual for Tranquility and Insight 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Writings 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Writings 1"
 - [ ] **Expandable heading:** "Culadasa March 2019 Patreon Q&A Catch-Up 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Audio 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Audio 2"
 - [ ] **Expandable heading:** "First Stage of Meditation Tips - Culadasa 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "Audio 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Audio 2"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage One pages 42–65 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "The Book 1"
 - [ ] **Screen-reader label (hidden):** "Stages"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "The Book 1"; also on 9 more places (10 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 52), under "The Book 1"; also on 9 more places (10 pages)
 - [ ] **Page title (browser tab):** "Stage Ten: Tranquility and equanimity - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Ten of The Mind Illuminated, Tranquility and equanimity: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6026,66 +6066,68 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 37), under "Stage Ten: Tranquility and equanimity"
 - [ ] **Screen-reader label (hidden):** "Play: Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "56:03 It starts where he talks about Stage Ten. Open the video page →"  
+- [ ] **Paragraph:** "55:47 It starts where he turns to Stage Ten. He stays on it for about 6 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 44), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
-- [ ] **Screen-reader label (hidden):** "Play from 56:03"  
+- [ ] **Screen-reader label (hidden):** "Play from 55:47"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 44), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
+- [ ] **Paragraph:** "Other places to start: Culadasa September 2020 #1 Patreon Q&A at 50:34, about 5 minutes · Culadasa August 2018 Patreon Q&A at 35:08, about 11 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 45), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Ten, from his talks, AMA videos, writings and recordings: 58 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 47), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
-- [ ] **Paragraph:** "Related topics: Equanimity"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 48), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
+- [ ] **Paragraph:** "Related topics: Equanimity"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 49), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
 - [ ] **Section heading:** "Where he talks about Stage Ten"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "Where he talks about Stage Ten"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "Where he talks about Stage Ten"
 - [ ] **Expandable heading:** "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take? 4 mentions · 2021-01-28"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "Videos 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "Videos 2"
 - [ ] **Expandable heading:** "Culadasa -The 5 ultimate insights that lead to direct awakening. 1 mention · 2017-02-01"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "Videos 2"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "Videos 2"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "AMA videos 16"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"
 - [ ] **Expandable heading:** "Culadasa September 2020 #2 Patreon Q&A 12 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"
 - [ ] **Expandable heading:** "Culadasa September 2020 #1 Patreon Q&A 8 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"
 - [ ] **Expandable heading:** "Culadasa May 2018 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa December 2017 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa December 2019 - Sunday the 15th Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa January 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa April 2021 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa December 2020 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa August 2020 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa July 2020 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"
 - [ ] **Expandable heading:** "Culadasa December 2020 #2 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa November 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa August 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa October 2017 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa November 2020 #3 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:21:13"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"; also on 3 more places (4 pages)
 - [ ] **Button:** "Show all 16 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "AMA videos 16"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "AMA videos 16"
 - [ ] **Expandable heading:** "The Jhānas – The Original Practice of Mindfulness and Insight 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "Writings 4"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "Writings 4"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Meditation Manual for Tranquility and Insight 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "Writings 4"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "Writings 4"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "An Introduction to the Practice of the Ten Stages of Samatha 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "Writings 4"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "Writings 4"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Meditation and Insight III 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "Writings 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "Writings 4"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Ten pages 338–341 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Two: Overcoming mind-wandering - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Two of The Mind Illuminated, Overcoming mind-wandering: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6096,76 +6138,82 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 35), under "Stage Two: Overcoming mind-wandering"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Two, pp. 80–95 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 37), under "Stage Two: Overcoming mind-wandering"
-- [ ] **Paragraph:** "32:32 It starts where he talks about Stage Two. Open the video page →"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa October 2020 #1 Patreon Q&A"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 41), under "Start with this video"
+- [ ] **Sub-heading:** "Culadasa October 2020 #1 Patreon Q&A"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 42), under "Culadasa October 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "21:06 It starts where he turns to Stage Two. He stays on it for about 6 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 32:32"  
+- [ ] **Screen-reader label (hidden):** "Play from 21:06"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa September 2018 Patreon Q&A at 33:55, about 7 minutes · Culadasa July 25, 2018 Patreon Q&A at 53:43, about 4 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 45), under "Culadasa October 2020 #1 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Two, from his talks, AMA videos, writings and recordings: 94 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 47), under "Culadasa October 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "Related topics: Mind-wandering · Attention and awareness"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 48), under "Culadasa October 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Related topics: Mind-wandering · Attention and awareness"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 49), under "Culadasa October 2020 #1 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Two"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "Where he talks about Stage Two"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "Where he talks about Stage Two"
 - [ ] **Expandable heading:** "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!) 1 mention · 2021-07-27"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "Videos 2"; also on 4 more places (5 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "Videos 2"; also on 4 more places (5 pages)
 - [ ] **Expandable heading:** "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it 1 mention · 2021-01-29"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "Videos 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "Videos 2"
 - [ ] **Sub-heading:** "AMA videos 27"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa October 2020 #1 Patreon Q&A 11 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Screen-reader label (hidden):** "Play from 32:24"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa September 2018 Patreon Q&A 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa November 2020 #3 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa July 25, 2018 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa April 2021 #1 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa May 2020 #1 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa 20190517 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa June 2019 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa May 2020 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa July 2020 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa April 2021 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Screen-reader label (hidden):** "Play from 32:00"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa August 2020 #1 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa April 2020 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2019 Catch-Up Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa November 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa February 2021 #2 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa December 2019 - Sunday the 15th Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa June 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 4 more places (5 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 4 more places (5 pages)
 - [ ] **Button:** "Show all 27 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Meditation Manual for Tranquility and Insight 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "Writings 3"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "Writings 3"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "The Magic of Mindfulness – Seeing Things as They Really Are 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "Writings 3"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "Writings 3"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa July 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "Audio 2"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "Audio 2"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa May 2019 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "Audio 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "Audio 2"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Two pages 80–95 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Three: Overcoming forgetting - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Three of The Mind Illuminated, Overcoming forgetting: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6177,77 +6225,79 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Three, pp. 96–113 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 37), under "Stage Three: Overcoming forgetting"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa November 2020 #2 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa November 2020 #2 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 42), under "Culadasa November 2020 #2 Patreon Q&A"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "0:41 It starts where he talks about Stage Three. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 42), under "Culadasa November 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "0:46 It starts where he turns to Stage Three. He stays on it for about 10 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 44), under "Culadasa November 2020 #2 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 0:41"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 44), under "Culadasa November 2020 #2 Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Screen-reader label (hidden):** "Play from 0:46"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 44), under "Culadasa November 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa April 2021 #1 Patreon Q&A at 52:36, about 8 minutes · Culadasa April 2018 Catch-Up Patreon Q&A at 1:22:59, about 11 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 45), under "Culadasa November 2020 #2 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Three, from his talks, AMA videos, writings and recordings: 112 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 47), under "Culadasa November 2020 #2 Patreon Q&A"
-- [ ] **Paragraph:** "Related topics: Mind-wandering · Forgetting · Attention and awareness"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 48), under "Culadasa November 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "Related topics: Mind-wandering · Forgetting · Attention and awareness"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 49), under "Culadasa November 2020 #2 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Three"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "Where he talks about Stage Three"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Where he talks about Stage Three"
 - [ ] **Expandable heading:** "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take? 2 mentions · 2021-01-28"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "Videos 3"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Videos 3"
 - [ ] **Expandable heading:** "Introduction to "My Journey" discussion series 1 mention · 2021-02-12"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "Videos 3"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Videos 3"
 - [ ] **Expandable heading:** "Culadasa November 2020 #2 Patreon Q&A 10 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa October 2020 #1 Patreon Q&A 10 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa November 2020 #3 Patreon Q&A 9 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa April 2018 Catch-Up Patreon Q&A 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa April 2021 #1 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa October 2020 #2 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Screen-reader label (hidden):** "Play from 1:11:12"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa April 2021 #2 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa April 2020 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa June 2019 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa July 25, 2018 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Screen-reader label (hidden):** "Play from 57:41"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa May 2020 #1 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2021 #2 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa 20190517 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa February 2021 #1 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 9:27"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa December 2017 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"
 - [ ] **Expandable heading:** "Culadasa July 2020 #2 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa January 2020 #2 - Monday Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa April 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "AMA videos 27"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "AMA videos 27"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "The Magic of Mindfulness – Seeing Things as They Really Are 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "Writings 3"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Writings 3"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "When Buddhadharma Comes to the West – Part II & III: What the Buddha Taught & Wisdom and Virtue 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "Writings 3"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Writings 3"
 - [ ] **Expandable heading:** "Culadasa April 2018 Patreon Q&A Catch-Up 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "Audio 3"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Audio 3"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "DM Retreat - Culadasa 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "Audio 3"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Audio 3"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Three pages 96–113 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Four: Overcoming gross distraction and strong dullness - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Four of The Mind Illuminated, Overcoming gross distraction and strong dullness: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6260,128 +6310,130 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 35), under "Stage Four: Overcoming gross distraction and strong dullness"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Four, pp. 122–147 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 37), under "Stage Four: Overcoming gross distraction and strong dullness"
-- [ ] **Paragraph:** "0:41 It starts where he talks about Stage Four. Open the video page →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 44), under "Culadasa November 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "0:48 It starts where he turns to Stage Four. He stays on it for about 7 minutes. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 44), under "Culadasa February 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa December 2017 Patreon Q&A at 8:10, about 14 minutes · Culadasa December 2018 Patreon Q&A at 39:38, about 8 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 45), under "Culadasa February 2019 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Four, from his talks, AMA videos, writings and recordings: 262 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 47), under "Culadasa November 2020 #2 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 48), under "Culadasa February 2019 Patreon Q&A"
 - [ ] **Paragraph:** "Related topics: Dullness · Distraction · Attention and awareness · Purification · Pain"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 48), under "Culadasa November 2020 #2 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 49), under "Culadasa February 2019 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Four"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Where he talks about Stage Four"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Where he talks about Stage Four"
 - [ ] **Expandable heading:** "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take? 3 mentions · 2021-01-28"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Videos 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Videos 1"
 - [ ] **Sub-heading:** "AMA videos 47"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa November 2020 #2 Patreon Q&A 14 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa June 2019 Patreon Q&A 14 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa June 2020 #1 Patreon Q&A 12 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa April 2018 Catch-Up Patreon Q&A 11 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa December 2017 Patreon Q&A 11 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa February 2019 Patreon Q&A 9 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa August 2018 Patreon Q&A 9 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa October 2017 Patreon Q&A 9 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Screen-reader label (hidden):** "Play from 1:14:03"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa October 2020 #1 Patreon Q&A 8 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa November 2018 Patreon Q&A 8 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Screen-reader label (hidden):** "Play from 51:35"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa April 2018 Patreon Q&A 8 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa April 2019 Patreon Q&A 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa December 2018 Patreon Q&A 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa March 2018 Patreon Q&A 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa February 2019 Catch-Up Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa May 2020 #2 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa January 2021 #1 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Screen-reader label (hidden):** "Play from 30:12"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa May 2020 #1 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa October 29, 2018 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa July 25, 2018 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa May 2021 #1 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa April 2021 #2 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa August 2020 #1 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa October 2020 #2 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa November 2019 - Monday Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa November 2019 - Sunday Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa 20190517 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa June 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa January 2021 #2 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa March 2021 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Expandable heading:** "Culadasa November 2019 - Friday the 29th Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa July 2019 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa March 2019 Catch-Up Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa May 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa March 2019 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa January 2020 #1 - Sunday Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2020 #2 - Sunday Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Button:** "Show all 47 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "AMA videos 47"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "AMA videos 47"
 - [ ] **Sub-heading:** "Writings 2"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Writings 2"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Writings 2"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Meditation Manual for Tranquility and Insight 13 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Writings 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Writings 2"
 - [ ] **Paragraph:** "and 5 more"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Writings 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Writings 2"
 - [ ] **Sub-heading:** "Audio 15"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"
 - [ ] **Expandable heading:** "Focus on Sensations vs Absorption at Stage 4 - Culadasa 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"
 - [ ] **Expandable heading:** "Culadasa December 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"
 - [ ] **Expandable heading:** "Culadasa October 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa April 2019 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2019 Pateron Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2019 Patreon Q&A Catch-Up 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"
 - [ ] **Expandable heading:** "Subtle Distractions and Gross Dullness - Culadasa 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"
 - [ ] **Button:** "Show all 15 in Audio"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "Audio 15"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "Audio 15"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Four pages 122–147 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Five: Overcoming subtle dullness and increasing mindfulness - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Five of The Mind Illuminated, Overcoming subtle dullness and increasing mindfulness: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6394,82 +6446,84 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 37), under "Stage Five: Overcoming subtle dullness and increasing mindfulness"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa December 2018 Patreon Q&A"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "39:50 It starts where he talks about Stage Five. Open the video page →"  
+- [ ] **Paragraph:** "39:38 It starts where he turns to Stage Five. He stays on it for about 8 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 44), under "Culadasa December 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 39:50"  
+- [ ] **Screen-reader label (hidden):** "Play from 39:38"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 44), under "Culadasa December 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 25:45, about 9 minutes · Culadasa February 2019 Patreon Q&A at 1:17:43, about 4 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 45), under "Culadasa December 2018 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Five, from his talks, AMA videos, writings and recordings: 201 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 47), under "Culadasa December 2018 Patreon Q&A"
-- [ ] **Paragraph:** "Related topics: Dullness · Mindfulness"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 48), under "Culadasa December 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Related topics: Dullness · Mindfulness"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 49), under "Culadasa December 2018 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Five"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Where he talks about Stage Five"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Where he talks about Stage Five"
 - [ ] **Sub-heading:** "AMA videos 35"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa November 2018 Patreon Q&A 16 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa December 2018 Patreon Q&A 15 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A 14 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa March 2018 Patreon Q&A 14 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa August 2018 Patreon Q&A 12 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa June 2019 Patreon Q&A 11 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa February 2018 Patreon Q&A 9 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa June 2020 #1 Patreon Q&A 8 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa November 2020 #2 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa April 2018 Catch-Up Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa November 2020 #3 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa 20190517 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa October 2017 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa February 2019 Catch-Up Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa February 2021 #1 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa May 2020 #2 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa July 2020 #2 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa January 2020 #1 - Sunday Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa June 2018 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"; also on 2 more places (3 pages)
 - [ ] **Expandable heading:** "Culadasa November 2020 #1 - Sunday the 1st Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa November 2019 - Sunday Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa November 23, 2018 Catch-Up Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Culadasa November 2019 - Monday Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Button:** "Show all 35 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "AMA videos 35"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "AMA videos 35"
 - [ ] **Expandable heading:** "Meditation Manual for Tranquility and Insight 8 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Writings 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Writings 2"
 - [ ] **Sub-heading:** "Audio 9"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Audio 9"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Audio 9"
 - [ ] **Expandable heading:** "Culadasa February 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Audio 9"; also on 3 more places (4 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Audio 9"; also on 3 more places (4 pages)
 - [ ] **Expandable heading:** "Culadasa May 2019 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Audio 9"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Audio 9"
 - [ ] **Expandable heading:** "Culadasa March 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Audio 9"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Audio 9"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Tips on Developing Full-minded Awareness with Concentration (Stage 5) - Culadasa 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Audio 9"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Audio 9"
 - [ ] **Button:** "Show all 9 in Audio"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "Audio 9"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "Audio 9"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Five pages 168–181 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Six: Subduing subtle distractions - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Six of The Mind Illuminated, Subduing subtle distractions: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6480,92 +6534,94 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 35), under "Stage Six: Subduing subtle distractions"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Six, pp. 216–235 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 37), under "Stage Six: Subduing subtle distractions"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa October 2017 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa June 2019 Patreon Q&A"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "15:56 It starts where he talks about Stage Six. Open the video page →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 44), under "Culadasa October 2017 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 15:56"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 44), under "Culadasa October 2017 Patreon Q&A"
+- [ ] **Paragraph:** "52:50 It starts where he turns to Stage Six. He stays on it for about 8 minutes. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 44), under "Culadasa June 2019 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 52:50"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 44), under "Culadasa June 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa October 2017 Patreon Q&A at 28:01, about 3 minutes · Culadasa December 2019 - Monday the 16th Patreon Q&A at 21:48, about 4 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 45), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Six, from his talks, AMA videos, writings and recordings: 180 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 47), under "Culadasa October 2017 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 48), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Paragraph:** "Related topics: Distraction · Metacognitive awareness"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 48), under "Culadasa October 2017 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 49), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Six"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "Where he talks about Stage Six"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "Where he talks about Stage Six"
 - [ ] **Expandable heading:** "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!) 5 mentions · 2021-07-27"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "Videos 1"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "Videos 1"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "AMA videos 41"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa June 2019 Patreon Q&A 17 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa November 2018 Patreon Q&A 17 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa October 2017 Patreon Q&A 15 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A 10 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa January 2020 #1 - Sunday Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa September 2018 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa August 2018 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa March 2018 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa May 2020 #2 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa November 2020 #1 - Sunday the 1st Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa February 2019 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa June 2018 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 27:53"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa April 2018 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa August 2020 #1 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa December 2020 #2 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 22:36"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa April 2018 Catch-Up Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa January 2018 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Screen-reader label (hidden):** "Play from 53:07"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa June 2020 #1 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa November 2020 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa May 2021 #1 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa February 2021 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa March 2021 #1 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa March 2019 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa November 23, 2018 Catch-Up Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Culadasa December 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa October 29, 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"; also on 1 more place (2 pages)
 - [ ] **Button:** "Show all 41 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "AMA videos 41"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "AMA videos 41"
 - [ ] **Expandable heading:** "Meditation Manual for Tranquility and Insight 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "Writings 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "Writings 4"
 - [ ] **Expandable heading:** "The Magic of Mindfulness – Seeing Things as They Really Are 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "Writings 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "Writings 4"
 - [ ] **Expandable heading:** "The Jhānas – The Original Practice of Mindfulness and Insight 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "Writings 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "Writings 4"
 - [ ] **Expandable heading:** "Culadasa January 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "Audio 4"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "Audio 4"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Six pages 216–235 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Seven: Unifying the mind - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Seven of The Mind Illuminated, Unifying the mind: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6578,76 +6634,78 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 35), under "Stage Seven: Unifying the mind"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Seven, pp. 262–279 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 37), under "Stage Seven: Unifying the mind"
-- [ ] **Paragraph:** "21:21 It starts where he talks about Stage Seven. Open the video page →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 21:21"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
+- [ ] **Paragraph:** "27:48 It starts where he turns to Stage Seven. He stays on it for about 6 minutes. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 27:48"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa October 29, 2018 Patreon Q&A at 9:46, about 4 minutes · Culadasa February 2021 #1 Patreon Q&A at 1:14:16, about 12 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 45), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Seven, from his talks, AMA videos, writings and recordings: 151 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 47), under "Culadasa October 2020 #1 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 48), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Related topics: Metacognitive awareness · Unification of mind · Purification"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 48), under "Culadasa October 2020 #1 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 49), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Seven"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "Where he talks about Stage Seven"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "Where he talks about Stage Seven"
 - [ ] **Expandable heading:** "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take? 1 mention · 2021-01-28"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "Videos 3"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "Videos 3"
 - [ ] **Sub-heading:** "AMA videos 40"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa May 2018 Patreon Q&A 13 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa December 2019 - Sunday the 15th Patreon Q&A 10 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa October 29, 2018 Patreon Q&A 9 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa October 2017 Patreon Q&A 8 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa February 2021 #2 Patreon Q&A 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa October 2020 #1 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa December 2018 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa February 2021 #1 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa November 2018 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa December 2020 #1 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa March 2021 #1 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa December 2017 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa March 2021 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa September 2020 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa February 2020 #1 - Saturday Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa October 2020 #2 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa July 2019 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa November 2020 #2 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa May 2021 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa June 2019 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa February 2019 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa September 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "Culadasa July 25, 2018 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"; also on 2 more places (3 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"; also on 2 more places (3 pages)
 - [ ] **Button:** "Show all 40 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "AMA videos 40"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "AMA videos 40"
 - [ ] **Expandable heading:** "The Jhānas – The Original Practice of Mindfulness and Insight 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "Writings 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "Writings 4"
 - [ ] **Expandable heading:** "Meditation and Insight III 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "Writings 4"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "Writings 4"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Meditation Manual for Tranquility and Insight 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "Writings 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "Writings 4"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Seven pages 262–279 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Eight: Pacifying the senses - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Eight of The Mind Illuminated, Pacifying the senses: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6662,54 +6720,56 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa August 2018 Patreon Q&A"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 42), under "Culadasa August 2018 Patreon Q&A"
-- [ ] **Paragraph:** "38:25 It starts where he talks about Stage Eight. Open the video page →"  
+- [ ] **Paragraph:** "35:08 It starts where he turns to Stage Eight. He stays on it for about 11 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 44), under "Culadasa August 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 38:25"  
+- [ ] **Screen-reader label (hidden):** "Play from 35:08"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 44), under "Culadasa August 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa October 29, 2018 Patreon Q&A at 53:34, about 9 minutes · Culadasa February 2021 #1 Patreon Q&A at 1:14:16, about 12 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 45), under "Culadasa August 2018 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Eight, from his talks, AMA videos, writings and recordings: 118 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 47), under "Culadasa August 2018 Patreon Q&A"
-- [ ] **Paragraph:** "Related topics: Unification of mind · Purification · Pīti and meditative joy"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 48), under "Culadasa August 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Related topics: Unification of mind · Purification · Pīti and meditative joy"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 49), under "Culadasa August 2018 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Eight"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "Where he talks about Stage Eight"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "Where he talks about Stage Eight"
 - [ ] **Expandable heading:** "Culadasa -The 5 ultimate insights that lead to direct awakening. 2 mentions · 2017-02-01"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "Videos 2"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "Videos 2"
 - [ ] **Sub-heading:** "AMA videos 34"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa May 2018 Patreon Q&A 10 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa February 2021 #1 Patreon Q&A 7 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa September 2020 #2 Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa December 2019 - Sunday the 15th Patreon Q&A 6 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa January 2018 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"; also on 9 more places (10 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"; also on 9 more places (10 pages)
 - [ ] **Expandable heading:** "Culadasa June 2020 #1 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa February 2020 #1 - Saturday Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa December 2018 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa October 2017 Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa November 2020 #3 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa January 2020 #2 - Monday Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"; also on 1 more place (2 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"; also on 1 more place (2 pages)
 - [ ] **Expandable heading:** "Culadasa January 2021 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "Culadasa May 2020 #1 Patreon Q&A 1 mention"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Button:** "Show all 34 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "AMA videos 34"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "AMA videos 34"
 - [ ] **Expandable heading:** "The Jhānas – The Original Practice of Mindfulness and Insight 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "Writings 4"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "Writings 4"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Eight pages 300–327 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "The Book 1"
 - [ ] **Page title (browser tab):** "Stage Nine: Calming the intensity of meditative joy - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 6)
 - [ ] **Search description (hidden):** "Stage Nine of The Mind Illuminated, Calming the intensity of meditative joy: a video to start with, and all of Culadasa’s teachings on the stage."  
@@ -6720,42 +6780,40 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 35), under "Stage Nine: Calming the intensity of meditative joy"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Nine, pp. 328–337 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 37), under "Stage Nine: Calming the intensity of meditative joy"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa September 2020 #2 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa September 2020 #2 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 42), under "Culadasa September 2020 #2 Patreon Q&A"
-- [ ] **Paragraph:** "32:42 It starts where he talks about Stage Nine. Open the video page →"  
+- [ ] **Paragraph:** "32:34 It starts where he turns to Stage Nine. He stays on it for about 10 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 32:42"  
+- [ ] **Screen-reader label (hidden):** "Play from 32:34"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 35:08, about 11 minutes · Culadasa November 2020 #3 Patreon Q&A at 37:21, about 7 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 45), under "Culadasa September 2020 #2 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Nine, from his talks, AMA videos, writings and recordings: 61 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 47), under "Culadasa September 2020 #2 Patreon Q&A"
-- [ ] **Paragraph:** "Related topics: Pīti and meditative joy"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 48), under "Culadasa September 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "Related topics: Pīti and meditative joy"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 49), under "Culadasa September 2020 #2 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Nine"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "Where he talks about Stage Nine"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "Where he talks about Stage Nine"
 - [ ] **Sub-heading:** "AMA videos 21"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "Culadasa September 2020 #2 Patreon Q&A 11 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "Culadasa August 2018 Patreon Q&A 5 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "Culadasa February 2021 #1 Patreon Q&A 4 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "Culadasa December 2019 - Sunday the 15th Patreon Q&A 3 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "Culadasa October 2020 #1 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "Culadasa May 2018 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "Culadasa October 2017 Patreon Q&A 2 mentions"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Button:** "Show all 21 in AMA videos"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "AMA videos 21"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "AMA videos 21"
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Nine pages 328–337 · first edition, 2015"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 50), under "The Book 1"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "The Book 1"
 
-## Library › Videos › video pages (615)
+## Library › Videos › video pages (618)
 
 - [ ] **Page title (browser tab):** "Culadasa March 2021 Patreon Q&A No2 - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/-hKGfbBuemA/index.html` line 6)
@@ -7161,6 +7219,10 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 6)
 - [ ] **Search description (hidden):** "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!): Culadasa on video, with the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 7)
+- [ ] **Page heading:** "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"  
+  Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 35), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
+- [ ] **Screen-reader label (hidden):** "Play: My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"  
+  Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 39), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
 - [ ] **Paragraph:** "27 July 2021 · 1 h 12 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 42), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (4) · Stage Two (1) · Stage Three (1) · Stage Five (1) · Stage Six (5) · Stage Seven (5) · Stage Eight (1) · Stage Nine (1)"  
@@ -7179,6 +7241,10 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/B00XPYTvCRY/index.html` line 6)
 - [ ] **Search description (hidden):** "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu: Culadasa on video, with the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/B00XPYTvCRY/index.html` line 7)
+- [ ] **Page heading:** "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"  
+  Library › Videos › video pages (`redesign-2/videos/B00XPYTvCRY/index.html` line 35), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"
+- [ ] **Screen-reader label (hidden):** "Play: Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"  
+  Library › Videos › video pages (`redesign-2/videos/B00XPYTvCRY/index.html` line 39), under "Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu"
 - [ ] **List item:** "How do you know whats true? 5 mentions"  
   Library › Videos › video pages (`redesign-2/videos/B00XPYTvCRY/index.html` line 46), under "Where next: more on attention and awareness"; also on 2 more places (3 pages)
 - [ ] **Page title (browser tab):** "New Channel 4 My Journey - Culadasa"  
@@ -7323,10 +7389,6 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/GVoIxju59lc/index.html` line 6)
 - [ ] **Search description (hidden):** "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa: Culadasa on video, with the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/GVoIxju59lc/index.html` line 7)
-- [ ] **Page heading:** "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"  
-  Library › Videos › video pages (`redesign-2/videos/GVoIxju59lc/index.html` line 35), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
-- [ ] **Screen-reader label (hidden):** "Play: Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"  
-  Library › Videos › video pages (`redesign-2/videos/GVoIxju59lc/index.html` line 39), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Section heading:** "Where next: more on forgetting"  
   Library › Videos › video pages (`redesign-2/videos/GVoIxju59lc/index.html` line 46), under "Where next: more on forgetting"
 - [ ] **List item:** "Introspective Awareness in Meditation 5 mentions"  
@@ -7359,6 +7421,10 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/HSv2dindx7o/index.html` line 6)
 - [ ] **Search description (hidden):** "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa: Culadasa on video, with the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/HSv2dindx7o/index.html` line 7)
+- [ ] **Page heading:** "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"  
+  Library › Videos › video pages (`redesign-2/videos/HSv2dindx7o/index.html` line 35), under "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"
+- [ ] **Screen-reader label (hidden):** "Play: What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"  
+  Library › Videos › video pages (`redesign-2/videos/HSv2dindx7o/index.html` line 39), under "What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Page title (browser tab):** "Culadasa February 2020 Patreon Q&A Nº 1 - Saturday - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/IamWcgYWKcw/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa February 2020 Patreon Q&A Nº 1 - Saturday: Culadasa on video, with the questions asked and the full transcript."  
@@ -7413,8 +7479,6 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa June 2019 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 7)
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa June 2019 Patreon Q&A"  
-  Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 39), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: June 2019 · 1 h 34 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 42), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (3) · Stage Three (5) · Stage Four (14) · Stage Five (11) · Stage Six (17) · Stage Seven (1) · Stage Eight (1)"  
@@ -7523,8 +7587,6 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa July 2019 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 7)
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa July 2019 Patreon Q&A"  
-  Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 39), under "Culadasa July 2019 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: July 2019 · 1 h 35 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 42), under "Culadasa July 2019 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (1) · Stage Six (1) · Stage Seven (2) · Stage Eight (1)"  
@@ -7553,6 +7615,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/YD02MC1RaUs/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa February 2018 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/YD02MC1RaUs/index.html` line 7)
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa February 2018 Patreon Q&A"  
+  Library › Videos › video pages (`redesign-2/videos/YD02MC1RaUs/index.html` line 39), under "Culadasa February 2018 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: February 2018 · 1 h 41 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/YD02MC1RaUs/index.html` line 42), under "Culadasa February 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Four (1) · Stage Five (9) · Stage Six (2) · Stage Eight (2) · Stage Nine (2)"  
@@ -7937,6 +8001,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa November 2018 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 7)
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa November 2018 Patreon Q&A"  
+  Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 39), under "Culadasa November 2018 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: November 2018 · 1 h 42 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 42), under "Culadasa November 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (2) · Stage Three (2) · Stage Four (8) · Stage Five (16) · Stage Six (17) · Stage Seven (5) · Stage Ten (1)"  
@@ -7945,8 +8011,6 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa December 2017 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 7)
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa December 2017 Patreon Q&A"  
-  Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 39), under "Culadasa December 2017 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: December 2017 · 1 h 59 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 42), under "Culadasa December 2017 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Two (4) · Stage Three (2) · Stage Four (11) · Stage Six (1) · Stage Seven (3) · Stage Eight (1) · Stage Nine (1) · Stage Ten (4)"  

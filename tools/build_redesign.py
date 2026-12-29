@@ -595,6 +595,20 @@ def hms_(t):
     return f'{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}' if t >= 3600 else f'{t // 60}:{t % 60:02d}'
 
 
+def other_starts(pin, yt):
+    """Two more places to start, from the chapters (D, 29 Dec 2026; docs/CHAPTERS.md): the video, the time, how long he stays."""
+    alts = pin.get('alts') or []
+    if not alts:
+        return ''
+    return ('<p class="small">Other places to start: ' + ' · '.join(
+        f'<a href="{yt(a["id"], a["start"])}">{esc(a["title"])}</a> at {hms_(a["start"])}, about {a["mins"]} minute{"s" if a["mins"] != 1 else ""}' for a in alts) + '</p>')
+
+
+def stays(pin):
+    """How long he stays on the subject from the start, when the chapters chose it."""
+    return f' He stays on it for about {pin["mins"]} minute{"s" if pin["mins"] != 1 else ""}.' if pin.get('mins') else ''
+
+
 def yt_secs(t):
     """Seconds from a YouTube time parameter: "7m27s", "47s", "1h2m3s", "47"."""
     t = str(t or '0')
@@ -632,6 +646,8 @@ def stage_pages(r):
     total = lambda st: sum(x['n'] for k in ('videos', 'ama', 'writings', 'audio') for x in st[k])
     rr = '../../'
     PROVISIONAL = 'Chosen for now as the stretch where he talks about this stage longest. The teachers will choose the video to start with.'
+    # from 29 Dec 2026 the chapters choose it (docs/CHAPTERS.md)
+    PROVISIONAL_CH = 'Chosen for now as the stretch on this stage where he names it most often. The teachers will choose the video to start with.'
     for st in data:
         n, (name, lvl) = st['n'], STAGES[st['n'] - 1]
         W = NUMW[n - 1]
@@ -670,8 +686,9 @@ def stage_pages(r):
             pin_html = f'''<section class="section tight"><div class="wrap"><div class="stage-pin">
   <h2 class="label">Start with this video</h2>
   {video_tile({'id': pin['id'], 'title': pin['title']}, rr).replace('<div class="video" data-id=', f'<div class="video" data-start="{pin["start"]}" data-id=', 1)}
-  <p class="small">{play(yt(pin['id'], pin['start']), hms_(pin['start']))} It starts where he talks about Stage {W}. <a href="{yt(pin['id'], pin['start'])}">Open the video page →</a></p>
-  <p class="small muted">{'Chosen by the teachers.' if pin.get('chosen') else PROVISIONAL}</p>
+  <p class="small">{play(yt(pin['id'], pin['start']), hms_(pin['start']))} It starts where he {'turns to' if pin.get('by') == 'chapters' else 'talks about'} Stage {W}.{stays(pin)} <a href="{yt(pin['id'], pin['start'])}">Open the video page →</a></p>
+  {other_starts(pin, yt)}
+  <p class="small muted">{'Chosen by the teachers.' if pin.get('chosen') else PROVISIONAL_CH if pin.get('by') == 'chapters' else PROVISIONAL}</p>
 </div></div></section>'''
         prev_ = f'<a href="{rr}ten-stages/stage-{n - 1}/">← Stage {NUMW[n - 2]}</a>' if n > 1 else '<span></span>'
         next_ = f'<a href="{rr}ten-stages/stage-{n + 1}/">Stage {NUMW[n]} →</a>' if n < 10 else '<span></span>'
@@ -805,8 +822,9 @@ def topic_pages(r):
             pin_html = f'''<section class="section tight"><div class="wrap"><div class="stage-pin">
   <h2 class="label">Start with this video</h2>
   {video_tile({'id': pin['id'], 'title': pin['title']}, rr).replace('<div class="video" data-id=', f'<div class="video" data-start="{pin["start"]}" data-id=', 1)}
-  <p class="small">{play(yt(pin['id'], pin['start']), hms_(pin['start']))} It starts where he turns to this topic. <a href="{yt(pin['id'], pin['start'])}">Open the video page →</a></p>
-  <p class="small muted">{'Chosen for now as the talk named for this topic that mentions it most.' if pin.get('titled') else 'Chosen for now as the ten minutes where he mentions it most.'} The teachers will choose the video to start with.</p>
+  <p class="small">{play(yt(pin['id'], pin['start']), hms_(pin['start']))} It starts where he turns to this topic.{stays(pin)} <a href="{yt(pin['id'], pin['start'])}">Open the video page →</a></p>
+  {other_starts(pin, yt)}
+  <p class="small muted">{'Chosen for now as the stretch on this topic where he names it most often.' if pin.get('by') == 'chapters' else 'Chosen for now as the talk named for this topic that mentions it most.' if pin.get('titled') else 'Chosen for now as the ten minutes where he mentions it most.'} The teachers will choose the video to start with.</p>
 </div></div></section>'''
         stage_links = ' · '.join(f'<a href="{rr}ten-stages/stage-{n}/">Stage {NUMW[n - 1]}</a>' for n in st['stages'])
         intro = (f'<p class="small muted">{st["total"]} mentions in all. This topic and its introduction are a first draft, for the teachers to confirm.</p>'
@@ -1597,6 +1615,7 @@ def build():
         shutil.copytree(D, OUT / 'data', dirs_exist_ok=True)
         pub = dict(teachers)   # the sample mock-ups are published too, so the map shows them (D, 7 Dec 2026)
         (OUT / 'data' / 'topic_pages.json').unlink(missing_ok=True)   # used only by the build
+        (OUT / 'data' / 'chapters.json').unlink(missing_ok=True)      # used only by the build; its labels are not his words (docs/CHAPTERS.md)
         # search results for a handout open its page (which offers the original PDF too); the data's links are relative to
         # the one-level-deep pages that search from it (topics/, writings/)
         tj = json.loads((D / 'topics.json').read_text())

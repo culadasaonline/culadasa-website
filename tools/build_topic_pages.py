@@ -7,6 +7,7 @@ audio descriptions (topics.json), and the book index (book.json). The topic list
 are below and in docs/TOPICS.md; both are a first draft for the teachers to confirm. Keep the two in step.
 """
 import re, json, html, pathlib, unicodedata
+import chapter_pick
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / 'redesign' / 'data'
@@ -184,6 +185,15 @@ for slug, title, lead, words, stages, bterms in TOPICS:
     if best:
         _, c, t = best
         rec['pin'] = {'id': c['id'], 'title': c['title'], 'start': max(0, t - 10), 'titled': bool(titled)}
+    # From 29 Dec 2026 the chapters choose it (docs/CHAPTERS.md, tools/chapter_pick.py): the chapter on this topic in which he
+    # names it in the most minutes. The first choice starts the page, the next two are other places to start. The rule above
+    # stays as the fallback for a topic with no chapter.
+    times = {v['id']: [time_at(v, m.start()) for m in rx.finditer(v['f']) if kept(v['f'], m)] for v in tr}
+    title_of = lambda i: ama_title.get(i) or next((v['title'] for v in tr if v['id'] == i), '')
+    ch = chapter_pick.pick('topics', slug, times, rx, title_of)
+    if ch:
+        rec['pin'] = {'id': ch[0]['id'], 'title': ch[0]['title'], 'start': ch[0]['start'], 'mins': ch[0]['mins'], 'by': 'chapters',
+                      'alts': [{k: a[k] for k in ('id', 'title', 'start', 'mins')} for a in ch[1:]]}
     rec['total'] = sum(x['n'] for k in ('videos', 'ama', 'writings', 'audio') for x in rec[k])
     out.append(rec)
 

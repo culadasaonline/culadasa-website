@@ -58,6 +58,38 @@ The smallest kept "unification of mind" running for 8 minutes where he moves to 
 volunteers reported. The owner chose the full run on the largest. The test was one transcript, and a Q&A, where the
 questions mark most boundaries; two of the disputed boundaries were checked against the transcript by hand.
 
+## How the video to start with is chosen from the chapters
+
+Applied on 29 Dec 2026 to the ten stage pages and the twenty topic pages (owner's go the same day). Code:
+`tools/chapter_pick.py`, called by `tools/build_stages.py` and `tools/build_topic_pages.py`; the result is the `pin` in
+`redesign/data/stages.json` and `redesign/data/topic_pages.json`.
+
+In plain words: of the chapters tagged with the topic (or stage) that last at least two minutes and are not
+housekeeping, the one in which he names it in the most minutes. A chapter whose label names the topic, a video whose
+title names it, and a chapter about nothing else each count extra. The exact rule:
+
+```
+score = minutes of the chapter in which the topic is named      (each minute counted once)
+      + 2   if the chapter's label names the topic
+      + 2   if the video's title names the topic
+      + 1   if it is the chapter's only topic tag (for a stage: its only stage tag)
+a tie goes to the longer chapter; only chapters of 120 seconds or more; no housekeeping chapters
+```
+
+- "Named" means the same words as the mention counts: a topic's words in `tools/build_topic_pages.py`, a stage by
+  number as in `docs/STAGES.md`.
+- The video starts at the chapter's start. The page says how long he stays on it: the chapter's length, to the minute.
+- The next two chapters by score, each from a different video, are listed as "Other places to start".
+- The weights (2, 2, 1) and the two-minute floor were chosen by Claude on 29 Dec 2026 after reading the thirty first
+  choices each version produced. Length alone was tried first and rejected: it chose narrow questions as the way in
+  (for Mindfulness, a chapter on the remembrance of death). Without the title bonus, the talk "Mind-Wandering in
+  Meditation" lost to a Q&A answer.
+- A teacher's choice, when recorded, replaces all of this (`CHOSEN` in `tools/build_stages.py`).
+
+Before and after, for the thirty pages: with the old rule half the starts left the topic within 54 seconds by the word
+measure above; the first choices now are chapters of 10 minutes at the median (4 to 15), in which the topic is named in
+6 of the minutes at the median.
+
 ## Known limits
 
 - The source is YouTube's automatic captions: no punctuation, no speaker names, misheard Pāli.

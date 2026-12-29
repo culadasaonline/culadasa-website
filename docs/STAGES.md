@@ -50,7 +50,10 @@ python3 tools/build_redesign.py
 
 **The Book.** A stage's chapter runs from the first page whose running footer names the stage to the page before the next part of the book begins. Page numbers are from the 2015 first edition (final draft); later editions may differ.
 
-**The video to start with, until the teachers choose one:**
+**The video to start with, until the teachers choose one** (from 29 Dec 2026): chosen from the chapters, as set out in
+`docs/CHAPTERS.md`: the stretch on the stage where he names it in the most minutes, with two other places to start. The
+rule below was the first one, and is still used if a stage has no chapter:
+
 
 - It is the video or AMA recording with the most moments on that stage within any ten minutes; a talk wins a tie with an AMA session.
 - It starts five seconds before that stretch.
