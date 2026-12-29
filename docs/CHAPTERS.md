@@ -90,6 +90,18 @@ Before and after, for the thirty pages: with the old rule half the starts left t
 measure above; the first choices now are chapters of 10 minutes at the median (4 to 15), in which the topic is named in
 6 of the minutes at the median.
 
+## Where else the chapters are used (29 Dec 2026)
+
+- **Search.** Which three places a video result shows, the note "Said in m of the next n minutes", and a higher place
+  for videos in which he keeps to the searched words. The rule is in `docs/SEARCH_RANKING.md`. The published
+  `data/transcripts.json` carries only the start and end of each part (`ch`), never the labels or summaries.
+- **Start here.** Two of the six videos changed after reading their chapters. Step 2, "Prepare for each sit", showed a
+  71-minute talk that opens on nāma and rūpa and never reaches the six preparations; it now shows his answer on
+  motivation, the first of the preparations, in the May 2020 Q&A from 40:31 (seven and a half minutes). No video
+  teaches all six preparations; the handout beside it does. Step 7, "Ask your question", started the April 2018
+  catch-up at 0:00, with seven minutes of greetings; it now starts at 7:19, the first question. The other four are
+  short talks on one subject and start at the beginning. Chosen by Claude; the teachers approve Start here.
+
 ## Known limits
 
 - The source is YouTube's automatic captions: no punctuation, no speaker names, misheard Pāli.

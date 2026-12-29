@@ -947,6 +947,9 @@ def build():
     # Each step: Watch (a video, the easiest and most compelling way in for most people), Read (a simple handout or
     # text), and In The Mind Illuminated (the chapter and pages, linked to a search of the book) (D, 4 Dec 2026).
     # Videos chosen by Claude for now; the teachers approve Start here (docs/VOLUNTEER_TASKS.md section 9).
+    # A video may carry a start in seconds and the minutes he stays on the subject from there, from the chapters
+    # (docs/CHAPTERS.md; D, 29 Dec 2026): step 2 starts at his answer on motivation and the preparation, step 7 at the
+    # first question, after seven minutes of greetings.
     nq = str(sum(len(s_['items']) for s_ in topics['qna']))
     pdf = lambda name, label: f'<a href="{doc_href(r, name)}">{label}{"" if name in HANDOUT_OF else " (PDF)"}</a>'
     pg = lambda name, label: f'<a href="{r}{name}">{label}</a>'
@@ -955,7 +958,7 @@ def build():
          ('GVoIxju59lc', 'Mind-Wandering in Meditation'), pg('handouts/beginning-meditation/', 'Beginning Meditation Handout'),
          ('Stage One: Establishing a Practice, pp. 42–63', 'posture')),
         ('Prepare for each sit', 'His six preparations: motivation, goals, expectations, diligence, distractions and posture.',
-         ('Zk2XQFwESIk', 'Creating the Optimal State of Mind for Meditation'), pdf('preparation-for-practice.pdf', 'Preparation for Practice'),
+         ('eL36yVnWcb8', 'Why the preparation begins with your motivation: May 2020 Q&amp;A', 2431, 7), pdf('preparation-for-practice.pdf', 'Preparation for Practice'),
          ('Stage One, pp. 42–63: Six Point Preparation for Meditation', 'preparation')),
         ('Sit with a guided meditation', 'Follow his voice. Start with one of the shorter recordings and sit daily, even briefly.',
          None, pdf('LightOnMeditationHandout.pdf', 'Meditation Manual for Tranquility and Insight'),
@@ -970,11 +973,14 @@ def build():
          ('NndWvacogTk', 'Practice Advice for Everyday Life'), pdf('Awakening-in-Daily-Life-Handout.pdf', 'The Path to Awakening in Daily Life') + ' · ' + pg('daily-life-practice/', 'Maintaining practice in daily life'),
          ('Third Interlude: How Mindfulness Works, pp. 114–120', 'daily life')),
         ('Ask your question', f'Someone has probably asked it already. Search his {nq} recorded questions and everything he says in about 100 videos, and jump to his answer.',
-         ('3ZM2Hq-wiwU', 'April 2018 Catch-Up Q&amp;A: 17 questions answered'), '<a href="#asked">What people asked him most ↓</a> · ' + pg('topics/', 'Search the teachings'),
+         ('3ZM2Hq-wiwU', 'April 2018 Catch-Up Q&amp;A: 17 questions answered', 439, 0), '<a href="#asked">What people asked him most ↓</a> · ' + pg('topics/', 'Search the teachings'),
          ('Look your question up in the book', '')),
     ]
     def step_html(title, desc, vid, read, book):
-        media = (f'<p class="step-kind label">Watch</p>' + video_tile({'id': vid[0], 'title': vid[1]}, r).replace(f'<h3>{esc(vid[1])}</h3>', f'<p class="small"><a href="{r}videos/{vid[0]}/">{vid[1]}: the video page, with its transcript →</a></p>')
+        st_, mins_ = (vid[2], vid[3]) if vid and len(vid) > 2 else (0, 0)
+        at_ = (f'<p class="small muted">It starts at {hms_(st_)}' + (f', and he stays on this for about {mins_} minutes.' if mins_ else ', at the first question.') + '</p>') if st_ else ''
+        media = (f'<p class="step-kind label">Watch</p>' + video_tile({'id': vid[0], 'title': vid[1]}, r).replace('<div class="video" data-id=', f'<div class="video" data-start="{st_}" data-id=' if st_ else '<div class="video" data-id=', 1)
+                 .replace(f'<h3>{esc(vid[1])}</h3>', f'<p class="small"><a href="{r}videos/{vid[0]}/{f"?t={st_}" if st_ else ""}">{vid[1]}: the video page, with its transcript →</a></p>{at_}')
                  if vid else '<p class="step-kind label">Listen</p>' + sc_player('playlists', '282960661', 300, False))
         btext, bq = book
         bhref = f'{r}topics/?type=book' + (f'&amp;q={urllib.parse.quote(bq)}' if bq else '')
@@ -1616,6 +1622,13 @@ def build():
         pub = dict(teachers)   # the sample mock-ups are published too, so the map shows them (D, 7 Dec 2026)
         (OUT / 'data' / 'topic_pages.json').unlink(missing_ok=True)   # used only by the build
         (OUT / 'data' / 'chapters.json').unlink(missing_ok=True)      # used only by the build; its labels are not his words (docs/CHAPTERS.md)
+        # the search needs only where each part of a video starts and ends, to say how long he keeps to a word (D, 29 Dec 2026)
+        if (D / 'chapters.json').exists():
+            ch_ = json.loads((D / 'chapters.json').read_text())['videos']
+            trj = json.loads((D / 'transcripts.json').read_text())
+            for v_ in trj['videos']:
+                v_['ch'] = [[c_['s'], c_['e']] for c_ in ch_.get(v_['id'], []) if c_['kind'] != 'housekeeping']
+            (OUT / 'data' / 'transcripts.json').write_text(json.dumps(trj, ensure_ascii=False, separators=(',', ':')))
         # search results for a handout open its page (which offers the original PDF too); the data's links are relative to
         # the one-level-deep pages that search from it (topics/, writings/)
         tj = json.loads((D / 'topics.json').read_text())

@@ -147,7 +147,9 @@
   // Relevance (D, 29 Nov 2026): BM25 weighting of the mentions (k = 1.2, b = 0.4), lengths compared within each kind,
   // times 3 for a match in the title or in an AMA question; pinned results first. All the results of one search share
   // the same searched words, so the words' rarity, the other half of BM25, would not change the order and is left out.
-  var K1 = 1.2, B = 0.4, TITLE_BOOST = 3, PINS = window.CULADASA_PINS || {};
+  // From 29 Dec 2026 a video in which he keeps to the searched words also counts for more: up to twice, for a part of the
+  // video in which they are said in ten or more of its minutes (docs/SEARCH_RANKING.md, docs/CHAPTERS.md).
+  var K1 = 1.2, B = 0.4, TITLE_BOOST = 3, STAY_BOOST = 1, STAY_CAP = 10, PINS = window.CULADASA_PINS || {};
   function rank(items) {
     var tot = {}, num = {};
     items.forEach(function (i) { var g = (GROUP[i.kind] || [9])[0]; if (i.len) { tot[g] = (tot[g] || 0) + i.len; num[g] = (num[g] || 0) + 1; } });
@@ -155,6 +157,7 @@
       var g = (GROUP[i.kind] || [9])[0], avg = num[g] ? tot[g] / num[g] : 0, norm = i.len && avg ? 1 - B + B * i.len / avg : 1;
       i.score = i.n * (K1 + 1) / (i.n + K1 * norm);
       if (i.titleHit || (i.qa && i.qa.length)) i.score *= TITLE_BOOST;
+      if (i.stay > 1) i.score *= 1 + STAY_BOOST * Math.min(i.stay, STAY_CAP) / STAY_CAP;
       if (PINS[i.url] || PINS[i.title]) i.score += 1000;
     });
   }
@@ -182,23 +185,22 @@
       TR.forEach(function (v) {
         var hits = find(v.text, v.f);
         if (!hits.length) return;
-        var snips = [], last = -999;
-        for (var k = 0; k < hits.length && snips.length < 3; k++) {
-          if (hits[k][0] - last < 260) continue;
-          last = hits[k][0];
-          var t = timeAt(v, hits[k][0]), u = vpage(v.id, t);
-          snips.push('<a class="tstamp" href="' + u + '" aria-label="Play from ' + hms(t) + '">' + hms(t) + '</a> ' + snippet(v.text, hits, k));
-        }
-        var first = vpage(v.id, timeAt(v, hits[0][0]));
+        var pl = places(v, hits), stay = 0;
+        var snips = pl.map(function (x) {
+          if (x.m > stay) stay = x.m;
+          return '<a class="tstamp" href="' + vpage(v.id, x.t) + '" aria-label="Play from ' + hms(x.t) + '">' + hms(x.t) + '</a> ' + snippet(v.text, hits, x.k) +
+            (x.m > 1 ? ' <span class="stay">Said in ' + x.m + ' of the next ' + x.n + ' minutes.</span>' : '');
+        });
+        var first = vpage(v.id, pl[0].t);
         if (amaTitle[v.id]) {
           var a = amaItem[v.id];
-          if (a) { a.n += cnt(hits); a.len += v.text.length; a.snips = snips; a.first = first; }
-          else items.push({ kind: 'ama', label: 'AMA', title: amaTitle[v.id], url: vpage(v.id), n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, first: first, titleHit: find(amaTitle[v.id], fold(amaTitle[v.id])).length > 0 });
+          if (a) { a.n += cnt(hits); a.len += v.text.length; a.snips = snips; a.first = first; a.stay = stay; }
+          else items.push({ kind: 'ama', label: 'AMA', title: amaTitle[v.id], url: vpage(v.id), n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, first: first, stay: stay, titleHit: find(amaTitle[v.id], fold(amaTitle[v.id])).length > 0 });
           return;
         }
         var it = byVid[v.id];
-        if (it) { it.n += cnt(hits); it.len += v.text.length; it.snips = snips; it.label = 'Video'; it.url = first; }
-        else items.push({ kind: 'video', label: 'Video', title: v.title, url: first, n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, titleHit: find(v.title, fold(v.title)).length > 0 });
+        if (it) { it.n += cnt(hits); it.len += v.text.length; it.snips = snips; it.label = 'Video'; it.url = first; it.stay = stay; }
+        else items.push({ kind: 'video', label: 'Video', title: v.title, url: first, n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, stay: stay, titleHit: find(v.title, fold(v.title)).length > 0 });
       });
     }
     return items;
@@ -311,6 +313,35 @@
     var lo = 0, hi = v.marks.length - 1;
     while (lo < hi) { var mid = (lo + hi + 1) >> 1; if (v.marks[mid][0] <= pos) lo = mid; else hi = mid - 1; }
     return v.marks.length ? v.marks[lo][1] : 0;
+  }
+  // Which places in a video a result shows (D, 29 Dec 2026; docs/CHAPTERS.md). Each video is divided into parts by subject
+  // (v.ch: [start, end] in seconds; greetings and other housekeeping left out). The three parts in which the searched words
+  // are said in the most minutes are shown, best first, each from the first time they are said in it. m: the minutes in
+  // which they are said from there to the end of the part; n: how many minutes that is. Without parts: the first three places.
+  function places(v, hits) {
+    var out = [], last = -999, k, t;
+    if (!v.ch || !v.ch.length) {
+      for (k = 0; k < hits.length && out.length < 3; k++) {
+        if (hits[k][0] - last < 260) continue;
+        last = hits[k][0]; out.push({ k: k, t: timeAt(v, hits[k][0]), m: 1, n: 0 });
+      }
+      return out;
+    }
+    var by = {}, c = 0;
+    for (k = 0; k < hits.length; k++) {
+      t = timeAt(v, hits[k][0]);
+      while (c < v.ch.length - 1 && t >= v.ch[c][1]) c++;
+      var inside = t >= v.ch[c][0] && t < v.ch[c][1], g = inside ? by[c] : null;
+      if (!inside) {   // said during housekeeping: a place of its own, as before
+        if (hits[k][0] - last < 260) continue;
+        last = hits[k][0]; out.push({ k: k, t: t, m: 1, n: 0 }); continue;
+      }
+      if (!g) { g = by[c] = { k: k, t: t, m: 0, n: Math.max(1, Math.ceil((v.ch[c][1] - t) / 60)), mins: {} }; out.push(g); }
+      var mn = Math.floor((t - g.t) / 60);
+      if (!g.mins[mn]) { g.mins[mn] = 1; g.m++; }
+    }
+    out.sort(function (a, b) { return b.m - a.m || a.t - b.t; });
+    return out.slice(0, 3);
   }
   function loadBook() {
     if (bookLoading) return; bookLoading = true;

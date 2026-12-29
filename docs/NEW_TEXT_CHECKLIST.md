@@ -1,6 +1,6 @@
 # New text checklist: Redesign 2
 
-Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4053 items. Tick each one once it has been read and approved, changed, or removed.
+Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4057 items. Tick each one once it has been read and approved, changed, or removed.
 
 How the list was made: `tools/new_text_inventory.py` compares each heading, paragraph, list item, caption, button, page title, search description, image description and search-box hint with all the text of the original site. Original text that was edited also shows up here. Text that is the same on many pages is listed once, with a count. Line numbers are in the built page files and change when the site is rebuilt.
 
@@ -13,7 +13,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 |---|---|
 | Every page: header, menu, newsletter box and footer | 31 |
 | Home | 58 |
-| Start here | 54 |
+| Start here | 56 |
 | Learn | 61 |
 | Search | 9 |
 | Library › Writings | 32 |
@@ -38,8 +38,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 | Learn › The ten stages | 18 |
 | Learn › The ten stages › stage pages | 427 |
 | Library › Videos › video pages | 618 |
-| Messages shown by the search and map scripts | 88 |
-| **Total** | **4053** |
+| Messages shown by the search and map scripts | 90 |
+| **Total** | **4057** |
 
 ## Every page: header, menu, newsletter box and footer (31)
 
@@ -225,7 +225,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "All conversations →"  
   Home (`redesign-2/index.html` line 102), under "Culadasa on Stream Entry"
 
-## Start here (54)
+## Start here (56)
 
 - [ ] **Page title (browser tab):** "Start here - Culadasa"  
   Start here (`redesign-2/start-here/index.html` line 6)
@@ -251,9 +251,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Start here (`redesign-2/start-here/index.html` line 40), under "Prepare for each sit"
 - [ ] **Paragraph:** "His six preparations: motivation, goals, expectations, diligence, distractions and posture."  
   Start here (`redesign-2/start-here/index.html` line 40), under "Prepare for each sit"
-- [ ] **Screen-reader label (hidden):** "Play: Creating the Optimal State of Mind for Meditation"  
+- [ ] **Screen-reader label (hidden):** "Play: Why the preparation begins with your motivation: May 2020 Q&amp;A"  
   Start here (`redesign-2/start-here/index.html` line 41), under "Prepare for each sit"
-- [ ] **Paragraph:** "Creating the Optimal State of Mind for Meditation: the video page, with its transcript →"  
+- [ ] **Paragraph:** "Why the preparation begins with your motivation: May 2020 Q&A: the video page, with its transcript →"  
+  Start here (`redesign-2/start-here/index.html` line 42), under "Prepare for each sit"
+- [ ] **Paragraph:** "It starts at 40:31, and he stays on this for about 7 minutes."  
   Start here (`redesign-2/start-here/index.html` line 42), under "Prepare for each sit"
 - [ ] **Definition:** "Stage One, pp. 42–63: Six Point Preparation for Meditation →"  
   Start here (`redesign-2/start-here/index.html` line 43), under "Prepare for each sit"
@@ -304,6 +306,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: April 2018 Catch-Up Q&amp;A: 17 questions answered"  
   Start here (`redesign-2/start-here/index.html` line 53), under "Ask your question"
 - [ ] **Paragraph:** "April 2018 Catch-Up Q&A: 17 questions answered: the video page, with its transcript →"  
+  Start here (`redesign-2/start-here/index.html` line 54), under "Ask your question"
+- [ ] **Paragraph:** "It starts at 7:19, at the first question."  
   Start here (`redesign-2/start-here/index.html` line 54), under "Ask your question"
 - [ ] **Definition:** "What people asked him most ↓ · Search the teachings"  
   Start here (`redesign-2/start-here/index.html` line 55), under "Ask your question"
@@ -8052,7 +8056,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Two (2) · Stage Three (1) · Stage Four (6) · Stage Five (4) · Stage Six (1) · Stage Seven (2) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/zRa9I0ZkdKM/index.html` line 42), under "February 2019 Culadasa Patreon Q&A catch-up"
 
-## Messages shown by the search and map scripts (88)
+## Messages shown by the search and map scripts (90)
 
 These appear while using Topics search and the Teachers map; they are not in the page files.
 
@@ -8114,94 +8118,98 @@ These appear while using Topics search and the Teachers map; they are not in the
   `redesign-2/assets/topics.js` line 87
 - [ ] "will about if not no so there here than then just very into out up any some all more most such have has had"  
   `redesign-2/assets/topics.js` line 88
+- [ ] "Said in"  
+  `redesign-2/assets/topics.js` line 192
+- [ ] "of the next"  
+  `redesign-2/assets/topics.js` line 192
 - [ ] "Type a word or a question, or choose one from the cloud."  
-  `redesign-2/assets/topics.js` line 210
+  `redesign-2/assets/topics.js` line 212
 - [ ] "Type at least two letters."  
-  `redesign-2/assets/topics.js` line 211
+  `redesign-2/assets/topics.js` line 213
 - [ ] "The exact words “"  
-  `redesign-2/assets/topics.js` line 228
+  `redesign-2/assets/topics.js` line 230
 - [ ] "” are not in the teachings, so these are passages where"  
-  `redesign-2/assets/topics.js` line 228
+  `redesign-2/assets/topics.js` line 230
 - [ ] "all appear close together."  
-  `redesign-2/assets/topics.js` line 228
+  `redesign-2/assets/topics.js` line 230
 - [ ] "Still searching…"  
-  `redesign-2/assets/topics.js` line 228
+  `redesign-2/assets/topics.js` line 230
 - [ ] ", most relevant first."  
-  `redesign-2/assets/topics.js` line 228
+  `redesign-2/assets/topics.js` line 230
 - [ ] "Searching the video transcripts and the book…"  
-  `redesign-2/assets/topics.js` line 229
+  `redesign-2/assets/topics.js` line 231
 - [ ] "No mentions of “"  
-  `redesign-2/assets/topics.js` line 229
+  `redesign-2/assets/topics.js` line 231
 - [ ] "Press Clear to see"  
-  `redesign-2/assets/topics.js` line 229
+  `redesign-2/assets/topics.js` line 231
 - [ ] "across the site."  
-  `redesign-2/assets/topics.js` line 229
+  `redesign-2/assets/topics.js` line 231
 - [ ] "Try a shorter or different word."  
-  `redesign-2/assets/topics.js` line 229
+  `redesign-2/assets/topics.js` line 231
 - [ ] "Open the video page"  
-  `redesign-2/assets/topics.js` line 235
+  `redesign-2/assets/topics.js` line 237
 - [ ] "Open the video page"  
-  `redesign-2/assets/topics.js` line 235
+  `redesign-2/assets/topics.js` line 237
 - [ ] "Open the page"  
-  `redesign-2/assets/topics.js` line 235
+  `redesign-2/assets/topics.js` line 237
 - [ ] "Open the recording"  
-  `redesign-2/assets/topics.js` line 235
+  `redesign-2/assets/topics.js` line 237
 - [ ] "About the book"  
-  `redesign-2/assets/topics.js` line 235
+  `redesign-2/assets/topics.js` line 237
 - [ ] "">Open the video page:"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 239
 - [ ] "its questions and transcript"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 239
 - [ ] "its transcript"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 239
 - [ ] "more questions in this video"  
-  `redesign-2/assets/topics.js` line 243
+  `redesign-2/assets/topics.js` line 245
 - [ ] "In the recording:"  
-  `redesign-2/assets/topics.js` line 243
+  `redesign-2/assets/topics.js` line 245
 - [ ] "Select a title to see where it’s mentioned."  
-  `redesign-2/assets/topics.js` line 263
+  `redesign-2/assets/topics.js` line 265
 - [ ] "Show all"  
-  `redesign-2/assets/topics.js` line 268
+  `redesign-2/assets/topics.js` line 270
 - [ ] "Show fewer"  
-  `redesign-2/assets/topics.js` line 268
+  `redesign-2/assets/topics.js` line 270
 - [ ] "Establishing a practice"  
-  `redesign-2/assets/topics.js` line 275
+  `redesign-2/assets/topics.js` line 277
 - [ ] "Overcoming mind-wandering"  
-  `redesign-2/assets/topics.js` line 275
+  `redesign-2/assets/topics.js` line 277
 - [ ] "Overcoming forgetting"  
-  `redesign-2/assets/topics.js` line 275
+  `redesign-2/assets/topics.js` line 277
 - [ ] "Overcoming gross distraction and strong dullness"  
-  `redesign-2/assets/topics.js` line 275
+  `redesign-2/assets/topics.js` line 277
 - [ ] "Overcoming subtle dullness and increasing mindfulness"  
-  `redesign-2/assets/topics.js` line 276
+  `redesign-2/assets/topics.js` line 278
 - [ ] "Subduing subtle distractions"  
-  `redesign-2/assets/topics.js` line 276
+  `redesign-2/assets/topics.js` line 278
 - [ ] "Unifying the mind"  
-  `redesign-2/assets/topics.js` line 276
+  `redesign-2/assets/topics.js` line 278
 - [ ] "Pacifying the senses"  
-  `redesign-2/assets/topics.js` line 276
+  `redesign-2/assets/topics.js` line 278
 - [ ] "Calming the intensity of meditative joy"  
-  `redesign-2/assets/topics.js` line 277
+  `redesign-2/assets/topics.js` line 279
 - [ ] "Tranquility and equanimity"  
-  `redesign-2/assets/topics.js` line 277
+  `redesign-2/assets/topics.js` line 279
 - [ ] "On this site"  
-  `redesign-2/assets/topics.js` line 285
+  `redesign-2/assets/topics.js` line 287
 - [ ] "- a video to start with, and all of Culadasa’s teachings on this stage →"  
-  `redesign-2/assets/topics.js` line 294
+  `redesign-2/assets/topics.js` line 296
 - [ ] "- a video to start with, and all of Culadasa’s teachings on the topic →"  
-  `redesign-2/assets/topics.js` line 298
+  `redesign-2/assets/topics.js` line 300
 - [ ] "ten-stages/"> The ten stages  - each stage with a video to start with, and all of Culadasa’s teachings on the stage →"  
-  `redesign-2/assets/topics.js` line 299
+  `redesign-2/assets/topics.js` line 301
 - [ ] "The Mind Illuminated - in the book"  
-  `redesign-2/assets/topics.js` line 336
+  `redesign-2/assets/topics.js` line 367
 - [ ] "Not on this site: find it in your copy ·"  
-  `redesign-2/assets/topics.js` line 336
+  `redesign-2/assets/topics.js` line 367
 - [ ] "first edition, 2015"  
-  `redesign-2/assets/topics.js` line 336
+  `redesign-2/assets/topics.js` line 367
 - [ ] "places, by page:"  
-  `redesign-2/assets/topics.js` line 344
+  `redesign-2/assets/topics.js` line 375
 - [ ] "The teachings could not be loaded. Please reload the page."  
-  `redesign-2/assets/topics.js` line 440
+  `redesign-2/assets/topics.js` line 471
 - [ ] "sample teacher"  
   `redesign-2/assets/teachers.js` line 34
 - [ ] "teachers shown."  

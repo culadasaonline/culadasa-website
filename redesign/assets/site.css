@@ -157,6 +157,7 @@ a.card:hover{background:var(--white);color:var(--body);border-color:var(--line-2
 .results{margin-top:28px}
 .result .tstamp{font:600 13px/1 var(--display);color:var(--teal);text-decoration:none;margin-right:var(--space-1);white-space:nowrap}
 .result .tstamp:hover{text-decoration:underline}
+.result .stay{color:var(--muted);font-size:14px;white-space:nowrap}   /* how long he keeps to the searched words (29 Dec 2026) */
 .result p{font-size:15.5px;line-height:1.65;margin:0 0 6px}
 mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:2px}
 .status{font-size:15px;color:var(--muted);margin-top:var(--space-4)}
