@@ -197,12 +197,26 @@ def review_check(which, only=None):
     return bad, done
 
 
+PLAY = ROOT / 'tools' / 'data' / 'chapters_play.json'   # where to press play in each chapter (tools/chapters_play.py)
+PLAY_EARLY = 2      # seconds before the estimated moment, so his first word is not cut off
+
+
+def play_points():
+    """video id -> chapter number -> the second at which to start playing: the words at which he begins the question or
+    the subject (D, 30 Dec 2026). Housekeeping chapters have none."""
+    if not PLAY.exists():
+        return {}
+    return {vid: {int(n): max(0, int(x['est'] - PLAY_EARLY)) for n, x in chs.items()} for vid, chs in json.loads(PLAY.read_text()).items()}
+
+
 def collect():
     done, bad = check()
-    out = {i: [{'s': sec(c['start']), 'e': sec(c['end']), 'kind': c['kind'], 'label': c['label'], 'summary': c['summary'],
+    play = play_points()
+    out = {i: [{'s': sec(c['start']), 'e': sec(c['end']), **({'p': play[i][n]} if n in play.get(i, {}) else {}),
+                'kind': c['kind'], 'label': c['label'], 'summary': c['summary'],
                 'topics': c['topics'], 'stages': c['stages'], 'subjects': c['subjects'], 'conf': c['confidence'],
                 **{k: c[k] for k in ('main', 'main_one', 'stages_main', 'stages_main_one', 'entry', 'entry_one', 'cont') if c.get(k)},
-                **({'note': c['note']} if c.get('note') else {})} for c in ch] for i, ch in done.items()}
+                **({'note': c['note']} if c.get('note') else {})} for n, c in enumerate(ch, 1)] for i, ch in done.items()}
     (D / 'chapters.json').write_text(json.dumps({'videos': out}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print('wrote', D / 'chapters.json', sum(len(x) for x in out.values()), 'chapters in', len(out), 'videos')
 

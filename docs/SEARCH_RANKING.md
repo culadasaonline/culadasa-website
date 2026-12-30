@@ -151,3 +151,12 @@ video:
 I in") finds places where the words happen to sit together. Irregular forms (sat, felt, taught) are not matched.
 "practising" does not find "practicing".
 
+## Where a place in a video starts (30 Dec 2026)
+
+A place a video result offers used to start at the caption time where the searched words are first said in that part.
+It now starts at the part's play point, the words at which he begins the question or the subject, when the searched
+words are first said from 10 seconds before it to 90 seconds after it; otherwise it starts where the words are said,
+as before. The count of minutes ("Said in m of the next n minutes") runs from the new start. The play points and how
+they were found are in `docs/CHAPTERS.md`, "Where to press play in each chapter". Code: `places()` and `SNAP` in
+`redesign/assets/topics.js`. 90 and 10 seconds were chosen by Claude, 30 Dec 2026; the 10 allows for the caption
+times being about ten seconds apart.

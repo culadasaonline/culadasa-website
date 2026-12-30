@@ -413,6 +413,7 @@
   // (v.ch: [start, end] in seconds; greetings and other housekeeping left out). The three parts in which the searched words
   // are said in the most minutes are shown, best first, each from the first time they are said in it. m: the minutes in
   // which they are said from there to the end of the part; n: how many minutes that is. Without parts: the first three places.
+  var SNAP = 90;   // seconds
   function places(v, hits) {
     var out = [], last = -999, k, t;
     if (!v.ch || !v.ch.length) {
@@ -431,8 +432,15 @@
         if (hits[k][0] - last < 260) continue;
         last = hits[k][0]; out.push({ k: k, t: t, m: 1, n: 0 }); continue;
       }
-      if (!g) { g = by[c] = { k: k, t: t, m: 0, n: Math.max(1, Math.ceil((v.ch[c][1] - t) / 60)), mins: {} }; out.push(g); }
-      var mn = Math.floor((t - g.t) / 60);
+      if (!g) {
+        // The part's play point is where he begins the question or the subject (D, 30 Dec 2026; docs/CHAPTERS.md). When
+        // the words are first said within a minute and a half of it, the place starts there, so the listener hears
+        // the question from its first words; otherwise it starts where the words are said. The times in the
+        // transcript are about ten seconds apart, hence the ten seconds' allowance.
+        var pp = v.ch[c][2], from = (pp != null && t >= pp - 10 && t - pp <= SNAP) ? pp : t;
+        g = by[c] = { k: k, t: from, m: 0, n: Math.max(1, Math.ceil((v.ch[c][1] - from) / 60)), mins: {} }; out.push(g);
+      }
+      var mn = Math.floor(Math.max(0, t - g.t) / 60);
       if (!g.mins[mn]) { g.mins[mn] = 1; g.m++; }
     }
     out.sort(function (a, b) { return b.m - a.m || a.t - b.t; });

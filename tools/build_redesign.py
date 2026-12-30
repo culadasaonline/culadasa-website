@@ -28,6 +28,7 @@ videos = json.loads((D / 'videos.json').read_text())
 topics = json.loads((D / 'topics.json').read_text())
 teachers = json.loads((D / 'teachers.json').read_text())
 convos = json.loads((D / 'conversations.json').read_text())
+_CHAPTERS = json.loads((D / 'chapters.json').read_text())['videos'] if (D / 'chapters.json').exists() else {}   # the chapters (docs/CHAPTERS.md)
 qindex = json.loads((D / 'qna_index.json').read_text())   # Alex's Q&A index, parsed by tools/build_qna_index.py
 esc = html.escape
 YEAR = datetime.date.today().year
@@ -226,9 +227,19 @@ def banner(label, h1, lead='', tone='teal', extra=''):
 </div></header>'''
 
 
-def video_tile(v, r, sub=''):
+def first_play(vid):
+    """Where a video starts when it is played from the beginning (D, 30 Dec 2026): the play point of its first chapter
+    that is not housekeeping, so it does not open on titles, music or greetings. 0 when it has no chapters."""
+    for c in _CHAPTERS.get(vid, []):
+        if c['kind'] != 'housekeeping':
+            return c.get('p', c['s'])
+    return 0
+
+
+def video_tile(v, r, sub='', start=None):
+    st = first_play(v['id']) if start is None else start
     return f'''<article class="video-card">
-  <div class="video" data-id="{v['id']}"><button type="button" aria-label="Play: {esc(v['title'])}"><img src="https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></button></div>
+  <div class="video"{f' data-start="{st}"' if st else ''} data-id="{v['id']}"><button type="button" aria-label="Play: {esc(v['title'])}"><img src="https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></button></div>
   <h3>{esc(v['title'])}</h3>{f'<p>{sub}</p>' if sub else ''}
 </article>'''
 
@@ -596,7 +607,17 @@ def hms_(t):
     return f'{t // 3600}:{t % 3600 // 60:02d}:{t % 60:02d}' if t >= 3600 else f'{t // 60}:{t % 60:02d}'
 
 
-_CHAPTERS = json.loads((D / 'chapters.json').read_text())['videos'] if (D / 'chapters.json').exists() else {}
+
+
+SNAP = 90      # seconds: a moment this soon after a chapter's play point starts at the play point instead
+
+
+def play_point(vid, t):
+    """The play point of the chapter that starts at t in this video, or t (D, 30 Dec 2026; tools/chapters_play.py)."""
+    for c in _CHAPTERS.get(vid, []):
+        if c['s'] == t:
+            return c.get('p', t)
+    return t
 
 
 def stay_marks(key, val):
@@ -605,24 +626,31 @@ def stay_marks(key, val):
     moment inside each chapter tagged with the stage or topic, when at least two minutes remain of the stretch on it that
     the chapter is part of (chapter_pick.run)."""
     def marks(vid, ms):
-        out, used = {}, set()
+        out, used, starts = {}, set(), {}
         allc = _CHAPTERS.get(vid, [])
         for t, _ in ms:
             for i, c in enumerate(allc):
                 if i not in used and chapter_pick.touches(c, key, val) and c['s'] <= t < c['e']:
                     used.add(i)
+                    # the question or subject begins just before this moment: start there, so the listener hears it
+                    # from its first words rather than from the middle (D, 30 Dec 2026)
+                    p = c.get('p', c['s'])
+                    if 0 < t - p <= SNAP:
+                        starts[t] = p
                     # he may go on with it in the chapters that follow: measured to the end of that stretch (30 Dec 2026),
                     # which ends with a chapter of which it is a main subject (chapter_pick.run)
                     last = chapter_pick.run(allc, c, key, val)[1]
                     if chapter_pick.stays_on(last, key, val) and last['e'] - t >= 120:
                         out[t] = round((last['e'] - t) / 60)
+        out['starts'] = starts
         return out
     return marks
 
 
 def moment_lines(ms, vid, yt, marks):
     mk = marks(vid, ms)
-    return ''.join(f'<p class="tline">{play(yt(vid, t), hms_(t))} {sn}'
+    at = mk.pop('starts', {})
+    return ''.join(f'<p class="tline">{play(yt(vid, at.get(t, t)), hms_(at.get(t, t)))} {sn}'
                    + (f' <span class="stay">He stays on this for about {mk[t]} minutes.</span>' if t in mk else '') + '</p>' for t, sn in ms)
 
 
@@ -716,7 +744,7 @@ def stage_pages(r):
         if pin:
             pin_html = f'''<section class="section tight"><div class="wrap"><div class="stage-pin">
   <h2 class="label">Start with this video</h2>
-  {video_tile({'id': pin['id'], 'title': pin['title']}, rr).replace('<div class="video" data-id=', f'<div class="video" data-start="{pin["start"]}" data-id=', 1)}
+  {video_tile({'id': pin['id'], 'title': pin['title']}, rr, start=pin['start'])}
   <p class="small">{play(yt(pin['id'], pin['start']), hms_(pin['start']))} It starts where he {'turns to' if pin.get('by') == 'chapters' else 'talks about'} Stage {W}.{stays(pin)} <a href="{yt(pin['id'], pin['start'])}">Open the video page →</a></p>
   {other_starts(pin, yt)}
   <p class="small muted">{'Chosen by the teachers.' if pin.get('chosen') else PROVISIONAL_CH if pin.get('by') == 'chapters' else PROVISIONAL}</p>
@@ -852,7 +880,7 @@ def topic_pages(r):
         if pin:
             pin_html = f'''<section class="section tight"><div class="wrap"><div class="stage-pin">
   <h2 class="label">Start with this video</h2>
-  {video_tile({'id': pin['id'], 'title': pin['title']}, rr).replace('<div class="video" data-id=', f'<div class="video" data-start="{pin["start"]}" data-id=', 1)}
+  {video_tile({'id': pin['id'], 'title': pin['title']}, rr, start=pin['start'])}
   <p class="small">{play(yt(pin['id'], pin['start']), hms_(pin['start']))} It starts where he turns to this topic.{stays(pin)} <a href="{yt(pin['id'], pin['start'])}">Open the video page →</a></p>
   {other_starts(pin, yt)}
   <p class="small muted">{'Chosen for now as the stretch on this topic where he names it most often.' if pin.get('by') == 'chapters' else 'Chosen for now as the talk named for this topic that mentions it most.' if pin.get('titled') else 'Chosen for now as the ten minutes where he mentions it most.'} The teachers will choose the video to start with.</p>
@@ -1008,9 +1036,9 @@ def build():
          ('Look your question up in the book', '')),
     ]
     def step_html(title, desc, vid, read, book):
-        st_, mins_ = (vid[2], vid[3]) if vid and len(vid) > 2 else (0, 0)
+        st_, mins_ = (play_point(vid[0], vid[2]), vid[3]) if vid and len(vid) > 2 else (0, 0)
         at_ = (f'<p class="small muted">It starts at {hms_(st_)}' + (f', and he stays on this for about {mins_} minutes.' if mins_ else ', at the first question.') + '</p>') if st_ else ''
-        media = (f'<p class="step-kind label">Watch</p>' + video_tile({'id': vid[0], 'title': vid[1]}, r).replace('<div class="video" data-id=', f'<div class="video" data-start="{st_}" data-id=' if st_ else '<div class="video" data-id=', 1)
+        media = (f'<p class="step-kind label">Watch</p>' + video_tile({'id': vid[0], 'title': vid[1]}, r, start=st_ or None)
                  .replace(f'<h3>{esc(vid[1])}</h3>', f'<p class="small"><a href="{r}videos/{vid[0]}/{f"?t={st_}" if st_ else ""}">{vid[1]}: the video page, with its transcript →</a></p>{at_}')
                  if vid else '<p class="step-kind label">Listen</p>' + sc_player('playlists', '282960661', 300, False))
         btext, bq = book
@@ -1430,10 +1458,15 @@ def build():
               f'<div class="transcript">{paras}</div></section>') if paras else ''
         v = vid_by_id.get(i) or {'id': i, 'title': vtitle(i)}
         wk = page_topic(f'videos/{i}/', vtitle(i), video=i)
+        # Play starts where he begins the first question or subject (D, 30 Dec 2026). When that passes over ten seconds
+        # or more of greetings and announcements, the page says so and offers the very beginning.
+        fp = first_play(i)
+        from_start = (f'<p class="small muted">Play starts at {hms_(fp)}, where he begins the first question or subject. '
+                      f'<a href="https://www.youtube.com/watch?v={i}" data-seek="0">Play from the very beginning</a></p>') if fp >= 10 else ''
         body = banner(label, esc(vtitle(i)), '', 'teal') + f'''
 <section class="section vpage"><div class="wrap vgrid" data-video="{i}">
   <div class="vleft"><div class="vplayer">{re.sub(r'<h3>.*?</h3>', '', video_tile(v, rv), count=1, flags=re.S)}</div>
-    <div class="vmeta"><p class="small vfacts">{esc(facts)} · <a href="https://www.youtube.com/watch?v={i}" rel="noopener">Open on YouTube ↗</a>{' · <a href="#transcript">Transcript ↓</a>' if tv else ''}</p>{st_html}{in_book(rv, BOOK_Q_TOPIC.get(wk))}
+    <div class="vmeta"><p class="small vfacts">{esc(facts)} · <a href="https://www.youtube.com/watch?v={i}" rel="noopener">Open on YouTube ↗</a>{' · <a href="#transcript">Transcript ↓</a>' if tv else ''}</p>{from_start}{st_html}{in_book(rv, BOOK_Q_TOPIC.get(wk))}
     <p class="small vback"><a href="{rv}videos/{"?show=ama" if is_ama else "?show=talk"}">← All {"AMA videos" if is_ama else "talks"}</a></p></div></div>
   <div class="vtext">{qs}{tr}</div>
 </div></section>
@@ -1658,7 +1691,7 @@ def build():
             ch_ = json.loads((D / 'chapters.json').read_text())['videos']
             trj = json.loads((D / 'transcripts.json').read_text())
             for v_ in trj['videos']:
-                v_['ch'] = [[c_['s'], c_['e']] for c_ in ch_.get(v_['id'], []) if c_['kind'] != 'housekeeping']
+                v_['ch'] = [[c_['s'], c_['e'], c_.get('p', c_['s'])] for c_ in ch_.get(v_['id'], []) if c_['kind'] != 'housekeeping']   # start, end, play point
             (OUT / 'data' / 'transcripts.json').write_text(json.dumps(trj, ensure_ascii=False, separators=(',', ':')))
         # search results for a handout open its page (which offers the original PDF too); the data's links are relative to
         # the one-level-deep pages that search from it (topics/, writings/)

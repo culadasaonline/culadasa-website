@@ -126,7 +126,10 @@ def pick(key, val, times, names, title_of):
         # round the chosen chapters). How long he stays is measured to the end of that run of chapters. A video whose
         # title names the topic is about it throughout, so it starts where the run starts, not at a chapter in its middle.
         first, last = run(chapters()[vid], c, key, val)
-        start = first['s'] if names.search(fold(title_of(vid))) else c['s']
+        # It starts at the chapter's play point: the words at which he begins the question or the subject, after any
+        # music, greetings or the end of the previous answer (D, 30 Dec 2026; tools/chapters_play.py).
+        at = first if names.search(fold(title_of(vid))) else c
+        start = at.get('p', at['s'])
         out.append({'id': vid, 'title': title_of(vid), 'start': start, 'end': last['e'], 'mins': max(1, round((last['e'] - start) / 60)),
                     'named': named, 'score': score})
         if len(out) == CHOICES:

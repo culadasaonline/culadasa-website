@@ -1,6 +1,6 @@
 # New text checklist: Redesign 2
 
-Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4056 items. Tick each one once it has been read and approved, changed, or removed.
+Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4108 items. Tick each one once it has been read and approved, changed, or removed.
 
 How the list was made: `tools/new_text_inventory.py` compares each heading, paragraph, list item, caption, button, page title, search description, image description and search-box hint with all the text of the original site. Original text that was edited also shows up here. Text that is the same on many pages is listed once, with a count. Line numbers are in the built page files and change when the site is rebuilt.
 
@@ -33,13 +33,13 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 | Teachers › individual profile pages | 214 |
 | Library › Writings › handout pages | 73 |
 | Learn › Glossary | 85 |
-| Learn › Topics › topic pages | 830 |
+| Learn › Topics › topic pages | 832 |
 | Learn › Topics | 24 |
 | Learn › The ten stages | 18 |
-| Learn › The ten stages › stage pages | 427 |
-| Library › Videos › video pages | 618 |
-| Messages shown by the search and map scripts | 90 |
-| **Total** | **4056** |
+| Learn › The ten stages › stage pages | 423 |
+| Library › Videos › video pages | 659 |
+| Messages shown by the search and map scripts | 103 |
+| **Total** | **4108** |
 
 ## Every page: header, menu, newsletter box and footer (31)
 
@@ -165,9 +165,9 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "Talks from his YouTube channel, and the May 2021 AMA video. All videos · AMA videos"  
   Home (`redesign-2/index.html` line 72), under "From the archive"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa -The 5 ultimate insights that lead to direct awakening."  
-  Home (`redesign-2/index.html` line 74), under "From the archive"; also on 1 more place (2 pages)
+  Home (`redesign-2/index.html` line 74), under "From the archive"; also on 2 more places (3 pages)
 - [ ] **Sub-heading:** "Culadasa -The 5 ultimate insights that lead to direct awakening."  
-  Home (`redesign-2/index.html` line 75), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 1 more place (2 pages)
+  Home (`redesign-2/index.html` line 75), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play: How do you know whats true? - Culadasa at NY Insight"  
   Home (`redesign-2/index.html` line 77), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "How do you know whats true? - Culadasa at NY Insight"  
@@ -255,7 +255,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Start here (`redesign-2/start-here/index.html` line 41), under "Prepare for each sit"
 - [ ] **Paragraph:** "Why the preparation begins with your motivation: May 2020 Q&A: the video page, with its transcript →"  
   Start here (`redesign-2/start-here/index.html` line 42), under "Prepare for each sit"
-- [ ] **Paragraph:** "It starts at 40:31, and he stays on this for about 7 minutes."  
+- [ ] **Paragraph:** "It starts at 40:46, and he stays on this for about 7 minutes."  
   Start here (`redesign-2/start-here/index.html` line 42), under "Prepare for each sit"
 - [ ] **Definition:** "Stage One, pp. 42–63: Six Point Preparation for Meditation →"  
   Start here (`redesign-2/start-here/index.html` line 43), under "Prepare for each sit"
@@ -307,7 +307,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Start here (`redesign-2/start-here/index.html` line 53), under "Ask your question"
 - [ ] **Paragraph:** "April 2018 Catch-Up Q&A: 17 questions answered: the video page, with its transcript →"  
   Start here (`redesign-2/start-here/index.html` line 54), under "Ask your question"
-- [ ] **Paragraph:** "It starts at 7:19, at the first question."  
+- [ ] **Paragraph:** "It starts at 7:27, at the first question."  
   Start here (`redesign-2/start-here/index.html` line 54), under "Ask your question"
 - [ ] **Definition:** "What people asked him most ↓ · Search the teachings"  
   Start here (`redesign-2/start-here/index.html` line 55), under "Ask your question"
@@ -4205,7 +4205,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Definition:** "Insight: seeing clearly how things really are. Insight → · Search →"  
   Learn › Glossary (`redesign-2/learn/glossary/index.html` line 39), under "Glossary"
 
-## Learn › Topics › topic pages (830)
+## Learn › Topics › topic pages (832)
 
 - [ ] **Page title (browser tab):** "Attention and awareness - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 6)
@@ -4219,22 +4219,24 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 35), under "Attention and awareness"
 - [ ] **Section heading:** "Start with this video"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 39), under "Start with this video"; also on 29 more places (30 pages)
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa December 2017 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Creating the optimal state of mind for Meditation - Culadasa at NYIMC"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "8:10 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Culadasa December 2017 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 8:10"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Culadasa December 2017 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa April 2018 Patreon Q&A at 21:10, about 13 minutes · Culadasa June 2019 Patreon Q&A at 28:00, about 13 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 45), under "Culadasa December 2017 Patreon Q&A"
+- [ ] **Sub-heading:** "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 42), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "43:55 It starts where he turns to this topic. He stays on it for about 21 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
+- [ ] **Screen-reader label (hidden):** "Play from 43:55"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 44), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
+- [ ] **Paragraph:** "Other places to start: Culadasa December 2017 Patreon Q&A at 8:36, about 13 minutes · Culadasa January 2021 #2 Patreon Q&A at 34:05, about 20 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 45), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
 - [ ] **Paragraph:** "Chosen for now as the stretch on this topic where he names it most often. The teachers will choose the video to start with."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 46), under "Culadasa December 2017 Patreon Q&A"; also on 19 more places (20 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 46), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"; also on 19 more places (20 pages)
 - [ ] **Paragraph:** "609 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Culadasa December 2017 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
 - [ ] **Paragraph:** "Belongs with: Stage One · Stage Two · Stage Three · Stage Four"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Culadasa December 2017 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
 - [ ] **Paragraph:** "Glossary → · All topics →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Culadasa December 2017 Patreon Q&A"; also on 19 more places (20 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 48), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"; also on 19 more places (20 pages)
 - [ ] **Section heading:** "Where he talks about it"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/attention-and-awareness/index.html` line 49), under "Where he talks about it"; also on 19 more places (20 pages)
 - [ ] **Paragraph:** "Select a title to see where it’s mentioned."  
@@ -4387,18 +4389,18 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 35), under "Awakening and stream entry"
 - [ ] **Paragraph:** "The stages of awakening, beginning with stream entry."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 35), under "Awakening and stream entry"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa June 2020 #1 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa November 2019 - Friday the 29th Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa June 2020 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 42), under "Culadasa June 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "55:45 It starts where he turns to this topic. He stays on it for about 11 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa June 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 55:45"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa June 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa May 2020 #2 Patreon Q&A at 41:16, about 20 minutes · Culadasa 20190517 Patreon Q&A at 1:09:07, about 8 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 45), under "Culadasa June 2020 #1 Patreon Q&A"
+- [ ] **Sub-heading:** "Culadasa November 2019 - Friday the 29th Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 42), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
+- [ ] **Paragraph:** "4:12 It starts where he turns to this topic. He stays on it for about 33 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 4:12"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 44), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa May 2020 #2 Patreon Q&A at 41:15, about 20 minutes · Culadasa July 2020 #1 Patreon Q&A at 39:33, about 15 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 45), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
 - [ ] **Paragraph:** "973 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Culadasa June 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 48), under "Culadasa November 2019 - Friday the 29th Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 16"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "Videos 16"
 - [ ] **Button:** "Show all 16 in Videos"  
@@ -4488,7 +4490,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play from 59:38"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 0:48"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"
 - [ ] **Screen-reader label (hidden):** "Play from 1:42:53"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/awakening/index.html` line 49), under "AMA videos 55"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 22:41"  
@@ -4557,16 +4559,16 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 7)
 - [ ] **Paragraph:** "Taṇhā: wanting and not-wanting, and the end of suffering."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 35), under "Craving"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2020 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa March 2019 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 41), under "Start with this video"
-- [ ] **Paragraph:** "1:16:30 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 1:16:30"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"; also on 1 more place
-- [ ] **Paragraph:** "Other places to start: Culadasa March 2019 Patreon Q&A at 1:04:06, about 9 minutes · Culadasa August 2020 #1 Patreon Q&A at 13:09, about 15 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 45), under "Culadasa April 2020 Patreon Q&A"
+- [ ] **Paragraph:** "1:04:05 It starts where he turns to this topic. He stays on it for about 21 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa March 2019 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 1:04:05"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 44), under "Culadasa March 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa April 2020 Patreon Q&A at 1:16:29, about 14 minutes · Culadasa August 2020 #1 Patreon Q&A at 13:07, about 15 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 45), under "Culadasa March 2019 Patreon Q&A"
 - [ ] **Paragraph:** "810 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Culadasa April 2020 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 48), under "Culadasa March 2019 Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 9"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "Videos 9"; also on 2 more places (3 pages)
 - [ ] **Button:** "Show all 9 in Videos"  
@@ -4574,6 +4576,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Sub-heading:** "AMA videos 45"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 34:46"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
+- [ ] **Screen-reader label (hidden):** "Play from 1:16:30"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 36:37"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/craving/index.html` line 49), under "AMA videos 45"
@@ -4651,11 +4655,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Culadasa February 2019 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 42), under "Culadasa February 2019 Patreon Q&A"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "1:05:33 It starts where he turns to this topic. He stays on it for about 8 minutes. Open the video page →"  
+- [ ] **Paragraph:** "1:05:49 It starts where he turns to this topic. He stays on it for about 8 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 44), under "Culadasa February 2019 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 1:05:33"  
+- [ ] **Screen-reader label (hidden):** "Play from 1:05:49"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 44), under "Culadasa February 2019 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa October 2017 Patreon Q&A at 4:45, about 5 minutes · Culadasa January 2021 #2 Patreon Q&A at 42:19, about 3 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa October 2017 Patreon Q&A at 4:43, about 5 minutes · Culadasa January 2021 #2 Patreon Q&A at 42:20, about 3 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 45), under "Culadasa February 2019 Patreon Q&A"
 - [ ] **Paragraph:** "247 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 48), under "Culadasa February 2019 Patreon Q&A"
@@ -4680,7 +4684,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play from 5:56"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 0:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"; also on 4 more places (5 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:04:40"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/daily-life/index.html` line 49), under "AMA videos 44"
 - [ ] **Screen-reader label (hidden):** "Play from 49:24"  
@@ -4745,11 +4749,9 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 35), under "The Dark Night"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 58 minutes. Open the video page →"  
+- [ ] **Paragraph:** "0:04 It starts where he turns to this topic. He stays on it for about 52 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 44), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
-- [ ] **Screen-reader label (hidden):** "Play from 0:00"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 44), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"; also on 9 more places (9 pages)
-- [ ] **Paragraph:** "Other places to start: Culadasa April 2018 Patreon Q&A at 1:13:44, about 9 minutes · Culadasa January 2018 Patreon Q&A at 1:07:08, about 10 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa January 2018 Patreon Q&A at 1:07:06, about 10 minutes · Here Comes the Sun: Achieving Awakening Without the Dark Night at 0:19, about 2 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 45), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
 - [ ] **Paragraph:** "93 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dark-night/index.html` line 48), under "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it"
@@ -4789,9 +4791,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa December 2019 - Monday the 16th Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 42), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
-- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
+- [ ] **Paragraph:** "0:03 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 44), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa May 2020 #1 Patreon Q&A at 2:55, about 9 minutes · Culadasa December 2018 Patreon Q&A at 39:38, about 8 minutes"  
+- [ ] **Screen-reader label (hidden):** "Play from 0:03"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 44), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa April 2021 #1 Patreon Q&A at 47:08, about 16 minutes · Culadasa December 2018 Patreon Q&A at 39:49, about 7 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 45), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
 - [ ] **Paragraph:** "514 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/distraction/index.html` line 48), under "Culadasa December 2019 - Monday the 16th Patreon Q&A"
@@ -4881,11 +4885,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Culadasa April 2018 Catch-Up Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 42), under "Culadasa April 2018 Catch-Up Patreon Q&A"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "1:22:59 It starts where he turns to this topic. He stays on it for about 11 minutes. Open the video page →"  
+- [ ] **Paragraph:** "1:23:30 It starts where he turns to this topic. He stays on it for about 11 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 1:22:59"  
+- [ ] **Screen-reader label (hidden):** "Play from 1:23:30"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa November 2020 #2 Patreon Q&A at 0:46, about 10 minutes · Culadasa November 2019 - Friday the 29th Patreon Q&A at 37:11, about 9 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa November 2020 #2 Patreon Q&A at 0:44, about 10 minutes · Culadasa November 2019 - Friday the 29th Patreon Q&A at 37:16, about 9 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 45), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Paragraph:** "588 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/dullness/index.html` line 48), under "Culadasa April 2018 Catch-Up Patreon Q&A"
@@ -4989,18 +4993,18 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 35), under "Equanimity"
 - [ ] **Paragraph:** "Upekkhā: balance that is not disturbed by pleasure or pain."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 35), under "Equanimity"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa July 2019 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa March 2018 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "0:54 It starts where he turns to this topic. He stays on it for about 9 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "Culadasa July 2019 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 0:54"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "Culadasa July 2019 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa March 2018 Patreon Q&A at 33:04, about 12 minutes · What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa at 0:00, about 5 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 45), under "Culadasa July 2019 Patreon Q&A"
+- [ ] **Paragraph:** "33:12 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "Culadasa March 2018 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 33:12"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 44), under "Culadasa March 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: What is Equanimity? - Buddhist Wisdom meets Brain Science - Culadasa at 0:00, about 5 minutes · Culadasa July 2019 Patreon Q&A at 1:03, about 8 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 45), under "Culadasa March 2018 Patreon Q&A"
 - [ ] **Paragraph:** "231 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Culadasa July 2019 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Culadasa March 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Ten"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Culadasa July 2019 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 48), under "Culadasa March 2018 Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 31"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 1 more place (2 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 1:06"  
@@ -5008,7 +5012,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play from 38:19"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 22:04"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 3 more places (4 pages)
+  Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 51:00"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/equanimity/index.html` line 49), under "AMA videos 31"
 - [ ] **Screen-reader label (hidden):** "Play from 50:57"  
@@ -5048,14 +5052,14 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "Forgetting the meditation object, and the skills that overcome it."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 35), under "Forgetting"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2021 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 41), under "Start with this video"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Culadasa April 2021 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 42), under "Culadasa April 2021 #1 Patreon Q&A"
-- [ ] **Paragraph:** "52:36 It starts where he turns to this topic. He stays on it for about 10 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 42), under "Culadasa April 2021 #1 Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "52:34 It starts where he turns to this topic. He stays on it for about 8 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 44), under "Culadasa April 2021 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 52:36"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 44), under "Culadasa April 2021 #1 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa November 2020 #2 Patreon Q&A at 0:46, about 10 minutes · Culadasa October 2020 #1 Patreon Q&A at 21:06, about 6 minutes"  
+- [ ] **Screen-reader label (hidden):** "Play from 52:34"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 44), under "Culadasa April 2021 #1 Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "Other places to start: Introspective Awareness in Meditation - Buddhist Wisdom meets Brain Science - Cu at 0:09, about 3 minutes · Culadasa October 2020 #1 Patreon Q&A at 21:05, about 6 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 45), under "Culadasa April 2021 #1 Patreon Q&A"
 - [ ] **Paragraph:** "112 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/forgetting/index.html` line 48), under "Culadasa April 2021 #1 Patreon Q&A"
@@ -5095,16 +5099,14 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 35), under "Insight"
 - [ ] **Paragraph:** "Insight experiences and what they reveal about mind and self."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 35), under "Insight"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa October 2017 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "14:08 It starts where he turns to this topic. He stays on it for about 14 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 44), under "Culadasa October 2017 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 14:08"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 44), under "Culadasa October 2017 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa December 2018 Patreon Q&A at 47:54, about 10 minutes · Culadasa February 2019 Patreon Q&A at 12:03, about 13 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 45), under "Culadasa October 2017 Patreon Q&A"
+- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 42 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 44), under "Culadasa -The 5 ultimate insights that lead to direct awakening."
+- [ ] **Screen-reader label (hidden):** "Play from 0:00"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 44), under "Culadasa -The 5 ultimate insights that lead to direct awakening."; also on 6 more places (6 pages)
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2020 #1 - Saturday Patreon Q&A at 56:17, about 32 minutes · Culadasa July 2020 #2 Patreon Q&A at 0:08, about 30 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 45), under "Culadasa -The 5 ultimate insights that lead to direct awakening."
 - [ ] **Paragraph:** "2022 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Culadasa October 2017 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 48), under "Culadasa -The 5 ultimate insights that lead to direct awakening."
 - [ ] **Sub-heading:** "Videos 14"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/insight/index.html` line 49), under "Videos 14"
 - [ ] **Button:** "Show all 14 in Videos"  
@@ -5257,9 +5259,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa January 2020 #1 - Sunday Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 42), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
-- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 51 minutes. Open the video page →"  
+- [ ] **Paragraph:** "0:17 It starts where he turns to this topic. He stays on it for about 50 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 44), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa February 2018 Patreon Q&A at 52:33, about 15 minutes · Culadasa October 29, 2018 Patreon Q&A at 1:02:18, about 15 minutes"  
+- [ ] **Screen-reader label (hidden):** "Play from 0:17"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 44), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2018 Patreon Q&A at 52:38, about 15 minutes · Culadasa October 29, 2018 Patreon Q&A at 1:02:19, about 15 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 45), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
 - [ ] **Paragraph:** "1040 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/jhana/index.html` line 48), under "Culadasa January 2020 #1 - Sunday Patreon Q&A"
@@ -5329,20 +5333,18 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 35), under "Metacognitive awareness"
 - [ ] **Paragraph:** "Awareness of the state and activity of the mind itself."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 35), under "Metacognitive awareness"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa February 2021 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa February 2021 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 42), under "Culadasa February 2021 #1 Patreon Q&A"
-- [ ] **Paragraph:** "1:14:16 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 44), under "Culadasa February 2021 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 1:14:16"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 44), under "Culadasa February 2021 #1 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa June 2019 Patreon Q&A at 52:50, about 8 minutes · Culadasa April 2018 Patreon Q&A at 21:10, about 13 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 45), under "Culadasa February 2021 #1 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa June 2019 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 41), under "Start with this video"; also on 2 more places (3 pages)
+- [ ] **Paragraph:** "53:05 It starts where he turns to this topic. He stays on it for about 8 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 44), under "Culadasa June 2019 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 53:05"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 44), under "Culadasa June 2019 Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2021 #1 Patreon Q&A at 1:14:16, about 12 minutes · Culadasa April 2018 Patreon Q&A at 21:23, about 13 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 45), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Paragraph:** "219 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "Culadasa February 2021 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Six · Stage Seven"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "Culadasa February 2021 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 48), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 39:33"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metacognition/index.html` line 49), under "AMA videos 44"
 - [ ] **Screen-reader label (hidden):** "Play from 1:17:03"  
@@ -5383,14 +5385,16 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 35), under "Loving-kindness"
 - [ ] **Paragraph:** "Mettā: loving-kindness practice and the brahmavihāras."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 35), under "Loving-kindness"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa March 2019 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2020 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 41), under "Start with this video"
-- [ ] **Paragraph:** "22:04 It starts where he turns to this topic. He stays on it for about 9 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 44), under "Culadasa March 2019 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa April 2020 Patreon Q&A at 21:21, about 13 minutes · Culadasa September 2020 #1 Patreon Q&A at 1:24:03, about 7 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 45), under "Culadasa March 2019 Patreon Q&A"
+- [ ] **Paragraph:** "1:32:23 It starts where he turns to this topic. He stays on it for about 20 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 1:32:23"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 44), under "Culadasa April 2020 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa September 2020 #1 Patreon Q&A at 1:24:03, about 7 minutes · Culadasa March 2019 Patreon Q&A at 22:16, about 9 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 45), under "Culadasa April 2020 Patreon Q&A"
 - [ ] **Paragraph:** "279 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "Culadasa March 2019 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 48), under "Culadasa April 2020 Patreon Q&A"
 - [ ] **Sub-heading:** "AMA videos 29"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/metta/index.html` line 49), under "AMA videos 29"
 - [ ] **Screen-reader label (hidden):** "Play from 21:38"  
@@ -5439,11 +5443,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Culadasa September 2020 #2 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 42), under "Culadasa September 2020 #2 Patreon Q&A"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "45:19 It starts where he turns to this topic. He stays on it for about 16 minutes. Open the video page →"  
+- [ ] **Paragraph:** "45:18 It starts where he turns to this topic. He stays on it for about 10 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 45:19"  
+- [ ] **Screen-reader label (hidden):** "Play from 45:18"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa September 2018 Patreon Q&A at 33:55, about 7 minutes · Culadasa October 2020 #1 Patreon Q&A at 26:38, about 5 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa October 2020 #1 Patreon Q&A at 35:43, about 6 minutes · Culadasa November 2019 - Friday the 29th Patreon Q&A at 46:36, about 6 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 45), under "Culadasa September 2020 #2 Patreon Q&A"
 - [ ] **Paragraph:** "342 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 48), under "Culadasa September 2020 #2 Patreon Q&A"
@@ -5462,7 +5466,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play from 35:45"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"
 - [ ] **Screen-reader label (hidden):** "Play from 0:58"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "AMA videos 45"; also on 1 more place (2 pages)
 - [ ] **List item:** "Fifth Interlude: The Mind-System · 30 pages: 182, 184, 185, 186, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 209, 210, 211, 212, 213, 214"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-system/index.html` line 49), under "The Book 1"
 - [ ] **List item:** "Seventh Interlude: The Nature of Mind and Consciousness · 16 pages: 280, 281, 283, 284, 285, 286, 287, 288, 289, 290, 291, 293, 294, 295, 296, 297"  
@@ -5497,9 +5501,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 42), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 4 minutes. Open the video page →"  
+- [ ] **Paragraph:** "0:07 It starts where he turns to this topic. He stays on it for about 4 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 44), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
-- [ ] **Paragraph:** "Other places to start: Culadasa October 2020 #1 Patreon Q&A at 21:06, about 10 minutes · Creating the optimal state of mind for Meditation - Culadasa at NYIMC at 1:05:24, about 6 minutes"  
+- [ ] **Screen-reader label (hidden):** "Play from 0:07"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 44), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
+- [ ] **Paragraph:** "Other places to start: Creating the optimal state of mind for Meditation - Culadasa at NYIMC at 1:05:50, about 3 minutes · Training the Mind -- Buddhist Wisdom meets Brain Science - Culadasa at 6:12, about 2 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 45), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Paragraph:** "151 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mind-wandering/index.html` line 48), under "Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa"
@@ -5542,14 +5548,14 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "Sati: what mindfulness is, in his terms, and how it grows."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 35), under "Mindfulness"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa September 2018 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 41), under "Start with this video"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
 - [ ] **Sub-heading:** "Culadasa September 2018 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 42), under "Culadasa September 2018 Patreon Q&A"
-- [ ] **Paragraph:** "17:15 It starts where he turns to this topic. He stays on it for about 17 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 42), under "Culadasa September 2018 Patreon Q&A"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "17:16 It starts where he turns to this topic. He stays on it for about 17 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 44), under "Culadasa September 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 17:15"  
+- [ ] **Screen-reader label (hidden):** "Play from 17:16"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 44), under "Culadasa September 2018 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 54:04, about 9 minutes · Culadasa April 2018 Patreon Q&A at 14:53, about 6 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa May 2021 #1 Patreon Q&A at 35:04, about 6 minutes · Creating the optimal state of mind for Meditation - Culadasa at NYIMC at 55:05, about 3 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 45), under "Culadasa September 2018 Patreon Q&A"
 - [ ] **Paragraph:** "1217 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/mindfulness/index.html` line 48), under "Culadasa September 2018 Patreon Q&A"
@@ -5647,20 +5653,20 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 35), under "Pain"
 - [ ] **Paragraph:** "Physical and emotional pain in practice, and how to meet it."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 35), under "Pain"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa September 2020 #1 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2021 #2 Patreon Q&A"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa September 2020 #1 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 42), under "Culadasa September 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "19:46 It starts where he turns to this topic. He stays on it for about 15 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 44), under "Culadasa September 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 19:46"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 44), under "Culadasa September 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa April 2021 #2 Patreon Q&A at 9:12, about 7 minutes · Culadasa October 2017 Patreon Q&A at 1:07:01, about 7 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 45), under "Culadasa September 2020 #1 Patreon Q&A"
+- [ ] **Sub-heading:** "Culadasa April 2021 #2 Patreon Q&A"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 42), under "Culadasa April 2021 #2 Patreon Q&A"
+- [ ] **Paragraph:** "2:29 It starts where he turns to this topic. He stays on it for about 21 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 44), under "Culadasa April 2021 #2 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 2:29"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 44), under "Culadasa April 2021 #2 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa September 2020 #1 Patreon Q&A at 19:54, about 15 minutes · Culadasa October 2017 Patreon Q&A at 1:07:33, about 7 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 45), under "Culadasa April 2021 #2 Patreon Q&A"
 - [ ] **Paragraph:** "628 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Culadasa September 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Culadasa April 2021 #2 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Four"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Culadasa September 2020 #1 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 48), under "Culadasa April 2021 #2 Patreon Q&A"
 - [ ] **Screen-reader label (hidden):** "Play from 2:33"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/pain/index.html` line 49), under "AMA videos 50"; also on 2 more places (3 pages)
 - [ ] **Screen-reader label (hidden):** "Play from 48:02"  
@@ -5725,18 +5731,16 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 35), under "Pīti and meditative joy"
 - [ ] **Paragraph:** "Joy, energy currents and the calming of meditative joy."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 35), under "Pīti and meditative joy"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa May 2018 Patreon Q&A"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 41), under "Start with this video"; also on 2 more places (3 pages)
-- [ ] **Paragraph:** "12:24 It starts where he turns to this topic. He stays on it for about 12 minutes. Open the video page →"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 12:24"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa December 2020 #2 Patreon Q&A at 50:00, about 12 minutes · Culadasa November 2018 Patreon Q&A at 20:51, about 9 minutes"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 45), under "Culadasa May 2018 Patreon Q&A"
+- [ ] **Paragraph:** "1:29:21 It starts where he turns to this topic. He stays on it for about 10 minutes. Open the video page →"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 44), under "Culadasa September 2018 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 1:29:21"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 44), under "Culadasa September 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa December 2020 #2 Patreon Q&A at 49:58, about 12 minutes · Culadasa May 2018 Patreon Q&A at 12:42, about 12 minutes"  
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 45), under "Culadasa September 2018 Patreon Q&A"
 - [ ] **Paragraph:** "338 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Culadasa May 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Culadasa September 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Belongs with: Stage Eight · Stage Nine"  
-  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Culadasa May 2018 Patreon Q&A"
+  Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 48), under "Culadasa September 2018 Patreon Q&A"
 - [ ] **Sub-heading:** "Videos 1"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/piti/index.html` line 49), under "Videos 1"; also on 5 more places (6 pages)
 - [ ] **Sub-heading:** "AMA videos 30"  
@@ -5787,7 +5791,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 42), under "Culadasa February 2021 #2 Patreon Q&A"
 - [ ] **Paragraph:** "0:00 It starts where he turns to this topic. He stays on it for about 13 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 44), under "Culadasa February 2021 #2 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa June 2018 Patreon Q&A at 4:36, about 10 minutes · Culadasa September 2018 Patreon Q&A at 1:19:57, about 9 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa June 2018 Patreon Q&A at 4:59, about 9 minutes · Culadasa April 2018 Patreon Q&A at 1:03:11, about 5 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 45), under "Culadasa February 2021 #2 Patreon Q&A"
 - [ ] **Paragraph:** "214 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/purification/index.html` line 48), under "Culadasa February 2021 #2 Patreon Q&A"
@@ -5825,11 +5829,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 7)
 - [ ] **Paragraph:** "Sub-minds coming together behind one intention."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 35), under "Unification of mind"
-- [ ] **Paragraph:** "41:00 It starts where he turns to this topic. He stays on it for about 4 minutes. Open the video page →"  
+- [ ] **Paragraph:** "41:22 It starts where he turns to this topic. He stays on it for about 4 minutes. Open the video page →"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 41:00"  
+- [ ] **Screen-reader label (hidden):** "Play from 41:22"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 44), under "Culadasa April 2018 Catch-Up Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa August 2020 #2 Patreon Q&A at 38:44, about 2 minutes · Culadasa December 2019 - Sunday the 15th Patreon Q&A at 1:17:23, about 11 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa August 2020 #2 Patreon Q&A at 38:42, about 2 minutes · Culadasa August 2020 #1 Patreon Q&A at 54:29, about 11 minutes"  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 45), under "Culadasa April 2018 Catch-Up Patreon Q&A"
 - [ ] **Paragraph:** "165 mentions in all. This topic and its introduction are a first draft, for the teachers to confirm."  
   Learn › Topics › topic pages (`redesign-2/learn/topics/unification/index.html` line 48), under "Culadasa April 2018 Catch-Up Patreon Q&A"
@@ -5958,7 +5962,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "About The Mind Illuminated and its method →"  
   Learn › The ten stages (`redesign-2/ten-stages/index.html` line 43), under "The ten stages"; also on 10 more places (11 pages)
 
-## Learn › The ten stages › stage pages (427)
+## Learn › The ten stages › stage pages (423)
 
 - [ ] **Page title (browser tab):** "Stage One: Establishing a practice - Culadasa"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 6)
@@ -5972,22 +5976,22 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 35), under "Stage One: Establishing a practice"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage One, pp. 42–65 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 37), under "Stage One: Establishing a practice"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa May 2020 #1 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa August 2018 Patreon Q&A"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa May 2020 #1 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 42), under "Culadasa May 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "30:13 It starts where he turns to Stage One. He stays on it for about 6 minutes. Open the video page →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "Culadasa May 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 30:13"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "Culadasa May 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 46:26, about 5 minutes · Culadasa February 2020 #2 - Sunday Patreon Q&A at 10:03, about 9 minutes"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 45), under "Culadasa May 2020 #1 Patreon Q&A"
+- [ ] **Sub-heading:** "Culadasa August 2018 Patreon Q&A"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 42), under "Culadasa August 2018 Patreon Q&A"
+- [ ] **Paragraph:** "46:35 It starts where he turns to Stage One. He stays on it for about 5 minutes. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "Culadasa August 2018 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 46:35"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 44), under "Culadasa August 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa March 2021 #2 Patreon Q&A at 21:38, about 4 minutes · Culadasa March 2019 Catch-Up Patreon Q&A at 15:41, about 8 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 45), under "Culadasa August 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Chosen for now as the stretch on this stage where he names it most often. The teachers will choose the video to start with."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 46), under "Culadasa May 2020 #1 Patreon Q&A"; also on 9 more places (10 pages)
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 46), under "Culadasa August 2018 Patreon Q&A"; also on 9 more places (10 pages)
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage One, from his talks, AMA videos, writings and recordings: 52 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 48), under "Culadasa May 2020 #1 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 48), under "Culadasa August 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Related topics: Attention and awareness"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 49), under "Culadasa May 2020 #1 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 49), under "Culadasa August 2018 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage One"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-1/index.html` line 51), under "Where he talks about Stage One"
 - [ ] **Expandable heading:** "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!) 4 mentions · 2021-07-27"  
@@ -6068,11 +6072,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 37), under "Stage Ten: Tranquility and equanimity"
 - [ ] **Screen-reader label (hidden):** "Play: Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "55:47 It starts where he turns to Stage Ten. He stays on it for about 6 minutes. Open the video page →"  
+- [ ] **Paragraph:** "55:49 It starts where he turns to Stage Ten. He stays on it for about 6 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 44), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
-- [ ] **Screen-reader label (hidden):** "Play from 55:47"  
+- [ ] **Screen-reader label (hidden):** "Play from 55:49"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 44), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
-- [ ] **Paragraph:** "Other places to start: Culadasa September 2020 #1 Patreon Q&A at 50:34, about 5 minutes · Culadasa August 2018 Patreon Q&A at 35:08, about 11 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa September 2020 #1 Patreon Q&A at 50:35, about 5 minutes · Culadasa August 2020 #1 Patreon Q&A at 1:23:13, about 5 minutes"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 45), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Ten, from his talks, AMA videos, writings and recordings: 58 mentions. Much of it came after the book was published, so it adds to what the book says."  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-10/index.html` line 48), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
@@ -6144,11 +6148,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 41), under "Start with this video"
 - [ ] **Sub-heading:** "Culadasa October 2020 #1 Patreon Q&A"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 42), under "Culadasa October 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "21:06 It starts where he turns to Stage Two. He stays on it for about 6 minutes. Open the video page →"  
+- [ ] **Paragraph:** "21:05 It starts where he turns to Stage Two. He stays on it for about 6 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 21:06"  
+- [ ] **Screen-reader label (hidden):** "Play from 21:05"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 44), under "Culadasa October 2020 #1 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa September 2018 Patreon Q&A at 33:55, about 7 minutes · Culadasa July 25, 2018 Patreon Q&A at 53:43, about 4 minutes"  
+- [ ] **Paragraph:** "Other places to start: Mind-Wandering in Meditation -- Buddhist Wisdom meets Brain Science - Culadasa at 0:07, about 4 minutes · Positivity and Awareness in Meditation - Buddhist Wisdom meets Brain Science - C at 0:11, about 9 minutes"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 45), under "Culadasa October 2020 #1 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Two, from his talks, AMA videos, writings and recordings: 94 mentions. Much of it came after the book was published, so it adds to what the book says."  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-2/index.html` line 48), under "Culadasa October 2020 #1 Patreon Q&A"
@@ -6226,20 +6230,14 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 35), under "Stage Three: Overcoming forgetting"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Three, pp. 96–113 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 37), under "Stage Three: Overcoming forgetting"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa November 2020 #2 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa November 2020 #2 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 42), under "Culadasa November 2020 #2 Patreon Q&A"
-- [ ] **Paragraph:** "0:46 It starts where he turns to Stage Three. He stays on it for about 10 minutes. Open the video page →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 44), under "Culadasa November 2020 #2 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 0:46"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 44), under "Culadasa November 2020 #2 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa April 2021 #1 Patreon Q&A at 52:36, about 8 minutes · Culadasa April 2018 Catch-Up Patreon Q&A at 1:22:59, about 11 minutes"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 45), under "Culadasa November 2020 #2 Patreon Q&A"
+- [ ] **Paragraph:** "52:34 It starts where he turns to Stage Three. He stays on it for about 8 minutes. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 44), under "Culadasa April 2021 #1 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2021 #2 Patreon Q&A at 28:11, about 10 minutes · Culadasa October 2020 #1 Patreon Q&A at 21:05, about 6 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 45), under "Culadasa April 2021 #1 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Three, from his talks, AMA videos, writings and recordings: 112 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 48), under "Culadasa November 2020 #2 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 48), under "Culadasa April 2021 #1 Patreon Q&A"
 - [ ] **Paragraph:** "Related topics: Mind-wandering · Forgetting · Attention and awareness"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 49), under "Culadasa November 2020 #2 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 49), under "Culadasa April 2021 #1 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Three"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-3/index.html` line 51), under "Where he talks about Stage Three"
 - [ ] **Expandable heading:** "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take? 2 mentions · 2021-01-28"  
@@ -6312,9 +6310,9 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 35), under "Stage Four: Overcoming gross distraction and strong dullness"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Four, pp. 122–147 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 37), under "Stage Four: Overcoming gross distraction and strong dullness"
-- [ ] **Paragraph:** "0:48 It starts where he turns to Stage Four. He stays on it for about 7 minutes. Open the video page →"  
+- [ ] **Paragraph:** "0:58 It starts where he turns to Stage Four. He stays on it for about 7 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 44), under "Culadasa February 2019 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa December 2017 Patreon Q&A at 8:10, about 14 minutes · Culadasa December 2018 Patreon Q&A at 39:38, about 8 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa December 2018 Patreon Q&A at 39:49, about 7 minutes · Culadasa April 2019 Patreon Q&A at 1:19:44, about 5 minutes"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 45), under "Culadasa February 2019 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Four, from his talks, AMA videos, writings and recordings: 262 mentions. Much of it came after the book was published, so it adds to what the book says."  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-4/index.html` line 48), under "Culadasa February 2019 Patreon Q&A"
@@ -6448,11 +6446,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 37), under "Stage Five: Overcoming subtle dullness and increasing mindfulness"
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa December 2018 Patreon Q&A"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "39:38 It starts where he turns to Stage Five. He stays on it for about 8 minutes. Open the video page →"  
+- [ ] **Paragraph:** "39:49 It starts where he turns to Stage Five. He stays on it for about 7 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 44), under "Culadasa December 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 39:38"  
+- [ ] **Screen-reader label (hidden):** "Play from 39:49"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 44), under "Culadasa December 2018 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 25:45, about 9 minutes · Culadasa February 2019 Patreon Q&A at 1:17:43, about 4 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2018 Patreon Q&A at 34:33, about 2 minutes · Culadasa August 2018 Patreon Q&A at 25:54, about 9 minutes"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 45), under "Culadasa December 2018 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Five, from his talks, AMA videos, writings and recordings: 201 mentions. Much of it came after the book was published, so it adds to what the book says."  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-5/index.html` line 48), under "Culadasa December 2018 Patreon Q&A"
@@ -6536,13 +6534,9 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 35), under "Stage Six: Subduing subtle distractions"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Six, pp. 216–235 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 37), under "Stage Six: Subduing subtle distractions"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa June 2019 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
-- [ ] **Paragraph:** "52:50 It starts where he turns to Stage Six. He stays on it for about 13 minutes. Open the video page →"  
+- [ ] **Paragraph:** "53:05 It starts where he turns to Stage Six. He stays on it for about 13 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 44), under "Culadasa June 2019 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 52:50"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 44), under "Culadasa June 2019 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa October 2017 Patreon Q&A at 28:01, about 3 minutes · Culadasa December 2019 - Monday the 16th Patreon Q&A at 21:48, about 4 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa October 2017 Patreon Q&A at 28:04, about 3 minutes · Culadasa January 2018 Patreon Q&A at 53:03, about 6 minutes"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 45), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Six, from his talks, AMA videos, writings and recordings: 180 mentions. Much of it came after the book was published, so it adds to what the book says."  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-6/index.html` line 48), under "Culadasa June 2019 Patreon Q&A"
@@ -6636,9 +6630,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 35), under "Stage Seven: Unifying the mind"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Seven, pp. 262–279 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 37), under "Stage Seven: Unifying the mind"
-- [ ] **Paragraph:** "27:48 It starts where he turns to Stage Seven. He stays on it for about 6 minutes. Open the video page →"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa May 2018 Patreon Q&A"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 41), under "Start with this video"; also on 1 more place (2 pages)
+- [ ] **Paragraph:** "28:00 It starts where he turns to Stage Seven. He stays on it for about 6 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 27:48"  
+- [ ] **Screen-reader label (hidden):** "Play from 28:00"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 44), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Other places to start: Culadasa October 29, 2018 Patreon Q&A at 9:46, about 6 minutes · Culadasa February 2021 #1 Patreon Q&A at 1:14:16, about 12 minutes"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-7/index.html` line 45), under "Culadasa May 2018 Patreon Q&A"
@@ -6718,20 +6714,20 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 35), under "Stage Eight: Pacifying the senses"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Eight, pp. 300–327 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 37), under "Stage Eight: Pacifying the senses"
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa August 2018 Patreon Q&A"  
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa October 29, 2018 Patreon Q&A"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 41), under "Start with this video"
-- [ ] **Sub-heading:** "Culadasa August 2018 Patreon Q&A"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 42), under "Culadasa August 2018 Patreon Q&A"
-- [ ] **Paragraph:** "35:08 It starts where he turns to Stage Eight. He stays on it for about 11 minutes. Open the video page →"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 44), under "Culadasa August 2018 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 35:08"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 44), under "Culadasa August 2018 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa October 29, 2018 Patreon Q&A at 53:34, about 9 minutes · Culadasa February 2021 #1 Patreon Q&A at 1:14:16, about 12 minutes"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 45), under "Culadasa August 2018 Patreon Q&A"
+- [ ] **Sub-heading:** "Culadasa October 29, 2018 Patreon Q&A"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 42), under "Culadasa October 29, 2018 Patreon Q&A"
+- [ ] **Paragraph:** "53:33 It starts where he turns to Stage Eight. He stays on it for about 9 minutes. Open the video page →"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 44), under "Culadasa October 29, 2018 Patreon Q&A"
+- [ ] **Screen-reader label (hidden):** "Play from 53:33"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 44), under "Culadasa October 29, 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2021 #1 Patreon Q&A at 1:14:16, about 12 minutes · Culadasa December 2019 - Monday the 16th Patreon Q&A at 38:17, about 8 minutes"  
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 45), under "Culadasa October 29, 2018 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Eight, from his talks, AMA videos, writings and recordings: 118 mentions. Much of it came after the book was published, so it adds to what the book says."  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 48), under "Culadasa August 2018 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 48), under "Culadasa October 29, 2018 Patreon Q&A"
 - [ ] **Paragraph:** "Related topics: Unification of mind · Purification · Pīti and meditative joy"  
-  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 49), under "Culadasa August 2018 Patreon Q&A"
+  Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 49), under "Culadasa October 29, 2018 Patreon Q&A"
 - [ ] **Section heading:** "Where he talks about Stage Eight"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-8/index.html` line 51), under "Where he talks about Stage Eight"
 - [ ] **Expandable heading:** "Culadasa -The 5 ultimate insights that lead to direct awakening. 2 mentions · 2017-02-01"  
@@ -6782,11 +6778,11 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 35), under "Stage Nine: Calming the intensity of meditative joy"
 - [ ] **Paragraph:** "Read more about this in The Mind Illuminated : Stage Nine, pp. 328–337 →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 37), under "Stage Nine: Calming the intensity of meditative joy"
-- [ ] **Paragraph:** "32:34 It starts where he turns to Stage Nine. He stays on it for about 10 minutes. Open the video page →"  
+- [ ] **Paragraph:** "32:43 It starts where he turns to Stage Nine. He stays on it for about 10 minutes. Open the video page →"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
-- [ ] **Screen-reader label (hidden):** "Play from 32:34"  
+- [ ] **Screen-reader label (hidden):** "Play from 32:43"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 44), under "Culadasa September 2020 #2 Patreon Q&A"
-- [ ] **Paragraph:** "Other places to start: Culadasa August 2018 Patreon Q&A at 35:08, about 11 minutes · Culadasa November 2020 #3 Patreon Q&A at 37:21, about 7 minutes"  
+- [ ] **Paragraph:** "Other places to start: Culadasa February 2020 #1 - Saturday Patreon Q&A at 1:00:09, about 2 minutes · Culadasa December 2019 - Monday the 16th Patreon Q&A at 46:18, about 6 minutes"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 45), under "Culadasa September 2020 #2 Patreon Q&A"
 - [ ] **Paragraph:** "All of Culadasa’s teachings on Stage Nine, from his talks, AMA videos, writings and recordings: 61 mentions. Much of it came after the book was published, so it adds to what the book says."  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 48), under "Culadasa September 2020 #2 Patreon Q&A"
@@ -6815,7 +6811,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Expandable heading:** "The Mind Illuminated: Stage Nine pages 328–337 · first edition, 2015"  
   Learn › The ten stages › stage pages (`redesign-2/ten-stages/stage-9/index.html` line 51), under "The Book 1"
 
-## Library › Videos › video pages (618)
+## Library › Videos › video pages (659)
 
 - [ ] **Page title (browser tab):** "Culadasa March 2021 Patreon Q&A No2 - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/-hKGfbBuemA/index.html` line 6)
@@ -6879,6 +6875,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/-pqnkm1tQ0E/index.html` line 39), under "Culadasa November 2019 Patreon Q&A - Monday"
 - [ ] **Paragraph:** "AMA session: November 2019 - Monday · 1 h 42 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/-pqnkm1tQ0E/index.html` line 42), under "Culadasa November 2019 Patreon Q&A - Monday"
+- [ ] **Paragraph:** "Play starts at 0:20, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/-pqnkm1tQ0E/index.html` line 42), under "Culadasa November 2019 Patreon Q&A - Monday"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (3) · Stage Five (1)"  
   Library › Videos › video pages (`redesign-2/videos/-pqnkm1tQ0E/index.html` line 42), under "Culadasa November 2019 Patreon Q&A - Monday"
 - [ ] **Section heading:** "Questions in this video 8"  
@@ -6893,6 +6891,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/-x-ONEhLDlA/index.html` line 39), under "Positivity and Awareness in Meditation - Buddhist Wisdom meets Brain Science - C"
 - [ ] **Paragraph:** "25 March 2011 · 10 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/-x-ONEhLDlA/index.html` line 42), under "Positivity and Awareness in Meditation - Buddhist Wisdom meets Brain Science - C"; also on 6 more places (7 pages)
+- [ ] **Paragraph:** "Play starts at 0:11, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/-x-ONEhLDlA/index.html` line 42), under "Positivity and Awareness in Meditation - Buddhist Wisdom meets Brain Science - C"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1)"  
   Library › Videos › video pages (`redesign-2/videos/-x-ONEhLDlA/index.html` line 42), under "Positivity and Awareness in Meditation - Buddhist Wisdom meets Brain Science - C"; also on 2 more places (3 pages)
 - [ ] **Paragraph:** "← All talks"  
@@ -6955,6 +6955,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/0nC9ZUx-Xs4/index.html` line 39), under "Culadasa April 2018 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: April 2018 · 1 h 47 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/0nC9ZUx-Xs4/index.html` line 42), under "Culadasa April 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 1:39, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/0nC9ZUx-Xs4/index.html` line 42), under "Culadasa April 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (2) · Stage Two (2) · Stage Three (1) · Stage Four (8) · Stage Five (2) · Stage Six (4) · Stage Seven (2) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/0nC9ZUx-Xs4/index.html` line 42), under "Culadasa April 2018 Patreon Q&A"
 - [ ] **Section heading:** "Questions in this video 10"  
@@ -6969,6 +6971,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/1-bzZgZd-sg/index.html` line 39), under "Culadasa June 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "AMA session: June 2020 #1 · 1 h 45 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/1-bzZgZd-sg/index.html` line 42), under "Culadasa June 2020 Patreon Q&A N°1 Recording"
+- [ ] **Paragraph:** "Play starts at 1:24, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/1-bzZgZd-sg/index.html` line 42), under "Culadasa June 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Two (1) · Stage Three (1) · Stage Four (12) · Stage Five (8) · Stage Six (2) · Stage Seven (2) · Stage Eight (3) · Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/1-bzZgZd-sg/index.html` line 42), under "Culadasa June 2020 Patreon Q&A N°1 Recording"
 - [ ] **Section heading:** "Questions in this video 4"  
@@ -6982,6 +6986,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa February 2021 Patreon Q&A No1"  
   Library › Videos › video pages (`redesign-2/videos/1nPhm73Aaxw/index.html` line 39), under "Culadasa February 2021 Patreon Q&A No1"
 - [ ] **Paragraph:** "AMA session: February 2021 #1 · 1 h 34 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/1nPhm73Aaxw/index.html` line 42), under "Culadasa February 2021 Patreon Q&A No1"
+- [ ] **Paragraph:** "Play starts at 0:31, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/1nPhm73Aaxw/index.html` line 42), under "Culadasa February 2021 Patreon Q&A No1"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Three (2) · Stage Four (2) · Stage Five (3) · Stage Seven (5) · Stage Eight (7) · Stage Nine (4)"  
   Library › Videos › video pages (`redesign-2/videos/1nPhm73Aaxw/index.html` line 42), under "Culadasa February 2021 Patreon Q&A No1"
@@ -7037,6 +7043,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/3ZM2Hq-wiwU/index.html` line 39), under "Culadasa April 2018 Patreon Q&A Catch-Up"
 - [ ] **Paragraph:** "AMA session: April 2018 Catch-Up · 2 h · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/3ZM2Hq-wiwU/index.html` line 42), under "Culadasa April 2018 Patreon Q&A Catch-Up"
+- [ ] **Paragraph:** "Play starts at 7:27, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/3ZM2Hq-wiwU/index.html` line 42), under "Culadasa April 2018 Patreon Q&A Catch-Up"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Three (7) · Stage Four (11) · Stage Five (6) · Stage Six (3)"  
   Library › Videos › video pages (`redesign-2/videos/3ZM2Hq-wiwU/index.html` line 42), under "Culadasa April 2018 Patreon Q&A Catch-Up"
 - [ ] **Section heading:** "Questions in this video 17"  
@@ -7047,6 +7055,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/6nxZFnYCjbc/index.html` line 7)
 - [ ] **Paragraph:** "28 January 2021 · 1 h 16 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/6nxZFnYCjbc/index.html` line 42), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
+- [ ] **Paragraph:** "Play starts at 0:17, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/6nxZFnYCjbc/index.html` line 42), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "On the ten stages pages: Stage Three (2) · Stage Four (3) · Stage Seven (1) · Stage Ten (4)"  
   Library › Videos › video pages (`redesign-2/videos/6nxZFnYCjbc/index.html` line 42), under "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take?"
 - [ ] **Section heading:** "Where next: more on awakening and stream entry"  
@@ -7093,6 +7103,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/7UdHOJqB03o/index.html` line 39), under "March 2019 Culadasa Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: March 2019 · 1 h 54 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/7UdHOJqB03o/index.html` line 42), under "March 2019 Culadasa Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 4:31, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/7UdHOJqB03o/index.html` line 42), under "March 2019 Culadasa Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (1) · Stage Five (1) · Stage Six (2) · Stage Seven (1) · Stage Nine (2)"  
   Library › Videos › video pages (`redesign-2/videos/7UdHOJqB03o/index.html` line 42), under "March 2019 Culadasa Patreon Q&A"
 - [ ] **Section heading:** "Questions in this video 9"  
@@ -7104,6 +7116,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa September 2020 Patreon Q&A N°1 Recording"  
   Library › Videos › video pages (`redesign-2/videos/81mCT4D6w1I/index.html` line 39), under "Culadasa September 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "AMA session: September 2020 #1 · 1 h 39 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/81mCT4D6w1I/index.html` line 42), under "Culadasa September 2020 Patreon Q&A N°1 Recording"
+- [ ] **Paragraph:** "Play starts at 0:43, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/81mCT4D6w1I/index.html` line 42), under "Culadasa September 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Ten (8)"  
   Library › Videos › video pages (`redesign-2/videos/81mCT4D6w1I/index.html` line 42), under "Culadasa September 2020 Patreon Q&A N°1 Recording"
@@ -7139,6 +7153,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/8IqXwOlYiWs/index.html` line 35), under "Reality is Mind-Created - Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Screen-reader label (hidden):** "Play: Reality is Mind-Created - Buddhist Wisdom meets Brain Science - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/8IqXwOlYiWs/index.html` line 39), under "Reality is Mind-Created - Buddhist Wisdom meets Brain Science - Culadasa"
+- [ ] **Paragraph:** "Play starts at 0:26, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/8IqXwOlYiWs/index.html` line 42), under "Reality is Mind-Created - Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Page title (browser tab):** "Culadasa April 2021 Patreon Q&A No1 - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/8Uc_gewR1gY/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa April 2021 Patreon Q&A No1: Culadasa on video, with the questions asked and the full transcript."  
@@ -7146,6 +7162,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2021 Patreon Q&A No1"  
   Library › Videos › video pages (`redesign-2/videos/8Uc_gewR1gY/index.html` line 39), under "Culadasa April 2021 Patreon Q&A No1"
 - [ ] **Paragraph:** "AMA session: April 2021 #1 · 1 h 27 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/8Uc_gewR1gY/index.html` line 42), under "Culadasa April 2021 Patreon Q&A No1"
+- [ ] **Paragraph:** "Play starts at 0:48, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/8Uc_gewR1gY/index.html` line 42), under "Culadasa April 2021 Patreon Q&A No1"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (4) · Stage Three (6) · Stage Four (1) · Stage Six (1) · Stage Eight (1) · Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/8Uc_gewR1gY/index.html` line 42), under "Culadasa April 2021 Patreon Q&A No1"
@@ -7175,9 +7193,9 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/9GCa0epZVs8/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa March 2018 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/9GCa0epZVs8/index.html` line 7)
-- [ ] **Screen-reader label (hidden):** "Play: Culadasa March 2018 Patreon Q&A"  
-  Library › Videos › video pages (`redesign-2/videos/9GCa0epZVs8/index.html` line 39), under "Culadasa March 2018 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: March 2018 · 1 h 1 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/9GCa0epZVs8/index.html` line 42), under "Culadasa March 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 2:13, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/9GCa0epZVs8/index.html` line 42), under "Culadasa March 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (7) · Stage Five (14) · Stage Six (6) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/9GCa0epZVs8/index.html` line 42), under "Culadasa March 2018 Patreon Q&A"
@@ -7205,6 +7223,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/9KYmlShAz_g/index.html` line 39), under "Culadasa November 2020 Patreon Q&A N°2 Recording"
 - [ ] **Paragraph:** "AMA session: November 2020 #2 · 1 h 26 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/9KYmlShAz_g/index.html` line 42), under "Culadasa November 2020 Patreon Q&A N°2 Recording"
+- [ ] **Paragraph:** "Play starts at 0:44, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/9KYmlShAz_g/index.html` line 42), under "Culadasa November 2020 Patreon Q&A N°2 Recording"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "On the ten stages pages: Stage Three (10) · Stage Four (14) · Stage Five (6) · Stage Six (2) · Stage Seven (1)"  
   Library › Videos › video pages (`redesign-2/videos/9KYmlShAz_g/index.html` line 42), under "Culadasa November 2020 Patreon Q&A N°2 Recording"
 - [ ] **Page title (browser tab):** "Rattlesnake Round-up - Culadasa"  
@@ -7226,6 +7246,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"  
   Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 39), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
 - [ ] **Paragraph:** "27 July 2021 · 1 h 12 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 42), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
+- [ ] **Paragraph:** "Play starts at 0:10, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 42), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (4) · Stage Two (1) · Stage Three (1) · Stage Five (1) · Stage Six (5) · Stage Seven (5) · Stage Eight (1) · Stage Nine (1)"  
   Library › Videos › video pages (`redesign-2/videos/AdiW7_HcjiE/index.html` line 42), under "My Journey: Episode 6 - The Ups and Downs of Practice (and Life!)"
@@ -7267,6 +7289,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/BJzM7GH9-nE/index.html` line 39), under "Culadasa August 2020 Patreon Q&A N°2 Recording"
 - [ ] **Paragraph:** "AMA session: August 2020 #2 · 1 h 22 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/BJzM7GH9-nE/index.html` line 42), under "Culadasa August 2020 Patreon Q&A N°2 Recording"
+- [ ] **Paragraph:** "Play starts at 1:16, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/BJzM7GH9-nE/index.html` line 42), under "Culadasa August 2020 Patreon Q&A N°2 Recording"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Five (1) · Stage Six (1) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/BJzM7GH9-nE/index.html` line 42), under "Culadasa August 2020 Patreon Q&A N°2 Recording"
 - [ ] **Section heading:** "Where next: more on loving-kindness"  
@@ -7289,6 +7313,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/BR7D92whYXA/index.html` line 39), under "My Journey: Episode 5 - Unifying life around the Dharma (re-upload)"
 - [ ] **Paragraph:** "4 May 2021 · 1 h 9 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/BR7D92whYXA/index.html` line 42), under "My Journey: Episode 5 - Unifying life around the Dharma (re-upload)"
+- [ ] **Paragraph:** "Play starts at 0:54, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/BR7D92whYXA/index.html` line 42), under "My Journey: Episode 5 - Unifying life around the Dharma (re-upload)"; also on 2 more places (3 pages)
 - [ ] **List item:** "Nihilism vs Eternalism; Meaning in life; Is Awakening worth it? How long does it take? 21 mentions"  
   Library › Videos › video pages (`redesign-2/videos/BR7D92whYXA/index.html` line 46), under "Where next: more on awakening and stream entry"; also on 7 more places (8 pages)
 - [ ] **Page title (browser tab):** "Developing Introspective Awareness -- Buddhist Wisdom meets Brain Science - Cula - Culadasa"  
@@ -7324,6 +7350,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Search description (hidden):** "Culadasa December 2018 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/By0s1KVLYBw/index.html` line 7)
 - [ ] **Paragraph:** "AMA session: December 2018 · 1 h 33 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/By0s1KVLYBw/index.html` line 42), under "Culadasa December 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 0:53, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/By0s1KVLYBw/index.html` line 42), under "Culadasa December 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (7) · Stage Five (15) · Stage Six (1) · Stage Seven (6) · Stage Eight (3)"  
   Library › Videos › video pages (`redesign-2/videos/By0s1KVLYBw/index.html` line 42), under "Culadasa December 2018 Patreon Q&A"
@@ -7367,6 +7395,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/EhtU5ei6YaM/index.html` line 39), under "20180816 Patreon Meetup Video"
 - [ ] **Paragraph:** "AMA session: August 2018 · 1 h 29 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/EhtU5ei6YaM/index.html` line 42), under "20180816 Patreon Meetup Video"
+- [ ] **Paragraph:** "Play starts at 1:23, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/EhtU5ei6YaM/index.html` line 42), under "20180816 Patreon Meetup Video"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (3) · Stage Two (1) · Stage Four (9) · Stage Five (12) · Stage Six (6) · Stage Seven (6) · Stage Eight (12) · Stage Nine (5) · Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/EhtU5ei6YaM/index.html` line 42), under "20180816 Patreon Meetup Video"
 - [ ] **Page title (browser tab):** "Culadasa February 2020 Patreon Q&A Recording Nº 2 - Sunday - Culadasa"  
@@ -7377,6 +7407,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/FnQVRtDu0kQ/index.html` line 39), under "Culadasa February 2020 Patreon Q&A Recording Nº 2 - Sunday"
 - [ ] **Paragraph:** "AMA session: February 2020 #2 - Sunday · 1 h 46 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/FnQVRtDu0kQ/index.html` line 42), under "Culadasa February 2020 Patreon Q&A Recording Nº 2 - Sunday"
+- [ ] **Paragraph:** "Play starts at 0:58, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/FnQVRtDu0kQ/index.html` line 42), under "Culadasa February 2020 Patreon Q&A Recording Nº 2 - Sunday"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (3) · Stage Two (3) · Stage Four (1)"  
   Library › Videos › video pages (`redesign-2/videos/FnQVRtDu0kQ/index.html` line 42), under "Culadasa February 2020 Patreon Q&A Recording Nº 2 - Sunday"
 - [ ] **Page title (browser tab):** "What is Rebirth? - Buddhist Wisdom meets Brain Science - Culadasa - Culadasa"  
@@ -7483,6 +7515,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 7)
 - [ ] **Paragraph:** "AMA session: June 2019 · 1 h 34 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 42), under "Culadasa June 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 1:00, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 42), under "Culadasa June 2019 Patreon Q&A"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (3) · Stage Three (5) · Stage Four (14) · Stage Five (11) · Stage Six (17) · Stage Seven (1) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/MapEQWUQakY/index.html` line 42), under "Culadasa June 2019 Patreon Q&A"
 - [ ] **Page title (browser tab):** "benefits of meditation, therapy and awakening - Culadasa"  
@@ -7555,6 +7589,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/Uf_su1wDk94/index.html` line 39), under "Introduction to "My Journey" discussion series"
 - [ ] **Paragraph:** "12 February 2021 · 9 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/Uf_su1wDk94/index.html` line 42), under "Introduction to "My Journey" discussion series"
+- [ ] **Paragraph:** "Play starts at 0:51, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/Uf_su1wDk94/index.html` line 42), under "Introduction to "My Journey" discussion series"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Three (1)"  
   Library › Videos › video pages (`redesign-2/videos/Uf_su1wDk94/index.html` line 42), under "Introduction to "My Journey" discussion series"
 - [ ] **Page title (browser tab):** "Culadasa discusses meditation and the "Dark Night": What it is, what it isn't, and how to avoid it - Culadasa"  
@@ -7583,13 +7619,19 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/Wmg-SOl9Sk4/index.html` line 39), under "Culadasa November 2019 Patreon Q&A Video - Friday the 29th"
 - [ ] **Paragraph:** "AMA session: November 2019 - Friday the 29th · 1 h 28 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/Wmg-SOl9Sk4/index.html` line 42), under "Culadasa November 2019 Patreon Q&A Video - Friday the 29th"
+- [ ] **Paragraph:** "Play starts at 0:21, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/Wmg-SOl9Sk4/index.html` line 42), under "Culadasa November 2019 Patreon Q&A Video - Friday the 29th"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (1) · Stage Seven (1)"  
   Library › Videos › video pages (`redesign-2/videos/Wmg-SOl9Sk4/index.html` line 42), under "Culadasa November 2019 Patreon Q&A Video - Friday the 29th"
 - [ ] **Page title (browser tab):** "Culadasa July 2019 Patreon Q&A - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa July 2019 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 7)
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa July 2019 Patreon Q&A"  
+  Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 39), under "Culadasa July 2019 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: July 2019 · 1 h 35 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 42), under "Culadasa July 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 1:03, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 42), under "Culadasa July 2019 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (1) · Stage Six (1) · Stage Seven (2) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/X7brJ8qrLBo/index.html` line 42), under "Culadasa July 2019 Patreon Q&A"
@@ -7663,16 +7705,14 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/ZbmFWHoT0YE/index.html` line 39), under "Culadasa January 2021 Patreon Q&A No1"
 - [ ] **Paragraph:** "AMA session: January 2021 #1 · 1 h 21 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/ZbmFWHoT0YE/index.html` line 42), under "Culadasa January 2021 Patreon Q&A No1"
+- [ ] **Paragraph:** "Play starts at 0:19, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/ZbmFWHoT0YE/index.html` line 42), under "Culadasa January 2021 Patreon Q&A No1"; also on 1 more place (2 pages)
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (5) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/ZbmFWHoT0YE/index.html` line 42), under "Culadasa January 2021 Patreon Q&A No1"
 - [ ] **Page title (browser tab):** "Creating the optimal state of mind for Meditation - Culadasa at NYIMC - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/Zk2XQFwESIk/index.html` line 6)
 - [ ] **Search description (hidden):** "Creating the optimal state of mind for Meditation - Culadasa at NYIMC: Culadasa on video, with the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/Zk2XQFwESIk/index.html` line 7)
-- [ ] **Page heading:** "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"  
-  Library › Videos › video pages (`redesign-2/videos/Zk2XQFwESIk/index.html` line 35), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
-- [ ] **Screen-reader label (hidden):** "Play: Creating the optimal state of mind for Meditation - Culadasa at NYIMC"  
-  Library › Videos › video pages (`redesign-2/videos/Zk2XQFwESIk/index.html` line 39), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
 - [ ] **Paragraph:** "5 February 2017 · 1 h 10 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/Zk2XQFwESIk/index.html` line 42), under "Creating the optimal state of mind for Meditation - Culadasa at NYIMC"
 - [ ] **Page title (browser tab):** "Culadasa December 2019 Patreon Q&A Video - Sunday the 15th - Culadasa"  
@@ -7692,6 +7732,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: November 23, 2018 Culadasa Q&A Catch Up"  
   Library › Videos › video pages (`redesign-2/videos/_m3ou_CA1Wk/index.html` line 39), under "November 23, 2018 Culadasa Q&A Catch Up"
 - [ ] **Paragraph:** "AMA session: November 23, 2018 Catch-Up · 1 h 16 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/_m3ou_CA1Wk/index.html` line 42), under "November 23, 2018 Culadasa Q&A Catch Up"
+- [ ] **Paragraph:** "Play starts at 1:18, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/_m3ou_CA1Wk/index.html` line 42), under "November 23, 2018 Culadasa Q&A Catch Up"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Five (1) · Stage Six (2)"  
   Library › Videos › video pages (`redesign-2/videos/_m3ou_CA1Wk/index.html` line 42), under "November 23, 2018 Culadasa Q&A Catch Up"
@@ -7731,6 +7773,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/aM0o-BkrwkY/index.html` line 39), under "September 2018 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: September 2018 · 1 h 48 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/aM0o-BkrwkY/index.html` line 42), under "September 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 2:01, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/aM0o-BkrwkY/index.html` line 42), under "September 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (2) · Stage Two (7) · Stage Three (2) · Stage Five (2) · Stage Six (6) · Stage Seven (1)"  
   Library › Videos › video pages (`redesign-2/videos/aM0o-BkrwkY/index.html` line 42), under "September 2018 Patreon Q&A"
 - [ ] **Page title (browser tab):** "Culadasa January 2020 Patreon Q&A Nº 1 - Sunday - Culadasa"  
@@ -7751,6 +7795,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/d4x3_ffTPC0/index.html` line 39), under "Culadasa December 2020 Patreon Q&A No1"
 - [ ] **Paragraph:** "AMA session: December 2020 #1 · 1 h 42 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/d4x3_ffTPC0/index.html` line 42), under "Culadasa December 2020 Patreon Q&A No1"
+- [ ] **Paragraph:** "Play starts at 2:32, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/d4x3_ffTPC0/index.html` line 42), under "Culadasa December 2020 Patreon Q&A No1"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (1) · Stage Seven (3) · Stage Nine (1) · Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/d4x3_ffTPC0/index.html` line 42), under "Culadasa December 2020 Patreon Q&A No1"
 - [ ] **Section heading:** "Questions in this video 2"  
@@ -7761,6 +7807,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/e1kss-E0IKU/index.html` line 7)
 - [ ] **Paragraph:** "AMA video · 2017"  
   Library › Videos › video pages (`redesign-2/videos/e1kss-E0IKU/index.html` line 35); also on 1 more place (2 pages)
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa October 2017 Patreon Q&A"  
+  Library › Videos › video pages (`redesign-2/videos/e1kss-E0IKU/index.html` line 39), under "Culadasa October 2017 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: October 2017 · 1 h 22 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/e1kss-E0IKU/index.html` line 42), under "Culadasa October 2017 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (9) · Stage Five (5) · Stage Six (15) · Stage Seven (8) · Stage Eight (3) · Stage Nine (2) · Stage Ten (1)"  
@@ -7793,6 +7841,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/eL36yVnWcb8/index.html` line 39), under "Culadasa May 2020 Patreon Q&A Recording N°1"
 - [ ] **Paragraph:** "AMA session: May 2020 #1 · 2 h 1 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/eL36yVnWcb8/index.html` line 42), under "Culadasa May 2020 Patreon Q&A Recording N°1"
+- [ ] **Paragraph:** "Play starts at 2:54, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/eL36yVnWcb8/index.html` line 42), under "Culadasa May 2020 Patreon Q&A Recording N°1"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (2) · Stage Two (4) · Stage Three (3) · Stage Four (5) · Stage Five (4) · Stage Six (3) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/eL36yVnWcb8/index.html` line 42), under "Culadasa May 2020 Patreon Q&A Recording N°1"
 - [ ] **Page title (browser tab):** "Culadasa May 2021 Patreon Q&A No1 - Culadasa"  
@@ -7800,6 +7850,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Search description (hidden):** "Culadasa May 2021 Patreon Q&A No1: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/edd2fS8BRdM/index.html` line 7)
 - [ ] **Paragraph:** "AMA session: May 2021 #1 · 1 h 48 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/edd2fS8BRdM/index.html` line 42), under "Culadasa May 2021 Patreon Q&A No1"
+- [ ] **Paragraph:** "Play starts at 11:33, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/edd2fS8BRdM/index.html` line 42), under "Culadasa May 2021 Patreon Q&A No1"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (4) · Stage Six (2) · Stage Seven (1) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/edd2fS8BRdM/index.html` line 42), under "Culadasa May 2021 Patreon Q&A No1"
@@ -7811,6 +7863,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/ewiA5sh-otw/index.html` line 39), under "Culadasa January 2019 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: January 2019 · 1 h 28 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/ewiA5sh-otw/index.html` line 42), under "Culadasa January 2019 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 1:49, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/ewiA5sh-otw/index.html` line 42), under "Culadasa January 2019 Patreon Q&A"
 - [ ] **Page title (browser tab):** "The Nature of Ultimate Reality - Buddhist Wisdom meets Brain Science - Culadasa - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/fcWxNIsXd4M/index.html` line 6)
 - [ ] **Search description (hidden):** "The Nature of Ultimate Reality - Buddhist Wisdom meets Brain Science - Culadasa: Culadasa on video, with the full transcript."  
@@ -7819,6 +7873,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/fcWxNIsXd4M/index.html` line 35), under "The Nature of Ultimate Reality - Buddhist Wisdom meets Brain Science - Culadasa"
 - [ ] **Screen-reader label (hidden):** "Play: The Nature of Ultimate Reality - Buddhist Wisdom meets Brain Science - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/fcWxNIsXd4M/index.html` line 39), under "The Nature of Ultimate Reality - Buddhist Wisdom meets Brain Science - Culadasa"
+- [ ] **Paragraph:** "Play starts at 0:27, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/fcWxNIsXd4M/index.html` line 42), under "The Nature of Ultimate Reality - Buddhist Wisdom meets Brain Science - Culadasa"; also on 1 more place (2 pages)
 - [ ] **Page title (browser tab):** "Culadasa April 2021 Patreon Q&A No2 - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/fmn_lz7tGFc/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa April 2021 Patreon Q&A No2: Culadasa on video, with the questions asked and the full transcript."  
@@ -7826,6 +7882,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa April 2021 Patreon Q&A No2"  
   Library › Videos › video pages (`redesign-2/videos/fmn_lz7tGFc/index.html` line 39), under "Culadasa April 2021 Patreon Q&A No2"
 - [ ] **Paragraph:** "AMA session: April 2021 #2 · 1 h 29 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/fmn_lz7tGFc/index.html` line 42), under "Culadasa April 2021 Patreon Q&A No2"
+- [ ] **Paragraph:** "Play starts at 2:29, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/fmn_lz7tGFc/index.html` line 42), under "Culadasa April 2021 Patreon Q&A No2"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (2) · Stage Three (5) · Stage Four (4)"  
   Library › Videos › video pages (`redesign-2/videos/fmn_lz7tGFc/index.html` line 42), under "Culadasa April 2021 Patreon Q&A No2"
@@ -7836,6 +7894,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: 20190517 Culadasa Patreon Q&A"  
   Library › Videos › video pages (`redesign-2/videos/kGgpbE_etV8/index.html` line 39), under "20190517 Culadasa Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: May 17, 2019 · 1 h 32 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/kGgpbE_etV8/index.html` line 42), under "20190517 Culadasa Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 0:29, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/kGgpbE_etV8/index.html` line 42), under "20190517 Culadasa Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (4) · Stage Three (3) · Stage Four (2) · Stage Five (5) · Stage Seven (2)"  
   Library › Videos › video pages (`redesign-2/videos/kGgpbE_etV8/index.html` line 42), under "20190517 Culadasa Patreon Q&A"
@@ -7856,6 +7916,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa August 2020 Patreon Q&A N°1 Recording"  
   Library › Videos › video pages (`redesign-2/videos/kwyGPfavfFY/index.html` line 39), under "Culadasa August 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "AMA session: August 2020 #1 · 1 h 44 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/kwyGPfavfFY/index.html` line 42), under "Culadasa August 2020 Patreon Q&A N°1 Recording"
+- [ ] **Paragraph:** "Play starts at 1:15, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/kwyGPfavfFY/index.html` line 42), under "Culadasa August 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (2) · Stage Four (4) · Stage Five (2) · Stage Six (3) · Stage Seven (2) · Stage Eight (1) · Stage Nine (2) · Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/kwyGPfavfFY/index.html` line 42), under "Culadasa August 2020 Patreon Q&A N°1 Recording"
@@ -7897,6 +7959,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/nlB-Dk8MkVE/index.html` line 39), under "Culadasa July 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "AMA session: July 2020 #1 · 1 h 40 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/nlB-Dk8MkVE/index.html` line 42), under "Culadasa July 2020 Patreon Q&A N°1 Recording"
+- [ ] **Paragraph:** "Play starts at 1:35, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/nlB-Dk8MkVE/index.html` line 42), under "Culadasa July 2020 Patreon Q&A N°1 Recording"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/nlB-Dk8MkVE/index.html` line 42), under "Culadasa July 2020 Patreon Q&A N°1 Recording"
 - [ ] **Page title (browser tab):** "Engaged Compassion, Part 1; Gloucester MA, July 1, 2016 - Culadasa"  
@@ -7906,6 +7970,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: Engaged Compassion, Part 1; Gloucester MA, July 1, 2016"  
   Library › Videos › video pages (`redesign-2/videos/oge5XL_vdPw/index.html` line 39), under "Engaged Compassion, Part 1; Gloucester MA, July 1, 2016"
 - [ ] **Paragraph:** "25 January 2017 · 1 h 36 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/oge5XL_vdPw/index.html` line 42), under "Engaged Compassion, Part 1; Gloucester MA, July 1, 2016"
+- [ ] **Paragraph:** "Play starts at 1:22, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/oge5XL_vdPw/index.html` line 42), under "Engaged Compassion, Part 1; Gloucester MA, July 1, 2016"
 - [ ] **Page title (browser tab):** "Culadasa April 2020 Patreon Q&A Recording - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/omNF2wQYVxs/index.html` line 6)
@@ -7923,6 +7989,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/pYZ7kiIbLWs/index.html` line 7)
 - [ ] **Paragraph:** "AMA session: May 2018 · 1 h 28 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/pYZ7kiIbLWs/index.html` line 42), under "Culadasa May 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 3:04, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/pYZ7kiIbLWs/index.html` line 42), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Four (1) · Stage Six (4) · Stage Seven (13) · Stage Eight (10) · Stage Nine (2) · Stage Ten (4)"  
   Library › Videos › video pages (`redesign-2/videos/pYZ7kiIbLWs/index.html` line 42), under "Culadasa May 2018 Patreon Q&A"
 - [ ] **Page title (browser tab):** "Culadasa January 2021 Patreon Q&A No2 - Culadasa"  
@@ -7932,6 +8000,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Screen-reader label (hidden):** "Play: Culadasa January 2021 Patreon Q&A No2"  
   Library › Videos › video pages (`redesign-2/videos/qIuZg6jBNsM/index.html` line 39), under "Culadasa January 2021 Patreon Q&A No2"
 - [ ] **Paragraph:** "AMA session: January 2021 #2 · 1 h 24 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/qIuZg6jBNsM/index.html` line 42), under "Culadasa January 2021 Patreon Q&A No2"
+- [ ] **Paragraph:** "Play starts at 2:11, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/qIuZg6jBNsM/index.html` line 42), under "Culadasa January 2021 Patreon Q&A No2"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (3) · Stage Two (3) · Stage Four (1) · Stage Five (1)"  
   Library › Videos › video pages (`redesign-2/videos/qIuZg6jBNsM/index.html` line 42), under "Culadasa January 2021 Patreon Q&A No2"
@@ -8007,13 +8077,19 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 39), under "Culadasa November 2018 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: November 2018 · 1 h 42 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 42), under "Culadasa November 2018 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 2:12, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 42), under "Culadasa November 2018 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (2) · Stage Three (2) · Stage Four (8) · Stage Five (16) · Stage Six (17) · Stage Seven (5) · Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/urCb5Ryp8SU/index.html` line 42), under "Culadasa November 2018 Patreon Q&A"
 - [ ] **Page title (browser tab):** "Culadasa December 2017 Patreon Q&A - Culadasa"  
   Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 6)
 - [ ] **Search description (hidden):** "Culadasa December 2017 Patreon Q&A: Culadasa on video, with the questions asked and the full transcript."  
   Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 7)
+- [ ] **Screen-reader label (hidden):** "Play: Culadasa December 2017 Patreon Q&A"  
+  Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 39), under "Culadasa December 2017 Patreon Q&A"
 - [ ] **Paragraph:** "AMA session: December 2017 · 1 h 59 min · Open on YouTube ↗ · Transcript ↓"  
+  Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 42), under "Culadasa December 2017 Patreon Q&A"
+- [ ] **Paragraph:** "Play starts at 2:31, where he begins the first question or subject. Play from the very beginning"  
   Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 42), under "Culadasa December 2017 Patreon Q&A"
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Two (4) · Stage Three (2) · Stage Four (11) · Stage Six (1) · Stage Seven (3) · Stage Eight (1) · Stage Nine (1) · Stage Ten (4)"  
   Library › Videos › video pages (`redesign-2/videos/uuBr-5G0zoE/index.html` line 42), under "Culadasa December 2017 Patreon Q&A"
@@ -8041,6 +8117,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
   Library › Videos › video pages (`redesign-2/videos/z2aOw9Uhc-w/index.html` line 39), under "Culadasa November 2020 Patreon Q&A No3"
 - [ ] **Paragraph:** "AMA session: November 2020 #3 · 2 h 1 min · Open on YouTube ↗ · Transcript ↓"  
   Library › Videos › video pages (`redesign-2/videos/z2aOw9Uhc-w/index.html` line 42), under "Culadasa November 2020 Patreon Q&A No3"
+- [ ] **Paragraph:** "Play starts at 2:14, where he begins the first question or subject. Play from the very beginning"  
+  Library › Videos › video pages (`redesign-2/videos/z2aOw9Uhc-w/index.html` line 42), under "Culadasa November 2020 Patreon Q&A No3"
 - [ ] **Paragraph:** "On the ten stages pages: Stage Two (6) · Stage Three (9) · Stage Four (6) · Stage Five (5) · Stage Six (9) · Stage Seven (6) · Stage Eight (2) · Stage Nine (1) · Stage Ten (1)"  
   Library › Videos › video pages (`redesign-2/videos/z2aOw9Uhc-w/index.html` line 42), under "Culadasa November 2020 Patreon Q&A No3"
 - [ ] **Page title (browser tab):** "February 2019 Culadasa Patreon Q&A catch-up - Culadasa"  
@@ -8054,7 +8132,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Two (2) · Stage Three (1) · Stage Four (6) · Stage Five (4) · Stage Six (1) · Stage Seven (2) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/zRa9I0ZkdKM/index.html` line 42), under "February 2019 Culadasa Patreon Q&A catch-up"
 
-## Messages shown by the search and map scripts (90)
+## Messages shown by the search and map scripts (103)
 
 These appear while using Topics search and the Teachers map; they are not in the page files.
 
@@ -8106,108 +8184,134 @@ These appear while using Topics search and the Teachers map; they are not in the
   `redesign-2/assets/topics.js` line 29
 - [ ] "avidya"  
   `redesign-2/assets/topics.js` line 29
+- [ ] "practise"  
+  `redesign-2/assets/topics.js` line 30
+- [ ] "during morning evening nothing something anything everything always perhaps besides sometimes towards series species means news"  
+  `redesign-2/assets/topics.js` line 50
 - [ ] "AMA videos"  
-  `redesign-2/assets/topics.js` line 47
+  `redesign-2/assets/topics.js` line 75
 - [ ] "The Book"  
-  `redesign-2/assets/topics.js` line 47
+  `redesign-2/assets/topics.js` line 75
 - [ ] "a an the and or but of to in on at for with from by as is are was were be been am it its this that these those what which"  
-  `redesign-2/assets/topics.js` line 86
+  `redesign-2/assets/topics.js` line 114
 - [ ] "how why when where who whom do does did doing i you he she we they me my your his her our their can could would should"  
-  `redesign-2/assets/topics.js` line 87
+  `redesign-2/assets/topics.js` line 115
 - [ ] "will about if not no so there here than then just very into out up any some all more most such have has had"  
-  `redesign-2/assets/topics.js` line 88
+  `redesign-2/assets/topics.js` line 116
+- [ ] "while during each every between also much many them us keep get got really"  
+  `redesign-2/assets/topics.js` line 117
 - [ ] "Said in"  
-  `redesign-2/assets/topics.js` line 192
+  `redesign-2/assets/topics.js` line 268
 - [ ] "of the next"  
-  `redesign-2/assets/topics.js` line 192
+  `redesign-2/assets/topics.js` line 268
 - [ ] "Type a word or a question, or choose one from the cloud."  
-  `redesign-2/assets/topics.js` line 212
+  `redesign-2/assets/topics.js` line 288
 - [ ] "Type at least two letters."  
-  `redesign-2/assets/topics.js` line 213
-- [ ] "The exact words “"  
-  `redesign-2/assets/topics.js` line 230
-- [ ] "” are not in the teachings, so these are passages where"  
-  `redesign-2/assets/topics.js` line 230
+  `redesign-2/assets/topics.js` line 289
+- [ ] "Videos: none has"  
+  `redesign-2/assets/topics.js` line 320
+- [ ] "the exact words"  
+  `redesign-2/assets/topics.js` line 320
+- [ ] "all the words close together"  
+  `redesign-2/assets/topics.js` line 320
+- [ ] "this is the one"  
+  `redesign-2/assets/topics.js` line 321
+- [ ] "these are the"  
+  `redesign-2/assets/topics.js` line 321
 - [ ] "all appear close together."  
-  `redesign-2/assets/topics.js` line 230
+  `redesign-2/assets/topics.js` line 322
+- [ ] "” is said close to"  
+  `redesign-2/assets/topics.js` line 323
+- [ ] "all but one of"  
+  `redesign-2/assets/topics.js` line 323
+- [ ] "The exact words “"  
+  `redesign-2/assets/topics.js` line 324
+- [ ] "” are not in the teachings."  
+  `redesign-2/assets/topics.js` line 324
+- [ ] "The exact words “"  
+  `redesign-2/assets/topics.js` line 325
+- [ ] "” are not in the teachings, so these are passages"  
+  `redesign-2/assets/topics.js` line 325
+- [ ] "all appear close together."  
+  `redesign-2/assets/topics.js` line 325
 - [ ] "Still searching…"  
-  `redesign-2/assets/topics.js` line 230
+  `redesign-2/assets/topics.js` line 325
 - [ ] ", most relevant first."  
-  `redesign-2/assets/topics.js` line 230
+  `redesign-2/assets/topics.js` line 325
 - [ ] "Searching the video transcripts and the book…"  
-  `redesign-2/assets/topics.js` line 231
+  `redesign-2/assets/topics.js` line 326
 - [ ] "No mentions of “"  
-  `redesign-2/assets/topics.js` line 231
+  `redesign-2/assets/topics.js` line 326
 - [ ] "Press Clear to see"  
-  `redesign-2/assets/topics.js` line 231
+  `redesign-2/assets/topics.js` line 326
 - [ ] "across the site."  
-  `redesign-2/assets/topics.js` line 231
+  `redesign-2/assets/topics.js` line 326
 - [ ] "Try a shorter or different word."  
-  `redesign-2/assets/topics.js` line 231
+  `redesign-2/assets/topics.js` line 326
 - [ ] "Open the video page"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 332
 - [ ] "Open the video page"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 332
 - [ ] "Open the page"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 332
 - [ ] "Open the recording"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 332
 - [ ] "About the book"  
-  `redesign-2/assets/topics.js` line 237
+  `redesign-2/assets/topics.js` line 332
 - [ ] "">Open the video page:"  
-  `redesign-2/assets/topics.js` line 239
+  `redesign-2/assets/topics.js` line 334
 - [ ] "its questions and transcript"  
-  `redesign-2/assets/topics.js` line 239
+  `redesign-2/assets/topics.js` line 334
 - [ ] "its transcript"  
-  `redesign-2/assets/topics.js` line 239
+  `redesign-2/assets/topics.js` line 334
 - [ ] "more questions in this video"  
-  `redesign-2/assets/topics.js` line 245
+  `redesign-2/assets/topics.js` line 340
 - [ ] "In the recording:"  
-  `redesign-2/assets/topics.js` line 245
+  `redesign-2/assets/topics.js` line 340
 - [ ] "Select a title to see where it’s mentioned."  
-  `redesign-2/assets/topics.js` line 265
+  `redesign-2/assets/topics.js` line 360
 - [ ] "Show all"  
-  `redesign-2/assets/topics.js` line 270
+  `redesign-2/assets/topics.js` line 365
 - [ ] "Show fewer"  
-  `redesign-2/assets/topics.js` line 270
+  `redesign-2/assets/topics.js` line 365
 - [ ] "Establishing a practice"  
-  `redesign-2/assets/topics.js` line 277
+  `redesign-2/assets/topics.js` line 372
 - [ ] "Overcoming mind-wandering"  
-  `redesign-2/assets/topics.js` line 277
+  `redesign-2/assets/topics.js` line 372
 - [ ] "Overcoming forgetting"  
-  `redesign-2/assets/topics.js` line 277
+  `redesign-2/assets/topics.js` line 372
 - [ ] "Overcoming gross distraction and strong dullness"  
-  `redesign-2/assets/topics.js` line 277
+  `redesign-2/assets/topics.js` line 372
 - [ ] "Overcoming subtle dullness and increasing mindfulness"  
-  `redesign-2/assets/topics.js` line 278
+  `redesign-2/assets/topics.js` line 373
 - [ ] "Subduing subtle distractions"  
-  `redesign-2/assets/topics.js` line 278
+  `redesign-2/assets/topics.js` line 373
 - [ ] "Unifying the mind"  
-  `redesign-2/assets/topics.js` line 278
+  `redesign-2/assets/topics.js` line 373
 - [ ] "Pacifying the senses"  
-  `redesign-2/assets/topics.js` line 278
+  `redesign-2/assets/topics.js` line 373
 - [ ] "Calming the intensity of meditative joy"  
-  `redesign-2/assets/topics.js` line 279
+  `redesign-2/assets/topics.js` line 374
 - [ ] "Tranquility and equanimity"  
-  `redesign-2/assets/topics.js` line 279
+  `redesign-2/assets/topics.js` line 374
 - [ ] "On this site"  
-  `redesign-2/assets/topics.js` line 287
+  `redesign-2/assets/topics.js` line 382
 - [ ] "- a video to start with, and all of Culadasa’s teachings on this stage →"  
-  `redesign-2/assets/topics.js` line 296
+  `redesign-2/assets/topics.js` line 391
 - [ ] "- a video to start with, and all of Culadasa’s teachings on the topic →"  
-  `redesign-2/assets/topics.js` line 300
+  `redesign-2/assets/topics.js` line 395
 - [ ] "ten-stages/"> The ten stages  - each stage with a video to start with, and all of Culadasa’s teachings on the stage →"  
-  `redesign-2/assets/topics.js` line 301
+  `redesign-2/assets/topics.js` line 396
 - [ ] "The Mind Illuminated - in the book"  
-  `redesign-2/assets/topics.js` line 367
+  `redesign-2/assets/topics.js` line 470
 - [ ] "Not on this site: find it in your copy ·"  
-  `redesign-2/assets/topics.js` line 367
+  `redesign-2/assets/topics.js` line 470
 - [ ] "first edition, 2015"  
-  `redesign-2/assets/topics.js` line 367
+  `redesign-2/assets/topics.js` line 470
 - [ ] "places, by page:"  
-  `redesign-2/assets/topics.js` line 375
+  `redesign-2/assets/topics.js` line 478
 - [ ] "The teachings could not be loaded. Please reload the page."  
-  `redesign-2/assets/topics.js` line 471
+  `redesign-2/assets/topics.js` line 574
 - [ ] "sample teacher"  
   `redesign-2/assets/teachers.js` line 34
 - [ ] "teachers shown."  

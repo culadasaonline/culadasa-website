@@ -161,15 +161,96 @@ the median (4 to 58).
   `tools/build_redesign.py`. Chosen by Claude, 29 Dec 2026.
 - **Start here.** Two of the six videos changed after reading their chapters. Step 2, "Prepare for each sit", showed a
   71-minute talk that opens on nāma and rūpa and never reaches the six preparations; it now shows his answer on
-  motivation, the first of the preparations, in the May 2020 Q&A from 40:31 (seven and a half minutes). No video
+  motivation, the first of the preparations, in the May 2020 Q&A from 40:31 (seven and a half minutes; 40:46 since the play points). No video
   teaches all six preparations; the handout beside it does. Step 7, "Ask your question", started the April 2018
   catch-up at 0:00, with seven minutes of greetings; it now starts at 7:19, the first question. The other four are
   short talks on one subject and start at the beginning. Chosen by Claude; the teachers approve Start here.
 
+## Where to press play in each chapter (30 Dec 2026)
+
+Asked for by D on 30 Dec 2026: when someone presses play, he should be starting on the question or the subject, not
+on a title sequence, greetings, a remark to the audience or the end of the previous answer. D's example of a good
+start: "so David has asked a question about dullness…".
+
+A chapter starts on a caption marker, and the readers tended to put it at the marker before the change of subject, so
+a chapter often opens with a few seconds of something else. Each chapter that is not housekeeping (1,283 of the 1,445)
+now also has a **play point**: the exact words at which he begins to introduce or read the question, or begins the
+subject.
+
+**How the play points were found.**
+
+1. `tools/chapters_play.py prepare` cut, for every such chapter, the transcript from one caption marker before the
+   chapter's start to three minutes after it, with the caption times left in.
+2. Two readers, different models, each read all 1,283 and gave the first seven words of the play point, copied
+   exactly. Neither saw the other's answers. Their instructions are `tools/chapters_play_brief.md`: a lead-in that
+   names the questioner stays in ("okay, the next question is from David"); titles, music, greetings, thanks, the
+   close of the previous answer, looking for the next question, and remarks on sound, camera, chat or time are left
+   out.
+3. `tools/chapters_play.py check` confirmed every answer for both readings: 1,283 answered, 0 missing, 0 whose words
+   are not in the transcript at that place.
+4. `tools/chapters_play.py merge` compared them by the number of words between the two points:
+
+   | Words apart | Chapters |
+   |---|---|
+   | 0 (the same words) | 665 |
+   | 1 to 5 | 317 |
+   | 6 to 12 | 132 |
+   | 13 to 30 | 106 |
+   | 31 to 80 | 57 |
+   | over 80 | 6 |
+
+   **Rule:** two points within 12 words of each other name the same start, and the later one is taken (1,114
+   chapters). Chosen by Claude after reading 30 of the 6-to-12 group: the earlier point was a transitional word or two
+   ("okay, all right, um") before the same sentence.
+5. Claude read the transcript at all 169 chapters where the readings were more than 12 words apart and chose one for
+   each: the second reader's in 156, the first reader's in 13. The first reader, the smaller model, tended to start on
+   greetings, on checking who was present or on the tail of the previous answer; the second on the question itself.
+   Each choice and its reason is in `tools/data/chapters_play_decisions.json`.
+6. Claude then read the play point of each of the 90 places the thirty pages offer and moved two that the readers
+   had agreed on, where an exchange of good mornings came between naming the questioner and the question (recorded in
+   the same file). Total: 1,112 from both readings, 171 by hand.
+
+The result is `tools/data/chapters_play.json`: for each chapter the words, their position in the transcript and the
+estimated second.
+
+**The second is an estimate.** The repository's transcripts have a time about every 11 seconds, not for every word.
+The second for a play point is worked out from where its words fall between the caption time before and the one after
+(`seconds()` in `tools/chapters_play.py`), and play starts 2 seconds before that (`PLAY_EARLY` in
+`tools/build_chapters.py`) so that his first word is not cut off. It can be a few seconds early or late. Exact times
+need the original caption files, which have a time for every word and are not in this repository.
+
+**What it changed.** The play point is later than the chapter's start by a median of 5.6 seconds: 5 seconds or more
+in 700 chapters, 15 or more in 163, 30 or more in 27 (the longest, 66).
+
+- **The video to start with, and the two other places to start**, on the thirty stage and topic pages, start at the
+  play point (`pick()` in `tools/chapter_pick.py`). 22 of the 90 moved 10 seconds or more later; the largest, 31
+  seconds (Dullness: past the end of the previous answer to "a question by …").
+- **Start here.** Step 2 starts at 40:46 instead of 40:31, step 7 at 7:27 instead of 7:19.
+- **Search.** A place in a video starts at the part's play point when the searched words are first said within 90
+  seconds after it, so the listener hears the question from its first words (`places()` in
+  `redesign/assets/topics.js`; `ch` in the published transcripts now carries start, end and play point).
+- **The full lists on stage and topic pages.** The first moment inside a chapter tagged with that stage or topic
+  starts at the chapter's play point when that is at most 90 seconds before it (`SNAP` in `tools/build_redesign.py`).
+- **Every video played from its beginning** starts at the play point of its first chapter that is not housekeeping
+  (`first_play()`): 112 of the 138 video tiles on the site now carry a start. The latest is the May 2021 Q&A, 11:33,
+  after his update on his health and how questions will be taken. Where ten seconds or more are passed over, the
+  video's own page says "Play starts at …, where he begins the first question or subject" and offers "Play from the
+  very beginning" (51 pages).
+
+90 seconds, 12 words and 2 seconds were chosen by Claude, 30 Dec 2026.
+
+**Not changed.** The other moments in the full lists (they start where the words are said), the 441 question times
+in the AMA videos (made by a person; 282 are within 5 seconds of a play point), and the chapter boundaries themselves.
+
+**Checks.** Format as above. Claude read the words at all 90 offered places: each opens on the question's lead-in,
+the question or the subject. Ten pages and four searches were opened at desktop width and on an iPhone 13: no
+sideways scroll, no script errors, the players carry the new starts, and "Play from the very beginning" starts at
+0:00. **Not checked:** the sound itself. This workspace cannot reach YouTube, so no start was listened to.
+
 ## Known limits
 
 - The source is YouTube's automatic captions: no punctuation, no speaker names, misheard Pāli.
-- Times are the caption markers, about 11 seconds apart, so a start can be a few seconds early.
+- Chapter boundaries are caption markers, about 11 seconds apart. Play points are estimated between two markers and can be a few seconds early or late (see "Where to press play in each chapter").
 - The tags are three readers' judgement, all of them models, not the teachers'. The checks made on them are listed below.
 
 ## The run (29 Dec 2026)
