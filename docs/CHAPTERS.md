@@ -142,5 +142,11 @@ the median (4 to 58).
 - **Stage tags:** of 273 stage tags, 175 are on chapters whose transcript names that stage by number and 98 are on
   chapters that teach the stage without naming it (the four-step transition for Stage 1, for example), which the word
   count could not find. The 21 chapters tagged Stage 1 or Stage 10 were read through by label and summary and fit.
-- **Not checked:** the topic tags have not been compared with a person's judgement, and no talk without questions has
-  had its boundaries checked by hand. Both are for the teachers' review of the starting videos the chapters produce.
+- **Boundaries in the talks, read by hand (30 Dec 2026):** the 38 talks have no list of times to check against. Claude
+  read the transcript either side of 20 of their 256 boundaries, drawn at random. All 20 fall where he, or the
+  interviewer, changes subject. About half land a few words to fifteen seconds before the new subject's first
+  sentence, since a boundary can only sit on a caption marker and the readers tended to place it at the marker before.
+  None was in the wrong place. The five chosen chapters that come from talks were read at both ends too: each starts
+  within about twenty seconds of where he takes the subject up (see "How the video to start with is chosen").
+- **Not checked, and only a person can:** whether the topic tags match a teacher's judgement, and whether each chosen
+  chapter is the best way into its subject. The other 236 boundaries in the talks have not been read.
