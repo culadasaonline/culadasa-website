@@ -1,13 +1,25 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:07:44",
-    "kind": "question_and_answer",
-    "label": "What rebirth is: Abhidharma theory and a deeper understanding",
-    "summary": "Answering a question cut off before the clip begins, he rejects the Abhidharma theory of a last moment of consciousness triggering the first of a new life, and says that in oneness the propensities continue like a wave's water in the ocean or a whirlpool's energy further down the river, not as a self born again and again.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["rebirth", "Abhidharma", "karmic propensities", "interconnectedness", "reincarnation"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:07:44",
+  "kind": "question_and_answer",
+  "label": "What rebirth is: Abhidharma theory and a deeper understanding",
+  "summary": "Answering a question cut off before the clip begins, he rejects the Abhidharma theory of a last moment of consciousness triggering the first of a new life, and says that in oneness the propensities continue like a wave's water in the ocean or a whirlpool's energy further down the river, not as a self born again and again.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "rebirth",
+   "Abhidharma",
+   "karmic propensities",
+   "interconnectedness",
+   "reincarnation"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

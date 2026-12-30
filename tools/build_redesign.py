@@ -15,6 +15,7 @@ from urllib.parse import quote_plus
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 from spelling import fix_spelling
+import chapter_pick
 
 import json, re, html, pathlib, datetime, urllib.parse, shutil, sys, unicodedata
 
@@ -601,20 +602,20 @@ _CHAPTERS = json.loads((D / 'chapters.json').read_text())['videos'] if (D / 'cha
 def stay_marks(key, val):
     """For a stage or topic page's full list of moments (D, 29 Dec 2026; docs/CHAPTERS.md): a function that, given a video
     and its moments, says beside which moment to note how long he stays on the subject from there. That is the first
-    moment inside each chapter tagged with the stage or topic, when at least two minutes of the chapter remain."""
+    moment inside each chapter tagged with the stage or topic, when at least two minutes remain of the stretch on it that
+    the chapter is part of (chapter_pick.run)."""
     def marks(vid, ms):
         out, used = {}, set()
         allc = _CHAPTERS.get(vid, [])
-        on = lambda c: c['kind'] != 'housekeeping' and val in c[key]
         for t, _ in ms:
             for i, c in enumerate(allc):
-                if i not in used and on(c) and c['s'] <= t < c['e']:
+                if i not in used and chapter_pick.touches(c, key, val) and c['s'] <= t < c['e']:
                     used.add(i)
-                    j = i   # he may go on with it in the chapters that follow: measured to the end of that run (30 Dec 2026)
-                    while j < len(allc) - 1 and on(allc[j + 1]):
-                        j += 1
-                    if allc[j]['e'] - t >= 120:
-                        out[t] = round((allc[j]['e'] - t) / 60)
+                    # he may go on with it in the chapters that follow: measured to the end of that stretch (30 Dec 2026),
+                    # which ends with a chapter of which it is a main subject (chapter_pick.run)
+                    last = chapter_pick.run(allc, c, key, val)[1]
+                    if chapter_pick.stays_on(last, key, val) and last['e'] - t >= 120:
+                        out[t] = round((last['e'] - t) / 60)
         return out
     return marks
 

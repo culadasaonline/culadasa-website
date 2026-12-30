@@ -1,227 +1,480 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:49",
-    "kind": "housekeeping",
-    "label": "Welcome and greetings",
-    "summary": "He greets the group, notes some new faces and says there are interesting questions to get through.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:49",
-    "end": "0:05:53",
-    "kind": "question_and_answer",
-    "label": "Flashes of light and blurry vision after sitting",
-    "summary": "He agrees the flashes and vibrating light are pacification of the senses, says such effects can persist after a sit just as the inner sound does, assures the questioner that meditation cannot harm vision, and suggests seeing an ophthalmologist to rule out a coincidental retinal problem and end the worry.",
-    "topics": [],
-    "stages": [8],
-    "subjects": ["pacification of the senses", "illumination phenomenon", "inner sound", "worry and rumination"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:05:53",
-    "end": "0:11:24",
-    "kind": "question_and_answer",
-    "label": "Afternoon dullness in daily life and aversion to it",
-    "summary": "He says to meet afternoon drowsiness mindfully and with acceptance, change meal times, use the Stage Four antidotes to catch dullness at its earliest onset even though the cause differs from meditation, and let go of the aversion that makes it worse.",
-    "topics": ["dullness", "daily-life"],
-    "stages": [4],
-    "subjects": ["circadian rhythm", "progressive dullness", "aversion", "antidotes to dullness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:11:24",
-    "end": "0:18:34",
-    "kind": "question_and_answer",
-    "label": "Resuming after a practice gap: insight versus intellectual understanding",
-    "summary": "Taking up a questioner's phrase 'crystallized insight', he explains that insight is an understanding that has become part of how you continuously perceive, unlike intellectual knowledge that must be called up, which is why practice resumes where it left off after a break.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["intellectual understanding", "emptiness", "no-self", "break in practice"],
-    "confidence": "medium",
-    "note": "He begins reading the next part of the question in the last words of the 0:18:34 line, and comments on it briefly before the new question itself at about 0:18:56."
-  },
-  {
-    "start": "0:18:34",
-    "end": "0:22:32",
-    "kind": "question_and_answer",
-    "label": "Why prefer a meditative state over any other state?",
-    "summary": "He says the insight and awakening project is not about reaching more pleasant states, which drugs or training can also give, but about a global perceptual shift that replaces deluded mental states with wisdom so the mind responds stably and with deep well-being whatever happens.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["meditative states", "perceptual shift", "wisdom", "well-being"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:22:32",
-    "end": "0:26:16",
-    "kind": "question_and_answer",
-    "label": "What is wrong about suffering?",
-    "summary": "He says pain itself is useful and necessary, but most human suffering is generated and amplified by the mind and then spread to others, and that understanding its nature and causes is what the noble truths are about.",
-    "topics": ["pain"],
-    "stages": [],
-    "subjects": ["suffering", "Four Noble Truths", "Eckhart Tolle", "pain body"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:26:16",
-    "end": "0:28:44",
-    "kind": "question_and_answer",
-    "label": "Hold the questions and let them answer themselves",
-    "summary": "He advises not to work out these questions by logic and analysis but to hold them while observing different states and the coming and going of suffering, since an analysed answer is only another intellectual understanding to put on the shelf.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["inquiry", "intellectual understanding"],
-    "confidence": "medium",
-    "note": "This is the closing advice on the two preceding questions and could be read as the end of the suffering chapter."
-  },
-  {
-    "start": "0:28:44",
-    "end": "0:30:17",
-    "kind": "question_and_answer",
-    "label": "A fresh start after an interruption shows things anew",
-    "summary": "Without wanting to encourage breaks, he says that coming back to practice after an interruption often gives a clearer perception of things that routine perceptual habits had obscured.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["break in practice", "perceptual habits"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:30:17",
-    "end": "0:37:54",
-    "kind": "question_and_answer",
-    "label": "Do thoughts matter? The power and problem of symbolic thought",
-    "summary": "In dialogue with the questioner he explains that verbal thought is symbolic and an extremely powerful tool, like mathematics, but becomes a problem when it runs uncontrolled and spins stories, so meditation aims not to stop thought but to bring the thinking mechanism under intentional control.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["symbolic thought", "language", "discursive thought", "stopping thought"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:37:54",
-    "end": "0:41:48",
-    "kind": "question_and_answer",
-    "label": "Stage Seven practice: exploring symbolic versus non-symbolic thought",
-    "summary": "He recommends the Stage Seven exploration of non-symbolic versus symbolic thought, saying thought is an after-the-fact symbolic systematization of a process already under way, and that pre-symbolic thought is more fluid and creative than thought fixed in words and syntax.",
-    "topics": [],
-    "stages": [7],
-    "subjects": ["non-symbolic thought", "symbolic thought", "concepts"],
-    "confidence": "medium",
-    "note": "He turns to the Stage Seven practice in the last words of the 0:37:54 line; it continues the same answer on thought."
-  },
-  {
-    "start": "0:41:48",
-    "end": "0:44:31",
-    "kind": "question_and_answer",
-    "label": "Letting go and the automatic drive to stay alive",
-    "summary": "He says the deeply embedded mechanism that keeps us alive stays and can be relied on when we let go, but it need no longer be taken as something real or allowed to drive us through mindless compulsions.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["letting go", "survival instinct", "compulsions"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:44:31",
-    "end": "0:48:43",
-    "kind": "question_and_answer",
-    "label": "Do our discoveries about mind apply to others? Theory of mind",
-    "summary": "He explains theory of mind, by which we attribute minds to others and read them by extrapolating from our own, and says deeper insight into our own minds makes that reading far more accurate though it still rests on observable behaviour.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["theory of mind", "other minds", "projection"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:43",
-    "end": "0:54:10",
-    "kind": "question_and_answer",
-    "label": "Another way of knowing others: direct mind-to-mind connection",
-    "summary": "He offers his own view that everything in the mental realm is as interconnected as everything physical, so there is a mind-to-mind communication not dependent on the senses, something subtler than mirror neurons, which still need sensory input.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["interconnectedness", "mind-to-mind communication", "mirror neurons", "intuition"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:54:10",
-    "end": "0:57:15",
-    "kind": "question_and_answer",
-    "label": "Non-duality of mind and matter",
-    "summary": "He explains that mind and matter are the same stuff, appearing as matter from the outside and as mind from the inside, so mind should be as interconnected as the material world, and calls this his own working description.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["non-duality of mind and matter", "interconnectedness"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:57:15",
-    "end": "1:04:49",
-    "kind": "question_and_answer",
-    "label": "Is insight knowledge experimental and inductive?",
-    "summary": "He says insight knowledge must be experiential and then experimental, growing like any knowledge by testing induced hypotheses against cases where they fail, so that awakening is a continuing revision of the fundamental assumptions of one's worldview, such as being a separate self.",
-    "topics": ["insight", "awakening"],
-    "stages": [],
-    "subjects": ["induction", "experiential knowledge", "worldview", "delusion", "separate self"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:04:49",
-    "end": "1:08:07",
-    "kind": "question_and_answer",
-    "label": "How insight knowledge becomes a priori",
-    "summary": "He resolves the apparent conflict by taking a process view: an understanding validated in experience becomes the a priori assumption brought to every later moment, until a better one replaces it.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["a priori knowledge", "a posteriori", "fundamental assumptions"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:08:07",
-    "end": "1:14:39",
-    "kind": "question_and_answer",
-    "label": "Are supramundane insights necessary truths? Ultimate reality and models",
-    "summary": "Asked whether supramundane insights are necessary truths like two plus two, he says there is an ultimate reality independent of his experience, but all he can ever know is his mind's crude model of it, brought incrementally closer by testing it against experience.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["ultimate reality", "absolute truth", "supramundane insight", "models of reality", "rationalism"],
-    "confidence": "medium",
-    "note": "The chapter opens with a pause for comments before the questioner restates the question at about 1:08:29; the captions of the questioner are hard to follow."
-  },
-  {
-    "start": "1:14:39",
-    "end": "1:24:30",
-    "kind": "question_and_answer",
-    "label": "Using meditation with depression: turn attention outward",
-    "summary": "To a practitioner whose attention keeps going to depressed mood, he says attention cannot hold a global feeling without picking it apart into self-referential stories that feed it, so leave the feeling in awareness, place attention on things and people outside yourself, and whatever you do, do something.",
-    "topics": ["attention-and-awareness", "daily-life"],
-    "stages": [],
-    "subjects": ["depression", "self-clinging", "papañca", "rumination", "self-referential thought"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:24:30",
-    "end": "1:31:25",
-    "kind": "question_and_answer",
-    "label": "When depression returns: acceptance instead of resistance",
-    "summary": "On being pulled back into depression, he says the part of the mind that resists its return creates more suffering, that the acceptance learned with dullness and distraction applies fully here, and that practising with the expectation of relief is itself a form of resistance.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["depression", "resistance", "acceptance", "expectation", "panic attacks"],
-    "confidence": "medium",
-    "note": "The follow-up continues the same subject; the boundary is where the questioner says the depression keeps coming back."
-  },
-  {
-    "start": "1:31:25",
-    "end": "1:32:17",
-    "kind": "housekeeping",
-    "label": "Closing and farewell",
-    "summary": "He says he has been through all the questions, invites any last comments, and says goodbye until the session in two weeks.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:49",
+  "kind": "housekeeping",
+  "label": "Welcome and greetings",
+  "summary": "He greets the group, notes some new faces and says there are interesting questions to get through.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:49",
+  "end": "0:05:53",
+  "kind": "question_and_answer",
+  "label": "Flashes of light and blurry vision after sitting",
+  "summary": "He agrees the flashes and vibrating light are pacification of the senses, says such effects can persist after a sit just as the inner sound does, assures the questioner that meditation cannot harm vision, and suggests seeing an ophthalmologist to rule out a coincidental retinal problem and end the worry.",
+  "topics": [],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "pacification of the senses",
+   "illumination phenomenon",
+   "inner sound",
+   "worry and rumination"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   8
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:53",
+  "end": "0:11:24",
+  "kind": "question_and_answer",
+  "label": "Afternoon dullness in daily life and aversion to it",
+  "summary": "He says to meet afternoon drowsiness mindfully and with acceptance, change meal times, use the Stage Four antidotes to catch dullness at its earliest onset even though the cause differs from meditation, and let go of the aversion that makes it worse.",
+  "topics": [
+   "dullness",
+   "daily-life"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "circadian rhythm",
+   "progressive dullness",
+   "aversion",
+   "antidotes to dullness"
+  ],
+  "confidence": "high",
+  "main": [
+   "dullness",
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:11:24",
+  "end": "0:18:34",
+  "kind": "question_and_answer",
+  "label": "Resuming after a practice gap: insight versus intellectual understanding",
+  "summary": "Taking up a questioner's phrase 'crystallized insight', he explains that insight is an understanding that has become part of how you continuously perceive, unlike intellectual knowledge that must be called up, which is why practice resumes where it left off after a break.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "intellectual understanding",
+   "emptiness",
+   "no-self",
+   "break in practice"
+  ],
+  "confidence": "medium",
+  "note": "He begins reading the next part of the question in the last words of the 0:18:34 line, and comments on it briefly before the new question itself at about 0:18:56.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:18:34",
+  "end": "0:22:32",
+  "kind": "question_and_answer",
+  "label": "Why prefer a meditative state over any other state?",
+  "summary": "He says the insight and awakening project is not about reaching more pleasant states, which drugs or training can also give, but about a global perceptual shift that replaces deluded mental states with wisdom so the mind responds stably and with deep well-being whatever happens.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "meditative states",
+   "perceptual shift",
+   "wisdom",
+   "well-being"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:22:32",
+  "end": "0:26:16",
+  "kind": "question_and_answer",
+  "label": "What is wrong about suffering?",
+  "summary": "He says pain itself is useful and necessary, but most human suffering is generated and amplified by the mind and then spread to others, and that understanding its nature and causes is what the noble truths are about.",
+  "topics": [
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "suffering",
+   "Four Noble Truths",
+   "Eckhart Tolle",
+   "pain body"
+  ],
+  "confidence": "high",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "pain"
+  ]
+ },
+ {
+  "start": "0:26:16",
+  "end": "0:28:44",
+  "kind": "question_and_answer",
+  "label": "Hold the questions and let them answer themselves",
+  "summary": "He advises not to work out these questions by logic and analysis but to hold them while observing different states and the coming and going of suffering, since an analysed answer is only another intellectual understanding to put on the shelf.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "inquiry",
+   "intellectual understanding"
+  ],
+  "confidence": "medium",
+  "note": "This is the closing advice on the two preceding questions and could be read as the end of the suffering chapter.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:28:44",
+  "end": "0:30:17",
+  "kind": "question_and_answer",
+  "label": "A fresh start after an interruption shows things anew",
+  "summary": "Without wanting to encourage breaks, he says that coming back to practice after an interruption often gives a clearer perception of things that routine perceptual habits had obscured.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "break in practice",
+   "perceptual habits"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:30:17",
+  "end": "0:37:54",
+  "kind": "question_and_answer",
+  "label": "Do thoughts matter? The power and problem of symbolic thought",
+  "summary": "In dialogue with the questioner he explains that verbal thought is symbolic and an extremely powerful tool, like mathematics, but becomes a problem when it runs uncontrolled and spins stories, so meditation aims not to stop thought but to bring the thinking mechanism under intentional control.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "symbolic thought",
+   "language",
+   "discursive thought",
+   "stopping thought"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:37:54",
+  "end": "0:41:48",
+  "kind": "question_and_answer",
+  "label": "Stage Seven practice: exploring symbolic versus non-symbolic thought",
+  "summary": "He recommends the Stage Seven exploration of non-symbolic versus symbolic thought, saying thought is an after-the-fact symbolic systematization of a process already under way, and that pre-symbolic thought is more fluid and creative than thought fixed in words and syntax.",
+  "topics": [],
+  "stages": [
+   7
+  ],
+  "subjects": [
+   "non-symbolic thought",
+   "symbolic thought",
+   "concepts"
+  ],
+  "confidence": "medium",
+  "note": "He turns to the Stage Seven practice in the last words of the 0:37:54 line; it continues the same answer on thought.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   7
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:48",
+  "end": "0:44:31",
+  "kind": "question_and_answer",
+  "label": "Letting go and the automatic drive to stay alive",
+  "summary": "He says the deeply embedded mechanism that keeps us alive stays and can be relied on when we let go, but it need no longer be taken as something real or allowed to drive us through mindless compulsions.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "letting go",
+   "survival instinct",
+   "compulsions"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:44:31",
+  "end": "0:48:43",
+  "kind": "question_and_answer",
+  "label": "Do our discoveries about mind apply to others? Theory of mind",
+  "summary": "He explains theory of mind, by which we attribute minds to others and read them by extrapolating from our own, and says deeper insight into our own minds makes that reading far more accurate though it still rests on observable behaviour.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "theory of mind",
+   "other minds",
+   "projection"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:43",
+  "end": "0:54:10",
+  "kind": "question_and_answer",
+  "label": "Another way of knowing others: direct mind-to-mind connection",
+  "summary": "He offers his own view that everything in the mental realm is as interconnected as everything physical, so there is a mind-to-mind communication not dependent on the senses, something subtler than mirror neurons, which still need sensory input.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "interconnectedness",
+   "mind-to-mind communication",
+   "mirror neurons",
+   "intuition"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:54:10",
+  "end": "0:57:15",
+  "kind": "question_and_answer",
+  "label": "Non-duality of mind and matter",
+  "summary": "He explains that mind and matter are the same stuff, appearing as matter from the outside and as mind from the inside, so mind should be as interconnected as the material world, and calls this his own working description.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "non-duality of mind and matter",
+   "interconnectedness"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:57:15",
+  "end": "1:04:49",
+  "kind": "question_and_answer",
+  "label": "Is insight knowledge experimental and inductive?",
+  "summary": "He says insight knowledge must be experiential and then experimental, growing like any knowledge by testing induced hypotheses against cases where they fail, so that awakening is a continuing revision of the fundamental assumptions of one's worldview, such as being a separate self.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "induction",
+   "experiential knowledge",
+   "worldview",
+   "delusion",
+   "separate self"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:04:49",
+  "end": "1:08:07",
+  "kind": "question_and_answer",
+  "label": "How insight knowledge becomes a priori",
+  "summary": "He resolves the apparent conflict by taking a process view: an understanding validated in experience becomes the a priori assumption brought to every later moment, until a better one replaces it.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "a priori knowledge",
+   "a posteriori",
+   "fundamental assumptions"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:07",
+  "end": "1:14:39",
+  "kind": "question_and_answer",
+  "label": "Are supramundane insights necessary truths? Ultimate reality and models",
+  "summary": "Asked whether supramundane insights are necessary truths like two plus two, he says there is an ultimate reality independent of his experience, but all he can ever know is his mind's crude model of it, brought incrementally closer by testing it against experience.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "ultimate reality",
+   "absolute truth",
+   "supramundane insight",
+   "models of reality",
+   "rationalism"
+  ],
+  "confidence": "medium",
+  "note": "The chapter opens with a pause for comments before the questioner restates the question at about 1:08:29; the captions of the questioner are hard to follow.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:14:39",
+  "end": "1:24:30",
+  "kind": "question_and_answer",
+  "label": "Using meditation with depression: turn attention outward",
+  "summary": "To a practitioner whose attention keeps going to depressed mood, he says attention cannot hold a global feeling without picking it apart into self-referential stories that feed it, so leave the feeling in awareness, place attention on things and people outside yourself, and whatever you do, do something.",
+  "topics": [
+   "attention-and-awareness",
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "depression",
+   "self-clinging",
+   "papañca",
+   "rumination",
+   "self-referential thought"
+  ],
+  "confidence": "high",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:24:30",
+  "end": "1:31:25",
+  "kind": "question_and_answer",
+  "label": "When depression returns: acceptance instead of resistance",
+  "summary": "On being pulled back into depression, he says the part of the mind that resists its return creates more suffering, that the acceptance learned with dullness and distraction applies fully here, and that practising with the expectation of relief is itself a form of resistance.",
+  "topics": [
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "depression",
+   "resistance",
+   "acceptance",
+   "expectation",
+   "panic attacks"
+  ],
+  "confidence": "medium",
+  "note": "The follow-up continues the same subject; the boundary is where the questioner says the depression keeps coming back.",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:31:25",
+  "end": "1:32:17",
+  "kind": "housekeeping",
+  "label": "Closing and farewell",
+  "summary": "He says he has been through all the questions, invites any last comments, and says goodbye until the session in two weeks.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

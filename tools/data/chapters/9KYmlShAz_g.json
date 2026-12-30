@@ -1,252 +1,534 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:46",
-    "kind": "housekeeping",
-    "label": "Opening: order of the written questions",
-    "summary": "He settles how a late-posted question will be handled and says he will begin with a written question from someone who cannot attend.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:46",
-    "end": "0:10:40",
-    "kind": "question_and_answer",
-    "label": "Never drowsy at stages three–four; subtle dullness before forgetting",
-    "summary": "To a naturally alert meditator who never falls asleep, he explains that stabilizing attention can trigger dullness but does not require it, that dullness and contracted awareness produce each other, that subtle dullness and boredom in parts of the mind lead to distraction and forgetting, and that he should continue Stage 3 and 4 practice and add Stage 5 practices during stable periods of about ten minutes.",
-    "topics": ["dullness", "forgetting"],
-    "stages": [3, 4],
-    "subjects": ["subtle dullness", "stable attention", "introspective awareness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:10:40",
-    "end": "0:12:03",
-    "kind": "housekeeping",
-    "label": "Inviting comments; finding the next question on the page",
-    "summary": "He asks whether anyone wants to add anything, then people refresh the Patreon page until the next written question shows up.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high",
-    "note": "The invitation for comments begins in the last words of the 0:10:40 line, so the previous answer's final sentence falls just inside this chapter."
-  },
-  {
-    "start": "0:12:03",
-    "end": "0:24:22",
-    "kind": "question_and_answer",
-    "label": "Stuck at stages three–four with anxiety arising in meditation",
-    "summary": "After drawing out that a student four years into the practice has a chronic underlying anxiety plus a need for meditation to relieve it, he says its coming up in meditation is both an opportunity and a promise: material to be purified at Stage 4 (perhaps not fully until Stage 7) by letting it become conscious and meeting it objectively, gently like an archaeologist with a brush, without identifying with it, pushing it away or expecting meditation to make it vanish magically.",
-    "topics": ["purification"],
-    "stages": [4],
-    "subjects": ["anxiety", "introspective awareness", "unconscious"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:24:22",
-    "end": "0:26:06",
-    "kind": "question_and_answer",
-    "label": "Increasing introspective awareness: understanding informs intention",
-    "summary": "He says that having a model of how the mind works, of the roles dullness and distraction play and of what purification can and cannot do, gives the mind an incentive to develop introspective awareness, because understanding informs intention and intention guides the unconscious parts of the mind system.",
-    "topics": ["metacognition"],
-    "stages": [],
-    "subjects": ["introspective awareness", "intention"],
-    "confidence": "medium",
-    "note": "He turns from the anxiety to introspective awareness part-way through the 0:24:22 line."
-  },
-  {
-    "start": "0:26:06",
-    "end": "0:30:14",
-    "kind": "question_and_answer",
-    "label": "A participant's suggestion: extrospective awareness with equanimity",
-    "summary": "Another participant, not Culadasa, suggests keeping extrospective awareness of sounds alongside the meditation object, extending the same equanimity to body sensations, mental talk and images, and pulling apart the sensations, talk and images of an emotion such as anxiety so that it does not draw one into a feedback loop; the questioner says this resembles his own stepping back and checking in.",
-    "topics": ["equanimity", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["extrospective awareness", "anxiety", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:30:14",
-    "end": "0:33:34",
-    "kind": "question_and_answer",
-    "label": "Is meditation alone enough for this anxiety? Therapy",
-    "summary": "He says therapeutic help would not be a bad idea, but advises working with the anxiety in meditation first until its roots become clearer, so there is something definite to bring to a therapist, and taking time to find one who suits.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["therapy", "anxiety"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:33:34",
-    "end": "0:35:06",
-    "kind": "housekeeping",
-    "label": "Looking for the next written question",
-    "summary": "The next written question has vanished from his page, and a participant who can still see it offers to read it out.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:35:06",
-    "end": "0:36:12",
-    "kind": "question_and_answer",
-    "label": "Question read out: \"the witness doesn't exist\"",
-    "summary": "A participant reads the written question: the writer is concluding that the witness does not exist, is sprung back out when trying to reach the place of the witness, and is reminded of bad trips on psychoactive drugs.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["the witness", "psychoactive drugs"],
-    "confidence": "high",
-    "note": "Only the question is in this chapter; his answer begins at 0:38:37 after an interruption to find the post."
-  },
-  {
-    "start": "0:36:12",
-    "end": "0:38:37",
-    "kind": "housekeeping",
-    "label": "Finding the post so he can read it himself",
-    "summary": "He wants to see the question himself, and the group hunts for the post until a link is pasted into the chat.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:38:37",
-    "end": "0:47:08",
-    "kind": "question_and_answer",
-    "label": "The witness doesn't exist: what gives rise to it",
-    "summary": "He says seeing that the witness does not exist is half-way: the bad-trip feeling comes from losing a central part of one's model of reality with nothing to replace it, and the resolution is to stay with it and form a provisional new understanding, for which he offers the clue that the witness is constructed from a perspective located at a point in space and time where many processes converge, held without clinging.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["the witness", "no-self", "bad trip", "psychoactive drugs", "space and time"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:47:08",
-    "end": "0:48:06",
-    "kind": "housekeeping",
-    "label": "Inviting comments before the second question",
-    "summary": "He invites comments on the question and his answer, gets none, and turns to the second part of the same written question.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "The answer tails off into the invitation for comments across the 0:47:08 line."
-  },
-  {
-    "start": "0:48:06",
-    "end": "0:56:34",
-    "kind": "question_and_answer",
-    "label": "Suffering in \"ego moments\": reifying a functional construct",
-    "summary": "He agrees that suffering comes from trying to make something permanent out of what is ephemeral and empty, and adds that self and ego are functionally useful constructs that cause harm when reified and applied in every context, so that practice does not make one egoless but gives a healthy relationship with the ego, like not picking up a hammer to flip eggs.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["ego", "sense of self", "reification", "suffering", "no-self"],
-    "confidence": "high",
-    "note": "The questioner joins the call at about 0:50:11 and he restarts the answer for him."
-  },
-  {
-    "start": "0:56:34",
-    "end": "1:00:47",
-    "kind": "question_and_answer",
-    "label": "The witness again: a confluence of processes",
-    "summary": "Prompted by the questioner's remark that he has lately been lost in meditation and letting it be, he repeats his answer on the witness: what it corresponds to is the confluence of causal processes converging at a point moving through space and time, to be held as a current best approximation and never reified, so that the experience need no longer be a bad trip.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["the witness", "no-self", "space and time", "reification"],
-    "confidence": "medium",
-    "note": "The prompt for this recap starts mid-line at 0:56:34, after a brief remark on the limits of language that belongs to the previous chapter."
-  },
-  {
-    "start": "1:00:47",
-    "end": "1:02:34",
-    "kind": "question_and_answer",
-    "label": "The only constant is change: free fall, no ground",
-    "summary": "The questioner reports seeing that the only thing constant in a sit is change and quotes the saying that you are in free fall but there is no ground; he agrees, adding that stepping off the cliff turns out to be like flying, landing in places without taking any of them for a ground.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["impermanence", "groundlessness"],
-    "confidence": "medium"
-  },
-  {
-    "start": "1:02:34",
-    "end": "1:05:12",
-    "kind": "question_and_answer",
-    "label": "Fear of falling back: the knowledge of terror",
-    "summary": "He says the biggest thing to fear is fear itself, and that Buddhaghosa's knowledge of terror in the Visuddhimagga means understanding the nature of fear after insight into impermanence, not being terrified, so there need be no prolonged bad trip: it can be as brief as the first moment of stepping off the cliff.",
-    "topics": ["dark-night", "insight"],
-    "stages": [],
-    "subjects": ["knowledge of terror", "Visuddhimagga", "Buddhaghosa", "fear", "impermanence"],
-    "confidence": "medium",
-    "note": "The last fifteen seconds (from 1:04:57) are an invitation for further questions before the next one is asked."
-  },
-  {
-    "start": "1:05:12",
-    "end": "1:09:51",
-    "kind": "question_and_answer",
-    "label": "Losing meaning: the pit of nihilism",
-    "summary": "Asked about the worry that seeing everything as ephemeral leads to nihilism, he calls that the most real danger of undermining the self and the witness but a pseudo-logic to be let go of: treat every interpretation of reality as provisional and ever more useful, and play your part as an intrinsic part of the whole instead of giving up like a mouse dying of fear.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["nihilism", "no-self", "suchness", "meaning"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:09:51",
-    "end": "1:15:29",
-    "kind": "question_and_answer",
-    "label": "A participant's view: the self re-arises as an ally",
-    "summary": "Another participant, not Culadasa, says the self disappears but re-arises along with what it cares about, that the part which is fine with whatever is happens to be an ally of that self and not its enemy, and, answering the questioner's fear that no new meaning will come, that one only holds things less tightly and still wants to engage with the world.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["nihilism", "no-self", "meaning", "suchness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:15:29",
-    "end": "1:18:51",
-    "kind": "teaching",
-    "label": "Rebirth as the self reborn moment by moment",
-    "summary": "He says we need not be married to one way of being yet remain in relationship with the world, and that this is what the Buddha meant by karma as intention and by rebirth: the self is reborn in each moment shaped by what it last did, with karma and reincarnation a cruder, mythical telling of that, and without craving and clinging in the links of dependent arising a different process takes place.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["rebirth", "karma", "dependent arising", "bardo", "nihilism"],
-    "confidence": "medium",
-    "note": "He turns to rebirth gradually between 1:15:29 and 1:16:03 while responding to the previous speaker."
-  },
-  {
-    "start": "1:18:51",
-    "end": "1:23:27",
-    "kind": "question_and_answer",
-    "label": "Fourth path: is the arahant always in the bardo?",
-    "summary": "Asked whether someone at fourth path, no longer reborn through the realms many times a day, lives constantly in the bardo, he says the arahant lives beyond craving, clinging and reification of the self: only what is functional in the moment remains, always transitional and in continuous flow instead of clumps of fixed selves, so the sense of self is not reborn.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["arahant", "fourth path", "rebirth", "bardo", "ten fetters"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:23:27",
-    "end": "1:25:51",
-    "kind": "question_and_answer",
-    "label": "Catching up with reality: more frames per second",
-    "summary": "A participant describes meditation as removing a lag, like more frames per second; he agrees it is both a speeding-up and a slowing-down because processing no longer has to condense experience into fixed frames, and another participant adds that the change can be spatial as well as temporal.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["perception", "arising and passing away"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:25:51",
-    "end": "1:26:23",
-    "kind": "housekeeping",
-    "label": "Closing and goodbyes",
-    "summary": "He closes the session, says he will see everyone in a couple of weeks, and wishes them well in their practice.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:46",
+  "kind": "housekeeping",
+  "label": "Opening: order of the written questions",
+  "summary": "He settles how a late-posted question will be handled and says he will begin with a written question from someone who cannot attend.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:46",
+  "end": "0:10:40",
+  "kind": "question_and_answer",
+  "label": "Never drowsy at stages three–four; subtle dullness before forgetting",
+  "summary": "To a naturally alert meditator who never falls asleep, he explains that stabilizing attention can trigger dullness but does not require it, that dullness and contracted awareness produce each other, that subtle dullness and boredom in parts of the mind lead to distraction and forgetting, and that he should continue Stage 3 and 4 practice and add Stage 5 practices during stable periods of about ten minutes.",
+  "topics": [
+   "dullness",
+   "forgetting"
+  ],
+  "stages": [
+   3,
+   4,
+   5
+  ],
+  "subjects": [
+   "subtle dullness",
+   "stable attention",
+   "introspective awareness"
+  ],
+  "confidence": "high",
+  "main": [
+   "dullness"
+  ],
+  "main_one": [],
+  "stages_main": [
+   4
+  ],
+  "stages_main_one": [
+   3
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:10:40",
+  "end": "0:12:03",
+  "kind": "housekeeping",
+  "label": "Inviting comments; finding the next question on the page",
+  "summary": "He asks whether anyone wants to add anything, then people refresh the Patreon page until the next written question shows up.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "note": "The invitation for comments begins in the last words of the 0:10:40 line, so the previous answer's final sentence falls just inside this chapter.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:03",
+  "end": "0:24:22",
+  "kind": "question_and_answer",
+  "label": "Stuck at stages three–four with anxiety arising in meditation",
+  "summary": "After drawing out that a student four years into the practice has a chronic underlying anxiety plus a need for meditation to relieve it, he says its coming up in meditation is both an opportunity and a promise: material to be purified at Stage 4 (perhaps not fully until Stage 7) by letting it become conscious and meeting it objectively, gently like an archaeologist with a brush, without identifying with it, pushing it away or expecting meditation to make it vanish magically.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "anxiety",
+   "introspective awareness",
+   "unconscious"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [
+   4
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "purification"
+  ]
+ },
+ {
+  "start": "0:24:22",
+  "end": "0:26:06",
+  "kind": "question_and_answer",
+  "label": "Increasing introspective awareness: understanding informs intention",
+  "summary": "He says that having a model of how the mind works, of the roles dullness and distraction play and of what purification can and cannot do, gives the mind an incentive to develop introspective awareness, because understanding informs intention and intention guides the unconscious parts of the mind system.",
+  "topics": [
+   "metacognition"
+  ],
+  "stages": [],
+  "subjects": [
+   "introspective awareness",
+   "intention"
+  ],
+  "confidence": "medium",
+  "note": "He turns from the anxiety to introspective awareness part-way through the 0:24:22 line.",
+  "main": [
+   "metacognition"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:26:06",
+  "end": "0:30:14",
+  "kind": "question_and_answer",
+  "label": "A participant's suggestion: extrospective awareness with equanimity",
+  "summary": "Another participant, not Culadasa, suggests keeping extrospective awareness of sounds alongside the meditation object, extending the same equanimity to body sensations, mental talk and images, and pulling apart the sensations, talk and images of an emotion such as anxiety so that it does not draw one into a feedback loop; the questioner says this resembles his own stepping back and checking in.",
+  "topics": [
+   "metacognition",
+   "equanimity"
+  ],
+  "stages": [],
+  "subjects": [
+   "extrospective awareness",
+   "anxiety",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [
+   "equanimity"
+  ],
+  "main_one": [
+   "metacognition"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:30:14",
+  "end": "0:33:34",
+  "kind": "question_and_answer",
+  "label": "Is meditation alone enough for this anxiety? Therapy",
+  "summary": "He says therapeutic help would not be a bad idea, but advises working with the anxiety in meditation first until its roots become clearer, so there is something definite to bring to a therapist, and taking time to find one who suits.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [],
+  "subjects": [
+   "therapy",
+   "anxiety"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:33:34",
+  "end": "0:35:06",
+  "kind": "housekeeping",
+  "label": "Looking for the next written question",
+  "summary": "The next written question has vanished from his page, and a participant who can still see it offers to read it out.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:35:06",
+  "end": "0:36:12",
+  "kind": "question_and_answer",
+  "label": "Question read out: \"the witness doesn't exist\"",
+  "summary": "A participant reads the written question: the writer is concluding that the witness does not exist, is sprung back out when trying to reach the place of the witness, and is reminded of bad trips on psychoactive drugs.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "the witness",
+   "psychoactive drugs"
+  ],
+  "confidence": "high",
+  "note": "Only the question is in this chapter; his answer begins at 0:38:37 after an interruption to find the post.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:36:12",
+  "end": "0:38:37",
+  "kind": "housekeeping",
+  "label": "Finding the post so he can read it himself",
+  "summary": "He wants to see the question himself, and the group hunts for the post until a link is pasted into the chat.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:38:37",
+  "end": "0:47:08",
+  "kind": "question_and_answer",
+  "label": "The witness doesn't exist: what gives rise to it",
+  "summary": "He says seeing that the witness does not exist is half-way: the bad-trip feeling comes from losing a central part of one's model of reality with nothing to replace it, and the resolution is to stay with it and form a provisional new understanding, for which he offers the clue that the witness is constructed from a perspective located at a point in space and time where many processes converge, held without clinging.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "the witness",
+   "no-self",
+   "bad trip",
+   "psychoactive drugs",
+   "space and time"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:47:08",
+  "end": "0:48:06",
+  "kind": "housekeeping",
+  "label": "Inviting comments before the second question",
+  "summary": "He invites comments on the question and his answer, gets none, and turns to the second part of the same written question.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "The answer tails off into the invitation for comments across the 0:47:08 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:06",
+  "end": "0:56:34",
+  "kind": "question_and_answer",
+  "label": "Suffering in \"ego moments\": reifying a functional construct",
+  "summary": "He agrees that suffering comes from trying to make something permanent out of what is ephemeral and empty, and adds that self and ego are functionally useful constructs that cause harm when reified and applied in every context, so that practice does not make one egoless but gives a healthy relationship with the ego, like not picking up a hammer to flip eggs.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "ego",
+   "sense of self",
+   "reification",
+   "suffering",
+   "no-self"
+  ],
+  "confidence": "high",
+  "note": "The questioner joins the call at about 0:50:11 and he restarts the answer for him.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:56:34",
+  "end": "1:00:47",
+  "kind": "question_and_answer",
+  "label": "The witness again: a confluence of processes",
+  "summary": "Prompted by the questioner's remark that he has lately been lost in meditation and letting it be, he repeats his answer on the witness: what it corresponds to is the confluence of causal processes converging at a point moving through space and time, to be held as a current best approximation and never reified, so that the experience need no longer be a bad trip.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "the witness",
+   "no-self",
+   "space and time",
+   "reification"
+  ],
+  "confidence": "medium",
+  "note": "The prompt for this recap starts mid-line at 0:56:34, after a brief remark on the limits of language that belongs to the previous chapter.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:00:47",
+  "end": "1:02:34",
+  "kind": "question_and_answer",
+  "label": "The only constant is change: free fall, no ground",
+  "summary": "The questioner reports seeing that the only thing constant in a sit is change and quotes the saying that you are in free fall but there is no ground; he agrees, adding that stepping off the cliff turns out to be like flying, landing in places without taking any of them for a ground.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "impermanence",
+   "groundlessness"
+  ],
+  "confidence": "medium",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:02:34",
+  "end": "1:05:12",
+  "kind": "question_and_answer",
+  "label": "Fear of falling back: the knowledge of terror",
+  "summary": "He says the biggest thing to fear is fear itself, and that Buddhaghosa's knowledge of terror in the Visuddhimagga means understanding the nature of fear after insight into impermanence, not being terrified, so there need be no prolonged bad trip: it can be as brief as the first moment of stepping off the cliff.",
+  "topics": [
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "knowledge of terror",
+   "Visuddhimagga",
+   "Buddhaghosa",
+   "fear",
+   "impermanence"
+  ],
+  "confidence": "medium",
+  "note": "The last fifteen seconds (from 1:04:57) are an invitation for further questions before the next one is asked.",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:05:12",
+  "end": "1:09:51",
+  "kind": "question_and_answer",
+  "label": "Losing meaning: the pit of nihilism",
+  "summary": "Asked about the worry that seeing everything as ephemeral leads to nihilism, he calls that the most real danger of undermining the self and the witness but a pseudo-logic to be let go of: treat every interpretation of reality as provisional and ever more useful, and play your part as an intrinsic part of the whole instead of giving up like a mouse dying of fear.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "nihilism",
+   "no-self",
+   "suchness",
+   "meaning"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:09:51",
+  "end": "1:16:03",
+  "kind": "question_and_answer",
+  "label": "A participant's view: the self re-arises as an ally",
+  "summary": "Another participant, not Culadasa, says the self disappears but re-arises along with what it cares about, that the part which is fine with whatever is happens to be an ally of that self and not its enemy, and, answering the questioner's fear that no new meaning will come, that one only holds things less tightly and still wants to engage with the world.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "nihilism",
+   "no-self",
+   "meaning",
+   "suchness"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [],
+  "cont": true
+ },
+ {
+  "start": "1:16:03",
+  "end": "1:18:51",
+  "kind": "question_and_answer",
+  "label": "Rebirth as the self reborn moment by moment",
+  "summary": "He says we need not be married to one way of being yet remain in relationship with the world, and that this is what the Buddha meant by karma as intention and by rebirth: the self is reborn in each moment shaped by what it last did, with karma and reincarnation a cruder, mythical telling of that, and without craving and clinging in the links of dependent arising a different process takes place.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "rebirth",
+   "karma",
+   "dependent arising",
+   "bardo",
+   "nihilism"
+  ],
+  "confidence": "medium",
+  "note": "He turns to rebirth gradually between 1:15:29 and 1:16:03 while responding to the previous speaker.",
+  "main": [],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:18:51",
+  "end": "1:23:27",
+  "kind": "question_and_answer",
+  "label": "Fourth path: is the arahant always in the bardo?",
+  "summary": "Asked whether someone at fourth path, no longer reborn through the realms many times a day, lives constantly in the bardo, he says the arahant lives beyond craving, clinging and reification of the self: only what is functional in the moment remains, always transitional and in continuous flow instead of clumps of fixed selves, so the sense of self is not reborn.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "arahant",
+   "fourth path",
+   "rebirth",
+   "bardo",
+   "ten fetters"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:23:27",
+  "end": "1:25:51",
+  "kind": "question_and_answer",
+  "label": "Catching up with reality: more frames per second",
+  "summary": "A participant describes meditation as removing a lag, like more frames per second; he agrees it is both a speeding-up and a slowing-down because processing no longer has to condense experience into fixed frames, and another participant adds that the change can be spatial as well as temporal.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "perception",
+   "arising and passing away"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:25:51",
+  "end": "1:26:23",
+  "kind": "housekeeping",
+  "label": "Closing and goodbyes",
+  "summary": "He closes the session, says he will see everyone in a couple of weeks, and wishes them well in their practice.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

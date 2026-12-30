@@ -1,227 +1,505 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:07:38",
-    "kind": "housekeeping",
-    "label": "Greetings and an update on his health",
-    "summary": "He describes the past months of illness: waking with air hunger caused by a failing swallowing reflex, weakness of the chewing and swallowing muscles and weight loss, a tumour biopsy that led to a collapsed lung, eight days in hospital and then pleurisy, and his hope, tempered by his own tendency to optimism, that he has turned a corner.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["health update", "air hunger", "pneumothorax", "pleurisy"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:07:38",
-    "end": "0:11:26",
-    "kind": "housekeeping",
-    "label": "How questions will be taken; finding them on Patreon",
-    "summary": "He welcomes everyone, says he will answer the oldest questions first from people who are present and may schedule a make-up session, and helps participants find the list of questions in the Patreon post.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Patreon"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:11:26",
-    "end": "0:17:25",
-    "kind": "question_and_answer",
-    "label": "Right-mindedness and left-mindedness versus right and left brain",
-    "summary": "Stephen asks whether it is fair to speak of right-mindedness and left-mindedness and whether mindfulness brings more right-mindedness; he agrees the terms are more accurate than right brain and left brain, because these functions are distributed networks over both hemispheres even though each side predominates in certain categories of function.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["right brain and left brain", "right-mindedness and left-mindedness", "brain hemispheres", "neuroscience"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:17:25",
-    "end": "0:20:22",
-    "kind": "question_and_answer",
-    "label": "Iain McGilchrist's emperor and his emissary",
-    "summary": "He recommends Iain McGilchrist's book and retells its metaphor of a wise emperor (the right hemisphere's global, holistic view) whose emissary (the left-hemisphere functions) comes to want control for himself.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Iain McGilchrist", "The Master and His Emissary", "right hemisphere", "left hemisphere"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:20:22",
-    "end": "0:28:43",
-    "kind": "question_and_answer",
-    "label": "How evolution and culture made humans attention-dominant",
-    "summary": "He explains that awareness was for millions of years the only way animals knew the world, that attention is a recent faculty able to isolate and analyse part of the field of awareness, and that because the human brain is largely wired after birth by what children learn from others, left-hemisphere inhibition of the right makes modern humans approach every situation by asking what it means for me and how I can use it.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["evolution of attention", "brain development", "acculturation", "corpus callosum", "affordances"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:28:43",
-    "end": "0:35:03",
-    "kind": "question_and_answer",
-    "label": "Attention operates within awareness: holocentric versus egocentric",
-    "summary": "Clarifying something he says The Mind Illuminated did not make clear, he explains that attention and awareness are not side by side but that attention works within the field of conscious awareness, that awareness is holocentric and relational while attention is egocentric and analytic, and that a holistic world view gives more accurate predictions and so leads towards wisdom, which is what spiritual practice points to.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["holocentric awareness", "egocentric attention", "attention dominance", "wisdom"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:35:03",
-    "end": "0:38:18",
-    "kind": "question_and_answer",
-    "label": "Mindfulness as optimal interaction, different in every situation",
-    "summary": "Responding to Stephen's summary that meditation rebalances the two, he says the optimal interaction of attention and awareness is not one fixed balance but shifts moment by moment, and that in it awareness directs attention, which otherwise blindly chases desire and aversion and so defines what we experience.",
-    "topics": ["mindfulness", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["optimal interaction of attention and awareness", "desire and aversion"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:38:18",
-    "end": "0:40:45",
-    "kind": "question_and_answer",
-    "label": "Mindfulness practices that only strengthen attention",
-    "summary": "He says mindfulness meditation ought unequivocally to bring more right-mindedness but often does not, because much of what is taught as mindfulness develops and empowers attention and leaves people even more attention-dominated, whereas attention has to be trained mainly to get out of the way.",
-    "topics": ["mindfulness", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["mindfulness meditation", "attention dominance", "right-mindedness"],
-    "confidence": "medium",
-    "note": "The end is where he turns from criticising attention-only mindfulness to describing the training in The Mind Illuminated; the turn is gradual."
-  },
-  {
-    "start": "0:40:45",
-    "end": "0:44:18",
-    "kind": "question_and_answer",
-    "label": "How The Mind Illuminated develops awareness and trains attention",
-    "summary": "He describes the training as parking attention on the breath while awareness grows from extrospective to introspective to metacognitive introspective awareness, and as teaching attention through following and connecting to do what awareness asks and to work with it cooperatively.",
-    "topics": ["attention-and-awareness", "metacognition"],
-    "stages": [],
-    "subjects": ["extrospective awareness", "introspective awareness", "metacognitive introspective awareness", "following and connecting"],
-    "confidence": "medium",
-    "note": "The start falls in the last words of the line at 0:40:45."
-  },
-  {
-    "start": "0:44:18",
-    "end": "0:49:09",
-    "kind": "question_and_answer",
-    "label": "Vipassanā as a function of attention directed by awareness",
-    "summary": "He explains vipassanā as attention seeing through concepts and expectations to what is actually there, as when the breath dissolves into bare sensations in Stage Six, warns that equating mindfulness with attention and with vipassanā reinforces attention's independence, and says insight and awakening arise as attention and awareness develop together.",
-    "topics": ["insight", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["vipassanā", "seeing through concepts", "dependent origination"],
-    "confidence": "medium",
-    "note": "The last 25 seconds, from 0:48:44, are thanks and a roll call for the next questioner, too short to stand as a chapter."
-  },
-  {
-    "start": "0:49:09",
-    "end": "0:53:12",
-    "kind": "question_and_answer",
-    "label": "Purification in meditation and mindful review: same mechanism?",
-    "summary": "Kim asks whether handling emotional material in meditation and the mindful review of daily events work by the same mechanism; he says they are very similar, both using attention directed by awareness to feed a better big picture back to awareness, but that purification goes to the past conditioning that makes one repeat the same behaviour patterns and mistakes.",
-    "topics": ["purification", "daily-life"],
-    "stages": [],
-    "subjects": ["mindful review", "emotional purification", "past conditioning"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:53:12",
-    "end": "0:59:54",
-    "kind": "teaching",
-    "label": "Awakening as replacing false assumptions with accurate ones",
-    "summary": "He says the continuous optimal interaction of attention and awareness is the essence of awakened behaviour and of how insight arises, and that awakening replaces the unexamined assumptions behind all our reasoning, of being a separate self whose happiness depends on manipulating a world of separate things, with accurate ones, so that there is more happiness and less suffering.",
-    "topics": ["awakening", "insight"],
-    "stages": [],
-    "subjects": ["false assumptions", "separate self", "garbage in, garbage out", "suffering and happiness"],
-    "confidence": "medium",
-    "note": "He moves from Kim's first question to this by generalising, so the start could be put a line later."
-  },
-  {
-    "start": "0:59:54",
-    "end": "1:04:06",
-    "kind": "question_and_answer",
-    "label": "A compulsive habit of comparing oneself to others",
-    "summary": "To Kim's question whether noticing in daily life how the habit makes her suffer will end it, he says yes: seeing repeatedly that the same action gives the same unwanted result leads to observing instead of jumping to conclusions, which is what mindful review and purification are for, and it needs attention to look openly, as in vipassanā, and not analytically from inside the flawed model.",
-    "topics": ["daily-life", "purification"],
-    "stages": [],
-    "subjects": ["comparing oneself to others", "mindful review", "habit patterns"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:04:06",
-    "end": "1:05:10",
-    "kind": "housekeeping",
-    "label": "Moving on; finding the next questioner",
-    "summary": "He asks whether anyone wants to follow up, finds that Robert is present and agrees to read Robert's question for him.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "1:05:10",
-    "end": "1:18:21",
-    "kind": "question_and_answer",
-    "label": "Debilitating fatigue after a surge of fizzy energy",
-    "summary": "Robert, a builder at Stage Four, asks whether months of exhaustion following days of fizzing energy could come from his practice; he says unification of sub-minds releases a great deal of energy, that engaging with it lets it drive machinery not yet ready for it, like a strong stimulant or nitro fuel, and that the skill to learn is letting it run through in the background without engaging.",
-    "topics": ["piti"],
-    "stages": [],
-    "subjects": ["meditation energy", "fatigue", "unification of mind", "foreground and background"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:18:21",
-    "end": "1:20:22",
-    "kind": "question_and_answer",
-    "label": "Disengaging when purifications or strong pīti overwhelm",
-    "summary": "Generalising, he says that when a purification overwhelms emotionally or strong pīti brings exhausting energy and involuntary movements, one has to disengage, get up and do something else, because the free energy becoming available is a good thing but does more harm than good until it can be channelled.",
-    "topics": ["piti", "purification"],
-    "stages": [],
-    "subjects": ["pīti", "free energy", "involuntary movements"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:20:22",
-    "end": "1:23:30",
-    "kind": "question_and_answer",
-    "label": "Practice is recursive, a spiral, not a linear ascent",
-    "summary": "Returning to the rest of Robert's question, he says his Stage Four purifications were more like pīti, that some aspects of his progress are faster than usual, and that practice is recursive and multifaceted like a spiral, so going back to earlier stages consolidates skills, which he would make clearer in a second edition of the book.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["recursive progress", "returning to earlier stages", "The Mind Illuminated second edition"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:23:30",
-    "end": "1:25:20",
-    "kind": "question_and_answer",
-    "label": "Robert's fruits of practice and insight experiences",
-    "summary": "He reads Robert's list of fruits, less depression, more humility and compassion, reduced craving, less resentment, and says Robert is having effects and fruits of more advanced stages, and that his insight into interconnectedness will become more explicit and more spontaneously present.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["fruits of practice", "interconnectedness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:25:20",
-    "end": "1:34:37",
-    "kind": "teaching",
-    "label": "Intuitive or insight knowledge versus intellectual knowledge",
-    "summary": "He distinguishes intellectual knowledge, symbolic and abstract and not available in the moment of experience, from intuitive or insight knowledge, built from patterns in accumulated experience and requiring recognition of how one saw wrongly before, illustrates it with the nine-dot puzzle, and says this is how someone can teach and write wisely about the dharma without being awakened.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["intuitive knowledge", "intellectual knowledge", "nine-dot problem", "wisdom"],
-    "confidence": "medium",
-    "note": "The last half minute, from 1:34:04, is his remark that he must stop and an invitation for a final question, too short to stand as a chapter."
-  },
-  {
-    "start": "1:34:37",
-    "end": "1:48:00",
-    "kind": "question_and_answer",
-    "label": "Preverbal emotional conditioning that insight does not reveal",
-    "summary": "A participant raises emotionally charged behaviours learned before language; he agrees, tells how his own conflict avoidance and inability to form boundaries stayed invisible to him through fifty years of practice and much insight, and says insight and awakening do not cure every problem, especially where coping strategies hide it from oneself and others, as with Gabor Maté's secret addiction to buying CDs.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["implicit memory", "preverbal conditioning", "conflict avoidance", "personal boundaries", "Gabor Maté"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:07:38",
+  "kind": "housekeeping",
+  "label": "Greetings and an update on his health",
+  "summary": "He describes the past months of illness: waking with air hunger caused by a failing swallowing reflex, weakness of the chewing and swallowing muscles and weight loss, a tumour biopsy that led to a collapsed lung, eight days in hospital and then pleurisy, and his hope, tempered by his own tendency to optimism, that he has turned a corner.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "health update",
+   "air hunger",
+   "pneumothorax",
+   "pleurisy"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:07:38",
+  "end": "0:11:26",
+  "kind": "housekeeping",
+  "label": "How questions will be taken; finding them on Patreon",
+  "summary": "He welcomes everyone, says he will answer the oldest questions first from people who are present and may schedule a make-up session, and helps participants find the list of questions in the Patreon post.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Patreon"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:11:26",
+  "end": "0:17:25",
+  "kind": "question_and_answer",
+  "label": "Right-mindedness and left-mindedness versus right and left brain",
+  "summary": "Stephen asks whether it is fair to speak of right-mindedness and left-mindedness and whether mindfulness brings more right-mindedness; he agrees the terms are more accurate than right brain and left brain, because these functions are distributed networks over both hemispheres even though each side predominates in certain categories of function.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "right brain and left brain",
+   "right-mindedness and left-mindedness",
+   "brain hemispheres",
+   "neuroscience"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:17:25",
+  "end": "0:20:22",
+  "kind": "question_and_answer",
+  "label": "Iain McGilchrist's emperor and his emissary",
+  "summary": "He recommends Iain McGilchrist's book and retells its metaphor of a wise emperor (the right hemisphere's global, holistic view) whose emissary (the left-hemisphere functions) comes to want control for himself.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Iain McGilchrist",
+   "The Master and His Emissary",
+   "right hemisphere",
+   "left hemisphere"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:20:22",
+  "end": "0:28:43",
+  "kind": "teaching",
+  "label": "How evolution and culture made humans attention-dominant",
+  "summary": "He explains that awareness was for millions of years the only way animals knew the world, that attention is a recent faculty able to isolate and analyse part of the field of awareness, and that because the human brain is largely wired after birth by what children learn from others, left-hemisphere inhibition of the right makes modern humans approach every situation by asking what it means for me and how I can use it.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "evolution of attention",
+   "brain development",
+   "acculturation",
+   "corpus callosum",
+   "affordances"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "attention-and-awareness"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:28:43",
+  "end": "0:35:03",
+  "kind": "question_and_answer",
+  "label": "Attention operates within awareness: holocentric versus egocentric",
+  "summary": "Clarifying something he says The Mind Illuminated did not make clear, he explains that attention and awareness are not side by side but that attention works within the field of conscious awareness, that awareness is holocentric and relational while attention is egocentric and analytic, and that a holistic world view gives more accurate predictions and so leads towards wisdom, which is what spiritual practice points to.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "holocentric awareness",
+   "egocentric attention",
+   "attention dominance",
+   "wisdom"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "attention-and-awareness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:35:03",
+  "end": "0:38:18",
+  "kind": "question_and_answer",
+  "label": "Mindfulness as optimal interaction, different in every situation",
+  "summary": "Responding to Stephen's summary that meditation rebalances the two, he says the optimal interaction of attention and awareness is not one fixed balance but shifts moment by moment, and that in it awareness directs attention, which otherwise blindly chases desire and aversion and so defines what we experience.",
+  "topics": [
+   "attention-and-awareness",
+   "mindfulness"
+  ],
+  "stages": [],
+  "subjects": [
+   "optimal interaction of attention and awareness",
+   "desire and aversion"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness",
+   "mindfulness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "mindfulness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:38:18",
+  "end": "0:40:45",
+  "kind": "question_and_answer",
+  "label": "Mindfulness practices that only strengthen attention",
+  "summary": "He says mindfulness meditation ought unequivocally to bring more right-mindedness but often does not, because much of what is taught as mindfulness develops and empowers attention and leaves people even more attention-dominated, whereas attention has to be trained mainly to get out of the way.",
+  "topics": [
+   "attention-and-awareness",
+   "mindfulness"
+  ],
+  "stages": [],
+  "subjects": [
+   "mindfulness meditation",
+   "attention dominance",
+   "right-mindedness"
+  ],
+  "confidence": "medium",
+  "note": "The end is where he turns from criticising attention-only mindfulness to describing the training in The Mind Illuminated; the turn is gradual.",
+  "main": [
+   "mindfulness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:40:45",
+  "end": "0:44:18",
+  "kind": "question_and_answer",
+  "label": "How The Mind Illuminated develops awareness and trains attention",
+  "summary": "He describes the training as parking attention on the breath while awareness grows from extrospective to introspective to metacognitive introspective awareness, and as teaching attention through following and connecting to do what awareness asks and to work with it cooperatively.",
+  "topics": [
+   "attention-and-awareness",
+   "metacognition"
+  ],
+  "stages": [],
+  "subjects": [
+   "extrospective awareness",
+   "introspective awareness",
+   "metacognitive introspective awareness",
+   "following and connecting"
+  ],
+  "confidence": "medium",
+  "note": "The start falls in the last words of the line at 0:40:45.",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [
+   "metacognition"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:44:18",
+  "end": "0:49:09",
+  "kind": "question_and_answer",
+  "label": "Vipassanā as a function of attention directed by awareness",
+  "summary": "He explains vipassanā as attention seeing through concepts and expectations to what is actually there, as when the breath dissolves into bare sensations in Stage Six, warns that equating mindfulness with attention and with vipassanā reinforces attention's independence, and says insight and awakening arise as attention and awareness develop together.",
+  "topics": [
+   "attention-and-awareness",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "vipassanā",
+   "seeing through concepts",
+   "dependent origination"
+  ],
+  "confidence": "medium",
+  "note": "The last 25 seconds, from 0:48:44, are thanks and a roll call for the next questioner, too short to stand as a chapter.",
+  "main": [],
+  "main_one": [
+   "attention-and-awareness",
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:49:09",
+  "end": "0:53:12",
+  "kind": "question_and_answer",
+  "label": "Purification in meditation and mindful review: same mechanism?",
+  "summary": "Kim asks whether handling emotional material in meditation and the mindful review of daily events work by the same mechanism; he says they are very similar, both using attention directed by awareness to feed a better big picture back to awareness, but that purification goes to the past conditioning that makes one repeat the same behaviour patterns and mistakes.",
+  "topics": [
+   "attention-and-awareness",
+   "purification",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "mindful review",
+   "emotional purification",
+   "past conditioning"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:53:12",
+  "end": "0:59:54",
+  "kind": "teaching",
+  "label": "Awakening as replacing false assumptions with accurate ones",
+  "summary": "He says the continuous optimal interaction of attention and awareness is the essence of awakened behaviour and of how insight arises, and that awakening replaces the unexamined assumptions behind all our reasoning, of being a separate self whose happiness depends on manipulating a world of separate things, with accurate ones, so that there is more happiness and less suffering.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "false assumptions",
+   "separate self",
+   "garbage in, garbage out",
+   "suffering and happiness"
+  ],
+  "confidence": "medium",
+  "note": "He moves from Kim's first question to this by generalising, so the start could be put a line later.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "awakening"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:59:54",
+  "end": "1:04:06",
+  "kind": "question_and_answer",
+  "label": "A compulsive habit of comparing oneself to others",
+  "summary": "To Kim's question whether noticing in daily life how the habit makes her suffer will end it, he says yes: seeing repeatedly that the same action gives the same unwanted result leads to observing instead of jumping to conclusions, which is what mindful review and purification are for, and it needs attention to look openly, as in vipassanā, and not analytically from inside the flawed model.",
+  "topics": [
+   "purification",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "comparing oneself to others",
+   "mindful review",
+   "habit patterns"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:04:06",
+  "end": "1:05:10",
+  "kind": "housekeeping",
+  "label": "Moving on; finding the next questioner",
+  "summary": "He asks whether anyone wants to follow up, finds that Robert is present and agrees to read Robert's question for him.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:05:10",
+  "end": "1:18:21",
+  "kind": "question_and_answer",
+  "label": "Debilitating fatigue after a surge of fizzy energy",
+  "summary": "Robert, a builder at Stage Four, asks whether months of exhaustion following days of fizzing energy could come from his practice; he says unification of sub-minds releases a great deal of energy, that engaging with it lets it drive machinery not yet ready for it, like a strong stimulant or nitro fuel, and that the skill to learn is letting it run through in the background without engaging.",
+  "topics": [
+   "piti"
+  ],
+  "stages": [],
+  "subjects": [
+   "meditation energy",
+   "fatigue",
+   "unification of mind",
+   "foreground and background"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "piti"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:18:21",
+  "end": "1:20:22",
+  "kind": "question_and_answer",
+  "label": "Disengaging when purifications or strong pīti overwhelm",
+  "summary": "Generalising, he says that when a purification overwhelms emotionally or strong pīti brings exhausting energy and involuntary movements, one has to disengage, get up and do something else, because the free energy becoming available is a good thing but does more harm than good until it can be channelled.",
+  "topics": [
+   "purification",
+   "piti"
+  ],
+  "stages": [],
+  "subjects": [
+   "pīti",
+   "free energy",
+   "involuntary movements"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification",
+   "piti"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:20:22",
+  "end": "1:23:30",
+  "kind": "question_and_answer",
+  "label": "Practice is recursive, a spiral, not a linear ascent",
+  "summary": "Returning to the rest of Robert's question, he says his Stage Four purifications were more like pīti, that some aspects of his progress are faster than usual, and that practice is recursive and multifaceted like a spiral, so going back to earlier stages consolidates skills, which he would make clearer in a second edition of the book.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "recursive progress",
+   "returning to earlier stages",
+   "The Mind Illuminated second edition"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:23:30",
+  "end": "1:25:20",
+  "kind": "question_and_answer",
+  "label": "Robert's fruits of practice and insight experiences",
+  "summary": "He reads Robert's list of fruits, less depression, more humility and compassion, reduced craving, less resentment, and says Robert is having effects and fruits of more advanced stages, and that his insight into interconnectedness will become more explicit and more spontaneously present.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "fruits of practice",
+   "interconnectedness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:25:20",
+  "end": "1:34:37",
+  "kind": "teaching",
+  "label": "Intuitive or insight knowledge versus intellectual knowledge",
+  "summary": "He distinguishes intellectual knowledge, symbolic and abstract and not available in the moment of experience, from intuitive or insight knowledge, built from patterns in accumulated experience and requiring recognition of how one saw wrongly before, illustrates it with the nine-dot puzzle, and says this is how someone can teach and write wisely about the dharma without being awakened.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "intuitive knowledge",
+   "intellectual knowledge",
+   "nine-dot problem",
+   "wisdom"
+  ],
+  "confidence": "medium",
+  "note": "The last half minute, from 1:34:04, is his remark that he must stop and an invitation for a final question, too short to stand as a chapter.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:34:37",
+  "end": "1:48:00",
+  "kind": "question_and_answer",
+  "label": "Preverbal emotional conditioning that insight does not reveal",
+  "summary": "A participant raises emotionally charged behaviours learned before language; he agrees, tells how his own conflict avoidance and inability to form boundaries stayed invisible to him through fifty years of practice and much insight, and says insight and awakening do not cure every problem, especially where coping strategies hide it from oneself and others, as with Gabor Maté's secret addiction to buying CDs.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "implicit memory",
+   "preverbal conditioning",
+   "conflict avoidance",
+   "personal boundaries",
+   "Gabor Maté"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

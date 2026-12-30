@@ -1,162 +1,332 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:52",
-    "kind": "housekeeping",
-    "label": "Interviewer's introduction: going back to give earlier context",
-    "summary": "The interviewer explains that Culadasa asked to backtrack and give more context to earlier events in his life, and hands him the lead.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:52",
-    "end": "0:06:53",
-    "kind": "teaching",
-    "label": "What the upāsaka ordination and vows mean",
-    "summary": "He describes taking the upāsaka ordination in early 1976 as the same commitment a monastic makes, to put the Dharma first, but kept by making work, family and life in the world one's practice, and explains that Kema Ananda's ten upāsaka vows add five to the standard five lay vows.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["upāsaka ordination", "upāsaka vows", "Kema Ananda", "lay practice", "five precepts"],
-    "confidence": "high",
-    "note": "The interviewer's request to list the vows (0:06:22) is kept in this chapter; Culadasa turns to the next subject within the 0:06:53 line."
-  },
-  {
-    "start": "0:06:53",
-    "end": "0:15:39",
-    "kind": "teaching",
-    "label": "From parallel tracks to one path: unifying life around Dharma",
-    "summary": "He tells how, a seeker from the start, he ran his spiritual search and his career and family life as separate, competing tracks until the upāsaka ordination made him drop his post-doc and work to make every part of his life a single effort that was his practice.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["householder life", "spiritual seeking", "upāsaka ordination", "Kema Ananda", "right livelihood"],
-    "confidence": "medium",
-    "note": "The interviewer's reflection from 0:14:57 runs on into the meditation-teacher subject, which he first raises in the 0:15:39 line."
-  },
-  {
-    "start": "0:15:39",
-    "end": "0:23:46",
-    "kind": "question_and_answer",
-    "label": "The dangers of being a meditation teacher and guru",
-    "summary": "He says he never wanted to be a meditation teacher because teachers' own growth tends to stop and being adulated as a guru is a seductive trap that harms teacher and students alike, and with the interviewer argues that Westerners give up their individuality too completely, which makes guru yoga especially dangerous for them.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["meditation teachers", "guru yoga", "guru-student relationship", "individualism", "self-clinging"],
-    "confidence": "medium",
-    "note": "The interviewer leads into this subject gradually; the start is placed at the line where becoming a meditation teacher is first mentioned."
-  },
-  {
-    "start": "0:23:46",
-    "end": "0:29:15",
-    "kind": "teaching",
-    "label": "Work as service: the bookstore, teaching, and the name Culadasa",
-    "summary": "Returning to the timeline, he describes running the spiritual bookstore, teaching science to students of every kind and working in complementary and alternative medicine as acts of service and loving-kindness, taking the stance of servant rather than expert, as his way of living the Dharma in the world.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["service", "Culadasa (name)", "teaching", "complementary and alternative medicine", "humility"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:29:15",
-    "end": "0:38:15",
-    "kind": "question_and_answer",
-    "label": "Lay Buddhism as the future of Buddhism",
-    "summary": "Asked whether the upāsaka vows formalized this, he says the future of Buddhism is lay Buddhism, points out that the Buddha taught and praised lay followers equally with monastics before monastic primacy evolved, recalls Geshe Dorjee telling him the lay path is much more difficult but much more powerful, and describes the lay sanghas he practiced with in Calgary and Vancouver.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["lay Buddhism", "upāsaka", "monasticism", "Geshe Dorjee", "sangha"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:38:15",
-    "end": "0:39:38",
-    "kind": "question_and_answer",
-    "label": "The cancelled military health program at UBC",
-    "summary": "Picking the story back up, he says losing the military-funded program that would have made complementary and alternative medicine mainstream was very disappointing, but his practice let him accept it and move on.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["University of British Columbia", "complementary and alternative medicine"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:39:38",
-    "end": "0:43:20",
-    "kind": "question_and_answer",
-    "label": "Founding a massage therapy college in British Columbia",
-    "summary": "He tells how another student from the Namgyal sangha asked him to design and teach the academic curriculum of a two-year massage therapy college, and how he liked teaching students who would apply the knowledge directly.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["massage therapy college", "curriculum design", "Namgyal sangha"],
-    "confidence": "high",
-    "note": "Includes a brief interruption for a technical problem and the interviewer's recap (0:42:36 to 0:43:20)."
-  },
-  {
-    "start": "0:43:20",
-    "end": "0:47:58",
-    "kind": "question_and_answer",
-    "label": "His daily practice and a weekly day set aside (Uposatha)",
-    "summary": "Asked about his practice in those years, he says he kept a daily practice as best he could and for decades reserved a day or two a week free of work for practice and study, in the tradition of the Uposatha days, and that he urges students to do the same because the benefit is out of all proportion to the hours added.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["daily practice", "Uposatha days", "upāsaka tradition", "study"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:47:58",
-    "end": "0:52:02",
-    "kind": "question_and_answer",
-    "label": "Retreats: beneficial but not essential; consistency matters",
-    "summary": "He says there were no retreat opportunities in those days, compares modern lay retreats to temporary ordination in monasteries, and tells people that long retreats are a great benefit but not essential to progress, while consistent practice and a day a week made a priority are what he has always taught from his own experience.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["retreats", "temporary ordination", "consistent practice", "Dipa Ma"],
-    "confidence": "medium",
-    "note": "Retreats are part of the same answer as the previous chapter; the split is placed at the line where he first turns to them."
-  },
-  {
-    "start": "0:52:02",
-    "end": "0:59:02",
-    "kind": "question_and_answer",
-    "label": "Piecing the path together: texts and practice, recursively",
-    "summary": "Asked where he was in the TMI stages then, he says he was discovering and inventing the path recursively, going back and forth between practice and texts like the Visuddhimagga that only made sense after the experience, and warns against straining to make sense of what you are not ready for and against forcing your experience to fit a description.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Visuddhimagga", "Buddhaghosa", "Jotidhamma", "study and practice", "don't-know mind"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:59:02",
-    "end": "1:01:28",
-    "kind": "question_and_answer",
-    "label": "Teaching neuroscience to massage therapy students",
-    "summary": "He says the massage school gave him a long-lasting foundation for meeting his needs while practicing the Dharma, and that he always kept the neuroscience teaching for himself, sharing far more than the students needed out of love for the subject and for them.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["neuroscience", "teaching", "massage therapy college"],
-    "confidence": "medium",
-    "note": "Could be read as one chapter with the next; split where he turns to 'the other things that I got involved with'."
-  },
-  {
-    "start": "1:01:28",
-    "end": "1:08:58",
-    "kind": "question_and_answer",
-    "label": "Physical medicine research, massage curriculum, and his book",
-    "summary": "He recounts co-founding and presiding over a physical medicine research foundation, developing a three-year massage therapy curriculum that became the standard for a time, getting massage therapy covered by health insurance in Canada, writing the Physician's Guide to Therapeutic Massage, and later serving on massage therapy education and certification bodies in the United States, all as service.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Physical Medicine Research Foundation", "Physician's Guide to Therapeutic Massage", "massage therapy", "service"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:08:58",
-    "end": "1:09:31",
-    "kind": "housekeeping",
-    "label": "Closing and where the next episode picks up",
-    "summary": "The interviewer wraps up the episode and says the next one will pick up from the physical medicine research foundation.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:52",
+  "kind": "housekeeping",
+  "label": "Interviewer's introduction: going back to give earlier context",
+  "summary": "The interviewer explains that Culadasa asked to backtrack and give more context to earlier events in his life, and hands him the lead.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:52",
+  "end": "0:06:53",
+  "kind": "teaching",
+  "label": "What the upāsaka ordination and vows mean",
+  "summary": "He describes taking the upāsaka ordination in early 1976 as the same commitment a monastic makes, to put the Dharma first, but kept by making work, family and life in the world one's practice, and explains that Kema Ananda's ten upāsaka vows add five to the standard five lay vows.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "upāsaka ordination",
+   "upāsaka vows",
+   "Kema Ananda",
+   "lay practice",
+   "five precepts"
+  ],
+  "confidence": "high",
+  "note": "The interviewer's request to list the vows (0:06:22) is kept in this chapter; Culadasa turns to the next subject within the 0:06:53 line.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "daily-life"
+  ]
+ },
+ {
+  "start": "0:06:53",
+  "end": "0:15:39",
+  "kind": "teaching",
+  "label": "From parallel tracks to one path: unifying life around Dharma",
+  "summary": "He tells how, a seeker from the start, he ran his spiritual search and his career and family life as separate, competing tracks until the upāsaka ordination made him drop his post-doc and work to make every part of his life a single effort that was his practice.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "householder life",
+   "spiritual seeking",
+   "upāsaka ordination",
+   "Kema Ananda",
+   "right livelihood"
+  ],
+  "confidence": "medium",
+  "note": "The interviewer's reflection from 0:14:57 runs on into the meditation-teacher subject, which he first raises in the 0:15:39 line.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:15:39",
+  "end": "0:23:46",
+  "kind": "question_and_answer",
+  "label": "The dangers of being a meditation teacher and guru",
+  "summary": "He says he never wanted to be a meditation teacher because teachers' own growth tends to stop and being adulated as a guru is a seductive trap that harms teacher and students alike, and with the interviewer argues that Westerners give up their individuality too completely, which makes guru yoga especially dangerous for them.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "meditation teachers",
+   "guru yoga",
+   "guru-student relationship",
+   "individualism",
+   "self-clinging"
+  ],
+  "confidence": "medium",
+  "note": "The interviewer leads into this subject gradually; the start is placed at the line where becoming a meditation teacher is first mentioned.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:23:46",
+  "end": "0:29:15",
+  "kind": "teaching",
+  "label": "Work as service: the bookstore, teaching, and the name Culadasa",
+  "summary": "Returning to the timeline, he describes running the spiritual bookstore, teaching science to students of every kind and working in complementary and alternative medicine as acts of service and loving-kindness, taking the stance of servant rather than expert, as his way of living the Dharma in the world.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "service",
+   "Culadasa (name)",
+   "teaching",
+   "complementary and alternative medicine",
+   "humility"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:29:15",
+  "end": "0:38:15",
+  "kind": "question_and_answer",
+  "label": "Lay Buddhism as the future of Buddhism",
+  "summary": "Asked whether the upāsaka vows formalized this, he says the future of Buddhism is lay Buddhism, points out that the Buddha taught and praised lay followers equally with monastics before monastic primacy evolved, recalls Geshe Dorjee telling him the lay path is much more difficult but much more powerful, and describes the lay sanghas he practiced with in Calgary and Vancouver.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "lay Buddhism",
+   "upāsaka",
+   "monasticism",
+   "Geshe Dorjee",
+   "sangha"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "daily-life"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:38:15",
+  "end": "0:39:38",
+  "kind": "question_and_answer",
+  "label": "The cancelled military health program at UBC",
+  "summary": "Picking the story back up, he says losing the military-funded program that would have made complementary and alternative medicine mainstream was very disappointing, but his practice let him accept it and move on.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "University of British Columbia",
+   "complementary and alternative medicine"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:39:38",
+  "end": "0:43:20",
+  "kind": "teaching",
+  "label": "Founding a massage therapy college in British Columbia",
+  "summary": "He tells how another student from the Namgyal sangha asked him to design and teach the academic curriculum of a two-year massage therapy college, and how he liked teaching students who would apply the knowledge directly.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "massage therapy college",
+   "curriculum design",
+   "Namgyal sangha"
+  ],
+  "confidence": "high",
+  "note": "Includes a brief interruption for a technical problem and the interviewer's recap (0:42:36 to 0:43:20).",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:43:20",
+  "end": "0:47:58",
+  "kind": "question_and_answer",
+  "label": "His daily practice and a weekly day set aside (Uposatha)",
+  "summary": "Asked about his practice in those years, he says he kept a daily practice as best he could and for decades reserved a day or two a week free of work for practice and study, in the tradition of the Uposatha days, and that he urges students to do the same because the benefit is out of all proportion to the hours added.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "daily practice",
+   "Uposatha days",
+   "upāsaka tradition",
+   "study"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "daily-life"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:47:58",
+  "end": "0:52:02",
+  "kind": "teaching",
+  "label": "Retreats: beneficial but not essential; consistency matters",
+  "summary": "He says there were no retreat opportunities in those days, compares modern lay retreats to temporary ordination in monasteries, and tells people that long retreats are a great benefit but not essential to progress, while consistent practice and a day a week made a priority are what he has always taught from his own experience.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "retreats",
+   "temporary ordination",
+   "consistent practice",
+   "Dipa Ma"
+  ],
+  "confidence": "medium",
+  "note": "Retreats are part of the same answer as the previous chapter; the split is placed at the line where he first turns to them.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:52:02",
+  "end": "0:59:02",
+  "kind": "question_and_answer",
+  "label": "Piecing the path together: texts and practice, recursively",
+  "summary": "Asked where he was in the TMI stages then, he says he was discovering and inventing the path recursively, going back and forth between practice and texts like the Visuddhimagga that only made sense after the experience, and warns against straining to make sense of what you are not ready for and against forcing your experience to fit a description.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Visuddhimagga",
+   "Buddhaghosa",
+   "Jotidhamma",
+   "study and practice",
+   "don't-know mind"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:59:02",
+  "end": "1:01:28",
+  "kind": "question_and_answer",
+  "label": "Teaching neuroscience to massage therapy students",
+  "summary": "He says the massage school gave him a long-lasting foundation for meeting his needs while practicing the Dharma, and that he always kept the neuroscience teaching for himself, sharing far more than the students needed out of love for the subject and for them.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "neuroscience",
+   "teaching",
+   "massage therapy college"
+  ],
+  "confidence": "medium",
+  "note": "Could be read as one chapter with the next; split where he turns to 'the other things that I got involved with'.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:01:28",
+  "end": "1:08:58",
+  "kind": "teaching",
+  "label": "Physical medicine research, massage curriculum, and his book",
+  "summary": "He recounts co-founding and presiding over a physical medicine research foundation, developing a three-year massage therapy curriculum that became the standard for a time, getting massage therapy covered by health insurance in Canada, writing the Physician's Guide to Therapeutic Massage, and later serving on massage therapy education and certification bodies in the United States, all as service.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Physical Medicine Research Foundation",
+   "Physician's Guide to Therapeutic Massage",
+   "massage therapy",
+   "service"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:58",
+  "end": "1:09:31",
+  "kind": "housekeeping",
+  "label": "Closing and where the next episode picks up",
+  "summary": "The interviewer wraps up the episode and says the next one will pick up from the physical medicine research foundation.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

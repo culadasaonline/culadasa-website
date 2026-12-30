@@ -1,0 +1,171 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:04:14",
+    "kind": "question_and_answer",
+    "label": "Nick's question: what an embodied perspective means",
+    "summary": "He reads Nick's question about terms like awakening and Nirvana feeling distant the more shadow work he does, and takes an embodied perspective to mean being fully present and experiential rather than lost in intellectual abstraction, so he will say what the terms feel like rather than give another interpretation.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["embodied perspective", "shadow work"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:04:14",
+    "end": "0:15:47",
+    "kind": "question_and_answer",
+    "label": "What awakening is and how it feels",
+    "summary": "To be awakened is to dwell in maximal awareness with minimal mental constructs, experiencing an interconnected whole free of separateness with a sublime bliss, awe and gratitude, while still being able to generate and function in the world of appearances without taking it as real; he speculates that a higher awakening integrates appearances into suchness.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["suchness", "interconnectedness", "world of appearances", "no-self", "emptiness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:15:47",
+    "end": "0:28:52",
+    "kind": "question_and_answer",
+    "label": "How awakening compares to Nirvana: the kinds of nibbāna",
+    "summary": "Nibbāna means extinguishing, and he distinguishes the extinguishing of craving and suffering, which an awakened person lives in while acting in the world, from the extinguishing of mental formations in cessation, nirodha samāpatti and parinirvāṇa, with and without remainder, saying all but the first are non-experiences that do not feel like anything.",
+    "topics": ["awakening", "craving"],
+    "stages": [],
+    "subjects": ["nibbāna", "nirodha", "cessation", "nirodha samāpatti", "dukkha"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:28:52",
+    "end": "0:37:11",
+    "kind": "question_and_answer",
+    "label": "Does Nirvana mean no more shadow work remains?",
+    "summary": "He says definitively that awakening does not magically remove the shadow parts of the mind or make one immune to them, even at the fourth path, that this work should be done as early as possible, and that believing otherwise leads to unhealthy projections on teachers and makes those who have attained paths vulnerable to their shadow.",
+    "topics": ["awakening", "purification"],
+    "stages": [],
+    "subjects": ["shadow work", "four paths", "arahant", "teachers", "ten fetters"],
+    "confidence": "high",
+    "note": "The last 20 seconds are a greeting to Bill, who has just joined, before the next question is read."
+  },
+  {
+    "start": "0:37:11",
+    "end": "0:46:38",
+    "kind": "question_and_answer",
+    "label": "Tom: hypnagogia and bliss states, probably sustained dullness",
+    "summary": "He worries that Tom's pleasant state with hypnagogic imagery is sustained dullness, like an opiate state, kept from deepening by just enough alertness, allows that a similar state can be reached in fourth jhāna or Mahāmudrā practice, and stresses that the goal is insight leading to awakening, not sitting in pleasant states.",
+    "topics": ["dullness"],
+    "stages": [4, 5],
+    "subjects": ["hypnagogia", "bliss of physical pliancy", "fourth jhāna", "Mahāmudrā", "collective unconscious"],
+    "confidence": "high",
+    "note": "The last 20 seconds are him asking the audience for comments before the next question."
+  },
+  {
+    "start": "0:46:38",
+    "end": "0:52:37",
+    "kind": "question_and_answer",
+    "label": "Nathan: the individual mind as sub-mind of a collective mind",
+    "summary": "He agrees that an individual mind is like a sub-mind within larger group minds, as in chanting, an orchestra or a mob, says dwelling in suchness is where the individual mind is no longer experienced as separate, and offers as personal metaphysics that the directional evolution of the universe reflects a collective mind system of suchness.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["collective mind system", "sub-minds", "suchness", "group mind", "metaphysics"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:52:37",
+    "end": "1:00:37",
+    "kind": "question_and_answer",
+    "label": "Technology to awaken the collective mind; an awakened society",
+    "summary": "He says each person's awakening already contributes to the awakening of all sentient beings, that refined meditation methods, brain stimulation and other technologies are being developed to bring people to awakening faster, and that he hopes for a global awakened society while doubting, as an optimistic cynic, that we will survive long enough.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["awakened society", "Shinzen Young", "brain stimulation", "Mahāyāna", "technology"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:00:37",
+    "end": "1:04:58",
+    "kind": "question_and_answer",
+    "label": "Bill: a swami probing his mind; telepathy and siddhis",
+    "summary": "Bill tells of feeling a swami in India probe his mind and then being thrown out, and Culadasa answers that individual minds are far more porous than we believe, that knowing the minds of others is one of the siddhis and can be developed, and that this swami had the siddhi without much insight or awakening.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["telepathy", "siddhis", "knowing the minds of others", "interconnectedness"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:04:58",
+    "end": "1:07:57",
+    "kind": "question_and_answer",
+    "label": "The infectiousness of emotions, negative and joyful",
+    "summary": "Bill links the collective mind to mobs and the infectiousness of emotions, and Culadasa agrees that people in pain look to activate the pain in others, as Eckhart Tolle says of the pain body, that the same happens with joy in the presence of some people, and that it also spreads without physical contact.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["emotions", "pain body", "Eckhart Tolle", "joy", "collective mind"],
+    "confidence": "medium",
+    "note": "The exchange flows continuously from the telepathy story and on into psi research, so both boundaries are approximate."
+  },
+  {
+    "start": "1:07:57",
+    "end": "1:13:52",
+    "kind": "question_and_answer",
+    "label": "Interconnectedness of mind: psi research, mind and matter",
+    "summary": "He says mind is not subject to spatial limits, citing psi research and premonitions, argues as a non-dualist that mind and matter are the same stuff seen from inside and outside so mind must be as interconnected as the physical universe, notes that the sense of self and craving evolved because they serve survival, and points to flocks of birds and schools of fish.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["psi research", "non-dualism", "mind and matter", "sense of self", "evolution"],
+    "confidence": "medium",
+    "note": "He passes for about a minute and a half through why self and craving evolved; I kept it inside this chapter as part of the same argument."
+  },
+  {
+    "start": "1:13:52",
+    "end": "1:16:37",
+    "kind": "question_and_answer",
+    "label": "Mind as emergent property; consciousness as information exchange",
+    "summary": "Bill recalls the ideas of mind as an emergent property on top of life and of consciousness occurring wherever information is exchanged, and Culadasa confirms that we experience information exchange as consciousness, that memory gives it the self-reflexive sense of 'I am', and that information exchange is universal, down to an electron and a proton.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["consciousness", "information exchange", "emergent property", "sense of self"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:16:37",
+    "end": "1:17:18",
+    "kind": "housekeeping",
+    "label": "Looking for further posted questions",
+    "summary": "Having finished the questions held over, he asks whether there is anything else and looks up a couple of questions that were posted.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "1:17:18",
+    "end": "1:22:27",
+    "kind": "question_and_answer",
+    "label": "Harpreet: does śamatha and vipassanā progress carry to the next life?",
+    "summary": "Sidestepping rebirth as reincarnation, he says that whatever skill in śamatha, insight or awakening one develops, like whatever hatefulness or cruelty, does not cease when the body dies but makes it easier for others, especially minds that resonate with one's own like a tuned string, for example to become a stream-enterer.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["rebirth", "reincarnation", "śamatha", "vipassanā", "stream entry"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:22:27",
+    "end": "1:26:00",
+    "kind": "question_and_answer",
+    "label": "Drawing energy through the body: explore energy practices",
+    "summary": "To a student who can draw a suction-like energy through any body part at will, he recommends learning energy practices such as kundalini, tai chi and qigong, saying work with these energies is under-emphasised in Buddhist training and can contribute powerfully to insight and awakening.",
+    "topics": ["piti"],
+    "stages": [],
+    "subjects": ["energy practices", "kundalini", "qigong", "tai chi", "nadis"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:26:00",
+    "end": "1:28:35",
+    "kind": "question_and_answer",
+    "label": "Is this pīti? Pīti as the same energy as kundalini",
+    "summary": "Asked whether these are forms of pīti, he says pīti is a manifestation of the same energy called kundalini, chi and inner winds, that he no longer holds the view he took in The Mind Illuminated that it is just something to pass through, and that it might be cultivated deliberately to contribute to unification of mind instead of waiting for it to arise from it.",
+    "topics": ["piti"],
+    "stages": [],
+    "subjects": ["kundalini", "chi", "inner winds", "energy practices", "The Mind Illuminated"],
+    "confidence": "high"
+  }
+]

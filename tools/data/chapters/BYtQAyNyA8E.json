@@ -1,231 +1,522 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:06:01",
-    "kind": "question_and_answer",
-    "label": "Ayahuasca, psychedelics and the fifth precept",
-    "summary": "Asked whether drinking ayahuasca breaks the fifth precept, he says in most cases no: he lists the substances he has used himself, says they have great potential for exploring the mind when used ceremonially or therapeutically with a skilled guide, and that the precept is really about anything that dulls the mind, television and social media included.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["fifth precept", "ayahuasca", "psychedelics", "peyote"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:06:01",
-    "end": "0:08:30",
-    "kind": "question_and_answer",
-    "label": "Amanita death meditation; where to read about entheogens",
-    "summary": "He remarks that Amanita muscaria gives a death meditation like no other if done with someone who knows it, and when asked for book recommendations says he has none recent and suggests following the researchers' names online, while a participant recommends the Erowid site.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Amanita muscaria", "death meditation", "entheogens", "Erowid"],
-    "confidence": "medium",
-    "note": "The Amanita remark is a half-minute aside before the book-recommendation question at about 0:06:21; it is kept with that question."
-  },
-  {
-    "start": "0:08:30",
-    "end": "0:12:35",
-    "kind": "question_and_answer",
-    "label": "The risks: psychosis from psychedelics and from meditation",
-    "summary": "Participants caution that drug-induced psychosis is real and that śamatha is a safer path, one telling of a man who needed months of help after a single trip, and he agrees, saying he is not endorsing these substances as a way to enlightenment and that both they and practices such as Mahasi noting can bring up unresolved trauma with a force a person cannot cope with.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["psychedelics", "drug-induced psychosis", "Mahasi noting", "śamatha", "trauma"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:35",
-    "end": "0:18:30",
-    "kind": "teaching",
-    "label": "The mind is a complex system; isolated experiences mean nothing",
-    "summary": "He says that perturbing one part of so complex a system, whether by drugs, meditation alone or brain stimulation, can be dangerous or delusory, that experiences in isolation are next to meaningless (his criticism of experience-chasing in pragmatic Dharma), and that awakening is the transformation of the whole mind through several complementary shifts of perspective, each practice being one tool among many.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["complex systems", "pragmatic Dharma", "Noble Eightfold Path", "brain stimulation", "psychedelics"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:18:30",
-    "end": "0:25:11",
-    "kind": "question_and_answer",
-    "label": "Tension between the eyes pulling attention in Stage Five",
-    "summary": "To a meditator whose attention is drawn on every in-breath to an energy-like tension at the bridge of the nose, he says this is pīti arising early, which he now knows is far commoner than the book suggests, and advises deliberately making the sensation the object, observing it as he teaches for pain in Stage Four until it can be let be, and taking it as a positive sign.",
-    "topics": ["piti", "distraction"],
-    "stages": [5],
-    "subjects": ["energy sensations", "pīti arising early", "acceptance"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:25:11",
-    "end": "0:30:02",
-    "kind": "question_and_answer",
-    "label": "Tingling, vibrating ear at Stage Four: is it pīti?",
-    "summary": "He confirms that a tingling, swelling feeling in the ear that grows with stable attention, spreads over the head and persists off the cushion is a typical sign of pīti, that its early arising does not mean the meditator has misjudged his stage, and that it may come to a peak and subside before the later stages and bring the other signs of pacification of the senses.",
-    "topics": ["piti"],
-    "stages": [],
-    "subjects": ["pīti arising early", "energy sensations", "pacification of the senses"],
-    "confidence": "high",
-    "note": "The turn to this question falls in the last words of the 0:25:11 line."
-  },
-  {
-    "start": "0:30:02",
-    "end": "0:33:34",
-    "kind": "question_and_answer",
-    "label": "Liking versus wanting: Leigh Brasington's link on craving",
-    "summary": "Commenting on a link to Leigh Brasington about the brain's liking and wanting centres, he says the aim is not for the vedanā of pleasant and unpleasant to cease, since liking and healthy wanting always remain, but for the wanting circuit not to become hypersensitized into craving, which is also the definition of equanimity.",
-    "topics": ["craving"],
-    "stages": [],
-    "subjects": ["Leigh Brasington", "liking and wanting", "vedanā", "neurotransmitters"],
-    "confidence": "medium",
-    "note": "He thanks the questioner for the link in the last words of the 0:30:02 line, so the end of the previous answer falls in the same line."
-  },
-  {
-    "start": "0:33:34",
-    "end": "0:39:26",
-    "kind": "question_and_answer",
-    "label": "Using the pleasure of pīti without craving it",
-    "summary": "Asked about the art of enjoying the pleasant side of pīti, he says to be objectively open to it and use it as positive reinforcement for the practice, never forgetting that it is an effect of the practice and not its goal, to treat unpleasant sensations the same way, and to use any desire or aversion that still arises as a chance to watch craving being activated.",
-    "topics": ["piti", "craving"],
-    "stages": [],
-    "subjects": ["sukha", "dukkha", "vedanā", "rapture"],
-    "confidence": "medium",
-    "note": "The follow-up question begins in the last words of the 0:33:34 line, which also holds the close of the previous answer."
-  },
-  {
-    "start": "0:39:26",
-    "end": "0:41:16",
-    "kind": "housekeeping",
-    "label": "Turning to Juno's question; no known teacher in Chile",
-    "summary": "He chooses the next question, saying it could merit a long discussion of its own, and tells Ricardo he knows of no TMI teacher in Chile but that guidance over the internet works.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["finding a teacher"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:41:16",
-    "end": "0:53:07",
-    "kind": "question_and_answer",
-    "label": "Awakening and the brahmavihāras: what awakening is",
-    "summary": "Reading a question on how awakening relates to the brahmavihāras and to ethical behaviour, he separates the three and defines awakening, without anything supernatural, as a profound cognitive shift of the whole mind system to a new stable way of processing information, describable through the three characteristics, dependent arising and emptiness: everything is interconnected process, the self a self-organizing nexus of causality, and our model of reality at best a more functional illusion.",
-    "topics": ["awakening", "insight"],
-    "stages": [],
-    "subjects": ["brahmavihāras", "dependent arising", "emptiness", "three characteristics", "systems theory"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:53:07",
-    "end": "1:01:45",
-    "kind": "question_and_answer",
-    "label": "Awakening gives rise to the brahmavihāras; how they manifest",
-    "summary": "He says loving-kindness, compassion, sympathetic joy and equanimity arise spontaneously from the awakened perspective, so someone practising TMI without mettā will still experience mettā, but how they show in action depends on how far along the path a person is and on conditioning and culture, as with the monks of old Tibet living off poor peasants; the questioner objects, citing Joshu Sasaki Roshi, that in her experience practice and compassion reinforce each other.",
-    "topics": ["awakening", "metta"],
-    "stages": [],
-    "subjects": ["brahmavihāras", "compassion", "path of seeing", "Ken Wilber", "Joshu Sasaki Roshi"],
-    "confidence": "medium",
-    "note": "The recording drops out briefly around 0:53:48 to 0:54:12; the questioner's objection from about 0:59:02 is kept with this subject."
-  },
-  {
-    "start": "1:01:45",
-    "end": "1:08:51",
-    "kind": "question_and_answer",
-    "label": "Ethics versus morality; the Buddha's moral principle",
-    "summary": "He distinguishes ethics, man-made rules agreed by a profession or culture, from morality, and takes as a sufficient moral principle the Buddha's observation that all beings wish to be free of pain, so that knowingly adding to the world's suffering is unwholesome and reducing it wholesome; since no one is omniscient we cannot be perfectly moral, only intend to be, as in his story of the man who saved Hitler's pregnant mother.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["ethics", "morality", "moral principle", "suffering", "intention"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:08:51",
-    "end": "1:14:07",
-    "kind": "question_and_answer",
-    "label": "How can a highly awakened person act immorally?",
-    "summary": "Pressed on how a realized person could abuse others, and on Ken Wilber's separate lines of development, he says a person acts morally to the degree they are awakened but that action also depends on conditioning, intelligence and the information available, that Wilber oversimplifies, and that the moral impulse and self-knowledge grow with awakening, immorality being to knowingly cause more harm for selfish reasons.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["morality", "Ken Wilber", "self-knowledge", "conditioning"],
-    "confidence": "medium",
-    "note": "The questioner comes in with two words at the end of the 1:08:51 line; her question proper begins at 1:09:02."
-  },
-  {
-    "start": "1:14:07",
-    "end": "1:25:26",
-    "kind": "question_and_answer",
-    "label": "The Eightfold Path as a braided cable; sīla inseparable",
-    "summary": "He likens the Eightfold Path to strands braided into one cable, weak if only the meditation strands are taken, and after a participant recalls his teaching that unfulfilled sīla blocks awakening he says morality must be judged by intention, that sīla cannot be separated from right view and right intention or from effort, mindfulness and samādhi, and that seeing this needs systems thinking and dependent arising in place of linear thinking: the qualities are not orthogonal but interdependent.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Noble Eightfold Path", "sīla", "right view", "intention", "systems theory"],
-    "confidence": "medium",
-    "note": "One continuous discussion; the subject shifts gradually from the previous chapter when the questioner brings up the Eightfold Path at 1:14:07."
-  },
-  {
-    "start": "1:25:26",
-    "end": "1:28:07",
-    "kind": "question_and_answer",
-    "label": "Samādhi without sīla: snipers, samurai and military mindfulness",
-    "summary": "A participant gives the example of meditation used to train snipers, and he agrees, pointing to the samurai and to special-operations teams trained in mindfulness and in a limited expanded sense of self that makes them act as a single unit: anything can be subverted.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["samādhi without sīla", "military mindfulness training", "samurai"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:28:07",
-    "end": "1:35:34",
-    "kind": "question_and_answer",
-    "label": "Dullness: stopping thoughts versus awareness of one's surroundings",
-    "summary": "A meditator troubled by dullness reports that forcing thoughts to stop helped a little and that keeping spatial awareness of his immediate surroundings works well; he replies that stopping thoughts is a red flag and a kind of dullness, since thoughts should only recede into the background, and praises the second method as making extrospective awareness metacognitive so that it includes oneself and what one is doing.",
-    "topics": ["dullness", "metacognition", "attention-and-awareness"],
-    "stages": [4],
-    "subjects": ["extrospective awareness", "metacognitive introspective awareness", "stopping thoughts", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:35:34",
-    "end": "1:36:35",
-    "kind": "housekeeping",
-    "label": "Greeting Ladislav; the session is running over time",
-    "summary": "He checks what is left, greets Ladislav and notes that the session has run over and that some of the group plan to meet before noon.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "He turns to the next question in the last two words of the 1:36:24 line; the question itself is read from 1:36:35."
-  },
-  {
-    "start": "1:36:35",
-    "end": "1:42:18",
-    "kind": "question_and_answer",
-    "label": "Is using will to force concentration counterproductive?",
-    "summary": "He answers that it absolutely is: there is no one in a commander's chair applying will, forcing is a few sub-minds bullying the rest into a submission that is a form of dullness and provokes an insurrection later, so one should only form and hold intentions or aspirations and let the mind system train itself, the intention itself coming from the coalition of sub-minds that wants to meditate and must persuade the others.",
-    "topics": ["mind-system"],
-    "stages": [],
-    "subjects": ["volition", "intention", "sub-minds", "no-self", "aspiration"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:42:18",
-    "end": "1:54:28",
-    "kind": "question_and_answer",
-    "label": "Panic and fear of dying when contemplating no-self",
-    "summary": "To a meditator who twice had to stop anattā contemplation on retreat because of panic, he explains that the sense of self is rooted in the brainstem and emotional brain, which hear no-self as a death sentence when it is pushed in isolation, and advises not going that far yet but first seeing how clinging and the mind's storytelling cause suffering, that he is a changing process within a larger one, and that all that is lost is a troublemaking illusion.",
-    "topics": ["insight", "dark-night"],
-    "stages": [],
-    "subjects": ["no-self", "anattā", "fear of death", "sense of self", "Byron Katie"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:54:28",
-    "end": "1:57:07",
-    "kind": "question_and_answer",
-    "label": "Mettā as a wholesome attractor in place of fear",
-    "summary": "He adds that bringing mindfulness into daily life, practising sīla and the mindful review, and above all mettā meditation will help, because mettā conditions the mind system with a powerful new attractor, a state free of ill will and predicated on not being attached to the personal self, to replace fear; he then closes the session.",
-    "topics": ["metta"],
-    "stages": [],
-    "subjects": ["mettā", "sīla", "mindful review", "fear", "attractor state"],
-    "confidence": "medium",
-    "note": "The last 23 seconds, from 1:56:44, are his sign-off, too short for a chapter of their own."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:06:01",
+  "kind": "question_and_answer",
+  "label": "Ayahuasca, psychedelics and the fifth precept",
+  "summary": "Asked whether drinking ayahuasca breaks the fifth precept, he says in most cases no: he lists the substances he has used himself, says they have great potential for exploring the mind when used ceremonially or therapeutically with a skilled guide, and that the precept is really about anything that dulls the mind, television and social media included.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "fifth precept",
+   "ayahuasca",
+   "psychedelics",
+   "peyote"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:06:01",
+  "end": "0:08:30",
+  "kind": "question_and_answer",
+  "label": "Amanita death meditation; where to read about entheogens",
+  "summary": "He remarks that Amanita muscaria gives a death meditation like no other if done with someone who knows it, and when asked for book recommendations says he has none recent and suggests following the researchers' names online, while a participant recommends the Erowid site.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Amanita muscaria",
+   "death meditation",
+   "entheogens",
+   "Erowid"
+  ],
+  "confidence": "medium",
+  "note": "The Amanita remark is a half-minute aside before the book-recommendation question at about 0:06:21; it is kept with that question.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:08:30",
+  "end": "0:12:35",
+  "kind": "question_and_answer",
+  "label": "The risks: psychosis from psychedelics and from meditation",
+  "summary": "Participants caution that drug-induced psychosis is real and that śamatha is a safer path, one telling of a man who needed months of help after a single trip, and he agrees, saying he is not endorsing these substances as a way to enlightenment and that both they and practices such as Mahasi noting can bring up unresolved trauma with a force a person cannot cope with.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "psychedelics",
+   "drug-induced psychosis",
+   "Mahasi noting",
+   "śamatha",
+   "trauma"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:35",
+  "end": "0:18:30",
+  "kind": "teaching",
+  "label": "The mind is a complex system; isolated experiences mean nothing",
+  "summary": "He says that perturbing one part of so complex a system, whether by drugs, meditation alone or brain stimulation, can be dangerous or delusory, that experiences in isolation are next to meaningless (his criticism of experience-chasing in pragmatic Dharma), and that awakening is the transformation of the whole mind through several complementary shifts of perspective, each practice being one tool among many.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "complex systems",
+   "pragmatic Dharma",
+   "Noble Eightfold Path",
+   "brain stimulation",
+   "psychedelics"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:18:30",
+  "end": "0:25:11",
+  "kind": "question_and_answer",
+  "label": "Tension between the eyes pulling attention in Stage Five",
+  "summary": "To a meditator whose attention is drawn on every in-breath to an energy-like tension at the bridge of the nose, he says this is pīti arising early, which he now knows is far commoner than the book suggests, and advises deliberately making the sensation the object, observing it as he teaches for pain in Stage Four until it can be let be, and taking it as a positive sign.",
+  "topics": [
+   "distraction",
+   "piti"
+  ],
+  "stages": [
+   5,
+   8
+  ],
+  "subjects": [
+   "energy sensations",
+   "pīti arising early",
+   "acceptance"
+  ],
+  "confidence": "high",
+  "main": [
+   "piti"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:25:11",
+  "end": "0:30:02",
+  "kind": "question_and_answer",
+  "label": "Tingling, vibrating ear at Stage Four: is it pīti?",
+  "summary": "He confirms that a tingling, swelling feeling in the ear that grows with stable attention, spreads over the head and persists off the cushion is a typical sign of pīti, that its early arising does not mean the meditator has misjudged his stage, and that it may come to a peak and subside before the later stages and bring the other signs of pacification of the senses.",
+  "topics": [
+   "piti"
+  ],
+  "stages": [],
+  "subjects": [
+   "pīti arising early",
+   "energy sensations",
+   "pacification of the senses"
+  ],
+  "confidence": "high",
+  "note": "The turn to this question falls in the last words of the 0:25:11 line.",
+  "main": [
+   "piti"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:30:02",
+  "end": "0:33:34",
+  "kind": "question_and_answer",
+  "label": "Liking versus wanting: Leigh Brasington's link on craving",
+  "summary": "Commenting on a link to Leigh Brasington about the brain's liking and wanting centres, he says the aim is not for the vedanā of pleasant and unpleasant to cease, since liking and healthy wanting always remain, but for the wanting circuit not to become hypersensitized into craving, which is also the definition of equanimity.",
+  "topics": [
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "Leigh Brasington",
+   "liking and wanting",
+   "vedanā",
+   "neurotransmitters"
+  ],
+  "confidence": "medium",
+  "note": "He thanks the questioner for the link in the last words of the 0:30:02 line, so the end of the previous answer falls in the same line.",
+  "main": [
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:33:34",
+  "end": "0:39:26",
+  "kind": "question_and_answer",
+  "label": "Using the pleasure of pīti without craving it",
+  "summary": "Asked about the art of enjoying the pleasant side of pīti, he says to be objectively open to it and use it as positive reinforcement for the practice, never forgetting that it is an effect of the practice and not its goal, to treat unpleasant sensations the same way, and to use any desire or aversion that still arises as a chance to watch craving being activated.",
+  "topics": [
+   "piti",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "sukha",
+   "dukkha",
+   "vedanā",
+   "rapture"
+  ],
+  "confidence": "medium",
+  "note": "The follow-up question begins in the last words of the 0:33:34 line, which also holds the close of the previous answer.",
+  "main": [
+   "piti"
+  ],
+  "main_one": [
+   "craving"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:39:26",
+  "end": "0:41:16",
+  "kind": "housekeeping",
+  "label": "Turning to Juno's question; no known teacher in Chile",
+  "summary": "He chooses the next question, saying it could merit a long discussion of its own, and tells Ricardo he knows of no TMI teacher in Chile but that guidance over the internet works.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "finding a teacher"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:16",
+  "end": "0:53:07",
+  "kind": "question_and_answer",
+  "label": "Awakening and the brahmavihāras: what awakening is",
+  "summary": "Reading a question on how awakening relates to the brahmavihāras and to ethical behaviour, he separates the three and defines awakening, without anything supernatural, as a profound cognitive shift of the whole mind system to a new stable way of processing information, describable through the three characteristics, dependent arising and emptiness: everything is interconnected process, the self a self-organizing nexus of causality, and our model of reality at best a more functional illusion.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "brahmavihāras",
+   "dependent arising",
+   "emptiness",
+   "three characteristics",
+   "systems theory"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "awakening"
+  ]
+ },
+ {
+  "start": "0:53:07",
+  "end": "1:01:45",
+  "kind": "question_and_answer",
+  "label": "Awakening gives rise to the brahmavihāras; how they manifest",
+  "summary": "He says loving-kindness, compassion, sympathetic joy and equanimity arise spontaneously from the awakened perspective, so someone practising TMI without mettā will still experience mettā, but how they show in action depends on how far along the path a person is and on conditioning and culture, as with the monks of old Tibet living off poor peasants; the questioner objects, citing Joshu Sasaki Roshi, that in her experience practice and compassion reinforce each other.",
+  "topics": [
+   "awakening",
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "brahmavihāras",
+   "compassion",
+   "path of seeing",
+   "Ken Wilber",
+   "Joshu Sasaki Roshi"
+  ],
+  "confidence": "medium",
+  "note": "The recording drops out briefly around 0:53:48 to 0:54:12; the questioner's objection from about 0:59:02 is kept with this subject.",
+  "main": [
+   "awakening",
+   "metta"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:01:45",
+  "end": "1:08:51",
+  "kind": "question_and_answer",
+  "label": "Ethics versus morality; the Buddha's moral principle",
+  "summary": "He distinguishes ethics, man-made rules agreed by a profession or culture, from morality, and takes as a sufficient moral principle the Buddha's observation that all beings wish to be free of pain, so that knowingly adding to the world's suffering is unwholesome and reducing it wholesome; since no one is omniscient we cannot be perfectly moral, only intend to be, as in his story of the man who saved Hitler's pregnant mother.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "ethics",
+   "morality",
+   "moral principle",
+   "suffering",
+   "intention"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:51",
+  "end": "1:14:07",
+  "kind": "question_and_answer",
+  "label": "How can a highly awakened person act immorally?",
+  "summary": "Pressed on how a realized person could abuse others, and on Ken Wilber's separate lines of development, he says a person acts morally to the degree they are awakened but that action also depends on conditioning, intelligence and the information available, that Wilber oversimplifies, and that the moral impulse and self-knowledge grow with awakening, immorality being to knowingly cause more harm for selfish reasons.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "morality",
+   "Ken Wilber",
+   "self-knowledge",
+   "conditioning"
+  ],
+  "confidence": "medium",
+  "note": "The questioner comes in with two words at the end of the 1:08:51 line; her question proper begins at 1:09:02.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:14:07",
+  "end": "1:25:26",
+  "kind": "question_and_answer",
+  "label": "The Eightfold Path as a braided cable; sīla inseparable",
+  "summary": "He likens the Eightfold Path to strands braided into one cable, weak if only the meditation strands are taken, and after a participant recalls his teaching that unfulfilled sīla blocks awakening he says morality must be judged by intention, that sīla cannot be separated from right view and right intention or from effort, mindfulness and samādhi, and that seeing this needs systems thinking and dependent arising in place of linear thinking: the qualities are not orthogonal but interdependent.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "Noble Eightfold Path",
+   "sīla",
+   "right view",
+   "intention",
+   "systems theory"
+  ],
+  "confidence": "medium",
+  "note": "One continuous discussion; the subject shifts gradually from the previous chapter when the questioner brings up the Eightfold Path at 1:14:07.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:25:26",
+  "end": "1:28:07",
+  "kind": "question_and_answer",
+  "label": "Samādhi without sīla: snipers, samurai and military mindfulness",
+  "summary": "A participant gives the example of meditation used to train snipers, and he agrees, pointing to the samurai and to special-operations teams trained in mindfulness and in a limited expanded sense of self that makes them act as a single unit: anything can be subverted.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "samādhi without sīla",
+   "military mindfulness training",
+   "samurai"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:28:07",
+  "end": "1:35:34",
+  "kind": "question_and_answer",
+  "label": "Dullness: stopping thoughts versus awareness of one's surroundings",
+  "summary": "A meditator troubled by dullness reports that forcing thoughts to stop helped a little and that keeping spatial awareness of his immediate surroundings works well; he replies that stopping thoughts is a red flag and a kind of dullness, since thoughts should only recede into the background, and praises the second method as making extrospective awareness metacognitive so that it includes oneself and what one is doing.",
+  "topics": [
+   "dullness",
+   "metacognition"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "extrospective awareness",
+   "metacognitive introspective awareness",
+   "stopping thoughts",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [
+   "dullness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   4
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:35:34",
+  "end": "1:36:35",
+  "kind": "housekeeping",
+  "label": "Greeting Ladislav; the session is running over time",
+  "summary": "He checks what is left, greets Ladislav and notes that the session has run over and that some of the group plan to meet before noon.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "He turns to the next question in the last two words of the 1:36:24 line; the question itself is read from 1:36:35.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:36:35",
+  "end": "1:42:18",
+  "kind": "question_and_answer",
+  "label": "Is using will to force concentration counterproductive?",
+  "summary": "He answers that it absolutely is: there is no one in a commander's chair applying will, forcing is a few sub-minds bullying the rest into a submission that is a form of dullness and provokes an insurrection later, so one should only form and hold intentions or aspirations and let the mind system train itself, the intention itself coming from the coalition of sub-minds that wants to meditate and must persuade the others.",
+  "topics": [
+   "mind-system",
+   "unification"
+  ],
+  "stages": [],
+  "subjects": [
+   "volition",
+   "intention",
+   "sub-minds",
+   "no-self",
+   "aspiration"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-system"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "mind-system"
+  ]
+ },
+ {
+  "start": "1:42:18",
+  "end": "1:54:28",
+  "kind": "question_and_answer",
+  "label": "Panic and fear of dying when contemplating no-self",
+  "summary": "To a meditator who twice had to stop anattā contemplation on retreat because of panic, he explains that the sense of self is rooted in the brainstem and emotional brain, which hear no-self as a death sentence when it is pushed in isolation, and advises not going that far yet but first seeing how clinging and the mind's storytelling cause suffering, that he is a changing process within a larger one, and that all that is lost is a troublemaking illusion.",
+  "topics": [
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "no-self",
+   "anattā",
+   "fear of death",
+   "sense of self",
+   "Byron Katie"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:54:28",
+  "end": "1:57:07",
+  "kind": "question_and_answer",
+  "label": "Mettā as a wholesome attractor in place of fear",
+  "summary": "He adds that bringing mindfulness into daily life, practising sīla and the mindful review, and above all mettā meditation will help, because mettā conditions the mind system with a powerful new attractor, a state free of ill will and predicated on not being attached to the personal self, to replace fear; he then closes the session.",
+  "topics": [
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "mettā",
+   "sīla",
+   "mindful review",
+   "fear",
+   "attractor state"
+  ],
+  "confidence": "medium",
+  "note": "The last 23 seconds, from 1:56:44, are his sign-off, too short for a chapter of their own.",
+  "main": [
+   "metta"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "metta"
+  ]
+ }
 ]

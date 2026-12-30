@@ -1,171 +1,361 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:48",
-    "kind": "housekeeping",
-    "label": "Opening: starting with questions from those present",
-    "summary": "With a small group he decides to begin with questions from people who are actually present and looks for the first one.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "The first question is introduced gradually; I start it where he turns to the questioner's own post."
-  },
-  {
-    "start": "0:00:48",
-    "end": "0:07:39",
-    "kind": "question_and_answer",
-    "label": "No purification arising at Stage Four: a blockage?",
-    "summary": "A student stable at Stages Four and Five has had no upwelling of unconscious material; he says this is uncommon but not rare, that it will probably come up by Stage Seven or show up as reactivity in daily life, and that when it does appear as strong distraction it is treated as in Stage Four.",
-    "topics": ["purification"],
-    "stages": [4],
-    "subjects": ["unconscious sub-minds", "emotional material", "reactive conditioning"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:07:39",
-    "end": "0:12:03",
-    "kind": "question_and_answer",
-    "label": "Eyes moving to follow attention with eyes closed",
-    "summary": "He says the eyes commonly try to follow the object of attention, whether sounds or the breath at the nose, and that one should just gently relax them to their neutral resting position at an intermediate distance and otherwise not worry about it.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["eye movements", "eye tension", "neutral position of the eyes"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:03",
-    "end": "0:24:37",
-    "kind": "question_and_answer",
-    "label": "An insight experience with a pounding heart, but no change",
-    "summary": "Seeing mental processes run without a 'me' creating them is an insight experience, an anomaly the mind recognises as a pattern that conflicts with its worldview and so provokes fear; it is an immature seed that produces lasting change only as more of the mind system takes it in and other insights mature.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["Insight experience", "no-self", "illusion of an agent", "anomaly detection", "five aggregates"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:24:37",
-    "end": "0:32:03",
-    "kind": "question_and_answer",
-    "label": "TMI compared with Advaita Vedanta and inquiry methods",
-    "summary": "He finds Advaita's view very close to Buddhism's, the search for the true self paralleling not-self, but its approach very different: non-dual teachers give very limited instruction, whereas TMI and Buddhist methods systematically develop the capacities that make self-inquiry effective, and TMI uses inquiry among the adept's Insight practices.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Advaita Vedanta", "self-inquiry", "anattā", "Nisargadatta", "the Witness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:32:03",
-    "end": "0:46:35",
-    "kind": "question_and_answer",
-    "label": "Jhāna and analytical meditation applied to scientific problems",
-    "summary": "Asked whether entering jhāna on a scientific concept would deepen understanding, he says he has not tried it but that any benefit, as in analytical meditation, comes from non-linear parallel processing in the unconscious mind, with linear attention only testing and validating what it offers, and he traces analytical meditation to lectio divina and the Tibetan tradition.",
-    "topics": ["jhana", "mind-system"],
-    "stages": [],
-    "subjects": ["analytical meditation", "problem solving", "unconscious parallel processing", "lectio divina", "calculus"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:46:35",
-    "end": "0:51:41",
-    "kind": "question_and_answer",
-    "label": "Focused attention sets the whole mind to work on a problem",
-    "summary": "He agrees with the questioner that holding a problem in focused attention gets the rest of the mind system interested in it, gives Stephen Hawking's fireside realisation that black holes evaporate as an example, and imagines jhāna being taught to scientists the way mindfulness is taught through MBSR.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["problem solving", "Stephen Hawking", "intuitive realization", "MBSR", "Jon Kabat-Zinn"],
-    "confidence": "medium",
-    "note": "This is the questioner's follow-up to the previous chapter, so the split is by the new comment rather than a new subject."
-  },
-  {
-    "start": "0:51:41",
-    "end": "0:54:18",
-    "kind": "question_and_answer",
-    "label": "Is there discursive thinking in jhāna itself?",
-    "summary": "He says a discursive flow state such as a programmer's is possible, but in jhāna there is no discursive thinking: jhāna excludes other mental processing from consciousness, which can go on working unconsciously and surface as realisations on coming out.",
-    "topics": ["jhana"],
-    "stages": [],
-    "subjects": ["flow state", "discursive thinking", "unconscious processing"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:54:18",
-    "end": "1:02:39",
-    "kind": "question_and_answer",
-    "label": "Does meditation weaken memory at later stages?",
-    "summary": "He says the widely agreed change is loss of autobiographical memory, which fits the self no longer being important, while his own weaker short-term memory for names and words at 73 cannot be separated from ageing, the evidence is anecdotal, and he doubts the stories of people losing jobs.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["autobiographical memory", "short-term memory", "aging", "dementia", "higher paths"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:02:39",
-    "end": "1:05:33",
-    "kind": "digression",
-    "label": "Aside: does Awakening cause health problems?",
-    "summary": "Taking up articles suggesting that awakened teachers develop health problems, he says such anecdotes cannot establish a cause, and that their real significance is that Awakening does not let one overcome ordinary sickness, ageing and death.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["health problems", "adverse effects", "Adyashanti", "sickness, aging and death"],
-    "confidence": "medium",
-    "note": "The aside grows out of his doubt about the memory stories, so its start is a judgement within a few lines."
-  },
-  {
-    "start": "1:05:33",
-    "end": "1:13:30",
-    "kind": "question_and_answer",
-    "label": "Peripheral and metacognitive awareness in everyday life",
-    "summary": "Greater awareness is greater mindfulness in daily life; with clear comprehension, as trained in the mindful review, one recognises unwholesome intentions as they arise and can decline to act on them or replace them with wholesome ones, which works directly at the level of karma as intention, weakens craving and self-clinging, and feeds back into meditation.",
-    "topics": ["mindfulness", "daily-life", "metacognition"],
-    "stages": [],
-    "subjects": ["mindful review", "sati-sampajañña", "thought substitution", "karma as intention", "wholesome and unwholesome intentions"],
-    "confidence": "high",
-    "note": "The question is read out in two parts here; the second part is answered in the next chapter."
-  },
-  {
-    "start": "1:13:30",
-    "end": "1:17:43",
-    "kind": "question_and_answer",
-    "label": "Breathing becomes stilted when examining the sensations closely",
-    "summary": "He advises not 'selfing' the change in breathing but distinguishing one's intention from the unconscious processes altering the breath and simply letting it be, since concern keeps it going, and notes that relaxing attention by letting dullness increase is different from stepping back or accepting the phenomenon in awareness.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["breath sensations", "controlling the breath", "selfing", "let it come, let it be, let it go", "non-acceptance"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:17:43",
-    "end": "1:21:15",
-    "kind": "question_and_answer",
-    "label": "Goenka body scanning compared with the Stage Five body scan",
-    "summary": "The techniques are similar but the intentions differ: Goenka-style scanning aims to trigger purifications and give rise to Insight, whereas in Stages Five and Six the scan exercises the mind to increase the power of attention and awareness together, and each produces some of the other's effects.",
-    "topics": [],
-    "stages": [5],
-    "subjects": ["Goenka", "body scanning", "vipassanā"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:21:15",
-    "end": "1:26:02",
-    "kind": "question_and_answer",
-    "label": "Working with strong craving and aversion off the cushion",
-    "summary": "His answer is to be very mindful: attending to the suffering and consequences of craving-driven reactions communicates them to the parts of the mind responsible, which otherwise stay oblivious and repeat themselves, and his preferred off-cushion practice is the mindful review leading to real-time mindfulness.",
-    "topics": ["craving", "daily-life", "mindfulness"],
-    "stages": [],
-    "subjects": ["aversion", "mindful review", "consequences of actions", "mind system"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:26:02",
-    "end": "1:29:29",
-    "kind": "housekeeping",
-    "label": "Follow-up session, scheduling feedback and farewells",
-    "summary": "He notes the many questions left for a follow-up session, asks those present how the day and time affect their attendance, regrets that few questioners were there, and says goodbye.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:48",
+  "kind": "housekeeping",
+  "label": "Opening: starting with questions from those present",
+  "summary": "With a small group he decides to begin with questions from people who are actually present and looks for the first one.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "The first question is introduced gradually; I start it where he turns to the questioner's own post.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:48",
+  "end": "0:07:39",
+  "kind": "question_and_answer",
+  "label": "No purification arising at Stage Four: a blockage?",
+  "summary": "A student stable at Stages Four and Five has had no upwelling of unconscious material; he says this is uncommon but not rare, that it will probably come up by Stage Seven or show up as reactivity in daily life, and that when it does appear as strong distraction it is treated as in Stage Four.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "unconscious sub-minds",
+   "emotional material",
+   "reactive conditioning"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [
+   4
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:07:39",
+  "end": "0:12:03",
+  "kind": "question_and_answer",
+  "label": "Eyes moving to follow attention with eyes closed",
+  "summary": "He says the eyes commonly try to follow the object of attention, whether sounds or the breath at the nose, and that one should just gently relax them to their neutral resting position at an intermediate distance and otherwise not worry about it.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "eye movements",
+   "eye tension",
+   "neutral position of the eyes"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:03",
+  "end": "0:24:37",
+  "kind": "question_and_answer",
+  "label": "An insight experience with a pounding heart, but no change",
+  "summary": "Seeing mental processes run without a 'me' creating them is an insight experience, an anomaly the mind recognises as a pattern that conflicts with its worldview and so provokes fear; it is an immature seed that produces lasting change only as more of the mind system takes it in and other insights mature.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "Insight experience",
+   "no-self",
+   "illusion of an agent",
+   "anomaly detection",
+   "five aggregates"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:24:37",
+  "end": "0:32:03",
+  "kind": "question_and_answer",
+  "label": "TMI compared with Advaita Vedanta and inquiry methods",
+  "summary": "He finds Advaita's view very close to Buddhism's, the search for the true self paralleling not-self, but its approach very different: non-dual teachers give very limited instruction, whereas TMI and Buddhist methods systematically develop the capacities that make self-inquiry effective, and TMI uses inquiry among the adept's Insight practices.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Advaita Vedanta",
+   "self-inquiry",
+   "anattā",
+   "Nisargadatta",
+   "the Witness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:32:03",
+  "end": "0:51:41",
+  "kind": "question_and_answer",
+  "label": "Jhāna and analytical meditation applied to scientific problems",
+  "summary": "Asked whether entering jhāna on a scientific concept would deepen understanding, he says he has not tried it but that any benefit, as in analytical meditation, comes from non-linear parallel processing in the unconscious mind, with linear attention only testing and validating what it offers, and he traces analytical meditation to lectio divina and the Tibetan tradition. He agrees with the questioner that holding a problem in focused attention gets the rest of the mind system interested in it, gives Stephen Hawking's fireside realisation that black holes evaporate as an example, and imagines jhāna being taught to scientists the way mindfulness is taught through MBSR.",
+  "topics": [
+   "mind-system",
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "analytical meditation",
+   "problem solving",
+   "unconscious parallel processing",
+   "lectio divina",
+   "calculus",
+   "Stephen Hawking",
+   "intuitive realization",
+   "MBSR",
+   "Jon Kabat-Zinn"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "jhana"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:51:41",
+  "end": "0:54:18",
+  "kind": "question_and_answer",
+  "label": "Is there discursive thinking in jhāna itself?",
+  "summary": "He says a discursive flow state such as a programmer's is possible, but in jhāna there is no discursive thinking: jhāna excludes other mental processing from consciousness, which can go on working unconsciously and surface as realisations on coming out.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "flow state",
+   "discursive thinking",
+   "unconscious processing"
+  ],
+  "confidence": "high",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:54:18",
+  "end": "1:02:39",
+  "kind": "question_and_answer",
+  "label": "Does meditation weaken memory at later stages?",
+  "summary": "He says the widely agreed change is loss of autobiographical memory, which fits the self no longer being important, while his own weaker short-term memory for names and words at 73 cannot be separated from ageing, the evidence is anecdotal, and he doubts the stories of people losing jobs.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "autobiographical memory",
+   "short-term memory",
+   "aging",
+   "dementia",
+   "higher paths"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:02:39",
+  "end": "1:05:33",
+  "kind": "digression",
+  "label": "Aside: does Awakening cause health problems?",
+  "summary": "Taking up articles suggesting that awakened teachers develop health problems, he says such anecdotes cannot establish a cause, and that their real significance is that Awakening does not let one overcome ordinary sickness, ageing and death.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "health problems",
+   "adverse effects",
+   "Adyashanti",
+   "sickness, aging and death"
+  ],
+  "confidence": "medium",
+  "note": "The aside grows out of his doubt about the memory stories, so its start is a judgement within a few lines.",
+  "main": [],
+  "main_one": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:05:33",
+  "end": "1:13:30",
+  "kind": "question_and_answer",
+  "label": "Peripheral and metacognitive awareness in everyday life",
+  "summary": "Greater awareness is greater mindfulness in daily life; with clear comprehension, as trained in the mindful review, one recognises unwholesome intentions as they arise and can decline to act on them or replace them with wholesome ones, which works directly at the level of karma as intention, weakens craving and self-clinging, and feeds back into meditation.",
+  "topics": [
+   "metacognition",
+   "mindfulness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "mindful review",
+   "sati-sampajañña",
+   "thought substitution",
+   "karma as intention",
+   "wholesome and unwholesome intentions"
+  ],
+  "confidence": "high",
+  "note": "The question is read out in two parts here; the second part is answered in the next chapter.",
+  "main": [
+   "mindfulness",
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "daily-life"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:13:30",
+  "end": "1:17:43",
+  "kind": "question_and_answer",
+  "label": "Breathing becomes stilted when examining the sensations closely",
+  "summary": "He advises not 'selfing' the change in breathing but distinguishing one's intention from the unconscious processes altering the breath and simply letting it be, since concern keeps it going, and notes that relaxing attention by letting dullness increase is different from stepping back or accepting the phenomenon in awareness.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "breath sensations",
+   "controlling the breath",
+   "selfing",
+   "let it come, let it be, let it go",
+   "non-acceptance"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:17:43",
+  "end": "1:21:15",
+  "kind": "question_and_answer",
+  "label": "Goenka body scanning compared with the Stage Five body scan",
+  "summary": "The techniques are similar but the intentions differ: Goenka-style scanning aims to trigger purifications and give rise to Insight, whereas in Stages Five and Six the scan exercises the mind to increase the power of attention and awareness together, and each produces some of the other's effects.",
+  "topics": [],
+  "stages": [
+   5,
+   6
+  ],
+  "subjects": [
+   "Goenka",
+   "body scanning",
+   "vipassanā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   5
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:21:15",
+  "end": "1:26:02",
+  "kind": "question_and_answer",
+  "label": "Working with strong craving and aversion off the cushion",
+  "summary": "His answer is to be very mindful: attending to the suffering and consequences of craving-driven reactions communicates them to the parts of the mind responsible, which otherwise stay oblivious and repeat themselves, and his preferred off-cushion practice is the mindful review leading to real-time mindfulness.",
+  "topics": [
+   "mindfulness",
+   "craving",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "aversion",
+   "mindful review",
+   "consequences of actions",
+   "mind system"
+  ],
+  "confidence": "high",
+  "main": [
+   "craving",
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "craving"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:26:02",
+  "end": "1:29:29",
+  "kind": "housekeeping",
+  "label": "Follow-up session, scheduling feedback and farewells",
+  "summary": "He notes the many questions left for a follow-up session, asks those present how the day and time affect their attendance, regrets that few questioners were there, and says goodbye.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

@@ -1,59 +1,122 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:08",
-    "kind": "teaching",
-    "label": "Appearances are mind-generated; the ultimate truth is accessible",
-    "summary": "He says the mind grasps patterns in the flux of sensation and builds a whole universe of things from them, that these appearances are illusion and what matters is what they hide, and that this one ultimate truth, whatever name it is given, can be directly experienced when the mind ceases its constant constructing.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["mind-created reality", "ultimate truth", "illusion", "appearances"],
-    "confidence": "medium",
-    "note": "The recording opens mid-sentence, so the subject began before the clip."
-  },
-  {
-    "start": "0:02:08",
-    "end": "0:03:31",
-    "kind": "teaching",
-    "label": "Creating the conditions: three divisions of the Eightfold Path",
-    "summary": "He says the mind will not stop constructing until the right conditions are created, which is the Fourth Noble Truth, the Eightfold Path, in its three divisions: wisdom or right view, virtue that changes how the mind functions daily, and meditation that trains the mind to experience the truth.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Eightfold Path", "Fourth Noble Truth", "wisdom", "virtue", "meditation"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:03:31",
-    "end": "0:04:11",
-    "kind": "housekeeping",
-    "label": "Interruption to fix microphone noise",
-    "summary": "Someone interrupts because the microphone is making noises as it moves, it is adjusted, and he invites a question.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:04:11",
-    "end": "0:05:33",
-    "kind": "question_and_answer",
-    "label": "Suffering from craving or resisting what the mind constructs",
-    "summary": "Asked whether suffering results from craving or resisting what we construct, he agrees: the object as perceived is created by your mind, and when it is an object of desire or aversion the mind produces motivations and feelings that inevitably end in dissatisfaction, since a mind-created object can never give lasting happiness.",
-    "topics": ["craving"],
-    "stages": [],
-    "subjects": ["suffering", "desire and aversion", "mind-created objects"],
-    "confidence": "medium",
-    "note": "The questioner's words are badly captioned, so where the question ends and his answer begins is unclear."
-  },
-  {
-    "start": "0:05:33",
-    "end": "0:09:37",
-    "kind": "question_and_answer",
-    "label": "Oneness is another concept; intellectual to intuitive understanding of emptiness",
-    "summary": "Asked whether one should then focus on a sense of oneness, he says that is just another concept that will not last against the mind's conditioning; instead one understands intellectually that all we can know are perceptions the mind generates, lets that become an intuitive way of seeing, and so can penetrate the illusion in an experience that permanently changes how the mind works.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["emptiness", "oneness", "intuitive understanding", "perception", "illusion"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:08",
+  "kind": "teaching",
+  "label": "Appearances are mind-generated; the ultimate truth is accessible",
+  "summary": "He says the mind grasps patterns in the flux of sensation and builds a whole universe of things from them, that these appearances are illusion and what matters is what they hide, and that this one ultimate truth, whatever name it is given, can be directly experienced when the mind ceases its constant constructing.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "mind-created reality",
+   "ultimate truth",
+   "illusion",
+   "appearances"
+  ],
+  "confidence": "medium",
+  "note": "The recording opens mid-sentence, so the subject began before the clip.",
+  "main": [],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:08",
+  "end": "0:03:31",
+  "kind": "teaching",
+  "label": "Creating the conditions: three divisions of the Eightfold Path",
+  "summary": "He says the mind will not stop constructing until the right conditions are created, which is the Fourth Noble Truth, the Eightfold Path, in its three divisions: wisdom or right view, virtue that changes how the mind functions daily, and meditation that trains the mind to experience the truth.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Eightfold Path",
+   "Fourth Noble Truth",
+   "wisdom",
+   "virtue",
+   "meditation"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:03:31",
+  "end": "0:04:11",
+  "kind": "housekeeping",
+  "label": "Interruption to fix microphone noise",
+  "summary": "Someone interrupts because the microphone is making noises as it moves, it is adjusted, and he invites a question.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:04:11",
+  "end": "0:05:33",
+  "kind": "question_and_answer",
+  "label": "Suffering from craving or resisting what the mind constructs",
+  "summary": "Asked whether suffering results from craving or resisting what we construct, he agrees: the object as perceived is created by your mind, and when it is an object of desire or aversion the mind produces motivations and feelings that inevitably end in dissatisfaction, since a mind-created object can never give lasting happiness.",
+  "topics": [
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "suffering",
+   "desire and aversion",
+   "mind-created objects"
+  ],
+  "confidence": "medium",
+  "note": "The questioner's words are badly captioned, so where the question ends and his answer begins is unclear.",
+  "main": [
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:33",
+  "end": "0:09:37",
+  "kind": "question_and_answer",
+  "label": "Oneness is another concept; intellectual to intuitive understanding of emptiness",
+  "summary": "Asked whether one should then focus on a sense of oneness, he says that is just another concept that will not last against the mind's conditioning; instead one understands intellectually that all we can know are perceptions the mind generates, lets that become an intuitive way of seeing, and so can penetrate the illusion in an experience that permanently changes how the mind works.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "emptiness",
+   "oneness",
+   "intuitive understanding",
+   "perception",
+   "illusion"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

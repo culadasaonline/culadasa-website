@@ -1,47 +1,132 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:20",
-    "kind": "teaching",
-    "label": "Positively reinforce waking up from mind-wandering",
-    "summary": "The mind's search for interesting objects cannot be quashed by negative reinforcement, so instead of getting angry you positively reinforce the unconscious process that notices the intention has been lost and wakes you up to the fact that the mind has wandered.",
-    "topics": ["mind-wandering"],
-    "stages": [2],
-    "subjects": ["positive reinforcement", "intention", "training the mind"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:02:20",
-    "end": "0:05:07",
-    "kind": "teaching",
-    "label": "The higher level of consciousness that knows what you're doing",
-    "summary": "You lose focus when you are observing the breath without knowing that you are observing it, and waking up from wandering is a moment of that higher-order consciousness, which you should appreciate, hold on to and invoke every now and then.",
-    "topics": ["metacognition", "mind-wandering"],
-    "stages": [2, 3],
-    "subjects": ["introspective awareness", "higher-order consciousness", "positive reinforcement"],
-    "confidence": "medium",
-    "note": "The words 'and not only that' that open this subject fall at the very end of the 0:02:09 line."
-  },
-  {
-    "start": "0:05:07",
-    "end": "0:08:47",
-    "kind": "teaching",
-    "label": "Long mind-wandering: discover it sooner, return to the present",
-    "summary": "When wandering lasts a long time the problem to solve is discovering it more quickly, by treating each recovery as one more checked off and reinforcing the awareness that brings you back to the here and now, while not trying to stop thoughts or distractions but only returning attention to the meditation object.",
-    "topics": ["mind-wandering"],
-    "stages": [2],
-    "subjects": ["present moment", "positive reinforcement", "continuity of attention", "not stopping thoughts"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:08:47",
-    "end": "0:09:52",
-    "kind": "teaching",
-    "label": "Why you forget the meditation object",
-    "summary": "Using his fingertips as the breath, he shows that attention can dart away to other things in awareness and come back, and that forgetting happens only when something holds attention long enough for the meditation object to be lost.",
-    "topics": ["forgetting", "attention-and-awareness"],
-    "stages": [3],
-    "subjects": ["peripheral awareness", "competing objects"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:20",
+  "kind": "teaching",
+  "label": "Positively reinforce waking up from mind-wandering",
+  "summary": "The mind's search for interesting objects cannot be quashed by negative reinforcement, so instead of getting angry you positively reinforce the unconscious process that notices the intention has been lost and wakes you up to the fact that the mind has wandered.",
+  "topics": [
+   "mind-wandering"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "positive reinforcement",
+   "intention",
+   "training the mind"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-wandering"
+  ],
+  "main_one": [],
+  "stages_main": [
+   2
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "mind-wandering",
+   "stage-2"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:20",
+  "end": "0:05:07",
+  "kind": "teaching",
+  "label": "The higher level of consciousness that knows what you're doing",
+  "summary": "You lose focus when you are observing the breath without knowing that you are observing it, and waking up from wandering is a moment of that higher-order consciousness, which you should appreciate, hold on to and invoke every now and then.",
+  "topics": [
+   "mind-wandering",
+   "metacognition"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "subjects": [
+   "introspective awareness",
+   "higher-order consciousness",
+   "positive reinforcement"
+  ],
+  "confidence": "medium",
+  "note": "The words 'and not only that' that open this subject fall at the very end of the 0:02:09 line.",
+  "main": [
+   "metacognition"
+  ],
+  "main_one": [],
+  "stages_main": [
+   2
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "metacognition"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:07",
+  "end": "0:08:47",
+  "kind": "teaching",
+  "label": "Long mind-wandering: discover it sooner, return to the present",
+  "summary": "When wandering lasts a long time the problem to solve is discovering it more quickly, by treating each recovery as one more checked off and reinforcing the awareness that brings you back to the here and now, while not trying to stop thoughts or distractions but only returning attention to the meditation object.",
+  "topics": [
+   "mind-wandering"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "present moment",
+   "positive reinforcement",
+   "continuity of attention",
+   "not stopping thoughts"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-wandering"
+  ],
+  "main_one": [],
+  "stages_main": [
+   2
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "mind-wandering",
+   "stage-2"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:08:47",
+  "end": "0:09:52",
+  "kind": "teaching",
+  "label": "Why you forget the meditation object",
+  "summary": "Using his fingertips as the breath, he shows that attention can dart away to other things in awareness and come back, and that forgetting happens only when something holds attention long enough for the meditation object to be lost.",
+  "topics": [
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [
+   3
+  ],
+  "subjects": [
+   "peripheral awareness",
+   "competing objects"
+  ],
+  "confidence": "high",
+  "main": [
+   "forgetting"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "forgetting"
+  ],
+  "entry_one": []
+ }
 ]

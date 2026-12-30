@@ -1,248 +1,548 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:16",
-    "kind": "housekeeping",
-    "label": "Opening and deciding who asks first",
-    "summary": "He opens the session at six o'clock and it is agreed that a participant whose question was missed last time should go first.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:01:16",
-    "end": "0:08:48",
-    "kind": "question_and_answer",
-    "label": "How to know you have moved from stream-enterer to once-returner",
-    "summary": "Second path comes with the gut-level realization that almost everything one has thought, said and done was driven by craving and attachment to self and that this is not good enough, after which craving loses enough power that it can be mindfully recognized and let go of.",
-    "topics": ["awakening", "craving"],
-    "stages": [],
-    "subjects": ["stream entry", "once-returner", "second path", "ten fetters", "attachment to self"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:08:48",
-    "end": "0:13:41",
-    "kind": "question_and_answer",
-    "label": "Is intending something the same as craving?",
-    "summary": "Intention is karma as the Buddha redefined it, wholesome or unwholesome according to whether it comes from craving and self-attachment or from selflessness, and one can practise looking at one's motives before speaking or acting without blaming oneself for failures.",
-    "topics": ["craving"],
-    "stages": [],
-    "subjects": ["intention", "karma", "wholesome and unwholesome intentions", "virtue"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:13:41",
-    "end": "0:18:29",
-    "kind": "question_and_answer",
-    "label": "Do the stages of awakening come in sequence?",
-    "summary": "In his experience TMI students go through the four paths in order, starting with stream entry, though an afterglow lasting hours to weeks can temporarily show the characteristics of a higher path, and other maps define awakening differently.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["four paths", "stream entry", "afterglow", "arahant"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:18:29",
-    "end": "0:24:32",
-    "kind": "question_and_answer",
-    "label": "Adjusting the breath for comfort versus not controlling it",
-    "summary": "He fully agrees with cultivating comfort, relaxation and joy in meditation and would let a beginner adjust the breath if needed, but says it is not necessary and should be dropped as soon as possible because manipulating feeds the striving and sense of a self in control that get in the way.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["controlling the breath", "joy in meditation", "striving", "Thanissaro Bhikkhu", "Rob Burbea"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:24:32",
-    "end": "0:32:32",
-    "kind": "question_and_answer",
-    "label": "Does karma have a role without reincarnation?",
-    "summary": "The Buddha told people not to worry about past and future lives and redefined karma as intention, so that each intention either strengthens or loosens self-attachment and craving and thereby creates the person you will be, which keeps karma's support for virtue and puts it at the root of TMI.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["karma", "rebirth", "intention", "cause and effect", "mindful review"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:32:32",
-    "end": "0:39:03",
-    "kind": "question_and_answer",
-    "label": "Pain is inevitable, suffering is optional",
-    "summary": "Unpleasant bodily sensation is hard-wired and remains even for a Buddha, while suffering is the mind's resistance multiplying it (suffering equals pain times resistance), so when insight into no-self removes the reactivity the suffering goes and only the bare unpleasantness is left.",
-    "topics": ["pain"],
-    "stages": [],
-    "subjects": ["suffering", "dukkha", "resistance", "vedanā", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:39:03",
-    "end": "0:42:58",
-    "kind": "question_and_answer",
-    "label": "Transfer of consciousness between two living adults",
-    "summary": "He says he has experienced it and is convinced minds are connected other than through the body, compares what is transferred to water moving in a stirred cup of tea, and says the question is hard to discuss with anyone who identifies consciousness with self.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["transfer of consciousness", "consciousness", "self"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:42:58",
-    "end": "0:53:03",
-    "kind": "question_and_answer",
-    "label": "Why \"awakened\" people behave poorly and how to avoid it",
-    "summary": "Stream entry is transformative but nowhere near the end, so conceit, blind spots and ego attachment can remain on the earlier paths and people get stuck or mistake temporary experiences for awakening; the remedy is to keep practising the whole Eightfold Path, treat stream entry as only the beginning, and be willing to question a teacher's behaviour as a spiritual friend.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["conceit", "blind spots", "ethics", "teachers", "stream entry"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:53:03",
-    "end": "0:55:36",
-    "kind": "question_and_answer",
-    "label": "Stage 6: breath sensations losing their location at the nose",
-    "summary": "He confirms these are typical Stage 6 experiences in which what arises in consciousness is being stripped of the conceptual overlay, including the mapping of sensations onto the body, and advises recognizing them for what they are without getting too involved.",
-    "topics": [],
-    "stages": [6],
-    "subjects": ["breath sensations", "conceptual overlay", "acquired appearance", "body map"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:55:36",
-    "end": "0:59:32",
-    "kind": "question_and_answer",
-    "label": "Scope of attention when the spatial sense drops away",
-    "summary": "Scope only sometimes has a spatial element, so the breath sensations can be attended to without the notion of the nose, whereas defining scope by a body part such as the hand brings in its proprioceptive shape, in which breath-related expansion, contraction or temperature changes can be found.",
-    "topics": [],
-    "stages": [6],
-    "subjects": ["scope of attention", "proprioception", "earth element", "breath sensations in the body"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:59:32",
-    "end": "1:05:14",
-    "kind": "question_and_answer",
-    "label": "Koan practice and its parallels in other traditions",
-    "summary": "Speaking only speculatively as an outsider, he suspects a koan makes the analytical, reductionistic part of the mind give up so that the part that already knows wholeness and interconnectedness, which he likes to call Buddha nature, can break through into insight, as other traditions achieve by other means.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["koan", "Rinzai Zen", "Buddha nature", "interconnectedness", "no-self"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:05:14",
-    "end": "1:07:08",
-    "kind": "question_and_answer",
-    "label": "Should a stream-enterer approach TMI any differently?",
-    "summary": "No: a stream-enterer who lacks the skills of Stages One to Six should develop them, since insight still has to deepen and spread through the mind system and the later stages do that, the only difference being greater fervour and dedication.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["stream entry", "The Mind Illuminated", "deepening insight"],
-    "confidence": "medium",
-    "note": "The captions lose the opening words of the question, which seems to begin in the line at 1:05:14."
-  },
-  {
-    "start": "1:07:08",
-    "end": "1:13:03",
-    "kind": "question_and_answer",
-    "label": "Śamatha, the stages of insight and the dark night",
-    "summary": "TMI practitioners do pass through the knowledges of suffering but quickly and easily, sometimes in a moment, because śamatha has already purified most neuroses and inner conflict; the dark night is not the dukkha ñāṇas themselves but what happens when they meet unresolved material in dry insight practice done without the whole Eightfold Path.",
-    "topics": ["dark-night", "insight", "purification"],
-    "stages": [],
-    "subjects": ["dukkha ñāṇas", "progress of insight", "dry vipassanā", "śamatha", "defilements of insight"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:13:03",
-    "end": "1:16:42",
-    "kind": "question_and_answer",
-    "label": "Daniel Ingram on repeated cycling and a lifelong dark night",
-    "summary": "He says that once the fundamental insights have penetrated deeply, further deepening should not show the character of the dukkha ñāṇas, that repeated cycling as in Mahasi's map does not match his experience though some students report it after Mahasi-style practice, and that he hopes it is not true Ingram has been in a dark night most of his life.",
-    "topics": ["dark-night", "insight"],
-    "stages": [],
-    "subjects": ["Daniel Ingram", "cycling", "dukkha ñāṇas", "Mahasi Sayadaw", "progress of insight"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:16:42",
-    "end": "1:20:09",
-    "kind": "question_and_answer",
-    "label": "Why the four paths are not in The Mind Illuminated",
-    "summary": "After noting that the listed questions are done and inviting more, he tells a participant who did not recognize the terms that the four paths were left out of the book because it was long enough, that he hopes to treat them in a book on contemporary Dharma, and that they are defined by the Buddha in the suttas.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["four paths", "The Mind Illuminated", "suttas", "contemporary Dharma"],
-    "confidence": "medium",
-    "note": "The first 22 seconds are his wrap-up of the listed questions and invitation for more, too short to stand as a chapter."
-  },
-  {
-    "start": "1:20:09",
-    "end": "1:24:48",
-    "kind": "question_and_answer",
-    "label": "Luminous jhāna and an inner rotating light",
-    "summary": "A participant reading Stage Eight describes a rotating light at the third-eye region and blissful states, and he says such mind-generated phenomena are normal and desirable, that jhāna deepens as the mind withdraws from the senses, and that the light need not take any particular form.",
-    "topics": ["jhana"],
-    "stages": [8],
-    "subjects": ["luminous jhāna", "illumination phenomenon", "withdrawal of the mind from the senses"],
-    "confidence": "medium",
-    "note": "It opens with about half a minute of sorting out how the question was submitted; the kasiṇa aside is introduced in the last words before 1:24:48."
-  },
-  {
-    "start": "1:24:48",
-    "end": "1:26:30",
-    "kind": "digression",
-    "label": "Fire kasiṇa practice and Charles Bonnet syndrome",
-    "summary": "As an aside he describes the fire kasiṇa practice some have tried at Daniel Ingram's prompting, staring at a candle and working with the afterimage, and how hours of it led one person to visual hallucinations like those of Charles Bonnet syndrome in macular degeneration.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["fire kasiṇa", "Charles Bonnet syndrome", "afterimage", "Daniel Ingram"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:26:30",
-    "end": "1:27:50",
-    "kind": "question_and_answer",
-    "label": "The questioner's realization about the mentally generated light",
-    "summary": "The participant describes that day's experience of a still mind and a brilliant sun-like light realized to be mentally generated, and he replies that it sounds right on, a beautiful experience and a profound realization.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["luminous jhāna", "illumination phenomenon"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:27:50",
-    "end": "1:28:34",
-    "kind": "housekeeping",
-    "label": "Sorting out a question sent by email",
-    "summary": "They establish that the question just answered had been sent privately by email and posted in the chat, which is why it was not on the list.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "The exchange is hard to follow in the captions, so the start of this logistics talk is approximate."
-  },
-  {
-    "start": "1:28:34",
-    "end": "1:30:40",
-    "kind": "question_and_answer",
-    "label": "Does concentration in meditation carry over to daily life?",
-    "summary": "Yes, improved concentration spills over by itself because it is attention-based, but since we suffer from an awareness deficit disorder the intentional work should go into bringing the heightened awareness of meditation into daily life.",
-    "topics": ["daily-life", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["concentration", "awareness deficit disorder"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:30:40",
-    "end": "1:31:17",
-    "kind": "housekeeping",
-    "label": "Closing thanks to Patreon supporters",
-    "summary": "He thanks everyone for joining, for their questions and for the Patreon contributions that pay for his personal assistant, and says he looks forward to next time.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Patreon"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:16",
+  "kind": "housekeeping",
+  "label": "Opening and deciding who asks first",
+  "summary": "He opens the session at six o'clock and it is agreed that a participant whose question was missed last time should go first.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:01:16",
+  "end": "0:08:48",
+  "kind": "question_and_answer",
+  "label": "How to know you have moved from stream-enterer to once-returner",
+  "summary": "Second path comes with the gut-level realization that almost everything one has thought, said and done was driven by craving and attachment to self and that this is not good enough, after which craving loses enough power that it can be mindfully recognized and let go of.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "stream entry",
+   "once-returner",
+   "second path",
+   "ten fetters",
+   "attachment to self"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [
+   "craving"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:08:48",
+  "end": "0:13:41",
+  "kind": "question_and_answer",
+  "label": "Is intending something the same as craving?",
+  "summary": "Intention is karma as the Buddha redefined it, wholesome or unwholesome according to whether it comes from craving and self-attachment or from selflessness, and one can practise looking at one's motives before speaking or acting without blaming oneself for failures.",
+  "topics": [
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "intention",
+   "karma",
+   "wholesome and unwholesome intentions",
+   "virtue"
+  ],
+  "confidence": "high",
+  "main": [
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:13:41",
+  "end": "0:18:29",
+  "kind": "question_and_answer",
+  "label": "Do the stages of awakening come in sequence?",
+  "summary": "In his experience TMI students go through the four paths in order, starting with stream entry, though an afterglow lasting hours to weeks can temporarily show the characteristics of a higher path, and other maps define awakening differently.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "four paths",
+   "stream entry",
+   "afterglow",
+   "arahant"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:18:29",
+  "end": "0:24:32",
+  "kind": "question_and_answer",
+  "label": "Adjusting the breath for comfort versus not controlling it",
+  "summary": "He fully agrees with cultivating comfort, relaxation and joy in meditation and would let a beginner adjust the breath if needed, but says it is not necessary and should be dropped as soon as possible because manipulating feeds the striving and sense of a self in control that get in the way.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "controlling the breath",
+   "joy in meditation",
+   "striving",
+   "Thanissaro Bhikkhu",
+   "Rob Burbea"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:24:32",
+  "end": "0:32:32",
+  "kind": "question_and_answer",
+  "label": "Does karma have a role without reincarnation?",
+  "summary": "The Buddha told people not to worry about past and future lives and redefined karma as intention, so that each intention either strengthens or loosens self-attachment and craving and thereby creates the person you will be, which keeps karma's support for virtue and puts it at the root of TMI.",
+  "topics": [
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "karma",
+   "rebirth",
+   "intention",
+   "cause and effect",
+   "mindful review"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:32:32",
+  "end": "0:39:03",
+  "kind": "question_and_answer",
+  "label": "Pain is inevitable, suffering is optional",
+  "summary": "Unpleasant bodily sensation is hard-wired and remains even for a Buddha, while suffering is the mind's resistance multiplying it (suffering equals pain times resistance), so when insight into no-self removes the reactivity the suffering goes and only the bare unpleasantness is left.",
+  "topics": [
+   "craving",
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "suffering",
+   "dukkha",
+   "resistance",
+   "vedanā",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "pain"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:39:03",
+  "end": "0:42:58",
+  "kind": "question_and_answer",
+  "label": "Transfer of consciousness between two living adults",
+  "summary": "He says he has experienced it and is convinced minds are connected other than through the body, compares what is transferred to water moving in a stirred cup of tea, and says the question is hard to discuss with anyone who identifies consciousness with self.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "transfer of consciousness",
+   "consciousness",
+   "self"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:42:58",
+  "end": "0:53:03",
+  "kind": "question_and_answer",
+  "label": "Why \"awakened\" people behave poorly and how to avoid it",
+  "summary": "Stream entry is transformative but nowhere near the end, so conceit, blind spots and ego attachment can remain on the earlier paths and people get stuck or mistake temporary experiences for awakening; the remedy is to keep practising the whole Eightfold Path, treat stream entry as only the beginning, and be willing to question a teacher's behaviour as a spiritual friend.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "conceit",
+   "blind spots",
+   "ethics",
+   "teachers",
+   "stream entry"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:53:03",
+  "end": "0:55:36",
+  "kind": "question_and_answer",
+  "label": "Stage 6: breath sensations losing their location at the nose",
+  "summary": "He confirms these are typical Stage 6 experiences in which what arises in consciousness is being stripped of the conceptual overlay, including the mapping of sensations onto the body, and advises recognizing them for what they are without getting too involved.",
+  "topics": [],
+  "stages": [
+   6
+  ],
+  "subjects": [
+   "breath sensations",
+   "conceptual overlay",
+   "acquired appearance",
+   "body map"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   6
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:55:36",
+  "end": "0:59:32",
+  "kind": "question_and_answer",
+  "label": "Scope of attention when the spatial sense drops away",
+  "summary": "Scope only sometimes has a spatial element, so the breath sensations can be attended to without the notion of the nose, whereas defining scope by a body part such as the hand brings in its proprioceptive shape, in which breath-related expansion, contraction or temperature changes can be found.",
+  "topics": [],
+  "stages": [
+   6
+  ],
+  "subjects": [
+   "scope of attention",
+   "proprioception",
+   "earth element",
+   "breath sensations in the body"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   6
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:59:32",
+  "end": "1:05:14",
+  "kind": "question_and_answer",
+  "label": "Koan practice and its parallels in other traditions",
+  "summary": "Speaking only speculatively as an outsider, he suspects a koan makes the analytical, reductionistic part of the mind give up so that the part that already knows wholeness and interconnectedness, which he likes to call Buddha nature, can break through into insight, as other traditions achieve by other means.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "koan",
+   "Rinzai Zen",
+   "Buddha nature",
+   "interconnectedness",
+   "no-self"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:05:14",
+  "end": "1:07:08",
+  "kind": "question_and_answer",
+  "label": "Should a stream-enterer approach TMI any differently?",
+  "summary": "No: a stream-enterer who lacks the skills of Stages One to Six should develop them, since insight still has to deepen and spread through the mind system and the later stages do that, the only difference being greater fervour and dedication.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "stream entry",
+   "The Mind Illuminated",
+   "deepening insight"
+  ],
+  "confidence": "medium",
+  "note": "The captions lose the opening words of the question, which seems to begin in the line at 1:05:14.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:07:08",
+  "end": "1:13:03",
+  "kind": "question_and_answer",
+  "label": "Śamatha, the stages of insight and the dark night",
+  "summary": "TMI practitioners do pass through the knowledges of suffering but quickly and easily, sometimes in a moment, because śamatha has already purified most neuroses and inner conflict; the dark night is not the dukkha ñāṇas themselves but what happens when they meet unresolved material in dry insight practice done without the whole Eightfold Path.",
+  "topics": [
+   "purification",
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "dukkha ñāṇas",
+   "progress of insight",
+   "dry vipassanā",
+   "śamatha",
+   "defilements of insight"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "dark-night"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:13:03",
+  "end": "1:16:42",
+  "kind": "question_and_answer",
+  "label": "Daniel Ingram on repeated cycling and a lifelong dark night",
+  "summary": "He says that once the fundamental insights have penetrated deeply, further deepening should not show the character of the dukkha ñāṇas, that repeated cycling as in Mahasi's map does not match his experience though some students report it after Mahasi-style practice, and that he hopes it is not true Ingram has been in a dark night most of his life.",
+  "topics": [
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "Daniel Ingram",
+   "cycling",
+   "dukkha ñāṇas",
+   "Mahasi Sayadaw",
+   "progress of insight"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:16:42",
+  "end": "1:20:09",
+  "kind": "question_and_answer",
+  "label": "Why the four paths are not in The Mind Illuminated",
+  "summary": "After noting that the listed questions are done and inviting more, he tells a participant who did not recognize the terms that the four paths were left out of the book because it was long enough, that he hopes to treat them in a book on contemporary Dharma, and that they are defined by the Buddha in the suttas.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "four paths",
+   "The Mind Illuminated",
+   "suttas",
+   "contemporary Dharma"
+  ],
+  "confidence": "medium",
+  "note": "The first 22 seconds are his wrap-up of the listed questions and invitation for more, too short to stand as a chapter.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:20:09",
+  "end": "1:24:48",
+  "kind": "question_and_answer",
+  "label": "Luminous jhāna and an inner rotating light",
+  "summary": "A participant reading Stage Eight describes a rotating light at the third-eye region and blissful states, and he says such mind-generated phenomena are normal and desirable, that jhāna deepens as the mind withdraws from the senses, and that the light need not take any particular form.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "luminous jhāna",
+   "illumination phenomenon",
+   "withdrawal of the mind from the senses"
+  ],
+  "confidence": "medium",
+  "note": "It opens with about half a minute of sorting out how the question was submitted; the kasiṇa aside is introduced in the last words before 1:24:48.",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   8
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:24:48",
+  "end": "1:26:30",
+  "kind": "digression",
+  "label": "Fire kasiṇa practice and Charles Bonnet syndrome",
+  "summary": "As an aside he describes the fire kasiṇa practice some have tried at Daniel Ingram's prompting, staring at a candle and working with the afterimage, and how hours of it led one person to visual hallucinations like those of Charles Bonnet syndrome in macular degeneration.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "fire kasiṇa",
+   "Charles Bonnet syndrome",
+   "afterimage",
+   "Daniel Ingram"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:26:30",
+  "end": "1:27:50",
+  "kind": "question_and_answer",
+  "label": "The questioner's realization about the mentally generated light",
+  "summary": "The participant describes that day's experience of a still mind and a brilliant sun-like light realized to be mentally generated, and he replies that it sounds right on, a beautiful experience and a profound realization.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "luminous jhāna",
+   "illumination phenomenon"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:27:50",
+  "end": "1:28:34",
+  "kind": "housekeeping",
+  "label": "Sorting out a question sent by email",
+  "summary": "They establish that the question just answered had been sent privately by email and posted in the chat, which is why it was not on the list.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "The exchange is hard to follow in the captions, so the start of this logistics talk is approximate.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:28:34",
+  "end": "1:30:40",
+  "kind": "question_and_answer",
+  "label": "Does concentration in meditation carry over to daily life?",
+  "summary": "Yes, improved concentration spills over by itself because it is attention-based, but since we suffer from an awareness deficit disorder the intentional work should go into bringing the heightened awareness of meditation into daily life.",
+  "topics": [
+   "attention-and-awareness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "concentration",
+   "awareness deficit disorder"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:30:40",
+  "end": "1:31:17",
+  "kind": "housekeeping",
+  "label": "Closing thanks to Patreon supporters",
+  "summary": "He thanks everyone for joining, for their questions and for the Patreon contributions that pay for his personal assistant, and says he looks forward to next time.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Patreon"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

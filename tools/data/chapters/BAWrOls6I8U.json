@@ -1,15 +1,21 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:44",
-    "kind": "housekeeping",
-    "label": "Announcement of a separate channel for the My Journey series",
-    "summary": "Culadasa's interviewer, not Culadasa himself, announces that the recordings of their My Journey discussion series will from now on be released on a separate dedicated channel.",
-    "topics": [],
-    "stages": [],
-    "subjects": [
-      "My Journey discussion series"
-    ],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:44",
+  "kind": "housekeeping",
+  "label": "Announcement of a separate channel for the My Journey series",
+  "summary": "Culadasa's interviewer, not Culadasa himself, announces that the recordings of their My Journey discussion series will from now on be released on a separate dedicated channel.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "My Journey discussion series"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

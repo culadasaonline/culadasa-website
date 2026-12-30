@@ -1,0 +1,203 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:12:19",
+    "kind": "question_and_answer",
+    "label": "Books to supplement TMI: systems thinking and the Dharma",
+    "summary": "Asked for three books to supplement TMI, he says systems thinking informed almost everything in it and recommends Joanna Macy's book on general systems theory and mutual causality in Buddhism, a book on Hua-yen Buddhism and Indra's net, and Capra's The Systems View of Life, with paṭiccasamuppāda as the Buddha's own systems teaching.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["systems thinking", "Joanna Macy", "paṭiccasamuppāda", "Hua-yen Buddhism", "Fritjof Capra"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:12:19",
+    "end": "0:13:53",
+    "kind": "question_and_answer",
+    "label": "Second recommendation: James Austin's Zen and the Brain series",
+    "summary": "For those interested in what neuroscience says about meditation, insight and awakening he recommends James Austin's three volumes, a little out of date but not invalidated and daunting to read.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["James Austin", "Zen and the Brain", "neuroscience"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:13:53",
+    "end": "0:20:11",
+    "kind": "question_and_answer",
+    "label": "Asaṅga's stages and why development is necessarily linear",
+    "summary": "He points to Asaṅga's nine stages, the Tibetan sources that elaborate them, Buddhadasa and Gunaratana, and defends the linear stage model: as a child must stand before walking, every meditation system that works implicitly builds skills in the same developmental sequence.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Asaṅga", "nine stages", "developmental stages", "Buddhadasa Bhikkhu", "Henepola Gunaratana"],
+    "confidence": "medium",
+    "note": "He restarts the sentence that opens this subject twice, so the start could be put one line later."
+  },
+  {
+    "start": "0:20:11",
+    "end": "0:21:47",
+    "kind": "question_and_answer",
+    "label": "Wrapping up the book list; the Hua-yen book identified",
+    "summary": "He apologises for not giving a succinct list, and the questioner identifies the Hua-yen book as Francis Cook's Hua-yen Buddhism: The Jewel Net of Indra and comments on how dense James Austin's book is.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Francis H. Cook", "Hua-yen Buddhism", "James Austin"],
+    "confidence": "medium"
+  },
+  {
+    "start": "0:21:47",
+    "end": "0:30:24",
+    "kind": "question_and_answer",
+    "label": "Is there an exceptional Dharma book to go with TMI?",
+    "summary": "He says every existing book on the Dharma is misleading because Buddhism was passed on as a religion, names Buddhadasa Bhikkhu as the best he found, describes checking the suttas against his own experience and the rational Dharma book he is writing, and recalls his first teachers who drew on all traditions.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Dharma books", "Buddhadasa Bhikkhu", "suttas", "Namgyal Rinpoche", "Kema Ananda"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:30:24",
+    "end": "0:36:56",
+    "kind": "question_and_answer",
+    "label": "The witness and the self: I as doer and observer",
+    "summary": "Asked whether one can be mindful with no witness present, he says most definitely, and explains that the I as doer is let go of first, leaving the I as observer, which is also a fabrication laid over experience that simply happens from a perspective.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["the witness", "no-self", "I as doer and observer", "intentions"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:36:56",
+    "end": "0:42:53",
+    "kind": "question_and_answer",
+    "label": "Subjective experience as short-term memory and narrative",
+    "summary": "Returning to the questioner's doubt about knowing whether he was mindful a moment ago, he argues that the subjectivity consciousness studies chases is just the imprint of recent mind moments in levels of memory, bound together by a narrative centred on an I that can be dropped while the experience remains.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["consciousness", "subjectivity", "memory", "narrative self", "moments of consciousness"],
+    "confidence": "medium",
+    "note": "It is one continuous answer; the turn from the witness to memory and subjectivity is gradual."
+  },
+  {
+    "start": "0:42:53",
+    "end": "0:51:14",
+    "kind": "question_and_answer",
+    "label": "The scariness of seeing everything as a mental construct",
+    "summary": "He calls the questioner's experience insight, says it is scary to realise that the I and all recollected experience are fabrications empty of self-nature, and that what empowers us is seeing we are self-organizing systems that can cast aside the crutches we keep tripping over.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["emptiness", "no-self", "fabrication", "self-organizing system"],
+    "confidence": "medium",
+    "note": "The last twenty seconds are him looking for the next questioner, too short to stand alone."
+  },
+  {
+    "start": "0:51:14",
+    "end": "0:56:13",
+    "kind": "question_and_answer",
+    "label": "Is it okay not to label background thoughts?",
+    "summary": "To a Stage Three meditator who can now attend to the breath with thoughts in the background, he says to label only the thoughts that stand out by capturing attention, since labeling disengages from them and trains the mind system to correct for them automatically.",
+    "topics": ["distraction", "forgetting", "attention-and-awareness"],
+    "stages": [3],
+    "subjects": ["labeling", "introspective awareness", "gross distraction"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:56:13",
+    "end": "0:58:15",
+    "kind": "question_and_answer",
+    "label": "Still some forgetting: when to practise Stage Four",
+    "summary": "He says the questioner's introspective awareness is developing and that in sits or periods where thoughts stand out but no longer cause forgetting he is temporarily in Stage Four and should practise accordingly.",
+    "topics": ["forgetting", "distraction"],
+    "stages": [3, 4],
+    "subjects": ["introspective awareness", "gross distraction"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:58:15",
+    "end": "1:05:12",
+    "kind": "question_and_answer",
+    "label": "Practising with a chronic condition and brain fog",
+    "summary": "Asked what attitude helps when illness makes progress slow and keeps kicking one back to early stages, he says it is like running uphill with a load that leaves you stronger, that every partial step is progress, and that you are stopped only if you decide to stop trying.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["brain fog", "chronic illness", "motivation", "perseverance"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:05:12",
+    "end": "1:10:45",
+    "kind": "question_and_answer",
+    "label": "Participants on practising through mental fog and chronic pain",
+    "summary": "Elizabeth suggests working on small basic skills when fogged, such as keeping a ticking clock in awareness or using an eyes-open object, Nick says the stages still unfolded underneath his chronic pain, and Culadasa adds that what doesn't kill you makes you stronger.",
+    "topics": ["dullness"],
+    "stages": [],
+    "subjects": ["brain fog", "chronic pain", "Shinzen Young"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:10:45",
+    "end": "1:18:53",
+    "kind": "question_and_answer",
+    "label": "The Wim Hof method and his own experience of it",
+    "summary": "Reading a question about attention becoming scattered after Wim Hof breathing, he first describes the method, cycles of forty deep breaths with a hold on the exhale plus cold showers and ice water, and says it gives him clarity, relaxation and control of the autonomic nervous system.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Wim Hof method", "breathing exercises", "cold exposure", "autonomic nervous system", "pranayama"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:18:53",
+    "end": "1:24:40",
+    "kind": "question_and_answer",
+    "label": "Do Wim Hof breathing and TMI conflict? Hyperventilation",
+    "summary": "He does not find the methods in conflict and suspects the questioner was hyperventilating too much, explaining that this blows off carbon dioxide, makes the blood too alkaline and overstimulates nerve and muscle cells, and advises following Wim Hof's app.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Wim Hof method", "hyperventilation", "carbon dioxide", "stability of attention"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:24:40",
+    "end": "1:26:52",
+    "kind": "question_and_answer",
+    "label": "How the body responds to cold",
+    "summary": "Asked whether it relates to regulating body temperature, he explains that cold first changes blood flow, then adrenaline and the sympathetic nervous system switch on brown fat to produce heat and stimulate metabolism generally.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["cold exposure", "brown fat", "sympathetic nervous system", "metabolism"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:26:52",
+    "end": "1:28:32",
+    "kind": "question_and_answer",
+    "label": "Vase breathing compared with following the breath",
+    "summary": "He says vase breathing is more like what Wim Hof teaches in its effect on gas exchange, whereas following the breath means observing it without interfering, which is why the two are not done together.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["vase breathing", "following the breath", "Wim Hof method"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:28:32",
+    "end": "1:31:23",
+    "kind": "question_and_answer",
+    "label": "Eyes open or gazes when relaxing into effortlessness",
+    "summary": "He recommends learning to meditate with eyes both closed and open, and says that because vision engages attention so readily, eyes-open practice strengthens stability of attention and may help some people relax into the effortlessness of Stage Seven.",
+    "topics": [],
+    "stages": [7],
+    "subjects": ["eyes-open meditation", "effortlessness", "gazes", "Mahamudra"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:31:23",
+    "end": "1:32:07",
+    "kind": "housekeeping",
+    "label": "Closing thanks and goodbyes",
+    "summary": "He draws the session to a close, thanks everyone for joining and wishes them well until next time.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  }
+]

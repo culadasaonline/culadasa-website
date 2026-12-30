@@ -1,31 +1,47 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:03:18",
-    "kind": "teaching",
-    "label": "Physics, philosophy and neuroscience converging on emptiness and no-self",
-    "summary": "He says that quantum physics, the phenomenologists and existentialists, and neuroscience's finding of a brain region that creates the sense of self are all converging with Buddhism on emptiness, and that getting past the fear of losing self and world is worth it because it leads to the end of suffering and to wisdom.",
-    "topics": [],
-    "stages": [],
-    "subjects": [
-      "emptiness",
-      "no-self",
-      "quantum physics",
-      "phenomenology",
-      "universal consciousness"
-    ],
-    "confidence": "medium",
-    "note": "The clip opens mid-sentence, and the teaching trails off unfinished in the line where the announcement begins."
-  },
-  {
-    "start": "0:03:18",
-    "end": "0:04:13",
-    "kind": "housekeeping",
-    "label": "Announcement: Thursday evening sittings when he is away",
-    "summary": "He announces that from next Thursday other teachers will teach meditation, answer questions and guide the sitting on the Thursday evenings he is away, and then invites someone else to make an announcement.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:03:18",
+  "kind": "teaching",
+  "label": "Physics, philosophy and neuroscience converging on emptiness and no-self",
+  "summary": "He says that quantum physics, the phenomenologists and existentialists, and neuroscience's finding of a brain region that creates the sense of self are all converging with Buddhism on emptiness, and that getting past the fear of losing self and world is worth it because it leads to the end of suffering and to wisdom.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "emptiness",
+   "no-self",
+   "quantum physics",
+   "phenomenology",
+   "universal consciousness"
+  ],
+  "confidence": "medium",
+  "note": "The clip opens mid-sentence, and the teaching trails off unfinished in the line where the announcement begins.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:03:18",
+  "end": "0:04:13",
+  "kind": "housekeeping",
+  "label": "Announcement: Thursday evening sittings when he is away",
+  "summary": "He announces that from next Thursday other teachers will teach meditation, answer questions and guide the sitting on the Thursday evenings he is away, and then invites someone else to make an announcement.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

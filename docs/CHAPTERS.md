@@ -30,7 +30,10 @@ digression of more than about a minute and a half). Each chapter has:
 - the topics (of the twenty in `docs/TOPICS.md`) and the stages (1 to 10) it is substantially about, so a passing
   mention is not tagged;
 - up to five other key terms;
-- how confident the reader was in the boundaries, and a note where unsure.
+- how confident the reader was in the boundaries, and a note where unsure;
+- from 30 Dec 2026, what two more readers judged (see "Three readings"): which of its topics and stages are a main
+  subject of the chapter (`main`, `stages_main`), for which of them it is a good first thing to hear (`entry`), and
+  whether it only continues the chapter before it (`cont`).
 
 The chapters are used behind the scenes to choose where a video starts and to say how long he stays on the subject.
 **The labels and summaries are not his words and are not shown on the site.** If they are ever shown, they need the
@@ -40,7 +43,10 @@ teachers' check first, like the rest of the site's new text.
 
 - `tools/build_chapters.py prepare <folder>` writes each transcript with the time at the start of every caption line.
 - A model read each transcript whole, one transcript per reader, following `tools/chapters_brief.md` exactly, and wrote
-  `tools/data/chapters/<video id>.json`. Transcripts under 1,500 words were read five to a reader.
+  `tools/data/chapters_r1/<video id>.json` (the first reading). Transcripts under 1,500 words were read five to a reader.
+- Two more readers, one of them a different model, then checked every chapter's start and tagged every chapter without
+  seeing the first reading's labels or tags (`tools/data/chapters_r2/`, `tools/data/chapters_r3/`; see "Three readings").
+- `tools/chapters_merge.py` combines the three into `tools/data/chapters/<video id>.json`, which the site uses.
 - `tools/build_chapters.py check` confirms every file: times are real caption markers, chapters cover the recording
   with no gaps or overlaps, and the tags are from the lists.
 - `tools/build_chapters.py collect` writes `redesign/data/chapters.json`.
@@ -94,7 +100,50 @@ a tie goes to the longer chapter; only chapters of 120 seconds or more; no house
   Meditation" lost to a Q&A answer.
 - A teacher's choice, when recorded, replaces all of this (`CHOSEN` in `tools/build_stages.py`).
 
-Before and after, for the thirty pages: with the old rule half the starts left the topic within 54 seconds by the word
+### Changed on 30 Dec 2026, after the three readings
+
+The second and third readings said, for every chapter, which topics are its main subject and for which it is a good
+first thing to hear. Claude read all thirty pages' choices under each version below before settling it, and read the
+transcript at every one of the ninety places finally chosen. The rule now, in full:
+
+```
+considered:  chapters tagged with the topic (or stage) by at least two of the three readings,
+             of 120 seconds or more, not housekeeping, not a continuation of the chapter before (cont),
+             and called a main subject of the chapter by both later readings
+             (if fewer than three videos have one: also those so called by one reading; then any tagged chapter)
+score = minutes in which the topic is named, from the chapter's start to the end of the stretch on it   (each minute once)
+      + 2   if the chapter's label names the topic
+      + 2   if the video's title names the topic
+      + 1   if it is the chapter's only topic tag (for a stage: its only stage tag)
+      + 2   for each of the two later readings that judged the chapter a good first thing to hear on it
+a tie goes to the longer chapter
+the stretch on a topic = the unbroken run of chapters tagged with it, not housekeeping, cut back at each end to a
+             chapter of which it is a main subject for at least one later reading
+two places whose first 90 seconds share 60% of their words are the same recording; only the first is offered
+```
+
+What changed and why:
+
+- **Main subject.** A chapter that only touches a topic is no longer offered as the place to start on it, and no
+  longer counts at the end of a stretch. Before, the Craving page's second choice said he stays on craving for 21
+  minutes when the last five of them are on the pressures of modern life.
+- **Good first thing to hear.** Each later reading's judgement counts 2. Chosen by Claude: the same weight as the label
+  or the title naming the topic.
+- **Named minutes counted over the whole stretch**, the same stretch the page gives as how long he stays. Counted over
+  the one chapter, the Awakening page opened on an interviewer's minute-long preamble to "is awakening worth the
+  effort?"; counted over the stretch it opens on "What actually is awakening, and how does it feel?" and stays 33
+  minutes. The Insight page now opens on the talk "The 5 ultimate insights that lead to direct awakening" (42 minutes).
+- **Continuations.** Sixteen chapters start where a participant takes over or a long answer takes a new turn. They
+  still count towards how long he stays, but nobody is sent to start at one.
+- **The same recording twice.** Reading the choices showed that some videos are excerpts of others: "Culadasa
+  discusses meditation and the 'Dark Night'" is part of the December 2020 Q&A, and the short "Buddhist Wisdom meets
+  Brain Science" clips overlap one another. Two such places were being offered as different places to start.
+
+Result for the thirty pages: 12 first choices changed (Attention and awareness, Metacognition, Pīti, Insight,
+Awakening, Equanimity, Loving-kindness, Craving, Pain, and Stages 1, 3 and 8), and 34 of the 90 places offered were not
+offered before. From the first choices he stays 10 minutes at the median (4 to 52).
+
+Before and after the first use of the chapters (29 Dec), for the thirty pages: with the old rule half the starts left the topic within 54 seconds by the word
 measure above; the first choices now are chapters of 10 minutes at the median (4 to 15), in which the topic is named in
 6 of the minutes at the median. Measured to the end of the run of chapters on the topic (30 Dec), he stays 11 minutes at
 the median (4 to 58).
@@ -106,8 +155,9 @@ the median (4 to 58).
   `data/transcripts.json` carries only the start and end of each part (`ch`), never the labels or summaries.
 - **The full lists on stage and topic pages** ("Where he talks about …"). Beside the first moment inside each chapter
   tagged with that stage or topic, the page says "He stays on this for about N minutes", N being the minutes from that
-  moment to the end of the run of chapters on it (as for the video to start with), shown when at least two remain. 798 of the 5,297 moments on the thirty pages carry
-  it. The lists themselves, their order and their counts are unchanged. Code: `stay_marks()` in
+  moment to the end of the stretch on it (as for the video to start with), shown when at least two remain and the
+  stretch ends in a chapter of which it is a main subject. 633 of the 5,297 moments on the thirty pages carry it (798
+  before 30 Dec, when a chapter that only touched the topic counted). The lists themselves, their order and their counts are unchanged. Code: `stay_marks()` in
   `tools/build_redesign.py`. Chosen by Claude, 29 Dec 2026.
 - **Start here.** Two of the six videos changed after reading their chapters. Step 2, "Prepare for each sit", showed a
   71-minute talk that opens on nāma and rūpa and never reaches the six preparations; it now shows his answer on
@@ -120,7 +170,7 @@ the median (4 to 58).
 
 - The source is YouTube's automatic captions: no punctuation, no speaker names, misheard Pāli.
 - Times are the caption markers, about 11 seconds apart, so a start can be a few seconds early.
-- The tags are a model's judgement, not the teachers'. The checks made on them are listed below.
+- The tags are three readers' judgement, all of them models, not the teachers'. The checks made on them are listed below.
 
 ## The run (29 Dec 2026)
 
@@ -132,6 +182,58 @@ the median (4 to 58).
 - Every topic has chapters (from 176 for insight to 12 for unification of mind) and every stage does (45 for Stage 4,
   7 for Stage 10). The longest chapter on a topic runs from 7.6 minutes (mind-wandering) to 17.6 (daily life).
 
+## Three readings (30 Dec 2026)
+
+Asked for by the owner: a second reader that never saw the first tags, a third on a different model, every chapter
+start checked against the transcript, and the three compared.
+
+**How.** `tools/build_chapters.py review-prepare` writes each transcript with a line at each chapter's start and
+nothing else of the first reading. Each reader followed `tools/chapters_review_brief.md`: for every chapter, say
+whether its start is right (ok, move it to a given time, or not a new subject), mark any change of subject missed
+inside it, and tag it afresh: kind, main topics, topics also discussed, stages the same way, and the main topics and
+stages for which the chapter is a good first thing to hear. All 99 transcripts were read twice more, one transcript
+per reader (the 25 shortest five to a reader), about 8 million tokens each as usage is reported.
+`tools/build_chapters.py review-check` passes for both. `tools/chapters_compare.py` prints the comparison below.
+
+**The tags.** Counting a tag once per chapter, whoever gave it:
+
+| | Given by all three | By two | By one only | Agreement beyond chance (Fleiss' kappa) |
+|---|---|---|---|---|
+| Topics | 939 | 253 | 289 | 0.71 (loving-kindness) to 0.92 (dark night) |
+| Stages | 232 | 62 | 86 | 0.72 (Stage 1) to 0.95 (Stage 2) |
+
+- The three agree on the kind of chapter for 1,312 of 1,450. The two later readings name the same main topics for
+  1,299 of 1,450.
+- **The first reading was strict.** Of the 253 topic tags two readings gave, 191 are ones it left out. The largest
+  groups: 44 chapters on insight, 32 on loving-kindness, 17 on craving, 14 on awakening, 13 on jhāna, 10 on pīti. It
+  had read "loving-kindness" as the practice only; the site's own description includes the brahmavihāras, and both
+  later readers tagged his answers on compassion.
+- **The third reading, on the different model, was loose.** 223 of the 289 tags only one reader gave are its.
+- Least agreed: loving-kindness, unification of mind, pain, forgetting, Stage 1 and Stage 8.
+
+**What the site uses now** (`tools/chapters_merge.py`): a chapter keeps a topic or stage tag when at least two of the
+three gave it, and takes the kind two of the three gave. Topic tags went from 1,035 to 1,188, stage tags from 273 to
+294. A topic is a chapter's main subject when both later readings said so (700 such), and the chapter is a good first
+thing to hear on it when both said so (135).
+
+**The chapter starts.** Of 1,351 starts after each recording's first, both later readings accepted 1,306. Claude read
+the transcript round each of the other 45, and round the 13 chapters in which a reader marked a missed change of
+subject, and decided each one. Every decision and its reason is in `tools/data/chapters_boundaries.json`.
+
+| Decision | Number | Typical reason |
+|---|---|---|
+| Start moved later | 19 | greetings or looking for the questioner before the question is read (19 to 81 seconds) |
+| Joined to the chapter before | 9 | the question was one chapter and its answer the next, or the same answer restated |
+| Kept, marked as a continuation | 16 | a participant takes over, or a long answer takes a new turn |
+| Kept as it was | 1 | one reader would have moved it 40 seconds; this is where he starts replying |
+| Chapter split in two | 4 | two subjects, each over two minutes; once, a dropped connection |
+| Proposed split not made | 9 | parts under two minutes, or the same subject throughout |
+
+The result is 1,445 chapters: 1,106 a question and its answer, 156 teaching, 21 digressions, 162 housekeeping.
+
+**Not yet done.** A fourth reading by a model from another company (the owner is running it) will be added to the
+comparison when it comes back.
+
 ## Checks
 
 - **Format:** `tools/build_chapters.py check` passes for all 99: every time is a caption marker, and the chapters cover
@@ -139,7 +241,7 @@ the median (4 to 58).
 - **Against the known question times:** 61 Q&A videos have the 440 question times listed by the person who compiled
   them. A chapter starts within 60 seconds of 439 of them and within 30 seconds of 419 (95%); the median chapter starts
   8 seconds before the listed time. The readers did not see the list.
-- **Stage tags:** of 273 stage tags, 175 are on chapters whose transcript names that stage by number and 98 are on
+- **Stage tags (first reading):** of 273 stage tags, 175 are on chapters whose transcript names that stage by number and 98 are on
   chapters that teach the stage without naming it (the four-step transition for Stage 1, for example), which the word
   count could not find. The 21 chapters tagged Stage 1 or Stage 10 were read through by label and summary and fit.
 - **Boundaries in the talks, read by hand (30 Dec 2026):** the 38 talks have no list of times to check against. Claude
@@ -148,5 +250,13 @@ the median (4 to 58).
   sentence, since a boundary can only sit on a caption marker and the readers tended to place it at the marker before.
   None was in the wrong place. The five chosen chapters that come from talks were read at both ends too: each starts
   within about twenty seconds of where he takes the subject up (see "How the video to start with is chosen").
-- **Not checked, and only a person can:** whether the topic tags match a teacher's judgement, and whether each chosen
-  chapter is the best way into its subject. The other 236 boundaries in the talks have not been read.
+- **Every boundary, by two more readers (30 Dec 2026):** all 1,351 chapter starts, the talks' 256 among them, were
+  checked against the transcript by the second and third readers; the 45 either questioned were then read by hand
+  (see "Three readings").
+- **Every chosen place, read by hand (30 Dec 2026):** Claude read the transcript at each of the 90 places the thirty
+  pages offer. All open on the question or the passage the page is about. The weakest: three alternates open on a
+  participant's remark of up to a minute before he answers (Unification of mind, second; Pain, second; Attention and
+  awareness, third), and the Stage Ten first choice opens mid-sentence.
+- **Several-word searches (30 Dec 2026):** see `docs/SEARCH_RANKING.md`.
+- **Not checked, and only a person can:** whether the tags match a teacher's judgement, and whether each chosen chapter
+  is the best way into its subject. Three readers agreeing is evidence, not a teacher's word.

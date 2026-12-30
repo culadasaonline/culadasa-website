@@ -1,37 +1,58 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:20",
-    "kind": "question_and_answer",
-    "label": "No self to be reborn; teachings at different levels",
-    "summary": "A participant observes that since the self of past, present and future does not exist, karma carrying on to another being in a new body makes no sense, and he agrees, adding that notions of reincarnation are taught at a lower level as a crutch that must eventually be let go once the universality of emptiness and not-self is recognised.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["rebirth", "not-self", "emptiness", "karma", "levels of teaching"],
-    "confidence": "medium",
-    "note": "The recording opens in the middle of the participant's comment, so the true start of this subject is before the clip."
-  },
-  {
-    "start": "0:02:20",
-    "end": "0:06:53",
-    "kind": "teaching",
-    "label": "Sutta reading: where do the four elements cease?",
-    "summary": "He reads the sutta of the bhikkhu who asks the gods, up to the Great Brahmā, where the four great elements cease without remainder, and the Buddha's rewording of the question, then explains that the original question wrongly assumed the elements exist, whereas material reality is mind-created and one can only ask where its appearance finds no footing.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Kevaddha Sutta", "four elements", "Brahmā", "name-and-form", "mind-created reality"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:06:53",
-    "end": "0:09:49",
-    "kind": "teaching",
-    "label": "The consciousness that makes no showing; ultimate reality",
-    "summary": "He says the answer to the reworded question is the consciousness that makes no showing: existence and non-existence are projections of the mind, reality has no meaning except in terms of consciousness, and the real consciousness is not the dualistic consciousness of the six senses but the one undifferentiated consciousness common to all beings.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["consciousness", "ultimate truth", "existence and non-existence", "six senses", "non-duality"],
-    "confidence": "medium",
-    "note": "The move from explaining the question to explaining the answer is gradual; the split is placed where he restates the Buddha's answer."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:20",
+  "kind": "question_and_answer",
+  "label": "No self to be reborn; teachings at different levels",
+  "summary": "A participant observes that since the self of past, present and future does not exist, karma carrying on to another being in a new body makes no sense, and he agrees, adding that notions of reincarnation are taught at a lower level as a crutch that must eventually be let go once the universality of emptiness and not-self is recognised.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "rebirth",
+   "not-self",
+   "emptiness",
+   "karma",
+   "levels of teaching"
+  ],
+  "confidence": "medium",
+  "note": "The recording opens in the middle of the participant's comment, so the true start of this subject is before the clip.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:20",
+  "end": "0:09:49",
+  "kind": "teaching",
+  "label": "Sutta reading: where do the four elements cease?",
+  "summary": "He reads the sutta of the bhikkhu who asks the gods, up to the Great Brahmā, where the four great elements cease without remainder, and the Buddha's rewording of the question, then explains that the original question wrongly assumed the elements exist, whereas material reality is mind-created and one can only ask where its appearance finds no footing. He says the answer to the reworded question is the consciousness that makes no showing: existence and non-existence are projections of the mind, reality has no meaning except in terms of consciousness, and the real consciousness is not the dualistic consciousness of the six senses but the one undifferentiated consciousness common to all beings.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "Kevaddha Sutta",
+   "four elements",
+   "Brahmā",
+   "name-and-form",
+   "mind-created reality",
+   "consciousness",
+   "ultimate truth",
+   "existence and non-existence",
+   "six senses",
+   "non-duality"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

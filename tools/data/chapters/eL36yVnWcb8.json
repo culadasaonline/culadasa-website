@@ -1,207 +1,447 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:55",
-    "kind": "housekeeping",
-    "label": "Welcome; plan to hold the Patreon Q&A twice monthly",
-    "summary": "He welcomes the patrons, says he intends to hold these sessions twice a month with the second date still to be fixed, and clears his voice before turning to the written questions.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:02:55",
-    "end": "0:12:09",
-    "kind": "question_and_answer",
-    "label": "Dull and distracted at once: too much emphasis on attention",
-    "summary": "To a Stage 3-4 meditator whose sits have become both dull and full of distractions, he says the cause is stabilising attention by brute force and contracting awareness, a pseudo-samādhi that leads into dullness, and that the remedy is to develop awareness and let things be present in it, treating as distractions only what competes for attention.",
-    "topics": ["dullness", "distraction", "attention-and-awareness"],
-    "stages": [3, 4],
-    "subjects": ["introspective awareness", "peripheral awareness", "subtle distraction", "pseudo-samādhi", "stable attention"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:09",
-    "end": "0:18:26",
-    "kind": "question_and_answer",
-    "label": "When practice is a slog: finding pleasantness and satisfaction",
-    "summary": "A participant suggests looking for anything pleasant so that meditation is enjoyable enough to continue, another who has slogged for fifteen years asks how, and Culadasa adds that sources of satisfaction are many, from having made the time to sit to following a single breath, and that one learns to recognise and allow them instead of looking for problems.",
-    "topics": [],
-    "stages": [2, 3],
-    "subjects": ["pleasantness", "satisfaction", "Shinzen Young", "Rob Burbea"],
-    "confidence": "high",
-    "note": "The pleasantness discussion opens with a participant's comment at about 0:12:21; the follow-up question from another participant begins at about 0:13:36 and is kept in the same chapter."
-  },
-  {
-    "start": "0:18:26",
-    "end": "0:21:47",
-    "kind": "question_and_answer",
-    "label": "Participants add: peripheral vision, pleasure on waking up, smiling",
-    "summary": "A participant recommends the thumb-and-background exercise to feel the balance of attention and awareness and being open to the pleasure of the moment of waking up from mind-wandering, and Culadasa endorses another's point that a slight smile shifts the mental state.",
-    "topics": ["attention-and-awareness", "mind-wandering"],
-    "stages": [],
-    "subjects": ["peripheral vision analogy", "resistance", "smiling"],
-    "confidence": "medium",
-    "note": "These are short comments on the first question; the last half minute is thanks before the next question."
-  },
-  {
-    "start": "0:21:47",
-    "end": "0:30:13",
-    "kind": "question_and_answer",
-    "label": "Meditating in times of emotional turmoil: mettā and walking",
-    "summary": "He says meditation is never to be avoided in emotional turmoil and is then especially productive, recommending loving-kindness and walking meditation, preferably outdoors, because the worries are egocentric and feed on attention, so one gives attention an easy anchor and lets consciousness expand into awareness.",
-    "topics": ["metta", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["emotional turmoil", "loving-kindness meditation", "walking meditation"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:30:13",
-    "end": "0:36:31",
-    "kind": "question_and_answer",
-    "label": "How to develop awareness: four-step transition, walking meditation",
-    "summary": "Asked how he would help someone develop awareness, he says awareness is what the Buddha meant by sati and is taught from the start in the Stage One four-step transition, and recommends rereading the first interlude with its peripheral-vision analogy and doing walking meditation, which opens awareness while attention stays on the feet.",
-    "topics": ["attention-and-awareness", "mindfulness"],
-    "stages": [1],
-    "subjects": ["sati", "four-step transition", "First Interlude", "walking meditation", "peripheral vision analogy"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:36:31",
-    "end": "0:40:31",
-    "kind": "question_and_answer",
-    "label": "What expanding awareness is like: the example of a hike",
-    "summary": "He says expanded awareness is more than denser sensory perception: on the easy stretches of a trail the whole field of sounds, colours, emotional responses and passing thoughts opens as one present moment while attention explores within it, so the interplay of the two becomes lived experience and not a concept.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["peripheral awareness", "hiking", "walking"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:40:31",
-    "end": "0:48:00",
-    "kind": "question_and_answer",
-    "label": "How important is understanding your motivations to practise",
-    "summary": "He says staying in touch with your motivation, which changes over time and from day to day, is what keeps you sitting and lets you relax striving, which is why the preparation for meditation begins with it, and that any motivation that gets you to the cushion is good because there is no bad reason for doing a good thing.",
-    "topics": [],
-    "stages": [1],
-    "subjects": ["motivation", "preparation for meditation", "establishing a practice"],
-    "confidence": "high",
-    "note": "The last twenty seconds are an invitation for comments and a welcome to people who joined late."
-  },
-  {
-    "start": "0:48:00",
-    "end": "0:54:46",
-    "kind": "question_and_answer",
-    "label": "The four paths: trait changes defined by ten fetters",
-    "summary": "Asked for a summary of the four paths, he says they are profound trait changes and not transient states, that the Buddha defined them by ten fetters falling away so that each transition tells you the work of the path before it, and that the fourth is itself a path about which little has come down to us.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["four paths", "ten fetters", "stream entry", "fourth path", "Mahāyāna"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:54:46",
-    "end": "0:56:53",
-    "kind": "digression",
-    "label": "Why attainments are not spoken of: a distorted Vinaya rule",
-    "summary": "He explains that the Vinaya rule against speaking of attainments for personal gain was kept after the Buddha's death, when no one could agree which lesser rules to drop, and became distorted into never speaking of them except to one's teacher, so few have shared what the path is like.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Vinaya", "lesser rules", "speaking about attainments"],
-    "confidence": "medium",
-    "note": "He slides into the digression from the remark that little is said about fourth path; it could be taken to begin one line later, at 0:54:57."
-  },
-  {
-    "start": "0:56:53",
-    "end": "1:07:35",
-    "kind": "question_and_answer",
-    "label": "First path: self-view, rites and rituals, and doubt fall away",
-    "summary": "He describes the three fetters that fall away at first path: attachment to the belief in a separate, abiding self, which becomes transparent; belief that rules, rites and rituals have intrinsic power outside causes and conditions; and doubt that one has been living in an illusion, which can be approached through the three characteristics, dependent arising and emptiness.",
-    "topics": ["awakening", "insight"],
-    "stages": [],
-    "subjects": ["first path", "personality view", "rites and rituals", "doubt", "emptiness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:07:35",
-    "end": "1:16:56",
-    "kind": "question_and_answer",
-    "label": "Second path: seeing through craving; his own retreat insight",
-    "summary": "He says second path concerns craving for and against the things of the sense realm, so the work of first path is to understand craving and the self-clinging behind it, and tells how practising mindfulness of mental states on retreat showed him that only states free of craving were truly satisfying, exposing its subtle forms, the craving for craving and why people seek dukkha.",
-    "topics": ["craving", "awakening", "insight"],
-    "stages": [],
-    "subjects": ["second path", "eight worldly dharmas", "Four Noble Truths", "mindfulness of mental states", "self-clinging"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:16:56",
-    "end": "1:29:31",
-    "kind": "question_and_answer",
-    "label": "Third and fourth path: the five remaining fetters",
-    "summary": "After recapping the first two paths he goes through the remaining fetters: the conceit 'I am', the felt sense of separateness; the paired craving for form and formless, later for being and non-being, out of which the bodhisattva ideal arises; restlessness, which he reads as the existential angst of third path; and the final residual ignorance.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["third path", "fourth path", "conceit 'I am'", "form and formless realms", "bodhisattva"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:29:31",
-    "end": "1:35:47",
-    "kind": "question_and_answer",
-    "label": "What behaviour to expect at each path",
-    "summary": "He asks the questioner to extrapolate the behavioural signs from the fetters that have fallen and those that remain without over- or under-rating them, noting that a stream-enterer still loses the insight at times, that freedom from craving changes the reaction to vedanā and not vedanā itself, that people move back and forth between paths, and that an informed worldling can recognise these changes.",
-    "topics": ["awakening", "craving"],
-    "stages": [],
-    "subjects": ["four paths", "ten fetters", "stream-enterer", "vedanā"],
-    "confidence": "high",
-    "note": "The last half minute, from 1:35:12, is him noting he has run over time and agreeing to continue."
-  },
-  {
-    "start": "1:35:47",
-    "end": "1:42:30",
-    "kind": "question_and_answer",
-    "label": "Is practising in lucid dreams more effective than waking practice",
-    "summary": "He answers that lucid dreaming and practice in daily life each offer things the other cannot, that he lucid dreams spontaneously but has never trained in it and gained more from the mindful review, that calling any valid practice superior is a fallacy since none is perfect for everyone, and that parts of the mind system might well unify more readily in lucid dreams.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["lucid dreaming", "sleep yoga", "Tibetan Buddhism", "mindful review"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:42:30",
-    "end": "1:56:22",
-    "kind": "question_and_answer",
-    "label": "Fear and the sense of self as the paths unfold",
-    "summary": "Asked how fear looks after stream entry, he says the bodily emotion arises from brainstem and emotional-brain levels that practice does not rewire, so fear will still arise; what changes is our relationship to it, seeing 'fear is arising' instead of 'I am afraid', and the triggers in the mind system that set it off.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["fear", "emotions", "brainstem and homeostasis", "dis-identification", "metacognitive introspective awareness"],
-    "confidence": "high",
-    "note": "The chapter opens with his invitation for comments; the question itself begins at about 1:42:54."
-  },
-  {
-    "start": "1:56:22",
-    "end": "2:00:25",
-    "kind": "question_and_answer",
-    "label": "Follow-up: the second arrow, and pain has a purpose",
-    "summary": "The questioner separates the pain from the cascade of stories that follows it, Culadasa says wisdom includes knowing pain has a purpose, telling how he once ignored a week of intestinal blockage, and a participant adds that second and third path disentangle wanting and not wanting from the remaining sense of self.",
-    "topics": ["pain"],
-    "stages": [],
-    "subjects": ["second arrow", "fear", "dis-identification"],
-    "confidence": "medium",
-    "note": "This continues the fear discussion; the boundary is placed where the questioner responds to the answer."
-  },
-  {
-    "start": "2:00:25",
-    "end": "2:01:55",
-    "kind": "housekeeping",
-    "label": "Thanks and closing; future bi-weekly sessions",
-    "summary": "He thanks the participant for summarising his rambling, says he hopes to announce a bi-weekly schedule that is partly ask-me-anything, and says goodbye.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:55",
+  "kind": "housekeeping",
+  "label": "Welcome; plan to hold the Patreon Q&A twice monthly",
+  "summary": "He welcomes the patrons, says he intends to hold these sessions twice a month with the second date still to be fixed, and clears his voice before turning to the written questions.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:55",
+  "end": "0:12:09",
+  "kind": "question_and_answer",
+  "label": "Dull and distracted at once: too much emphasis on attention",
+  "summary": "To a Stage 3-4 meditator whose sits have become both dull and full of distractions, he says the cause is stabilising attention by brute force and contracting awareness, a pseudo-samādhi that leads into dullness, and that the remedy is to develop awareness and let things be present in it, treating as distractions only what competes for attention.",
+  "topics": [
+   "dullness",
+   "distraction",
+   "attention-and-awareness"
+  ],
+  "stages": [
+   3,
+   4
+  ],
+  "subjects": [
+   "introspective awareness",
+   "peripheral awareness",
+   "subtle distraction",
+   "pseudo-samādhi",
+   "stable attention"
+  ],
+  "confidence": "high",
+  "main": [
+   "dullness",
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   4
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:09",
+  "end": "0:18:26",
+  "kind": "question_and_answer",
+  "label": "When practice is a slog: finding pleasantness and satisfaction",
+  "summary": "A participant suggests looking for anything pleasant so that meditation is enjoyable enough to continue, another who has slogged for fifteen years asks how, and Culadasa adds that sources of satisfaction are many, from having made the time to sit to following a single breath, and that one learns to recognise and allow them instead of looking for problems.",
+  "topics": [],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "pleasantness",
+   "satisfaction",
+   "Shinzen Young",
+   "Rob Burbea"
+  ],
+  "confidence": "high",
+  "note": "The pleasantness discussion opens with a participant's comment at about 0:12:21; the follow-up question from another participant begins at about 0:13:36 and is kept in the same chapter.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:18:26",
+  "end": "0:21:47",
+  "kind": "question_and_answer",
+  "label": "Participants add: peripheral vision, pleasure on waking up, smiling",
+  "summary": "A participant recommends the thumb-and-background exercise to feel the balance of attention and awareness and being open to the pleasure of the moment of waking up from mind-wandering, and Culadasa endorses another's point that a slight smile shifts the mental state.",
+  "topics": [
+   "mind-wandering",
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "peripheral vision analogy",
+   "resistance",
+   "smiling"
+  ],
+  "confidence": "medium",
+  "note": "These are short comments on the first question; the last half minute is thanks before the next question.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:21:47",
+  "end": "0:30:13",
+  "kind": "question_and_answer",
+  "label": "Meditating in times of emotional turmoil: mettā and walking",
+  "summary": "He says meditation is never to be avoided in emotional turmoil and is then especially productive, recommending loving-kindness and walking meditation, preferably outdoors, because the worries are egocentric and feed on attention, so one gives attention an easy anchor and lets consciousness expand into awareness.",
+  "topics": [
+   "attention-and-awareness",
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "emotional turmoil",
+   "loving-kindness meditation",
+   "walking meditation"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:30:13",
+  "end": "0:36:31",
+  "kind": "question_and_answer",
+  "label": "How to develop awareness: four-step transition, walking meditation",
+  "summary": "Asked how he would help someone develop awareness, he says awareness is what the Buddha meant by sati and is taught from the start in the Stage One four-step transition, and recommends rereading the first interlude with its peripheral-vision analogy and doing walking meditation, which opens awareness while attention stays on the feet.",
+  "topics": [
+   "attention-and-awareness",
+   "mindfulness"
+  ],
+  "stages": [
+   1
+  ],
+  "subjects": [
+   "sati",
+   "four-step transition",
+   "First Interlude",
+   "walking meditation",
+   "peripheral vision analogy"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "attention-and-awareness"
+  ]
+ },
+ {
+  "start": "0:36:31",
+  "end": "0:40:31",
+  "kind": "question_and_answer",
+  "label": "What expanding awareness is like: the example of a hike",
+  "summary": "He says expanded awareness is more than denser sensory perception: on the easy stretches of a trail the whole field of sounds, colours, emotional responses and passing thoughts opens as one present moment while attention explores within it, so the interplay of the two becomes lived experience and not a concept.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "peripheral awareness",
+   "hiking",
+   "walking"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "attention-and-awareness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:40:31",
+  "end": "0:48:00",
+  "kind": "question_and_answer",
+  "label": "How important is understanding your motivations to practise",
+  "summary": "He says staying in touch with your motivation, which changes over time and from day to day, is what keeps you sitting and lets you relax striving, which is why the preparation for meditation begins with it, and that any motivation that gets you to the cushion is good because there is no bad reason for doing a good thing.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "motivation",
+   "preparation for meditation",
+   "establishing a practice"
+  ],
+  "confidence": "high",
+  "note": "The last twenty seconds are an invitation for comments and a welcome to people who joined late.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:00",
+  "end": "0:54:46",
+  "kind": "question_and_answer",
+  "label": "The four paths: trait changes defined by ten fetters",
+  "summary": "Asked for a summary of the four paths, he says they are profound trait changes and not transient states, that the Buddha defined them by ten fetters falling away so that each transition tells you the work of the path before it, and that the fourth is itself a path about which little has come down to us.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "four paths",
+   "ten fetters",
+   "stream entry",
+   "fourth path",
+   "Mahāyāna"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "awakening"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:54:46",
+  "end": "0:56:53",
+  "kind": "digression",
+  "label": "Why attainments are not spoken of: a distorted Vinaya rule",
+  "summary": "He explains that the Vinaya rule against speaking of attainments for personal gain was kept after the Buddha's death, when no one could agree which lesser rules to drop, and became distorted into never speaking of them except to one's teacher, so few have shared what the path is like.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Vinaya",
+   "lesser rules",
+   "speaking about attainments"
+  ],
+  "confidence": "medium",
+  "note": "He slides into the digression from the remark that little is said about fourth path; it could be taken to begin one line later, at 0:54:57.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:56:53",
+  "end": "1:07:35",
+  "kind": "question_and_answer",
+  "label": "First path: self-view, rites and rituals, and doubt fall away",
+  "summary": "He describes the three fetters that fall away at first path: attachment to the belief in a separate, abiding self, which becomes transparent; belief that rules, rites and rituals have intrinsic power outside causes and conditions; and doubt that one has been living in an illusion, which can be approached through the three characteristics, dependent arising and emptiness.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "first path",
+   "personality view",
+   "rites and rituals",
+   "doubt",
+   "emptiness"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "awakening"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:07:35",
+  "end": "1:16:56",
+  "kind": "question_and_answer",
+  "label": "Second path: seeing through craving; his own retreat insight",
+  "summary": "He says second path concerns craving for and against the things of the sense realm, so the work of first path is to understand craving and the self-clinging behind it, and tells how practising mindfulness of mental states on retreat showed him that only states free of craving were truly satisfying, exposing its subtle forms, the craving for craving and why people seek dukkha.",
+  "topics": [
+   "insight",
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "second path",
+   "eight worldly dharmas",
+   "Four Noble Truths",
+   "mindfulness of mental states",
+   "self-clinging"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening",
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "craving"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:16:56",
+  "end": "1:29:31",
+  "kind": "question_and_answer",
+  "label": "Third and fourth path: the five remaining fetters",
+  "summary": "After recapping the first two paths he goes through the remaining fetters: the conceit 'I am', the felt sense of separateness; the paired craving for form and formless, later for being and non-being, out of which the bodhisattva ideal arises; restlessness, which he reads as the existential angst of third path; and the final residual ignorance.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "third path",
+   "fourth path",
+   "conceit 'I am'",
+   "form and formless realms",
+   "bodhisattva"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:29:31",
+  "end": "1:35:47",
+  "kind": "question_and_answer",
+  "label": "What behaviour to expect at each path",
+  "summary": "He asks the questioner to extrapolate the behavioural signs from the fetters that have fallen and those that remain without over- or under-rating them, noting that a stream-enterer still loses the insight at times, that freedom from craving changes the reaction to vedanā and not vedanā itself, that people move back and forth between paths, and that an informed worldling can recognise these changes.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "four paths",
+   "ten fetters",
+   "stream-enterer",
+   "vedanā"
+  ],
+  "confidence": "high",
+  "note": "The last half minute, from 1:35:12, is him noting he has run over time and agreeing to continue.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:35:47",
+  "end": "1:42:30",
+  "kind": "question_and_answer",
+  "label": "Is practising in lucid dreams more effective than waking practice",
+  "summary": "He answers that lucid dreaming and practice in daily life each offer things the other cannot, that he lucid dreams spontaneously but has never trained in it and gained more from the mindful review, that calling any valid practice superior is a fallacy since none is perfect for everyone, and that parts of the mind system might well unify more readily in lucid dreams.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "lucid dreaming",
+   "sleep yoga",
+   "Tibetan Buddhism",
+   "mindful review"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:42:30",
+  "end": "2:00:25",
+  "kind": "question_and_answer",
+  "label": "Fear and the sense of self as the paths unfold",
+  "summary": "Asked how fear looks after stream entry, he says the bodily emotion arises from brainstem and emotional-brain levels that practice does not rewire, so fear will still arise; what changes is our relationship to it, seeing 'fear is arising' instead of 'I am afraid', and the triggers in the mind system that set it off. The questioner separates the pain from the cascade of stories that follows it, Culadasa says wisdom includes knowing pain has a purpose, telling how he once ignored a week of intestinal blockage, and a participant adds that second and third path disentangle wanting and not wanting from the remaining sense of self.",
+  "topics": [
+   "awakening",
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "fear",
+   "emotions",
+   "brainstem and homeostasis",
+   "dis-identification",
+   "metacognitive introspective awareness",
+   "second arrow"
+  ],
+  "confidence": "high",
+  "note": "The chapter opens with his invitation for comments; the question itself begins at about 1:42:54.",
+  "main": [],
+  "main_one": [
+   "pain"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "2:00:25",
+  "end": "2:01:55",
+  "kind": "housekeeping",
+  "label": "Thanks and closing; future bi-weekly sessions",
+  "summary": "He thanks the participant for summarising his rambling, says he hopes to announce a bi-weekly schedule that is partly ask-me-anything, and says goodbye.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

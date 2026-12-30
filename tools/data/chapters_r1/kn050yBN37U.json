@@ -1,0 +1,161 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:03:55",
+    "kind": "question_and_answer",
+    "label": "What to expect after awakening: life's obstacles remain",
+    "summary": "Asked about expectations of how things change after awakening, he says life has just as many obstacles as before (the Buddha too aged, fell ill and was injured), but it is seen to have always been good and unfolding as it should, because one no longer thinks one knows better how things should be.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["expectations of awakening", "aging, sickness and death", "the Buddha", "Devadatta"],
+    "confidence": "medium",
+    "note": "The recording opens in the middle of the interviewer's question, so the true start of the subject is not captured."
+  },
+  {
+    "start": "0:03:55",
+    "end": "0:08:29",
+    "kind": "question_and_answer",
+    "label": "The lay practitioner and the return to the marketplace",
+    "summary": "He says Buddhism came to separate monastics from lay people, yet the last images of the elephant diagram and the ox-herding pictures show a return to the world; remaining a recluse after awakening is arrested spiritual development, and Geshe Dorje agreed the lay path is harder but ultimately more powerful.",
+    "topics": ["daily-life", "awakening"],
+    "stages": [],
+    "subjects": ["lay practice", "return to the marketplace", "ox-herding pictures", "elephant diagram", "monasticism"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:08:29",
+    "end": "0:15:30",
+    "kind": "question_and_answer",
+    "label": "Overview of his early life: sequestered childhood, runaway, seeker",
+    "summary": "Asked how he went from childhood to Buddhism, he sketches a sequestered and abusive first fourteen years, leaving home at fifteen and three years on the streets, the shattering realization that what he had believed about the world was deluded, and his resolve to become a seeker after truth and pull himself out of homelessness.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["childhood", "leaving home", "delusion", "search for truth", "Catholic seminary"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:15:30",
+    "end": "0:18:27",
+    "kind": "digression",
+    "label": "Goethe on commitment: \"begin it now\"",
+    "summary": "He finds and reads the passage on commitment he attributes to Goethe (once one definitely commits, providence moves too), and says it describes the series of near-miracles that took him from a homeless adolescent who never attended high school to a PhD, a career and a fulfilling spiritual life.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["commitment", "Goethe"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:18:27",
+    "end": "0:22:30",
+    "kind": "question_and_answer",
+    "label": "University, seminary, psychedelics and finding Buddhism",
+    "summary": "Continuing the overview, he describes studying philosophy, science and Catholicism at a university that was also a seminary, nearly two years as a seminarian, the hippie years with psychoactive substances that opened the doors of perception unreliably, and then meeting Buddhist teachings during his PhD, after which his life ran on the parallel tracks of science and Buddhist practice.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["university", "Catholic seminary", "psychedelics", "mystical traditions", "science and Buddhism"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:22:30",
+    "end": "0:24:22",
+    "kind": "housekeeping",
+    "label": "Interviewer: commitment, and coming to the Dharma from suffering",
+    "summary": "The interviewer says they agreed to go into more detail than in his earlier interviews, reflects that the path takes real commitment, and observes that people usually come to meditation and the Dharma out of pain, mental illness and trauma rather than contentment.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["commitment", "suffering as motivation", "trauma"],
+    "confidence": "medium",
+    "note": "The interviewer's remarks run straight into the question about his childhood; the split is placed where the question itself begins."
+  },
+  {
+    "start": "0:24:22",
+    "end": "0:33:10",
+    "kind": "question_and_answer",
+    "label": "Childhood trauma: his father's beatings and his mother's dependency",
+    "summary": "Asked for the specifics of his childhood, he describes severe beatings from a father who came back from the Second World War with what would now be called PTSD, and a brilliant but psychotic mother who was emotionally dependent on him, kept him out of school and gave him her distorted view of the world, at a time when such conditions went unrecognized.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["childhood trauma", "physical abuse", "PTSD", "his father", "his mother"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:33:10",
+    "end": "0:37:33",
+    "kind": "question_and_answer",
+    "label": "Barely attending school and alienation from his peers",
+    "summary": "He tells how he rarely attended school, and how a first-grade teacher who favoured him, a second-grade teacher who fed the other children's resentment and the first teacher's return in third grade left him ever more of an outsider among his peers.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["school", "alienation", "attachment"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:37:33",
+    "end": "0:39:54",
+    "kind": "question_and_answer",
+    "label": "His brother the favoured son; \"just the way things are\"",
+    "summary": "He describes his younger brother as his father's chosen one who could do no wrong while he himself was always the one punished, says that as a child it was simply the way things were, and adds that his mother's dependence on him made him increasingly the object of his father's anger.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["his brother", "family dynamics", "his father", "his mother"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:39:54",
+    "end": "0:44:31",
+    "kind": "question_and_answer",
+    "label": "Age fourteen: forced into high school, his most painful year",
+    "summary": "When the family moved to a rural Texas community the new high school would not tolerate his years of non-attendance, and being thrust full time among adolescents who found him a weirdo, in a world incomprehensible to him, made it the most painful year of his life.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["adolescence", "high school", "truancy", "alienation", "Texas"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:44:31",
+    "end": "0:48:52",
+    "kind": "question_and_answer",
+    "label": "Fellow outsiders, hatred, leaving home, determination to find answers",
+    "summary": "He fell in with rebellious outsiders who accepted him and showed him how to rebel, which built him up to leave home; he hated his parents and everything, yet alongside the pain and anger was an enormous determination to make sense of it all, having seen that nobody really knew what was going on.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["leaving home", "rebellion", "anger and resentment", "search for truth"],
+    "confidence": "medium",
+    "note": "The move from leaving home to the three years on the streets is gradual; the end is placed where he says 'that's what the next three years were really about'."
+  },
+  {
+    "start": "0:48:52",
+    "end": "0:54:49",
+    "kind": "question_and_answer",
+    "label": "Three years on the streets: gangs and the public library",
+    "summary": "Homeless in Galveston, Texas, he was accepted by the street gangs but stayed on their periphery, which left him free to spend hundreds or thousands of hours in the public library and to be curious about everyone, from policemen to the middle class, until the spring before his eighteenth birthday when he resolved to get himself out.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["homelessness", "street gangs", "Galveston", "public library", "curiosity"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:54:49",
+    "end": "0:56:04",
+    "kind": "housekeeping",
+    "label": "Stopping here; next episode picks up from age eighteen",
+    "summary": "With five minutes left the interviewer closes the episode, says the next one will continue from age eighteen, expresses sorrow for what he went through and mentions the term post-traumatic growth, which he says is new to him but very appropriate.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["post-traumatic growth"],
+    "confidence": "medium",
+    "note": "Wrap-up talk and the remarks on post-traumatic growth are interleaved, so the boundary with the next chapter is approximate."
+  },
+  {
+    "start": "0:56:04",
+    "end": "0:59:04",
+    "kind": "question_and_answer",
+    "label": "No need to feel sad: grateful for what made him",
+    "summary": "When the interviewer says how sad his childhood was, he replies that he no longer feels sad or angry but grateful, because it made him who he is and he likes who he is; what does not destroy you makes you stronger, and life never gives you more than you are capable of dealing with, though people often do not manage to; the interviewer then thanks him and stops the recording.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["post-traumatic growth", "gratitude", "trauma", "karma"],
+    "confidence": "medium",
+    "note": "The final sign-off takes only the last line, at the last marker, so it is included in this chapter."
+  }
+]

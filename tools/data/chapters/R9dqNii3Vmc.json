@@ -1,24 +1,39 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:41",
-    "kind": "teaching",
-    "label": "Waking up from mind-wandering is a higher level of consciousness",
-    "summary": "He says the moment you notice the mind has wandered is a step up to a higher level of consciousness, in which you know what you are doing and what you intended to do, and that you should appreciate it as positive reinforcement, return to the breath, and now and then invoke that same awareness to check you are still with it.",
-    "topics": [
-      "mind-wandering",
-      "metacognition"
-    ],
-    "stages": [
-      2,
-      3
-    ],
-    "subjects": [
-      "introspective awareness",
-      "positive reinforcement",
-      "checking in",
-      "higher level of consciousness"
-    ],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:41",
+  "kind": "teaching",
+  "label": "Waking up from mind-wandering is a higher level of consciousness",
+  "summary": "He says the moment you notice the mind has wandered is a step up to a higher level of consciousness, in which you know what you are doing and what you intended to do, and that you should appreciate it as positive reinforcement, return to the breath, and now and then invoke that same awareness to check you are still with it.",
+  "topics": [
+   "mind-wandering",
+   "metacognition"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "introspective awareness",
+   "positive reinforcement",
+   "checking in",
+   "higher level of consciousness"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-wandering"
+  ],
+  "main_one": [
+   "metacognition"
+  ],
+  "stages_main": [
+   2
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "mind-wandering"
+  ],
+  "entry_one": [
+   "stage-2"
+  ]
+ }
 ]

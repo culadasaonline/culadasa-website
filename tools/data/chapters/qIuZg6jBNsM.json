@@ -1,173 +1,344 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:08",
-    "kind": "housekeeping",
-    "label": "Greetings; pasting a written question into the chat",
-    "summary": "He greets the participants and says he will begin with a question sent to him privately, then struggles to paste it into the chat in pieces.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:02:08",
-    "end": "0:15:56",
-    "kind": "question_and_answer",
-    "label": "Hume on causality and what dependent arising really means",
-    "summary": "Reading a question on Hume's doubt about necessary causal connection, he says dependent arising is not the naive law of cause and effect but the fact that every event rests on endlessly multiplying causes and conditions, so that everything is interconnected, and that 'contact conditions feeling' names only one condition among many.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["dependent arising", "David Hume", "causality", "emptiness", "interconnectedness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:15:56",
-    "end": "0:18:58",
-    "kind": "question_and_answer",
-    "label": "The deeper meaning of impermanence: only change, only process",
-    "summary": "He says everyone accepts impermanence intellectually yet is upset by the first scratch on a new car, and that its true meaning is not that things arise and pass away but that there are no things, only process, just as dependent arising really means that everything is causally interconnected.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["impermanence", "arising and passing away", "process", "dependent arising"],
-    "confidence": "medium",
-    "note": "Impermanence is brought in as a second example within the same answer, so the start is a change of example rather than a new question."
-  },
-  {
-    "start": "0:18:58",
-    "end": "0:19:52",
-    "kind": "housekeeping",
-    "label": "Finding the next question in the list",
-    "summary": "Nobody comments, so he scrolls to find the submitted questions and settles whose comes first.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:19:52",
-    "end": "0:26:24",
-    "kind": "question_and_answer",
-    "label": "Practising while driving: presence, peripheral awareness and mettā",
-    "summary": "Asked what practice can be done while driving, he recommends resting attention in a relaxed way on the sensations of driving while keeping strong peripheral awareness and staying in the present, Elizabeth adds mettā and watching one's own reactions in traffic, and the questioner reflects on how this parallels the transition to the breath.",
-    "topics": ["daily-life", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["driving", "peripheral awareness", "being present"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:26:24",
-    "end": "0:33:59",
-    "kind": "question_and_answer",
-    "label": "Following the breath while driving; automaticity and the limits of attention",
-    "summary": "A participant says he counts breaths while keeping the driving in peripheral awareness, and Culadasa agrees there is room for the breath, explaining that most driving is automatic and gets worse when attention tries to take it over, so one should observe it happening rather than deliberately control each action.",
-    "topics": ["daily-life", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["driving", "automaticity", "peripheral awareness", "walking meditation"],
-    "confidence": "medium",
-    "note": "Same driving discussion as the previous chapter; split where a participant raises following the breath at the wheel."
-  },
-  {
-    "start": "0:33:59",
-    "end": "0:42:19",
-    "kind": "question_and_answer",
-    "label": "Balancing attention and awareness: limited conscious power",
-    "summary": "To a beginner who loses the breath when he attends to it too closely, he explains that attention and awareness share a limited conscious power, that early on awareness is imitated by alternating attention, that pushing either one weakens the other, and that this power is greatly increased from Stages Four and Five.",
-    "topics": ["attention-and-awareness", "forgetting"],
-    "stages": [2, 3],
-    "subjects": ["conscious power", "peripheral awareness", "alternating attention"],
-    "confidence": "medium",
-    "note": "The question grows out of a driving anecdote that starts at 0:32:34; I started where the questioner turns to the balance in sitting practice."
-  },
-  {
-    "start": "0:42:19",
-    "end": "0:45:44",
-    "kind": "question_and_answer",
-    "label": "Faculty meetings: using spare conscious power in daily life",
-    "summary": "He tells how he stopped stewing in judgment and impatience during tedious faculty meetings by giving his excess attention to the breath while staying aware of what was said, as an example of how skills from the cushion transform daily life.",
-    "topics": ["daily-life", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["conscious power", "following the breath", "faculty meetings"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:45:44",
-    "end": "0:48:28",
-    "kind": "question_and_answer",
-    "label": "What stable attention is for in the early stages",
-    "summary": "He says that in the first half dozen stages stable attention mainly keeps uncontrolled attention, the troublemaker, occupied so that awareness can grow, and Elizabeth advises beginners not to rush the four-step transition to the breath.",
-    "topics": ["attention-and-awareness"],
-    "stages": [1, 2],
-    "subjects": ["stable attention", "four-step transition"],
-    "confidence": "medium",
-    "note": "Follow-up exchange that continues the conscious-power answer; the start is the questioner's restatement after being unmuted."
-  },
-  {
-    "start": "0:48:28",
-    "end": "0:54:32",
-    "kind": "question_and_answer",
-    "label": "Remembering the breath, and why he avoids the word concentration",
-    "summary": "The questioner contrasts following the breath with simply remembering it, and Culadasa confirms that overcoming forgetting and wandering matters more than stable attention for its own sake, explaining that he avoids the word concentration because it implies shutting everything else out, when attention is stabilised to make room for everything else in awareness; a participant adds that the breath just gives the mind something to feed on.",
-    "topics": ["attention-and-awareness", "mind-wandering", "forgetting"],
-    "stages": [2],
-    "subjects": ["concentration", "stable attention", "following the breath"],
-    "confidence": "medium",
-    "note": "He begins on the word concentration at 0:51:15, inside the same exchange."
-  },
-  {
-    "start": "0:54:32",
-    "end": "1:03:00",
-    "kind": "question_and_answer",
-    "label": "Where the still point and the witness come from",
-    "summary": "Asked where he found the still point, he says it comes chiefly from his early Advaita Vedanta practice based on Patanjali's Yoga Sutras and Vivekananda, describes it as the stationary axle around which everything turns and the ultimate metacognitive perspective, and hears a participant describe how it became the centre of his meditation.",
-    "topics": ["metacognition"],
-    "stages": [8],
-    "subjects": ["still point", "witness", "Advaita Vedanta", "Patanjali's Yoga Sutras", "Vivekananda"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:03:00",
-    "end": "1:11:24",
-    "kind": "question_and_answer",
-    "label": "His own practice: non-duality of relative and ultimate, Dongshan's Five Ranks",
-    "summary": "Asked about his recent non-dual practice, he describes the path as a series of non-dualities, says his past year has been about resolving the duality of the relative and the ultimate, and recommends Dongshan's Five Ranks as a prescription for practice only for those already at ease moving between appearances and suchness.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["non-duality", "Dongshan's Five Ranks", "relative and ultimate", "form and formless", "suchness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:11:24",
-    "end": "1:19:23",
-    "kind": "question_and_answer",
-    "label": "Other ways to the still point; reality transcends the model",
-    "summary": "Asked whether there are other approaches to the still point, he says his is defined by the contrast of stillness and movement, that the same place could be reached through developing metacognition, and that there are always other ways because every path rests on a model that reality transcends, the mind getting traction through dualities.",
-    "topics": ["metacognition"],
-    "stages": [8],
-    "subjects": ["still point", "witness", "stillness and movement", "T. S. Eliot"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:19:23",
-    "end": "1:24:00",
-    "kind": "question_and_answer",
-    "label": "Nearer the centre everything slows and is seen clearly",
-    "summary": "A participant likens the still point to the centre of a merry-go-round where everything slows and freezes, and Culadasa gives the geometry of a turning disk and relates the slowing to vipassanā, seeing more clearly what is happening moment by moment.",
-    "topics": [],
-    "stages": [8],
-    "subjects": ["still point", "vipassanā"],
-    "confidence": "medium",
-    "note": "Continues the still point discussion; split where a participant introduces the image of slowing toward the centre."
-  },
-  {
-    "start": "1:24:00",
-    "end": "1:24:57",
-    "kind": "housekeeping",
-    "label": "Closing thanks; next session in two weeks",
-    "summary": "He thanks everyone for a discussion that ranged from beginning meditation to Dongshan's Five Ranks and closes until the next session in two weeks.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:08",
+  "kind": "housekeeping",
+  "label": "Greetings; pasting a written question into the chat",
+  "summary": "He greets the participants and says he will begin with a question sent to him privately, then struggles to paste it into the chat in pieces.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:08",
+  "end": "0:15:56",
+  "kind": "question_and_answer",
+  "label": "Hume on causality and what dependent arising really means",
+  "summary": "Reading a question on Hume's doubt about necessary causal connection, he says dependent arising is not the naive law of cause and effect but the fact that every event rests on endlessly multiplying causes and conditions, so that everything is interconnected, and that 'contact conditions feeling' names only one condition among many.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "dependent arising",
+   "David Hume",
+   "causality",
+   "emptiness",
+   "interconnectedness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:15:56",
+  "end": "0:18:58",
+  "kind": "teaching",
+  "label": "The deeper meaning of impermanence: only change, only process",
+  "summary": "He says everyone accepts impermanence intellectually yet is upset by the first scratch on a new car, and that its true meaning is not that things arise and pass away but that there are no things, only process, just as dependent arising really means that everything is causally interconnected.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "impermanence",
+   "arising and passing away",
+   "process",
+   "dependent arising"
+  ],
+  "confidence": "medium",
+  "note": "Impermanence is brought in as a second example within the same answer, so the start is a change of example rather than a new question.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:18:58",
+  "end": "0:19:52",
+  "kind": "housekeeping",
+  "label": "Finding the next question in the list",
+  "summary": "Nobody comments, so he scrolls to find the submitted questions and settles whose comes first.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:19:52",
+  "end": "0:33:59",
+  "kind": "question_and_answer",
+  "label": "Practising while driving: presence, peripheral awareness and mettā",
+  "summary": "Asked what practice can be done while driving, he recommends resting attention in a relaxed way on the sensations of driving while keeping strong peripheral awareness and staying in the present, Elizabeth adds mettā and watching one's own reactions in traffic, and the questioner reflects on how this parallels the transition to the breath. A participant says he counts breaths while keeping the driving in peripheral awareness, and Culadasa agrees there is room for the breath, explaining that most driving is automatic and gets worse when attention tries to take it over, so one should observe it happening rather than deliberately control each action.",
+  "topics": [
+   "attention-and-awareness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "driving",
+   "peripheral awareness",
+   "being present",
+   "automaticity",
+   "walking meditation"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "daily-life"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:33:59",
+  "end": "0:42:19",
+  "kind": "question_and_answer",
+  "label": "Balancing attention and awareness: limited conscious power",
+  "summary": "To a beginner who loses the breath when he attends to it too closely, he explains that attention and awareness share a limited conscious power, that early on awareness is imitated by alternating attention, that pushing either one weakens the other, and that this power is greatly increased from Stages Four and Five.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [
+   2,
+   5
+  ],
+  "subjects": [
+   "conscious power",
+   "peripheral awareness",
+   "alternating attention"
+  ],
+  "confidence": "medium",
+  "note": "The question grows out of a driving anecdote that starts at 0:32:34; I started where the questioner turns to the balance in sitting practice.",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   2
+  ],
+  "entry": [
+   "attention-and-awareness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:42:19",
+  "end": "0:45:44",
+  "kind": "teaching",
+  "label": "Faculty meetings: using spare conscious power in daily life",
+  "summary": "He tells how he stopped stewing in judgment and impatience during tedious faculty meetings by giving his excess attention to the breath while staying aware of what was said, as an example of how skills from the cushion transform daily life.",
+  "topics": [
+   "attention-and-awareness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "conscious power",
+   "following the breath",
+   "faculty meetings"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "daily-life"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:45:44",
+  "end": "0:48:28",
+  "kind": "question_and_answer",
+  "label": "What stable attention is for in the early stages",
+  "summary": "He says that in the first half dozen stages stable attention mainly keeps uncontrolled attention, the troublemaker, occupied so that awareness can grow, and Elizabeth advises beginners not to rush the four-step transition to the breath.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [
+   1,
+   2
+  ],
+  "subjects": [
+   "stable attention",
+   "four-step transition"
+  ],
+  "confidence": "medium",
+  "note": "Follow-up exchange that continues the conscious-power answer; the start is the questioner's restatement after being unmuted.",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:28",
+  "end": "0:54:32",
+  "kind": "question_and_answer",
+  "label": "Remembering the breath, and why he avoids the word concentration",
+  "summary": "The questioner contrasts following the breath with simply remembering it, and Culadasa confirms that overcoming forgetting and wandering matters more than stable attention for its own sake, explaining that he avoids the word concentration because it implies shutting everything else out, when attention is stabilised to make room for everything else in awareness; a participant adds that the breath just gives the mind something to feed on.",
+  "topics": [
+   "mind-wandering",
+   "attention-and-awareness"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "concentration",
+   "stable attention",
+   "following the breath"
+  ],
+  "confidence": "medium",
+  "note": "He begins on the word concentration at 0:51:15, inside the same exchange.",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:54:32",
+  "end": "1:03:00",
+  "kind": "question_and_answer",
+  "label": "Where the still point and the witness come from",
+  "summary": "Asked where he found the still point, he says it comes chiefly from his early Advaita Vedanta practice based on Patanjali's Yoga Sutras and Vivekananda, describes it as the stationary axle around which everything turns and the ultimate metacognitive perspective, and hears a participant describe how it became the centre of his meditation.",
+  "topics": [
+   "metacognition"
+  ],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "still point",
+   "witness",
+   "Advaita Vedanta",
+   "Patanjali's Yoga Sutras",
+   "Vivekananda"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "metacognition"
+  ],
+  "stages_main": [
+   8
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:00",
+  "end": "1:11:24",
+  "kind": "question_and_answer",
+  "label": "His own practice: non-duality of relative and ultimate, Dongshan's Five Ranks",
+  "summary": "Asked about his recent non-dual practice, he describes the path as a series of non-dualities, says his past year has been about resolving the duality of the relative and the ultimate, and recommends Dongshan's Five Ranks as a prescription for practice only for those already at ease moving between appearances and suchness.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "non-duality",
+   "Dongshan's Five Ranks",
+   "relative and ultimate",
+   "form and formless",
+   "suchness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:11:24",
+  "end": "1:24:00",
+  "kind": "question_and_answer",
+  "label": "Other ways to the still point; reality transcends the model",
+  "summary": "Asked whether there are other approaches to the still point, he says his is defined by the contrast of stillness and movement, that the same place could be reached through developing metacognition, and that there are always other ways because every path rests on a model that reality transcends, the mind getting traction through dualities. A participant likens the still point to the centre of a merry-go-round where everything slows and freezes, and Culadasa gives the geometry of a turning disk and relates the slowing to vipassanā, seeing more clearly what is happening moment by moment.",
+  "topics": [
+   "metacognition"
+  ],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "still point",
+   "witness",
+   "stillness and movement",
+   "T. S. Eliot",
+   "vipassanā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "metacognition"
+  ],
+  "stages_main": [
+   8
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:24:00",
+  "end": "1:24:57",
+  "kind": "housekeeping",
+  "label": "Closing thanks; next session in two weeks",
+  "summary": "He thanks everyone for a discussion that ranged from beginning meditation to Dongshan's Five Ranks and closes until the next session in two weeks.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

@@ -1,272 +1,597 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:53",
-    "kind": "housekeeping",
-    "label": "Who has questions today; order of taking them",
-    "summary": "He names the people with questions, says he will try to be efficient and thorough, and turns first to the question held over from the day before.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "The recording starts mid-sentence and the hand-over to the first question is gradual between 0:00:21 and 0:01:03."
-  },
-  {
-    "start": "0:00:53",
-    "end": "0:06:43",
-    "kind": "question_and_answer",
-    "label": "Practice that strengthened the sense of agency",
-    "summary": "To a student whose obedient mind in meditation strengthened rather than weakened the sense of being the agent, he explains that an intention being carried out is only a consensus of sub-minds, and the 'I did it' is a story added afterwards.",
-    "topics": ["mind-system"],
-    "stages": [],
-    "subjects": ["sense of agency", "sense of self", "intention", "sub-minds"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:06:43",
-    "end": "0:10:03",
-    "kind": "question_and_answer",
-    "label": "Peace and contentment: first jhāna or subtle dullness?",
-    "summary": "The student describes a state of peace and contentment without pīti; he says jhāna usually comes later, suspects sustained subtle dullness, and suggests testing it by asking what the clarity actually allows one to see.",
-    "topics": ["dullness"],
-    "stages": [5],
-    "subjects": ["subtle dullness", "first jhāna", "clarity", "peace and contentment"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:10:03",
-    "end": "0:19:07",
-    "kind": "question_and_answer",
-    "label": "Irritation and panic off the cushion; restart without striving",
-    "summary": "After the student describes stubborn determination in practice, agitation afterwards and palpitations, he advises going back to Stage One and following the instructions with gentle intention and no striving, expects the emotional material to come up in sitting later, and endorses mettā for it.",
-    "topics": [],
-    "stages": [1],
-    "subjects": ["striving", "intention", "four-step transition", "panic", "Wim Hof"],
-    "confidence": "medium",
-    "note": "The student's account and his advice run together; a brief aside on Wim Hof and the autonomic nervous system (about 0:16:39 to 0:18:00) is kept inside."
-  },
-  {
-    "start": "0:19:07",
-    "end": "0:23:21",
-    "kind": "question_and_answer",
-    "label": "Can insight be achieved through mettā meditation?",
-    "summary": "Insight can arise anywhere once attention and metacognitive introspective awareness are trained, and in mettā it can come from watching why the mind chooses and feels as it does about each person, leading to a sense of interconnectedness, though that refinement may need more guidance than his appendix gives.",
-    "topics": ["metta", "insight"],
-    "stages": [],
-    "subjects": ["sati-sampajañña", "vipassanā", "interconnectedness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:23:21",
-    "end": "0:27:00",
-    "kind": "question_and_answer",
-    "label": "Donald Hoffman: accurate perception of reality versus survival",
-    "summary": "He recalls hearing Donald Hoffman at the Science of Consciousness conference and gives his one quibble: how accurately a mind can model reality and still function depends on its complexity, so the limit rises as intelligence does.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Donald Hoffman", "perception of reality", "Science of Consciousness conference"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:27:00",
-    "end": "0:34:28",
-    "kind": "question_and_answer",
-    "label": "Conscious agents, a mathematical model of consciousness, neurofeedback",
-    "summary": "The questioner likens Hoffman's conscious agents to the mind-system of sub-minds and proposes neurofeedback built on a mathematical model of awakening; he agrees with the potential, reviews the limits of neurofeedback so far, and invites him to the Tucson conference.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Donald Hoffman", "conscious agents", "neurofeedback", "mathematical model of consciousness", "Science of Consciousness conference"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:34:28",
-    "end": "0:36:18",
-    "kind": "question_and_answer",
-    "label": "Upcoming books and general systems theory",
-    "summary": "Asked how his coming books' use of systems theory and the Four Noble Truths relates, he says he is eager to get the material out and finds general systems theory, chaos mathematics and complex dynamic systems richly illuminating, then checks who is next.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["general systems theory", "Four Noble Truths", "complex dynamic systems", "chaos"],
-    "confidence": "medium",
-    "note": "The last half minute is him checking who is present before the next question."
-  },
-  {
-    "start": "0:36:18",
-    "end": "0:45:12",
-    "kind": "question_and_answer",
-    "label": "Concentration versus stable attention with awareness",
-    "summary": "To a student asking whether concentration is a general trainable ability, he says ordinary concentration collapses awareness, whereas training awareness lets it detect and correct movements of attention and take over the monitoring that otherwise pulls attention away.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["concentration", "stable attention", "studying", "spontaneous movements of attention"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:45:12",
-    "end": "0:48:55",
-    "kind": "question_and_answer",
-    "label": "Off the cushion: walking, eating and conversation",
-    "summary": "He describes carrying attention with awareness into walking, eating bite by bite, and emotionally important conversations, where metacognitive awareness shows why one is speaking and keeps the context in mind so one does not say things one regrets.",
-    "topics": ["daily-life", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["walking meditation", "eating", "conversation", "context"],
-    "confidence": "medium",
-    "note": "This is a continuation of the same answer; the turn to off-cushion practice is gradual."
-  },
-  {
-    "start": "0:48:55",
-    "end": "0:51:17",
-    "kind": "question_and_answer",
-    "label": "Two faculties of consciousness; awareness should direct attention",
-    "summary": "Attention and awareness are complementary forms of consciousness processed in different parts of the brain, humanity has become dominant through attention but deficient in awareness, and awareness ought to direct attention; he recommends Iain McGilchrist's The Master and His Emissary.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["neuroscience", "Iain McGilchrist", "The Master and His Emissary"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:51:17",
-    "end": "0:54:27",
-    "kind": "question_and_answer",
-    "label": "Do skills trained in meditation transfer to other contexts?",
-    "summary": "Meditation develops fundamental faculties, like strength, balance and coordination gained in one sport, which are available everywhere but only help if you actually apply them off the cushion, which is why it is called practice.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["transfer of skills", "practice"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:54:27",
-    "end": "0:58:01",
-    "kind": "question_and_answer",
-    "label": "What The Mind Illuminated develops: stable attention and vipassanā",
-    "summary": "Following the book develops stable attention guided by metacognitive introspective awareness and with the penetrating quality of vipassanā, so the breath is seen as bare sensations and nose, air, in and out as a story, and the same seeing then exposes the more harmful stories we tell.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["The Mind Illuminated", "vipassanā", "concentration", "concepts as stories"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:58:01",
-    "end": "0:58:44",
-    "kind": "housekeeping",
-    "label": "A late questioner arrives; greetings",
-    "summary": "He starts to turn to the next question, finds that the questioner he thought absent has joined late, and they exchange greetings.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:58:44",
-    "end": "1:08:58",
-    "kind": "question_and_answer",
-    "label": "Using The Mind Illuminated's method to practise tonglen",
-    "summary": "For tonglen the breath is only a vehicle and the object of attention is the actually felt sensation of the mental state, generated as in mettā by evoking ease and peace, with lapses handled like mind-wandering and awareness trained to bring one back; traditionally śamatha came first.",
-    "topics": ["metta"],
-    "stages": [],
-    "subjects": ["tonglen", "lojong", "compassion", "śamatha", "meditation object"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:08:58",
-    "end": "1:16:03",
-    "kind": "question_and_answer",
-    "label": "Deconstructing compassion: empathy, the wish to relieve, wisdom",
-    "summary": "Compassion begins with empathy, becomes the heartfelt wish to relieve suffering, and matures only with the wisdom to know when and how to act and when to accept; empathy alone leads to numbing or to being overwhelmed, which is paralysis, not compassion.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["compassion", "empathy", "mirror neurons", "wisdom", "tonglen"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:16:03",
-    "end": "1:21:29",
-    "kind": "question_and_answer",
-    "label": "Saving ourselves from extinction: a Dharma tipping point",
-    "summary": "To a questioner worried about human extinction and how groups go wrong, he says people must first work on themselves, and that if about ten percent understood the Dharma and enough of them had insight and awakening, global cultural values might tip.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["social change", "tipping point", "extinction", "Dharma", "groups"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:21:29",
-    "end": "1:26:30",
-    "kind": "question_and_answer",
-    "label": "Group ego, tribalism and rediscovering interdependence",
-    "summary": "Groups extend the ego into a larger self bonded by difference from everyone else, and the remedy is to rediscover interconnectedness and interdependence instead of treating society and the environment as something separate to exploit.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["group identity", "antithetical bonding", "tribalism", "interconnectedness", "interdependence"],
-    "confidence": "medium"
-  },
-  {
-    "start": "1:26:30",
-    "end": "1:31:37",
-    "kind": "question_and_answer",
-    "label": "Teachers' 'my way is the only way'; combining traditions",
-    "summary": "A joining of Dharma forces would be ideal but is blocked by teachers' insistence that their way is the best and only way, usually something they were taught and never questioned; he aims at a broad approach that takes the best from every tradition.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["sectarianism", "ego", "Dharma teachers", "Byron Katie", "combining traditions"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:31:37",
-    "end": "1:34:33",
-    "kind": "question_and_answer",
-    "label": "What 'awakened' means: four paths and ten fetters",
-    "summary": "Asked how to recognise someone significantly awakened, he first defines awakening as the Buddha did, in four stages each marked by the falling away or weakening of particular fetters out of ten.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["four paths", "ten fetters"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:34:33",
-    "end": "1:40:55",
-    "kind": "question_and_answer",
-    "label": "Signs of awakening: less suffering, less reactivity",
-    "summary": "After the questioner explains why he asks, he says the sign visible inside and out is a marked decrease in one's own suffering and in the suffering one causes others, being less emotionally reactive, because the compulsive desire and aversion behind suffering weaken.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["signs of awakening", "suffering", "emotional reactivity", "desire and aversion", "stream entry"],
-    "confidence": "medium",
-    "note": "The first two minutes are the questioner's background to his question; the answer proper begins about 1:36:28."
-  },
-  {
-    "start": "1:40:55",
-    "end": "1:42:35",
-    "kind": "digression",
-    "label": "Frustration, anger and keeping your mouth shut",
-    "summary": "The questioner says he mostly suffers and makes others suffer through frustration and anger and saying what comes to mind, and they trade sayings about the wise man keeping his mouth shut.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["anger", "frustration", "speech"],
-    "confidence": "medium"
-  },
-  {
-    "start": "1:42:35",
-    "end": "1:44:19",
-    "kind": "question_and_answer",
-    "label": "Awakening and interconnectedness: every thought has consequences",
-    "summary": "Returning to what one observes in awakening, he names signs of really appreciating that nothing is separate: even an unspoken angry thought has consequences, as do loving and patient ones, and they affect oneself most.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["interconnectedness", "butterfly effect", "wholesome and unwholesome thoughts"],
-    "confidence": "medium"
-  },
-  {
-    "start": "1:44:19",
-    "end": "1:46:40",
-    "kind": "question_and_answer",
-    "label": "Changing someone's view: ask questions, don't tell them",
-    "summary": "Telling people they see things wrongly almost never works; it is more effective to nudge them by asking questions that make them look afresh, so that it feels like their own discovery, and he then closes the session.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["asking questions", "influencing others", "communication"],
-    "confidence": "medium",
-    "note": "The last twenty seconds are the closing thanks and goodbye."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:53",
+  "kind": "housekeeping",
+  "label": "Who has questions today; order of taking them",
+  "summary": "He names the people with questions, says he will try to be efficient and thorough, and turns first to the question held over from the day before.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "The recording starts mid-sentence and the hand-over to the first question is gradual between 0:00:21 and 0:01:03.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:53",
+  "end": "0:06:43",
+  "kind": "question_and_answer",
+  "label": "Practice that strengthened the sense of agency",
+  "summary": "To a student whose obedient mind in meditation strengthened rather than weakened the sense of being the agent, he explains that an intention being carried out is only a consensus of sub-minds, and the 'I did it' is a story added afterwards.",
+  "topics": [
+   "mind-system"
+  ],
+  "stages": [],
+  "subjects": [
+   "sense of agency",
+   "sense of self",
+   "intention",
+   "sub-minds"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:06:43",
+  "end": "0:10:03",
+  "kind": "question_and_answer",
+  "label": "Peace and contentment: first jhāna or subtle dullness?",
+  "summary": "The student describes a state of peace and contentment without pīti; he says jhāna usually comes later, suspects sustained subtle dullness, and suggests testing it by asking what the clarity actually allows one to see.",
+  "topics": [
+   "dullness",
+   "jhana"
+  ],
+  "stages": [
+   5
+  ],
+  "subjects": [
+   "subtle dullness",
+   "first jhāna",
+   "clarity",
+   "peace and contentment"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "dullness",
+   "jhana"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:10:03",
+  "end": "0:19:07",
+  "kind": "question_and_answer",
+  "label": "Irritation and panic off the cushion; restart without striving",
+  "summary": "After the student describes stubborn determination in practice, agitation afterwards and palpitations, he advises going back to Stage One and following the instructions with gentle intention and no striving, expects the emotional material to come up in sitting later, and endorses mettā for it.",
+  "topics": [],
+  "stages": [
+   1
+  ],
+  "subjects": [
+   "striving",
+   "intention",
+   "four-step transition",
+   "panic",
+   "Wim Hof"
+  ],
+  "confidence": "medium",
+  "note": "The student's account and his advice run together; a brief aside on Wim Hof and the autonomic nervous system (about 0:16:39 to 0:18:00) is kept inside.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   1
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:19:07",
+  "end": "0:23:21",
+  "kind": "question_and_answer",
+  "label": "Can insight be achieved through mettā meditation?",
+  "summary": "Insight can arise anywhere once attention and metacognitive introspective awareness are trained, and in mettā it can come from watching why the mind chooses and feels as it does about each person, leading to a sense of interconnectedness, though that refinement may need more guidance than his appendix gives.",
+  "topics": [
+   "insight",
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "sati-sampajañña",
+   "vipassanā",
+   "interconnectedness"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight",
+   "metta"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:23:21",
+  "end": "0:27:00",
+  "kind": "question_and_answer",
+  "label": "Donald Hoffman: accurate perception of reality versus survival",
+  "summary": "He recalls hearing Donald Hoffman at the Science of Consciousness conference and gives his one quibble: how accurately a mind can model reality and still function depends on its complexity, so the limit rises as intelligence does.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Donald Hoffman",
+   "perception of reality",
+   "Science of Consciousness conference"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:27:00",
+  "end": "0:34:28",
+  "kind": "question_and_answer",
+  "label": "Conscious agents, a mathematical model of consciousness, neurofeedback",
+  "summary": "The questioner likens Hoffman's conscious agents to the mind-system of sub-minds and proposes neurofeedback built on a mathematical model of awakening; he agrees with the potential, reviews the limits of neurofeedback so far, and invites him to the Tucson conference.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Donald Hoffman",
+   "conscious agents",
+   "neurofeedback",
+   "mathematical model of consciousness",
+   "Science of Consciousness conference"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:34:28",
+  "end": "0:36:18",
+  "kind": "question_and_answer",
+  "label": "Upcoming books and general systems theory",
+  "summary": "Asked how his coming books' use of systems theory and the Four Noble Truths relates, he says he is eager to get the material out and finds general systems theory, chaos mathematics and complex dynamic systems richly illuminating, then checks who is next.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "general systems theory",
+   "Four Noble Truths",
+   "complex dynamic systems",
+   "chaos"
+  ],
+  "confidence": "medium",
+  "note": "The last half minute is him checking who is present before the next question.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:36:18",
+  "end": "0:45:12",
+  "kind": "question_and_answer",
+  "label": "Concentration versus stable attention with awareness",
+  "summary": "To a student asking whether concentration is a general trainable ability, he says ordinary concentration collapses awareness, whereas training awareness lets it detect and correct movements of attention and take over the monitoring that otherwise pulls attention away.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "concentration",
+   "stable attention",
+   "studying",
+   "spontaneous movements of attention"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "attention-and-awareness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:45:12",
+  "end": "0:48:55",
+  "kind": "question_and_answer",
+  "label": "Off the cushion: walking, eating and conversation",
+  "summary": "He describes carrying attention with awareness into walking, eating bite by bite, and emotionally important conversations, where metacognitive awareness shows why one is speaking and keeps the context in mind so one does not say things one regrets.",
+  "topics": [
+   "attention-and-awareness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "walking meditation",
+   "eating",
+   "conversation",
+   "context"
+  ],
+  "confidence": "medium",
+  "note": "This is a continuation of the same answer; the turn to off-cushion practice is gradual.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "daily-life"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:55",
+  "end": "0:51:17",
+  "kind": "question_and_answer",
+  "label": "Two faculties of consciousness; awareness should direct attention",
+  "summary": "Attention and awareness are complementary forms of consciousness processed in different parts of the brain, humanity has become dominant through attention but deficient in awareness, and awareness ought to direct attention; he recommends Iain McGilchrist's The Master and His Emissary.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "neuroscience",
+   "Iain McGilchrist",
+   "The Master and His Emissary"
+  ],
+  "confidence": "medium",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "attention-and-awareness"
+  ]
+ },
+ {
+  "start": "0:51:17",
+  "end": "0:54:27",
+  "kind": "question_and_answer",
+  "label": "Do skills trained in meditation transfer to other contexts?",
+  "summary": "Meditation develops fundamental faculties, like strength, balance and coordination gained in one sport, which are available everywhere but only help if you actually apply them off the cushion, which is why it is called practice.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "transfer of skills",
+   "practice"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:54:27",
+  "end": "0:58:01",
+  "kind": "question_and_answer",
+  "label": "What The Mind Illuminated develops: stable attention and vipassanā",
+  "summary": "Following the book develops stable attention guided by metacognitive introspective awareness and with the penetrating quality of vipassanā, so the breath is seen as bare sensations and nose, air, in and out as a story, and the same seeing then exposes the more harmful stories we tell.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "The Mind Illuminated",
+   "vipassanā",
+   "concentration",
+   "concepts as stories"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:58:01",
+  "end": "0:58:44",
+  "kind": "housekeeping",
+  "label": "A late questioner arrives; greetings",
+  "summary": "He starts to turn to the next question, finds that the questioner he thought absent has joined late, and they exchange greetings.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:58:44",
+  "end": "1:08:58",
+  "kind": "question_and_answer",
+  "label": "Using The Mind Illuminated's method to practise tonglen",
+  "summary": "For tonglen the breath is only a vehicle and the object of attention is the actually felt sensation of the mental state, generated as in mettā by evoking ease and peace, with lapses handled like mind-wandering and awareness trained to bring one back; traditionally śamatha came first.",
+  "topics": [
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "tonglen",
+   "lojong",
+   "compassion",
+   "śamatha",
+   "meditation object"
+  ],
+  "confidence": "high",
+  "main": [
+   "metta"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:58",
+  "end": "1:16:03",
+  "kind": "question_and_answer",
+  "label": "Deconstructing compassion: empathy, the wish to relieve, wisdom",
+  "summary": "Compassion begins with empathy, becomes the heartfelt wish to relieve suffering, and matures only with the wisdom to know when and how to act and when to accept; empathy alone leads to numbing or to being overwhelmed, which is paralysis, not compassion.",
+  "topics": [
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "compassion",
+   "empathy",
+   "mirror neurons",
+   "wisdom",
+   "tonglen"
+  ],
+  "confidence": "high",
+  "main": [
+   "metta"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:16:03",
+  "end": "1:21:29",
+  "kind": "question_and_answer",
+  "label": "Saving ourselves from extinction: a Dharma tipping point",
+  "summary": "To a questioner worried about human extinction and how groups go wrong, he says people must first work on themselves, and that if about ten percent understood the Dharma and enough of them had insight and awakening, global cultural values might tip.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "social change",
+   "tipping point",
+   "extinction",
+   "Dharma",
+   "groups"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:21:29",
+  "end": "1:26:30",
+  "kind": "question_and_answer",
+  "label": "Group ego, tribalism and rediscovering interdependence",
+  "summary": "Groups extend the ego into a larger self bonded by difference from everyone else, and the remedy is to rediscover interconnectedness and interdependence instead of treating society and the environment as something separate to exploit.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "group identity",
+   "antithetical bonding",
+   "tribalism",
+   "interconnectedness",
+   "interdependence"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:26:30",
+  "end": "1:31:37",
+  "kind": "question_and_answer",
+  "label": "Teachers' 'my way is the only way'; combining traditions",
+  "summary": "A joining of Dharma forces would be ideal but is blocked by teachers' insistence that their way is the best and only way, usually something they were taught and never questioned; he aims at a broad approach that takes the best from every tradition.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "sectarianism",
+   "ego",
+   "Dharma teachers",
+   "Byron Katie",
+   "combining traditions"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:31:37",
+  "end": "1:34:33",
+  "kind": "question_and_answer",
+  "label": "What 'awakened' means: four paths and ten fetters",
+  "summary": "Asked how to recognise someone significantly awakened, he first defines awakening as the Buddha did, in four stages each marked by the falling away or weakening of particular fetters out of ten.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "four paths",
+   "ten fetters"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "awakening"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:34:33",
+  "end": "1:40:55",
+  "kind": "question_and_answer",
+  "label": "Signs of awakening: less suffering, less reactivity",
+  "summary": "After the questioner explains why he asks, he says the sign visible inside and out is a marked decrease in one's own suffering and in the suffering one causes others, being less emotionally reactive, because the compulsive desire and aversion behind suffering weaken.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "signs of awakening",
+   "suffering",
+   "emotional reactivity",
+   "desire and aversion",
+   "stream entry"
+  ],
+  "confidence": "medium",
+  "note": "The first two minutes are the questioner's background to his question; the answer proper begins about 1:36:28.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "awakening"
+  ],
+  "cont": true
+ },
+ {
+  "start": "1:40:55",
+  "end": "1:42:35",
+  "kind": "digression",
+  "label": "Frustration, anger and keeping your mouth shut",
+  "summary": "The questioner says he mostly suffers and makes others suffer through frustration and anger and saying what comes to mind, and they trade sayings about the wise man keeping his mouth shut.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "anger",
+   "frustration",
+   "speech"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:42:35",
+  "end": "1:44:19",
+  "kind": "question_and_answer",
+  "label": "Awakening and interconnectedness: every thought has consequences",
+  "summary": "Returning to what one observes in awakening, he names signs of really appreciating that nothing is separate: even an unspoken angry thought has consequences, as do loving and patient ones, and they affect oneself most.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "interconnectedness",
+   "butterfly effect",
+   "wholesome and unwholesome thoughts"
+  ],
+  "confidence": "medium",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:44:19",
+  "end": "1:46:40",
+  "kind": "question_and_answer",
+  "label": "Changing someone's view: ask questions, don't tell them",
+  "summary": "Telling people they see things wrongly almost never works; it is more effective to nudge them by asking questions that make them look afresh, so that it feels like their own discovery, and he then closes the session.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "asking questions",
+   "influencing others",
+   "communication"
+  ],
+  "confidence": "medium",
+  "note": "The last twenty seconds are the closing thanks and goodbye.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

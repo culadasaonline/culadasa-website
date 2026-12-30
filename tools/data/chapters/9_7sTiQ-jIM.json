@@ -1,15 +1,21 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:09",
-    "kind": "digression",
-    "label": "Catching and removing a rattlesnake",
-    "summary": "A home video with no teaching in it: a rattlesnake is caught and carried away while those present chat about whether rattlesnakes jump and how they dance in the rain.",
-    "topics": [],
-    "stages": [],
-    "subjects": [
-      "rattlesnake"
-    ],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:09",
+  "kind": "digression",
+  "label": "Catching and removing a rattlesnake",
+  "summary": "A home video with no teaching in it: a rattlesnake is caught and carried away while those present chat about whether rattlesnakes jump and how they dance in the rain.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "rattlesnake"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

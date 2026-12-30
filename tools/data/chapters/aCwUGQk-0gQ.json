@@ -1,17 +1,23 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:26",
-    "kind": "teaching",
-    "label": "Welcome: meditation need not take long with a good map",
-    "summary": "Welcoming viewers to his channel, he says he will talk about meditation, the Buddha Dharma and his own journey, and that the states and realizations meditation promises can be reached in a reasonable time by people living and working in the world, without long retreats, given clear instructions and a good map of the terrain.",
-    "topics": [],
-    "stages": [],
-    "subjects": [
-      "Buddha Dharma",
-      "map of the path",
-      "retreats"
-    ],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:26",
+  "kind": "teaching",
+  "label": "Welcome: meditation need not take long with a good map",
+  "summary": "Welcoming viewers to his channel, he says he will talk about meditation, the Buddha Dharma and his own journey, and that the states and realizations meditation promises can be reached in a reasonable time by people living and working in the world, without long retreats, given clear instructions and a good map of the terrain.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Buddha Dharma",
+   "map of the path",
+   "retreats"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

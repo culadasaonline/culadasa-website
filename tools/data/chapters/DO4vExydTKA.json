@@ -1,216 +1,463 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:06:17",
-    "kind": "question_and_answer",
-    "label": "Concentration practice versus insight practice: a problematic distinction",
-    "summary": "Asked how TMI's combining of concentration and insight squares with separating them, he restates concentration as samādhi or attentional stability and mindfulness as metacognitive introspective awareness, and says every insight practice needs both, so the distinction is illusory and confusing.",
-    "topics": ["insight", "mindfulness"],
-    "stages": [],
-    "subjects": ["samādhi", "attentional stability", "insight practice", "metacognitive introspective awareness", "impermanence"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:06:17",
-    "end": "0:09:46",
-    "kind": "question_and_answer",
-    "label": "Jhāna is an insight practice; vitakka and vicāra are attention",
-    "summary": "He agrees close following investigates sensations while jhāna does not deconstruct with attention, explains vitakka and vicāra as directed and sustained attention that fall away after first jhāna so the mind is known through mindfulness, and says jhāna also conditions stability of attention.",
-    "topics": ["jhana", "insight"],
-    "stages": [],
-    "subjects": ["vitakka and vicāra", "close following", "pleasure jhānas", "whole-body jhāna", "flow"],
-    "confidence": "medium",
-    "note": "He turns back to the question's wording about close following at 0:06:17 and reaches jhāna itself about 20 seconds later."
-  },
-  {
-    "start": "0:09:46",
-    "end": "0:13:57",
-    "kind": "question_and_answer",
-    "label": "Stage Seven onward: every practice is both stability and insight",
-    "summary": "On how much investigation to apply from Stage Seven on, he says all the later practices are both attentional stability and insight practices whether or not attention is used analytically, running from momentary attention through the still point and witness to meditation on the mind, and that analytical insight practice is barely mentioned in the suttas.",
-    "topics": ["insight"],
-    "stages": [7, 8],
-    "subjects": ["upacāra samādhi", "appanā samādhi", "still point and witness", "meditation on the mind", "dependent arising"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:13:57",
-    "end": "0:16:04",
-    "kind": "question_and_answer",
-    "label": "Follow-up: choosing between pleasurable smoothness and breaking things down",
-    "summary": "Asked how to choose between leaning toward jhāna and investigating impermanence, he says to go by the objectives of your stage and, if you want to aim at insight in Stage Seven, to use close following and the investigation of symbolic and non-symbolic thought.",
-    "topics": ["insight"],
-    "stages": [7],
-    "subjects": ["close following", "pleasure jhānas", "impermanence"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:16:04",
-    "end": "0:16:44",
-    "kind": "housekeeping",
-    "label": "Asking a participant to steady their camera",
-    "summary": "He asks a participant to put their computer on a solid surface because the moving picture is making him queasy.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "There is a silent gap here and the next question is announced in the last words of the 0:16:44 line."
-  },
-  {
-    "start": "0:16:44",
-    "end": "0:22:51",
-    "kind": "question_and_answer",
-    "label": "Studying hypnagogia mindfully; telling alertness from dullness",
-    "summary": "He says being mindful while falling asleep and waking is the ideal way to study hypnagogic imagery and helps lucid dreaming, and advises a questioner made drowsy by pain medication to learn what high alertness and clear perception are like so as to tell them from dull, dreamlike states.",
-    "topics": ["dullness"],
-    "stages": [],
-    "subjects": ["hypnagogia", "lucid dreaming", "sleep", "alertness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:22:51",
-    "end": "0:24:57",
-    "kind": "question_and_answer",
-    "label": "Synaesthesia: breath merging with the nimitta, and LSD",
-    "summary": "He guesses that the merging of the breath with the luminous phenomenon in the Pa Auk style of jhāna practice uses brain mechanisms similar to the synaesthesia of an acid trip, and calls it interesting phenomenology he has little more to say about.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["synaesthesia", "nimitta", "Pa Auk Sayadaw", "LSD"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:24:57",
-    "end": "0:41:17",
-    "kind": "question_and_answer",
-    "label": "Practising from third path to fourth path",
-    "summary": "He describes third path as freedom from craving with a lingering felt sense of separate self and a tension between being and non-being, and says the remaining fetters show how to practise: watch the sense of self, surrender to what is, use the witness, meditation on the mind, virtue and loving-kindness, until the non-duality of being and non-being is seen in suchness.",
-    "topics": ["awakening", "craving"],
-    "stages": [],
-    "subjects": ["third path", "fourth path", "ten fetters", "non-duality", "suchness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:41:17",
-    "end": "0:48:16",
-    "kind": "question_and_answer",
-    "label": "Common misconceptions of the Buddhadharma: self, rebirth and karma",
-    "summary": "He says the Dharma is riddled with misconceptions that obstruct awakening, chiefly clinging to an essence that survives the body, which makes realising anattā far harder, and taking karma as what will happen to you when the Buddha meant intention, which shapes who you become.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Middle Way", "karma", "intention", "reincarnation", "anattā"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:16",
-    "end": "0:51:37",
-    "kind": "teaching",
-    "label": "Research article: the spotlight of attention is a strobe",
-    "summary": "He discusses an article reporting that attention strobes on and off about four times a second with a broader perception of the surroundings in between, which he reads as moments of attention alternating with moments of awareness as the Abhidhamma and The Mind Illuminated describe.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["moments of consciousness", "Abhidhamma", "neuroscience of attention"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:51:37",
-    "end": "0:53:34",
-    "kind": "question_and_answer",
-    "label": "Not one, not two: going beyond concepts and emptiness",
-    "summary": "A participant reflects on papañca, going beyond symbols and emptiness, and the cosmos as endless process with nothing to hold on to, and he agrees that the aim is to bring the mind to the best conscious understanding of that it can reach and to dwell in that greater reality.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["papañca", "emptiness", "not one, not two", "process"],
-    "confidence": "medium",
-    "note": "Most of this chapter is the participant speaking, and the captions do not mark where his reply begins."
-  },
-  {
-    "start": "0:53:34",
-    "end": "1:02:18",
-    "kind": "question_and_answer",
-    "label": "Stage Eight joy and tranquility that cannot be sustained",
-    "summary": "For a meditator who reaches joy, tranquility and effortless attention on good days but then loses it to distractions, he advises deliberately keeping a vigilant watch on what attention and the mind as a whole are doing and correcting at once, as in Stage Seven, until the effortless state is stable.",
-    "topics": ["distraction", "metacognition"],
-    "stages": [7, 8],
-    "subjects": ["effortless exclusive attention", "metacognitive introspective awareness", "vigilance", "meditative joy", "tranquility"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:02:18",
-    "end": "1:10:52",
-    "kind": "question_and_answer",
-    "label": "Why the jhānas became obscured in present-day traditions",
-    "summary": "He says the Buddha's own references to meditation are almost all to jhāna, speculates that the Visuddhimagga's very deep and hard-to-attain jhānas led traditions including Chan and Zen to drop them, and explains from the suttas how jhāna was used as an insight practice and covered a wide range from very light to very deep.",
-    "topics": ["jhana", "insight"],
-    "stages": [],
-    "subjects": ["Visuddhimagga", "Chan and Zen", "Majjhima Nikāya 111", "Sāriputta", "sutta jhānas"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:10:52",
-    "end": "1:16:21",
-    "kind": "question_and_answer",
-    "label": "The Buddha's jhānas: jhāna with sati",
-    "summary": "He contrasts the pre-Buddhist route from first jhāna straight into the formless jhānas with the Buddha's form jhānas practised with sati, in which attention falls away after first jhāna and the rest are jhānas of pure mindfulness, and suggests that confusion over what sati means, and now the vipassanā jhānas, helped obscure them.",
-    "topics": ["jhana", "mindfulness"],
-    "stages": [],
-    "subjects": ["sati", "formless jhānas", "form jhānas", "vipassanā jhānas", "U Ba Khin"],
-    "confidence": "medium",
-    "note": "This continues the same answer after a pause; the cut is placed where he turns to the Buddha's own history with jhāna."
-  },
-  {
-    "start": "1:16:21",
-    "end": "1:17:45",
-    "kind": "question_and_answer",
-    "label": "Jhāna and the ten stages of TMI",
-    "summary": "He encourages jhāna practice but says he has not centred the ten stages on it because someone following them can learn all the jhānas and in the later stages has all their benefits without their constraints, which may even be what the Buddha meant.",
-    "topics": ["jhana"],
-    "stages": [],
-    "subjects": ["ten stages", "śamatha"],
-    "confidence": "medium",
-    "note": "The turn to the second part of the question, whether jhānas are needed in TMI, is gradual."
-  },
-  {
-    "start": "1:17:45",
-    "end": "1:20:40",
-    "kind": "question_and_answer",
-    "label": "Neurofeedback combined with meditation",
-    "summary": "He says the NeurOptimal form of neurofeedback helped meditators in the early stages, up to about Stage Six, especially those stuck with high distractibility or resistance, but he gave it up as too time-consuming and expensive to offer, though some teachers in training use it.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["neurofeedback", "NeurOptimal", "retreat"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:20:40",
-    "end": "1:24:07",
-    "kind": "question_and_answer",
-    "label": "Cushion or chair: posture for meditation",
-    "summary": "He says full lotus is ideal for the few who can sit in it and unsupported sitting makes oncoming dullness more obvious, but a chair, a recliner or lying down also work, so find the posture in which the body distracts least and treat the discomfort of stillness as a chance to work with pain.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["posture", "full lotus", "chair", "second arrow"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:24:07",
-    "end": "1:29:14",
-    "kind": "question_and_answer",
-    "label": "Dharmakāya as embodiment of the Dharma; tathāgatagarbha",
-    "summary": "He takes dharmakāya literally as the embodiment of the Dharma and relates it to tathāgatagarbha, the embryonic Buddha that is one in all of us and leads to full awakening, with the nirmāṇakāya as its outward expression, and the questioner responds with her own reflections on intention and the open heart.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["dharmakāya", "tathāgatagarbha", "Buddha nature", "nirmāṇakāya", "Yogācāra"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:29:14",
-    "end": "1:30:23",
-    "kind": "housekeeping",
-    "label": "Closing; a catch-up Q&A to be scheduled",
-    "summary": "After an hour and a half he closes the session, saying the remaining questions need more time and proposing a catch-up Q&A soon after he returns from Massachusetts.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:06:17",
+  "kind": "question_and_answer",
+  "label": "Concentration practice versus insight practice: a problematic distinction",
+  "summary": "Asked how TMI's combining of concentration and insight squares with separating them, he restates concentration as samādhi or attentional stability and mindfulness as metacognitive introspective awareness, and says every insight practice needs both, so the distinction is illusory and confusing.",
+  "topics": [
+   "mindfulness",
+   "insight"
+  ],
+  "stages": [
+   7
+  ],
+  "subjects": [
+   "samādhi",
+   "attentional stability",
+   "insight practice",
+   "metacognitive introspective awareness",
+   "impermanence"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:06:17",
+  "end": "0:09:46",
+  "kind": "question_and_answer",
+  "label": "Jhāna is an insight practice; vitakka and vicāra are attention",
+  "summary": "He agrees close following investigates sensations while jhāna does not deconstruct with attention, explains vitakka and vicāra as directed and sustained attention that fall away after first jhāna so the mind is known through mindfulness, and says jhāna also conditions stability of attention.",
+  "topics": [
+   "jhana",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "vitakka and vicāra",
+   "close following",
+   "pleasure jhānas",
+   "whole-body jhāna",
+   "flow"
+  ],
+  "confidence": "medium",
+  "note": "He turns back to the question's wording about close following at 0:06:17 and reaches jhāna itself about 20 seconds later.",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:09:46",
+  "end": "0:13:57",
+  "kind": "question_and_answer",
+  "label": "Stage Seven onward: every practice is both stability and insight",
+  "summary": "On how much investigation to apply from Stage Seven on, he says all the later practices are both attentional stability and insight practices whether or not attention is used analytically, running from momentary attention through the still point and witness to meditation on the mind, and that analytical insight practice is barely mentioned in the suttas.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [
+   7,
+   8
+  ],
+  "subjects": [
+   "upacāra samādhi",
+   "appanā samādhi",
+   "still point and witness",
+   "meditation on the mind",
+   "dependent arising"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [
+   7
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:13:57",
+  "end": "0:16:04",
+  "kind": "question_and_answer",
+  "label": "Follow-up: choosing between pleasurable smoothness and breaking things down",
+  "summary": "Asked how to choose between leaning toward jhāna and investigating impermanence, he says to go by the objectives of your stage and, if you want to aim at insight in Stage Seven, to use close following and the investigation of symbolic and non-symbolic thought.",
+  "topics": [
+   "jhana",
+   "insight"
+  ],
+  "stages": [
+   7
+  ],
+  "subjects": [
+   "close following",
+   "pleasure jhānas",
+   "impermanence"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [
+   7
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:16:04",
+  "end": "0:16:44",
+  "kind": "housekeeping",
+  "label": "Asking a participant to steady their camera",
+  "summary": "He asks a participant to put their computer on a solid surface because the moving picture is making him queasy.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "There is a silent gap here and the next question is announced in the last words of the 0:16:44 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:16:44",
+  "end": "0:22:51",
+  "kind": "question_and_answer",
+  "label": "Studying hypnagogia mindfully; telling alertness from dullness",
+  "summary": "He says being mindful while falling asleep and waking is the ideal way to study hypnagogic imagery and helps lucid dreaming, and advises a questioner made drowsy by pain medication to learn what high alertness and clear perception are like so as to tell them from dull, dreamlike states.",
+  "topics": [
+   "dullness"
+  ],
+  "stages": [],
+  "subjects": [
+   "hypnagogia",
+   "lucid dreaming",
+   "sleep",
+   "alertness"
+  ],
+  "confidence": "high",
+  "main": [
+   "dullness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:22:51",
+  "end": "0:24:57",
+  "kind": "question_and_answer",
+  "label": "Synaesthesia: breath merging with the nimitta, and LSD",
+  "summary": "He guesses that the merging of the breath with the luminous phenomenon in the Pa Auk style of jhāna practice uses brain mechanisms similar to the synaesthesia of an acid trip, and calls it interesting phenomenology he has little more to say about.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "synaesthesia",
+   "nimitta",
+   "Pa Auk Sayadaw",
+   "LSD"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:24:57",
+  "end": "0:41:17",
+  "kind": "question_and_answer",
+  "label": "Practising from third path to fourth path",
+  "summary": "He describes third path as freedom from craving with a lingering felt sense of separate self and a tension between being and non-being, and says the remaining fetters show how to practise: watch the sense of self, surrender to what is, use the witness, meditation on the mind, virtue and loving-kindness, until the non-duality of being and non-being is seen in suchness.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "third path",
+   "fourth path",
+   "ten fetters",
+   "non-duality",
+   "suchness"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:17",
+  "end": "0:48:16",
+  "kind": "question_and_answer",
+  "label": "Common misconceptions of the Buddhadharma: self, rebirth and karma",
+  "summary": "He says the Dharma is riddled with misconceptions that obstruct awakening, chiefly clinging to an essence that survives the body, which makes realising anattā far harder, and taking karma as what will happen to you when the Buddha meant intention, which shapes who you become.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Middle Way",
+   "karma",
+   "intention",
+   "reincarnation",
+   "anattā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:16",
+  "end": "0:51:37",
+  "kind": "question_and_answer",
+  "label": "Research article: the spotlight of attention is a strobe",
+  "summary": "He discusses an article reporting that attention strobes on and off about four times a second with a broader perception of the surroundings in between, which he reads as moments of attention alternating with moments of awareness as the Abhidhamma and The Mind Illuminated describe.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "moments of consciousness",
+   "Abhidhamma",
+   "neuroscience of attention"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:51:37",
+  "end": "0:53:34",
+  "kind": "question_and_answer",
+  "label": "Not one, not two: going beyond concepts and emptiness",
+  "summary": "A participant reflects on papañca, going beyond symbols and emptiness, and the cosmos as endless process with nothing to hold on to, and he agrees that the aim is to bring the mind to the best conscious understanding of that it can reach and to dwell in that greater reality.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "papañca",
+   "emptiness",
+   "not one, not two",
+   "process"
+  ],
+  "confidence": "medium",
+  "note": "Most of this chapter is the participant speaking, and the captions do not mark where his reply begins.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:53:34",
+  "end": "1:02:18",
+  "kind": "question_and_answer",
+  "label": "Stage Eight joy and tranquility that cannot be sustained",
+  "summary": "For a meditator who reaches joy, tranquility and effortless attention on good days but then loses it to distractions, he advises deliberately keeping a vigilant watch on what attention and the mind as a whole are doing and correcting at once, as in Stage Seven, until the effortless state is stable.",
+  "topics": [
+   "distraction",
+   "metacognition"
+  ],
+  "stages": [
+   7,
+   8
+  ],
+  "subjects": [
+   "effortless exclusive attention",
+   "metacognitive introspective awareness",
+   "vigilance",
+   "meditative joy",
+   "tranquility"
+  ],
+  "confidence": "high",
+  "main": [
+   "distraction"
+  ],
+  "main_one": [],
+  "stages_main": [
+   8
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:02:18",
+  "end": "1:16:21",
+  "kind": "question_and_answer",
+  "label": "Why the jhānas became obscured in present-day traditions",
+  "summary": "He says the Buddha's own references to meditation are almost all to jhāna, speculates that the Visuddhimagga's very deep and hard-to-attain jhānas led traditions including Chan and Zen to drop them, and explains from the suttas how jhāna was used as an insight practice and covered a wide range from very light to very deep. He contrasts the pre-Buddhist route from first jhāna straight into the formless jhānas with the Buddha's form jhānas practised with sati, in which attention falls away after first jhāna and the rest are jhānas of pure mindfulness, and suggests that confusion over what sati means, and now the vipassanā jhānas, helped obscure them.",
+  "topics": [
+   "mindfulness",
+   "jhana",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "Visuddhimagga",
+   "Chan and Zen",
+   "Majjhima Nikāya 111",
+   "Sāriputta",
+   "sutta jhānas",
+   "sati",
+   "formless jhānas",
+   "form jhānas",
+   "vipassanā jhānas",
+   "U Ba Khin"
+  ],
+  "confidence": "high",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:16:21",
+  "end": "1:17:45",
+  "kind": "question_and_answer",
+  "label": "Jhāna and the ten stages of TMI",
+  "summary": "He encourages jhāna practice but says he has not centred the ten stages on it because someone following them can learn all the jhānas and in the later stages has all their benefits without their constraints, which may even be what the Buddha meant.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "ten stages",
+   "śamatha"
+  ],
+  "confidence": "medium",
+  "note": "The turn to the second part of the question, whether jhānas are needed in TMI, is gradual.",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:17:45",
+  "end": "1:20:40",
+  "kind": "question_and_answer",
+  "label": "Neurofeedback combined with meditation",
+  "summary": "He says the NeurOptimal form of neurofeedback helped meditators in the early stages, up to about Stage Six, especially those stuck with high distractibility or resistance, but he gave it up as too time-consuming and expensive to offer, though some teachers in training use it.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "neurofeedback",
+   "NeurOptimal",
+   "retreat"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:20:40",
+  "end": "1:24:07",
+  "kind": "question_and_answer",
+  "label": "Cushion or chair: posture for meditation",
+  "summary": "He says full lotus is ideal for the few who can sit in it and unsupported sitting makes oncoming dullness more obvious, but a chair, a recliner or lying down also work, so find the posture in which the body distracts least and treat the discomfort of stillness as a chance to work with pain.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "posture",
+   "full lotus",
+   "chair",
+   "second arrow"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:24:07",
+  "end": "1:29:14",
+  "kind": "question_and_answer",
+  "label": "Dharmakāya as embodiment of the Dharma; tathāgatagarbha",
+  "summary": "He takes dharmakāya literally as the embodiment of the Dharma and relates it to tathāgatagarbha, the embryonic Buddha that is one in all of us and leads to full awakening, with the nirmāṇakāya as its outward expression, and the questioner responds with her own reflections on intention and the open heart.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "dharmakāya",
+   "tathāgatagarbha",
+   "Buddha nature",
+   "nirmāṇakāya",
+   "Yogācāra"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:29:14",
+  "end": "1:30:23",
+  "kind": "housekeeping",
+  "label": "Closing; a catch-up Q&A to be scheduled",
+  "summary": "After an hour and a half he closes the session, saying the remaining questions need more time and proposing a catch-up Q&A soon after he returns from Massachusetts.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

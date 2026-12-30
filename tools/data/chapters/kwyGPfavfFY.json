@@ -1,159 +1,362 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:17",
-    "kind": "housekeeping",
-    "label": "Greeting and change of meeting time",
-    "summary": "He greets the group and announces that the session two weeks later will start three hours later, at 1 p.m. Arizona time, because he is juggling times with another group.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:01:17",
-    "end": "0:13:09",
-    "kind": "question_and_answer",
-    "label": "Stuck in Stage Four: balancing effort and relaxation",
-    "summary": "To a student stuck in Stage 4 he says stable attention does not come from forcing it but from applying growing introspective awareness to notice attention alternating with distractions and gently refocusing, holding this as an intention or aspiration until sustained attention is trained, like a puppy, and becomes effortless.",
-    "topics": ["attention-and-awareness", "distraction"],
-    "stages": [4],
-    "subjects": ["introspective awareness", "effort and relaxation", "directed and sustained attention", "intention", "effortlessness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:13:09",
-    "end": "0:28:04",
-    "kind": "question_and_answer",
-    "label": "What is left after craving ends at fourth path",
-    "summary": "He explains craving as the Buddha's metaphor of thirst (taṇhā), says the last thirsts for the form and formless realms and their existential dukkha end with the arahant, and that the path continues beyond fourth path at subtler levels that should no longer be called craving, which the Buddha chose not to describe.",
-    "topics": ["craving", "awakening"],
-    "stages": [],
-    "subjects": ["taṇhā", "fourth path", "arahant", "form and formless realms", "dukkha"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:28:04",
-    "end": "0:40:30",
-    "kind": "question_and_answer",
-    "label": "Psychic powers: are siddhis and mind reading real",
-    "summary": "Asked whether siddhis such as reading minds are real, he says such phenomena happen to nearly everyone and grew more frequent with his practice, giving examples from meditation interviews, from teaching beyond what he knew, and a graduate-school episode of overhearing a distant conversation, and says they show that minds are not separate.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["siddhis", "psychic powers", "mind reading", "non-separateness of minds"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:40:30",
-    "end": "0:46:28",
-    "kind": "question_and_answer",
-    "label": "Could a siddhi be used to interest someone in Dharma",
-    "summary": "He says a person's inclination to the Dharma results from countless causes and conditions, so a siddhi can at best help you sense what to say to shift the probabilities a little, which is the skillfulness of a teacher, and that it cannot work as a separate self manipulating another.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["siddhis", "probability space", "causes and conditions", "skillful means"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:46:28",
-    "end": "0:54:21",
-    "kind": "question_and_answer",
-    "label": "Siddhis as grace; their unwholesome attraction",
-    "summary": "A participant describes intuitive knowledge of patients arriving as grace, and he agrees that it comes more often the more compassionate one's intentions, speculates about psychopaths' manipulative empathy, warns that siddhis hold an unhealthy attraction for the ego, mentions Aleister Crowley, and notes that from fourth jhāna one can also explore one's own unconscious.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["siddhis", "grace", "compassion", "Aleister Crowley", "fourth jhāna"],
-    "confidence": "medium",
-    "note": "The participant's comment follows a pause after the previous answer; the chapter could be taken to start at 0:46:06 where he invites comments."
-  },
-  {
-    "start": "0:54:21",
-    "end": "1:05:55",
-    "kind": "question_and_answer",
-    "label": "Letting go of effort and the 'I' in control",
-    "summary": "Agreeing with a student that personal effort becomes interference once experience is built, he says the whole training is unification of the mind system and letting go of any 'I' in control, compares it to a potter or driver whose skills become automatic flow, and explains it by the very limited capacity of consciousness compared with unconscious processes.",
-    "topics": ["unification", "mind-system"],
-    "stages": [],
-    "subjects": ["letting go", "effortlessness", "flow", "Csikszentmihalyi", "intention"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:05:55",
-    "end": "1:12:36",
-    "kind": "question_and_answer",
-    "label": "What to do in jhāna: forming intentions beforehand",
-    "summary": "To the question of whether to do anything once in jhāna, he says what happens depends on intentions formed before entering, such as resolving how long to stay, moving through the jhānas in order, or comparing access concentration, jhāna and the post-jhānic state for insight, and warns against sitting in jhāna as static bliss that does not transform.",
-    "topics": ["jhana", "insight"],
-    "stages": [],
-    "subjects": ["access concentration", "post-jhānic state", "intention", "fourth jhāna"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:12:36",
-    "end": "1:16:54",
-    "kind": "digression",
-    "label": "Appeal for website help; recordings removed from Dharma Treasure",
-    "summary": "He asks for help from anyone who knows website design for culadasa.com, and when a participant laments that his recordings were removed from dharmatreasure.org he says there is an attempt to erase him but that a Patreon member has captured the recordings and they will be available.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["culadasa.com", "Dharma Treasure", "recordings"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:16:54",
-    "end": "1:23:07",
-    "kind": "question_and_answer",
-    "label": "Using the jhānas: MN 111 and a student's experience",
-    "summary": "Returning to jhāna, he says the jhānas become a powerful way to insight and awakening once one has instructions, citing Majjhima Nikāya 111 on Sāriputta, and the student describes how fourth jhāna and the period after jhāna bring him close to unconscious processes and argues one should enjoy jhāna without fear of attachment and then ask what else to do with it.",
-    "topics": ["jhana"],
-    "stages": [],
-    "subjects": ["Anupada Sutta (MN 111)", "Sāriputta", "fourth jhāna", "post-jhānic state", "unconscious processes"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:23:07",
-    "end": "1:27:52",
-    "kind": "teaching",
-    "label": "Stages 7 to 10 and the four jhānas; sati-sampajañña",
-    "summary": "He says Stages 7 to 10 correspond to the first to fourth jhānas, the difference being that in the śamatha stages one can form intentions and choose in the moment, and that Stage 10 śamatha in daily life gives the access to unconscious processes of fourth jhāna, which is fully developed sati-sampajañña.",
-    "topics": ["jhana", "daily-life", "mindfulness"],
-    "stages": [9, 10],
-    "subjects": ["śamatha", "sati-sampajañña", "fourth jhāna", "unconscious processes"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:27:52",
-    "end": "1:30:09",
-    "kind": "question_and_answer",
-    "label": "Will progress harm discursive thought needed at work",
-    "summary": "To a student in a creative analytical job he says discursive thinking will only get better with practice, because subjecting the creative perception of awareness to discursive analysis becomes a matter of choice rather than something one gets caught up in.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["discursive thought", "creativity", "work"],
-    "confidence": "medium",
-    "note": "The reassurance about the job and the turn to the memory warning fall in the same caption line at 1:30:09."
-  },
-  {
-    "start": "1:30:09",
-    "end": "1:41:00",
-    "kind": "question_and_answer",
-    "label": "Warning: losing autobiographical narrative memory",
-    "summary": "He warns that as attachment to the self-concept falls away one stops weaving episodic memories into long-term narratives, which can be a serious problem for someone living in the world, and he and two participants describe their experience of it and ways to compensate, such as kinesthetic or image cues, notes and GPS, while work that requires a narrative is unaffected.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["autobiographical memory", "episodic memory", "self-concept", "kinesthetic memory"],
-    "confidence": "medium",
-    "note": "The warning begins partway through the line at 1:30:09, straight after his answer about the job."
-  },
-  {
-    "start": "1:41:00",
-    "end": "1:44:48",
-    "kind": "question_and_answer",
-    "label": "Cleaning up, growing up, waking up, briefly; closing",
-    "summary": "Deferring a full discussion to the next session, he says cleaning up means dealing with coping strategies that cover unhealthy psychological development, giving his own inability to form boundaries and conflict aversion as an example, that the secluded master giving enigmatic answers has not grown up or shown up, and then says goodbye.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["cleaning up", "growing up", "waking up", "boundaries", "conflict aversion"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:17",
+  "kind": "housekeeping",
+  "label": "Greeting and change of meeting time",
+  "summary": "He greets the group and announces that the session two weeks later will start three hours later, at 1 p.m. Arizona time, because he is juggling times with another group.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:01:17",
+  "end": "0:13:09",
+  "kind": "question_and_answer",
+  "label": "Stuck in Stage Four: balancing effort and relaxation",
+  "summary": "To a student stuck in Stage 4 he says stable attention does not come from forcing it but from applying growing introspective awareness to notice attention alternating with distractions and gently refocusing, holding this as an intention or aspiration until sustained attention is trained, like a puppy, and becomes effortless.",
+  "topics": [
+   "distraction",
+   "attention-and-awareness"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "introspective awareness",
+   "effort and relaxation",
+   "directed and sustained attention",
+   "intention",
+   "effortlessness"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [
+   "distraction"
+  ],
+  "stages_main": [
+   4
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:13:09",
+  "end": "0:28:04",
+  "kind": "question_and_answer",
+  "label": "What is left after craving ends at fourth path",
+  "summary": "He explains craving as the Buddha's metaphor of thirst (taṇhā), says the last thirsts for the form and formless realms and their existential dukkha end with the arahant, and that the path continues beyond fourth path at subtler levels that should no longer be called craving, which the Buddha chose not to describe.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "taṇhā",
+   "fourth path",
+   "arahant",
+   "form and formless realms",
+   "dukkha"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening",
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "craving"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:28:04",
+  "end": "0:40:30",
+  "kind": "question_and_answer",
+  "label": "Psychic powers: are siddhis and mind reading real",
+  "summary": "Asked whether siddhis such as reading minds are real, he says such phenomena happen to nearly everyone and grew more frequent with his practice, giving examples from meditation interviews, from teaching beyond what he knew, and a graduate-school episode of overhearing a distant conversation, and says they show that minds are not separate.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "siddhis",
+   "psychic powers",
+   "mind reading",
+   "non-separateness of minds"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:40:30",
+  "end": "0:46:28",
+  "kind": "question_and_answer",
+  "label": "Could a siddhi be used to interest someone in Dharma",
+  "summary": "He says a person's inclination to the Dharma results from countless causes and conditions, so a siddhi can at best help you sense what to say to shift the probabilities a little, which is the skillfulness of a teacher, and that it cannot work as a separate self manipulating another.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "siddhis",
+   "probability space",
+   "causes and conditions",
+   "skillful means"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:46:28",
+  "end": "0:54:21",
+  "kind": "question_and_answer",
+  "label": "Siddhis as grace; their unwholesome attraction",
+  "summary": "A participant describes intuitive knowledge of patients arriving as grace, and he agrees that it comes more often the more compassionate one's intentions, speculates about psychopaths' manipulative empathy, warns that siddhis hold an unhealthy attraction for the ego, mentions Aleister Crowley, and notes that from fourth jhāna one can also explore one's own unconscious.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "siddhis",
+   "grace",
+   "compassion",
+   "Aleister Crowley",
+   "fourth jhāna"
+  ],
+  "confidence": "medium",
+  "note": "The participant's comment follows a pause after the previous answer; the chapter could be taken to start at 0:46:06 where he invites comments.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:54:21",
+  "end": "1:05:55",
+  "kind": "question_and_answer",
+  "label": "Letting go of effort and the 'I' in control",
+  "summary": "Agreeing with a student that personal effort becomes interference once experience is built, he says the whole training is unification of the mind system and letting go of any 'I' in control, compares it to a potter or driver whose skills become automatic flow, and explains it by the very limited capacity of consciousness compared with unconscious processes.",
+  "topics": [
+   "mind-system",
+   "unification"
+  ],
+  "stages": [],
+  "subjects": [
+   "letting go",
+   "effortlessness",
+   "flow",
+   "Csikszentmihalyi",
+   "intention"
+  ],
+  "confidence": "high",
+  "main": [
+   "unification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:05:55",
+  "end": "1:12:36",
+  "kind": "question_and_answer",
+  "label": "What to do in jhāna: forming intentions beforehand",
+  "summary": "To the question of whether to do anything once in jhāna, he says what happens depends on intentions formed before entering, such as resolving how long to stay, moving through the jhānas in order, or comparing access concentration, jhāna and the post-jhānic state for insight, and warns against sitting in jhāna as static bliss that does not transform.",
+  "topics": [
+   "jhana",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "access concentration",
+   "post-jhānic state",
+   "intention",
+   "fourth jhāna"
+  ],
+  "confidence": "high",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:12:36",
+  "end": "1:16:54",
+  "kind": "digression",
+  "label": "Appeal for website help; recordings removed from Dharma Treasure",
+  "summary": "He asks for help from anyone who knows website design for culadasa.com, and when a participant laments that his recordings were removed from dharmatreasure.org he says there is an attempt to erase him but that a Patreon member has captured the recordings and they will be available.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "culadasa.com",
+   "Dharma Treasure",
+   "recordings"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:16:54",
+  "end": "1:23:07",
+  "kind": "question_and_answer",
+  "label": "Using the jhānas: MN 111 and a student's experience",
+  "summary": "Returning to jhāna, he says the jhānas become a powerful way to insight and awakening once one has instructions, citing Majjhima Nikāya 111 on Sāriputta, and the student describes how fourth jhāna and the period after jhāna bring him close to unconscious processes and argues one should enjoy jhāna without fear of attachment and then ask what else to do with it.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "Anupada Sutta (MN 111)",
+   "Sāriputta",
+   "fourth jhāna",
+   "post-jhānic state",
+   "unconscious processes"
+  ],
+  "confidence": "high",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:23:07",
+  "end": "1:27:52",
+  "kind": "teaching",
+  "label": "Stages 7 to 10 and the four jhānas; sati-sampajañña",
+  "summary": "He says Stages 7 to 10 correspond to the first to fourth jhānas, the difference being that in the śamatha stages one can form intentions and choose in the moment, and that Stage 10 śamatha in daily life gives the access to unconscious processes of fourth jhāna, which is fully developed sati-sampajañña.",
+  "topics": [
+   "mindfulness",
+   "jhana",
+   "daily-life"
+  ],
+  "stages": [
+   9,
+   10
+  ],
+  "subjects": [
+   "śamatha",
+   "sati-sampajañña",
+   "fourth jhāna",
+   "unconscious processes"
+  ],
+  "confidence": "high",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [
+   10
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:27:52",
+  "end": "1:30:09",
+  "kind": "question_and_answer",
+  "label": "Will progress harm discursive thought needed at work",
+  "summary": "To a student in a creative analytical job he says discursive thinking will only get better with practice, because subjecting the creative perception of awareness to discursive analysis becomes a matter of choice rather than something one gets caught up in.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "discursive thought",
+   "creativity",
+   "work"
+  ],
+  "confidence": "medium",
+  "note": "The reassurance about the job and the turn to the memory warning fall in the same caption line at 1:30:09.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:30:09",
+  "end": "1:41:00",
+  "kind": "question_and_answer",
+  "label": "Warning: losing autobiographical narrative memory",
+  "summary": "He warns that as attachment to the self-concept falls away one stops weaving episodic memories into long-term narratives, which can be a serious problem for someone living in the world, and he and two participants describe their experience of it and ways to compensate, such as kinesthetic or image cues, notes and GPS, while work that requires a narrative is unaffected.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "autobiographical memory",
+   "episodic memory",
+   "self-concept",
+   "kinesthetic memory"
+  ],
+  "confidence": "medium",
+  "note": "The warning begins partway through the line at 1:30:09, straight after his answer about the job.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:41:00",
+  "end": "1:44:48",
+  "kind": "question_and_answer",
+  "label": "Cleaning up, growing up, waking up, briefly; closing",
+  "summary": "Deferring a full discussion to the next session, he says cleaning up means dealing with coping strategies that cover unhealthy psychological development, giving his own inability to form boundaries and conflict aversion as an example, that the secluded master giving enigmatic answers has not grown up or shown up, and then says goodbye.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "cleaning up",
+   "growing up",
+   "waking up",
+   "boundaries",
+   "conflict aversion"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

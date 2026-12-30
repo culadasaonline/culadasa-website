@@ -1,58 +1,140 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:03:27",
-    "kind": "teaching",
-    "label": "Forgetting, and recognizing the thought that abducted you",
-    "summary": "Forgetting happens when attention is captured long enough to outlast the short-term memory of what you are doing, and once forgetting is brief it becomes valuable to recognize the thought that took you away, like the face of an abductor, so that when it comes again, attractive or seemingly important, you notice the mind's reaction and gently return.",
-    "topics": ["forgetting", "distraction"],
-    "stages": [3],
-    "subjects": ["abductor analogy", "short-term memory", "attractive thoughts"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:03:27",
-    "end": "0:04:33",
-    "kind": "teaching",
-    "label": "Training introspective awareness",
-    "summary": "Introspective awareness is what lets you know that the mind has wandered, that focus is becoming diffuse or that you are at risk of losing the meditation object, and developing it by way of awareness of an object is what so much of meditation is about.",
-    "topics": ["metacognition"],
-    "stages": [3],
-    "subjects": ["introspective awareness", "extrospective awareness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:04:33",
-    "end": "0:06:40",
-    "kind": "teaching",
-    "label": "Directing attention: gentle repetition makes the mind pliable",
-    "summary": "Every time you gently and firmly bring attention back, whether the object was lost or had only slipped into the background, you exercise the directed-attention muscle as with slow dumbbell repetitions, and through repetition rather than force the mind becomes pliable and follows your intention.",
-    "topics": [],
-    "stages": [2, 3],
-    "subjects": ["directed attention", "pliancy", "repetition", "muscle analogy"],
-    "confidence": "medium",
-    "note": "He turns to directing and sustaining attention in the last words of the 0:04:33 line, after finishing the point on introspective awareness."
-  },
-  {
-    "start": "0:06:40",
-    "end": "0:09:24",
-    "kind": "teaching",
-    "label": "Sustaining attention: actively following the breath",
-    "summary": "Apart from a remark that every experience is ultimate reality seen through a veil of delusion, the point of watching the breath early on is to exercise sustained attention, which is an active process of following the sensations through the pauses, staying engaged rather than watching from a distance, and anticipating what comes next.",
-    "topics": [],
-    "stages": [2, 3],
-    "subjects": ["sustained attention", "following the breath", "anticipation", "ultimate reality"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:09:24",
-    "end": "0:09:46",
-    "kind": "housekeeping",
-    "label": "Closing: time to sit",
-    "summary": "He says it is time to sit and that he wanted to talk about this because until attention on the meditation object is uninterrupted so much meditation time is lost.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:03:27",
+  "kind": "teaching",
+  "label": "Forgetting, and recognizing the thought that abducted you",
+  "summary": "Forgetting happens when attention is captured long enough to outlast the short-term memory of what you are doing, and once forgetting is brief it becomes valuable to recognize the thought that took you away, like the face of an abductor, so that when it comes again, attractive or seemingly important, you notice the mind's reaction and gently return.",
+  "topics": [
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [
+   3
+  ],
+  "subjects": [
+   "abductor analogy",
+   "short-term memory",
+   "attractive thoughts"
+  ],
+  "confidence": "high",
+  "main": [
+   "forgetting"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "forgetting"
+  ],
+  "entry_one": [
+   "stage-3"
+  ]
+ },
+ {
+  "start": "0:03:27",
+  "end": "0:04:33",
+  "kind": "teaching",
+  "label": "Training introspective awareness",
+  "summary": "Introspective awareness is what lets you know that the mind has wandered, that focus is becoming diffuse or that you are at risk of losing the meditation object, and developing it by way of awareness of an object is what so much of meditation is about.",
+  "topics": [
+   "metacognition"
+  ],
+  "stages": [
+   3
+  ],
+  "subjects": [
+   "introspective awareness",
+   "extrospective awareness"
+  ],
+  "confidence": "high",
+  "main": [
+   "metacognition"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "metacognition"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:04:33",
+  "end": "0:06:40",
+  "kind": "teaching",
+  "label": "Directing attention: gentle repetition makes the mind pliable",
+  "summary": "Every time you gently and firmly bring attention back, whether the object was lost or had only slipped into the background, you exercise the directed-attention muscle as with slow dumbbell repetitions, and through repetition rather than force the mind becomes pliable and follows your intention.",
+  "topics": [
+   "mind-wandering"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "subjects": [
+   "directed attention",
+   "pliancy",
+   "repetition",
+   "muscle analogy"
+  ],
+  "confidence": "medium",
+  "note": "He turns to directing and sustaining attention in the last words of the 0:04:33 line, after finishing the point on introspective awareness.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   2
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:06:40",
+  "end": "0:09:24",
+  "kind": "teaching",
+  "label": "Sustaining attention: actively following the breath",
+  "summary": "Apart from a remark that every experience is ultimate reality seen through a veil of delusion, the point of watching the breath early on is to exercise sustained attention, which is an active process of following the sensations through the pauses, staying engaged rather than watching from a distance, and anticipating what comes next.",
+  "topics": [],
+  "stages": [
+   2,
+   3
+  ],
+  "subjects": [
+   "sustained attention",
+   "following the breath",
+   "anticipation",
+   "ultimate reality"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:09:24",
+  "end": "0:09:46",
+  "kind": "housekeeping",
+  "label": "Closing: time to sit",
+  "summary": "He says it is time to sit and that he wanted to talk about this because until attention on the meditation object is uninterrupted so much meditation time is lost.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

@@ -1,6 +1,6 @@
 """Compare the three readings of the chapters (D, 30 Dec 2026). See docs/CHAPTERS.md.
 
-Reading 1 (tools/data/chapters/) divided each transcript into chapters and tagged them. Readings 2 and 3
+Reading 1 (tools/data/chapters_r1/) divided each transcript into chapters and tagged them. Readings 2 and 3
 (tools/data/chapters_r2/, chapters_r3/; the third by a different model) each checked every chapter's start against the
 transcript and tagged every chapter without seeing reading 1's labels or tags.
 
@@ -12,7 +12,7 @@ Usage:
 import sys, json, collections
 import build_chapters as bc
 
-R = {k: bc.ROOT / 'tools' / 'data' / d for k, d in (('r1', 'chapters'), ('r2', 'chapters_r2'), ('r3', 'chapters_r3'))}
+R = {k: bc.ROOT / 'tools' / 'data' / d for k, d in (('r1', 'chapters_r1'), ('r2', 'chapters_r2'), ('r3', 'chapters_r3'))}
 
 
 def load():

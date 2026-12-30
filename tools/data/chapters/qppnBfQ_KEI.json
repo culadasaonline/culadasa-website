@@ -1,215 +1,495 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:12:56",
-    "kind": "question_and_answer",
-    "label": "Purification felt only as chest tension and energy sensations",
-    "summary": "To a written question about Stage Seven purifications that show up only as body tension turning into soothing energy, he says the sensations are symptoms, that the student may have learned to mitigate them without resolving the cause, and that true purification means holding the unpleasantness in consciousness without trying to get rid of it until emotions, memories or images surface and the unconscious mind system integrates them.",
-    "topics": ["purification", "unification"],
-    "stages": [4, 7],
-    "subjects": ["energy sensations", "emotional trauma", "symptoms versus cause", "integration"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:56",
-    "end": "0:16:53",
-    "kind": "question_and_answer",
-    "label": "Confusion and agitation as monkey mind: a bigger cage",
-    "summary": "He reads a question about a confused state in which attention will not stay on anything, identifies it as the monkey mind of Stage Two, and advises giving the monkey a bigger cage, since fighting to redirect attention again and again is what produces the anxiety-like agitation.",
-    "topics": ["mind-wandering"],
-    "stages": [2],
-    "subjects": ["monkey mind", "confusion", "agitation"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:16:53",
-    "end": "0:20:42",
-    "kind": "question_and_answer",
-    "label": "Unskillful conduct and the mindful review",
-    "summary": "Asking what the student means by unskillful mental conduct, he explains that repeated mistakes lose their hold gradually and that the mindful review speeds this up: relive the situation and imagine how you could have perceived it, felt about it and then acted differently.",
-    "topics": ["daily-life", "mindfulness"],
-    "stages": [],
-    "subjects": ["mindful review", "unskillful conduct", "conditioning"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:20:42",
-    "end": "0:22:39",
-    "kind": "question_and_answer",
-    "label": "A participant's suggestion: the four-step transition, or act first",
-    "summary": "Another participant suggests staying with the first steps of the four-step transition to see whether the thoughts settle once heard, and otherwise deciding whether to do a mindful review or go and deal with the urgent task and meditate later.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["four-step transition", "mindful review", "urgency"],
-    "confidence": "high",
-    "note": "This stretch is spoken by another participant, not Culadasa."
-  },
-  {
-    "start": "0:22:39",
-    "end": "0:27:57",
-    "kind": "question_and_answer",
-    "label": "Keeping the intention to awaken amid deadlines and stress",
-    "summary": "He says life will always make demands, that awakening is about changing how you react rather than changing the world, and that the tip for stressful and seemingly meaningless work is acceptance: neither resist nor succumb to the feelings, remember that they pass, and keep meditating consistently.",
-    "topics": ["daily-life", "awakening"],
-    "stages": [],
-    "subjects": ["acceptance", "stress", "motivation", "first noble truth"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:27:57",
-    "end": "0:37:56",
-    "kind": "question_and_answer",
-    "label": "Checking in and finding nothing: building conscious power",
-    "summary": "To a student who finds nothing when checking in, he explains that checking in is attention taking a freeze-frame glimpse of the field of conscious awareness, that finding nothing shows awareness has collapsed into dullness for lack of conscious power, and that playing with the trade-off between focus and breadth in Stage Three builds the power until checking in becomes largely unnecessary.",
-    "topics": ["attention-and-awareness", "dullness"],
-    "stages": [3],
-    "subjects": ["checking in", "conscious power", "field of conscious awareness", "introspective awareness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:37:56",
-    "end": "0:41:59",
-    "kind": "question_and_answer",
-    "label": "What awareness feels like: knowing without attention",
-    "summary": "He says awareness is the knowing of what is going on that does not need a movement of attention, and illustrates it with peripheral vision and with a spotlight working inside a floodlit area, like searching a dimly lit cave for a lost ring.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["peripheral awareness", "spotlight and floodlight", "peripheral vision"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:41:59",
-    "end": "0:46:51",
-    "kind": "question_and_answer",
-    "label": "Developing awareness: four-step transition to metacognitive awareness",
-    "summary": "He lays out a systematic way to develop awareness, starting with extrospective awareness of sensations in the four-step transition, which is never outgrown, then turning it inward and on to metacognitive awareness where the two are no longer distinct, and confirms that a felt pulse or tingling is awareness to be made use of.",
-    "topics": ["attention-and-awareness", "metacognition"],
-    "stages": [1],
-    "subjects": ["four-step transition", "extrospective awareness", "introspective awareness", "metacognitive awareness", "sati"],
-    "confidence": "high",
-    "note": "The turn to how to develop awareness begins in the last words of the 0:41:59 line."
-  },
-  {
-    "start": "0:46:51",
-    "end": "0:48:37",
-    "kind": "question_and_answer",
-    "label": "A flaw in the moments of consciousness model",
-    "summary": "Asked whether attention and awareness occur in the same moment, he agrees that the model's separate moments of attention and of awareness do not describe reality, calls it a flaw he hopes to correct, and notes that every model breaks down at some point.",
-    "topics": ["attention-and-awareness", "mind-system"],
-    "stages": [],
-    "subjects": ["moments of consciousness model", "models"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:37",
-    "end": "0:50:07",
-    "kind": "question_and_answer",
-    "label": "Diffusing attention to get a feel for awareness",
-    "summary": "A participant suggests diffusing attention over many things as a proxy for awareness, and he agrees it gives the feel but cautions that the aim is sharp, focused attention together with awareness.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["diffuse attention"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:50:07",
-    "end": "0:52:11",
-    "kind": "question_and_answer",
-    "label": "Awareness in daily life: less reactive, more responsive",
-    "summary": "Asked whether something like a math theorem can be known with awareness, he says yes and that daily life is the point of the practice: awareness collapses when something is emotionally charged, and keeping the bigger picture makes behaviour more mindful, which is what the mindful review trains.",
-    "topics": ["daily-life", "attention-and-awareness", "mindfulness"],
-    "stages": [],
-    "subjects": ["mindful review", "reactivity"],
-    "confidence": "high",
-    "note": "The question begins in the last words of the 0:50:07 line."
-  },
-  {
-    "start": "0:52:11",
-    "end": "0:54:49",
-    "kind": "question_and_answer",
-    "label": "Mathematics, intuition and the big picture",
-    "summary": "A participant says mathematicians call awareness of several theorems at once intuition, and he agrees, contrasting linear left-brain arithmetic with big-picture right-brain mathematics and saying the two faculties work together.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["mathematics", "intuition", "left and right hemispheres"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:54:49",
-    "end": "0:57:42",
-    "kind": "teaching",
-    "label": "Awakening as changing the big picture, not doing arithmetic",
-    "summary": "He turns mathematics into an analogy for awakening: life's problems are not resolved by rearranging circumstances like arithmetic but by changing our inner perspective, after which problems look different and no longer produce the same suffering.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["suffering", "perspective", "mathematics analogy"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:57:42",
-    "end": "1:03:38",
-    "kind": "question_and_answer",
-    "label": "Energy in the forehead that makes closing the eyes hard",
-    "summary": "To a Stage Five to Six practitioner troubled by energy between the eyebrows, especially at bedtime, he says the energy is tangible evidence of the mind unifying and the agitation is the mind's resistance to it, so do not ignore it but accept it with an \"oh yes\" attitude, allow the distraction without getting worked up, and it will work itself out.",
-    "topics": ["unification"],
-    "stages": [],
-    "subjects": ["energy sensations", "acceptance", "resistance", "sleep"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:03:38",
-    "end": "1:05:58",
-    "kind": "question_and_answer",
-    "label": "Can meditation induce migraine with aura?",
-    "summary": "He says he has never encountered meditation causing migraine with aura, that the mechanism of migraine is understood but its causes are not, and that he can only imagine emotional or conceptual reactivity acting as a trigger in someone already prone to them.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["migraine", "aura"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:05:58",
-    "end": "1:10:27",
-    "kind": "question_and_answer",
-    "label": "Looking for the pleasantness in the energy sensations",
-    "summary": "With the floor open, a participant advises looking for the pleasant, soothing quality of the forehead energy, and he agrees that setting the benefits beside the resistance to the physical sensations is useful, amid a dropped connection and a participant whose sound fails and who adds restful sensations by chat.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["energy sensations", "pleasantness", "relaxation"],
-    "confidence": "medium",
-    "note": "About a minute and a half of connection and sound trouble (roughly 1:08:04 to 1:09:50) is interleaved with the discussion and not split out."
-  },
-  {
-    "start": "1:10:27",
-    "end": "1:17:36",
-    "kind": "question_and_answer",
-    "label": "Science and spiritual knowledge are fully complementary",
-    "summary": "Asked whether he feels uncertain speaking about science, he says scientific knowledge and what is learned through meditation are entirely compatible, citing quantum physics, uses the hot bath and ice pack remedy for migraine to show science knowing a mechanism without knowing the cause, and likens scientists' resistance to changing their views to the mind's resistance to giving up delusion.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["science and meditation", "quantum physics", "David Bohm", "Niels Bohr", "migraine"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:17:36",
-    "end": "1:21:25",
-    "kind": "question_and_answer",
-    "label": "A participant's report of a strongly metacognitive sit",
-    "summary": "A participant describes a sit with very strong sati in which he could knowingly go to a distraction and return to a state with bodily distortions he associates with first jhāna, and Culadasa calls it a very metacognitive state whose experience gives the perspective for it to recur.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["metacognitive awareness", "sati", "first jhāna", "body distortions"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:21:25",
-    "end": "1:22:18",
-    "kind": "housekeeping",
-    "label": "Closing the session and goodbyes",
-    "summary": "He ends the session, greets and says goodbye to a late arrival, and says the group meets again in two weeks and the recording will be put up.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:12:56",
+  "kind": "question_and_answer",
+  "label": "Purification felt only as chest tension and energy sensations",
+  "summary": "To a written question about Stage Seven purifications that show up only as body tension turning into soothing energy, he says the sensations are symptoms, that the student may have learned to mitigate them without resolving the cause, and that true purification means holding the unpleasantness in consciousness without trying to get rid of it until emotions, memories or images surface and the unconscious mind system integrates them.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [
+   4,
+   7
+  ],
+  "subjects": [
+   "energy sensations",
+   "emotional trauma",
+   "symptoms versus cause",
+   "integration"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   7
+  ],
+  "entry": [
+   "purification"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:56",
+  "end": "0:16:53",
+  "kind": "question_and_answer",
+  "label": "Confusion and agitation as monkey mind: a bigger cage",
+  "summary": "He reads a question about a confused state in which attention will not stay on anything, identifies it as the monkey mind of Stage Two, and advises giving the monkey a bigger cage, since fighting to redirect attention again and again is what produces the anxiety-like agitation.",
+  "topics": [
+   "mind-wandering"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "monkey mind",
+   "confusion",
+   "agitation"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-wandering"
+  ],
+  "main_one": [],
+  "stages_main": [
+   2
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:16:53",
+  "end": "0:20:42",
+  "kind": "question_and_answer",
+  "label": "Unskillful conduct and the mindful review",
+  "summary": "Asking what the student means by unskillful mental conduct, he explains that repeated mistakes lose their hold gradually and that the mindful review speeds this up: relive the situation and imagine how you could have perceived it, felt about it and then acted differently.",
+  "topics": [
+   "mindfulness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "mindful review",
+   "unskillful conduct",
+   "conditioning"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:20:42",
+  "end": "0:22:39",
+  "kind": "question_and_answer",
+  "label": "A participant's suggestion: the four-step transition, or act first",
+  "summary": "Another participant suggests staying with the first steps of the four-step transition to see whether the thoughts settle once heard, and otherwise deciding whether to do a mindful review or go and deal with the urgent task and meditate later.",
+  "topics": [],
+  "stages": [
+   1
+  ],
+  "subjects": [
+   "four-step transition",
+   "mindful review",
+   "urgency"
+  ],
+  "confidence": "high",
+  "note": "This stretch is spoken by another participant, not Culadasa.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   1
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:22:39",
+  "end": "0:27:57",
+  "kind": "question_and_answer",
+  "label": "Keeping the intention to awaken amid deadlines and stress",
+  "summary": "He says life will always make demands, that awakening is about changing how you react rather than changing the world, and that the tip for stressful and seemingly meaningless work is acceptance: neither resist nor succumb to the feelings, remember that they pass, and keep meditating consistently.",
+  "topics": [
+   "awakening",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "acceptance",
+   "stress",
+   "motivation",
+   "first noble truth"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "daily-life"
+  ]
+ },
+ {
+  "start": "0:27:57",
+  "end": "0:37:56",
+  "kind": "question_and_answer",
+  "label": "Checking in and finding nothing: building conscious power",
+  "summary": "To a student who finds nothing when checking in, he explains that checking in is attention taking a freeze-frame glimpse of the field of conscious awareness, that finding nothing shows awareness has collapsed into dullness for lack of conscious power, and that playing with the trade-off between focus and breadth in Stage Three builds the power until checking in becomes largely unnecessary.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [
+   3
+  ],
+  "subjects": [
+   "checking in",
+   "conscious power",
+   "field of conscious awareness",
+   "introspective awareness"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "attention-and-awareness"
+  ]
+ },
+ {
+  "start": "0:37:56",
+  "end": "0:41:59",
+  "kind": "question_and_answer",
+  "label": "What awareness feels like: knowing without attention",
+  "summary": "He says awareness is the knowing of what is going on that does not need a movement of attention, and illustrates it with peripheral vision and with a spotlight working inside a floodlit area, like searching a dimly lit cave for a lost ring.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "peripheral awareness",
+   "spotlight and floodlight",
+   "peripheral vision"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "attention-and-awareness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:59",
+  "end": "0:46:51",
+  "kind": "question_and_answer",
+  "label": "Developing awareness: four-step transition to metacognitive awareness",
+  "summary": "He lays out a systematic way to develop awareness, starting with extrospective awareness of sensations in the four-step transition, which is never outgrown, then turning it inward and on to metacognitive awareness where the two are no longer distinct, and confirms that a felt pulse or tingling is awareness to be made use of.",
+  "topics": [
+   "attention-and-awareness",
+   "metacognition"
+  ],
+  "stages": [
+   1
+  ],
+  "subjects": [
+   "four-step transition",
+   "extrospective awareness",
+   "introspective awareness",
+   "metacognitive awareness",
+   "sati"
+  ],
+  "confidence": "high",
+  "note": "The turn to how to develop awareness begins in the last words of the 0:41:59 line.",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:46:51",
+  "end": "0:48:37",
+  "kind": "question_and_answer",
+  "label": "A flaw in the moments of consciousness model",
+  "summary": "Asked whether attention and awareness occur in the same moment, he agrees that the model's separate moments of attention and of awareness do not describe reality, calls it a flaw he hopes to correct, and notes that every model breaks down at some point.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "moments of consciousness model",
+   "models"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:37",
+  "end": "0:50:07",
+  "kind": "question_and_answer",
+  "label": "Diffusing attention to get a feel for awareness",
+  "summary": "A participant suggests diffusing attention over many things as a proxy for awareness, and he agrees it gives the feel but cautions that the aim is sharp, focused attention together with awareness.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "diffuse attention"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:50:07",
+  "end": "0:52:11",
+  "kind": "question_and_answer",
+  "label": "Awareness in daily life: less reactive, more responsive",
+  "summary": "Asked whether something like a math theorem can be known with awareness, he says yes and that daily life is the point of the practice: awareness collapses when something is emotionally charged, and keeping the bigger picture makes behaviour more mindful, which is what the mindful review trains.",
+  "topics": [
+   "attention-and-awareness",
+   "mindfulness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "mindful review",
+   "reactivity"
+  ],
+  "confidence": "high",
+  "note": "The question begins in the last words of the 0:50:07 line.",
+  "main": [
+   "attention-and-awareness",
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:52:11",
+  "end": "0:54:49",
+  "kind": "digression",
+  "label": "Mathematics, intuition and the big picture",
+  "summary": "A participant says mathematicians call awareness of several theorems at once intuition, and he agrees, contrasting linear left-brain arithmetic with big-picture right-brain mathematics and saying the two faculties work together.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "mathematics",
+   "intuition",
+   "left and right hemispheres"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:54:49",
+  "end": "0:57:42",
+  "kind": "teaching",
+  "label": "Awakening as changing the big picture, not doing arithmetic",
+  "summary": "He turns mathematics into an analogy for awakening: life's problems are not resolved by rearranging circumstances like arithmetic but by changing our inner perspective, after which problems look different and no longer produce the same suffering.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "suffering",
+   "perspective",
+   "mathematics analogy"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:57:42",
+  "end": "1:03:38",
+  "kind": "question_and_answer",
+  "label": "Energy in the forehead that makes closing the eyes hard",
+  "summary": "To a Stage Five to Six practitioner troubled by energy between the eyebrows, especially at bedtime, he says the energy is tangible evidence of the mind unifying and the agitation is the mind's resistance to it, so do not ignore it but accept it with an \"oh yes\" attitude, allow the distraction without getting worked up, and it will work itself out.",
+  "topics": [
+   "unification",
+   "piti"
+  ],
+  "stages": [],
+  "subjects": [
+   "energy sensations",
+   "acceptance",
+   "resistance",
+   "sleep"
+  ],
+  "confidence": "high",
+  "main": [
+   "piti"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:38",
+  "end": "1:05:58",
+  "kind": "question_and_answer",
+  "label": "Can meditation induce migraine with aura?",
+  "summary": "He says he has never encountered meditation causing migraine with aura, that the mechanism of migraine is understood but its causes are not, and that he can only imagine emotional or conceptual reactivity acting as a trigger in someone already prone to them.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "migraine",
+   "aura"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:05:58",
+  "end": "1:10:27",
+  "kind": "question_and_answer",
+  "label": "Looking for the pleasantness in the energy sensations",
+  "summary": "With the floor open, a participant advises looking for the pleasant, soothing quality of the forehead energy, and he agrees that setting the benefits beside the resistance to the physical sensations is useful, amid a dropped connection and a participant whose sound fails and who adds restful sensations by chat.",
+  "topics": [
+   "piti"
+  ],
+  "stages": [],
+  "subjects": [
+   "energy sensations",
+   "pleasantness",
+   "relaxation"
+  ],
+  "confidence": "medium",
+  "note": "About a minute and a half of connection and sound trouble (roughly 1:08:04 to 1:09:50) is interleaved with the discussion and not split out.",
+  "main": [
+   "piti"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:10:27",
+  "end": "1:17:36",
+  "kind": "question_and_answer",
+  "label": "Science and spiritual knowledge are fully complementary",
+  "summary": "Asked whether he feels uncertain speaking about science, he says scientific knowledge and what is learned through meditation are entirely compatible, citing quantum physics, uses the hot bath and ice pack remedy for migraine to show science knowing a mechanism without knowing the cause, and likens scientists' resistance to changing their views to the mind's resistance to giving up delusion.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "science and meditation",
+   "quantum physics",
+   "David Bohm",
+   "Niels Bohr",
+   "migraine"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:17:36",
+  "end": "1:21:25",
+  "kind": "question_and_answer",
+  "label": "A participant's report of a strongly metacognitive sit",
+  "summary": "A participant describes a sit with very strong sati in which he could knowingly go to a distraction and return to a state with bodily distortions he associates with first jhāna, and Culadasa calls it a very metacognitive state whose experience gives the perspective for it to recur.",
+  "topics": [
+   "metacognition"
+  ],
+  "stages": [],
+  "subjects": [
+   "metacognitive awareness",
+   "sati",
+   "first jhāna",
+   "body distortions"
+  ],
+  "confidence": "high",
+  "main": [
+   "metacognition"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:21:25",
+  "end": "1:22:18",
+  "kind": "housekeeping",
+  "label": "Closing the session and goodbyes",
+  "summary": "He ends the session, greets and says goodbye to a late arrival, and says the group meets again in two weeks and the recording will be put up.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

@@ -1,24 +1,63 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:33",
-    "kind": "teaching",
-    "label": "Training introspective awareness and directing attention like a muscle",
-    "summary": "Meditation uses awareness of an object to train introspective awareness, and each gentle, firm return of attention to the object exercises directed attention like slow weight training, until the mind becomes pliable and follows intention.",
-    "topics": ["attention-and-awareness"],
-    "stages": [2],
-    "subjects": ["introspective awareness", "directed attention", "intention", "pliability"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:02:33",
-    "end": "0:05:34",
-    "kind": "teaching",
-    "label": "Sustaining attention: actively following the sensations of the breath",
-    "summary": "Following the breath is an active exercise in sustaining attention, not a search for something wonderful: stay engaged rather than watching from a distance, without trying too hard, and anticipate what comes next, such as the start of the out-breath.",
-    "topics": [],
-    "stages": [2, 3],
-    "subjects": ["sustained attention", "following the breath", "anticipation", "continuity of attention"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:33",
+  "kind": "teaching",
+  "label": "Training introspective awareness and directing attention like a muscle",
+  "summary": "Meditation uses awareness of an object to train introspective awareness, and each gentle, firm return of attention to the object exercises directed attention like slow weight training, until the mind becomes pliable and follows intention.",
+  "topics": [
+   "mind-wandering",
+   "attention-and-awareness",
+   "metacognition"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "introspective awareness",
+   "directed attention",
+   "intention",
+   "pliability"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:33",
+  "end": "0:05:34",
+  "kind": "teaching",
+  "label": "Sustaining attention: actively following the sensations of the breath",
+  "summary": "Following the breath is an active exercise in sustaining attention, not a search for something wonderful: stay engaged rather than watching from a distance, without trying too hard, and anticipate what comes next, such as the start of the out-breath.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "subjects": [
+   "sustained attention",
+   "following the breath",
+   "anticipation",
+   "continuity of attention"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "attention-and-awareness"
+  ],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

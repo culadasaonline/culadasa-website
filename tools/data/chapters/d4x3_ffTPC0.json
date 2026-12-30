@@ -1,281 +1,615 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:28",
-    "kind": "housekeeping",
-    "label": "Opening, a held question on the pandemic, waiting for Juno",
-    "summary": "Culadasa asks for questions, a participant raises the pandemic's effect on mental health (set aside and not returned to), and he waits for Juno, who posted a question on the dark night, to come online.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:02:28",
-    "end": "0:12:56",
-    "kind": "question_and_answer",
-    "label": "Juno's question: the \"dark night\" as a toxic meme",
-    "summary": "Reading Juno's question on the dark night, he says Willoughby Britton's research identified a real adverse effect in some Western meditators, but the idea was then taken out of context, attached to the term dark night and made an expected, essential part of the path of insight, which it never was, so that people now throw themselves into crisis or look for it to validate their progress.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["Willoughby Britton", "adverse effects of meditation", "pragmatic dharma"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:56",
-    "end": "0:15:41",
-    "kind": "question_and_answer",
-    "label": "Not found in 2,500 years of tradition",
-    "summary": "He says the traditions show no widespread phenomenon of this kind, only rare, specific conditions such as Zen sickness and lung with known causes and remedies, and that Britton never claimed everyone goes through it, so it is something particular to modern Western meditators.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["Zen sickness", "lung", "Willoughby Britton"],
-    "confidence": "medium",
-    "note": "The turn from the meme to the historical record is gradual; the start is where he says 'let's go back to the context'."
-  },
-  {
-    "start": "0:15:41",
-    "end": "0:21:42",
-    "kind": "question_and_answer",
-    "label": "Mahasi's noting method versus Buddhaghosa on knowledge of fear",
-    "summary": "He traces the phenomenon to the Mahasi noting method that came to the West, arguing that Buddhaghosa's Visuddhimagga describes knowledge of the fearfulness of misperceived things, not the experience of fear itself, that Mahasi turned this into felt terror and disenchantment, and that the West then stretched it into months or years of depression and anxiety.",
-    "topics": ["dark-night", "insight"],
-    "stages": [],
-    "subjects": ["Mahasi Sayadaw", "Buddhaghosa", "Visuddhimagga", "knowledge of fear", "disenchantment"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:21:42",
-    "end": "0:24:02",
-    "kind": "question_and_answer",
-    "label": "What really happens: a bucket of cold water",
-    "summary": "He says he never saw the popularized phenomenon in his own experience or in the traditions; what is real is the brief shock of having your view of the world turned upside down, like a bucket of cold water, with disenchantment that you are at once grateful for.",
-    "topics": ["dark-night", "insight"],
-    "stages": [],
-    "subjects": ["shock of realization", "disenchantment"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:24:02",
-    "end": "0:28:34",
-    "kind": "question_and_answer",
-    "label": "Why some get stuck: clinging to self; rolling up the mat",
-    "summary": "He explains that the more serious cases come from still clinging fiercely to self, with desire and aversion kicking in, because the practice has not, as the whole eightfold path would, progressively loosened that attachment, and he compares this with the 'rolling up the mat' stage among Mahasi practitioners in the East.",
-    "topics": ["dark-night", "insight"],
-    "stages": [],
-    "subjects": ["attachment to self", "Eightfold Path", "rolling up the mat", "desire and aversion", "Mahasi Sayadaw"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:28:34",
-    "end": "0:33:24",
-    "kind": "question_and_answer",
-    "label": "The original dark night of John of the Cross",
-    "summary": "He describes the dark night in Christian mysticism as John of the Cross losing the felt presence of God the lover, a poignant search that leads to the realization of non-duality, illustrated by the footprints-in-the-sand parable and the writing of Bernadette Roberts.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["John of the Cross", "Teresa of Avila", "Bernadette Roberts", "non-duality", "Christian mysticism"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:33:24",
-    "end": "0:36:22",
-    "kind": "question_and_answer",
-    "label": "A side effect of meditation-only practice, not of the path",
-    "summary": "He says the modern dark night is nothing like John's and is a side effect of inadequate preparation, since it is an eightfold path and not a threefold one, and that Western students of every tradition want to skip everything except the meditation technique.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["Eightfold Path", "Mahasi method", "Western meditators"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:36:22",
-    "end": "0:43:31",
-    "kind": "question_and_answer",
-    "label": "Why following TMI's instructions avoids the dark night",
-    "summary": "Asked why TMI practitioners should fare differently, he says the book teaches from the start that you are not in control of your mind and can only form intentions, undermines the 'I' as doer and perceiver, and gives the mindful review to weaken desire and aversion, and he recounts writing it aware of the gaps in Western practice and of Willoughby Britton's own experience.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["The Mind Illuminated", "intention", "no-self", "mindful review", "Willoughby Britton"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:43:31",
-    "end": "0:48:39",
-    "kind": "question_and_answer",
-    "label": "Advice for someone already in a dark night",
-    "summary": "He advises getting grounded again with śamatha practice, getting psychological therapy for the past traumas that surface rather than working through it alone, and then going back to review how the mind works through the stages that any practice passes through, adding that far fewer people would experience it had they not been primed to.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["śamatha", "psychological therapy", "trauma", "stability of attention"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:39",
-    "end": "0:50:30",
-    "kind": "question_and_answer",
-    "label": "Real adverse effects: forewarned is forearmed",
-    "summary": "On the real adverse effects, he says that knowing the potential problems, where they come from and how the Buddha's system was set up to preclude them lets you apply the remedy, ideally from the first day on the cushion, though it is never too late.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["adverse effects of meditation"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:50:30",
-    "end": "0:52:50",
-    "kind": "question_and_answer",
-    "label": "A better term: the shock of realization",
-    "summary": "Asked for a better name, he rejects Shinzen Young's 'pit of the void' as also melodramatic and proposes 'the shock of realization', a bucket-of-cold-water shock that is intense but brief, as in the parables of leaping off a cliff from a tiger and finding you can fly.",
-    "topics": ["dark-night", "insight"],
-    "stages": [],
-    "subjects": ["shock of realization", "pit of the void", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:52:50",
-    "end": "0:55:38",
-    "kind": "question_and_answer",
-    "label": "One term for many different experiences",
-    "summary": "Another participant points out that 'dark night' is applied to several different, only partly overlapping phenomena, including the ñāṇas of the progress of insight, which he says is inevitable once it is made an essential part of the path, and Juno closes by saying people already suffering need to be disabused of the idea that they must go through it.",
-    "topics": ["dark-night"],
-    "stages": [],
-    "subjects": ["progress of insight", "ñāṇas"],
-    "confidence": "medium",
-    "note": "Most of this stretch is spoken by participants rather than by Culadasa."
-  },
-  {
-    "start": "0:55:38",
-    "end": "1:02:18",
-    "kind": "question_and_answer",
-    "label": "What adversity is normal: purifications and the shock of insight",
-    "summary": "Asked what difficulty a TMI practitioner should expect, he distinguishes purifications, which can be traumatic and prolonged but are all to the good and long precede insight, from the shock of insight, in which every assumption you lived by (self, separateness, control) is overturned, a shock that is quickly followed by relief if you arrive equipped to build a new understanding.",
-    "topics": ["purification", "insight", "dark-night"],
-    "stages": [],
-    "subjects": ["anattā", "dukkha", "emptiness", "interconnectedness", "shock of realization"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:02:18",
-    "end": "1:05:34",
-    "kind": "question_and_answer",
-    "label": "The scaffolding for new understanding: the whole eightfold path",
-    "summary": "Asked whether the scaffolding is conceptual, he says right understanding is conceptual and essential, that it must then change perception, intentions, speech, action and livelihood, and that practicing only effort, samādhi and sati without the other five parts of the path gets you into trouble.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["Eightfold Path", "right understanding", "right intention", "metacognitive awareness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:05:34",
-    "end": "1:07:30",
-    "kind": "question_and_answer",
-    "label": "Four paths, each with its own shock",
-    "summary": "He says understanding deepens exponentially across the four paths and each brings a corresponding shock, but having been through it before you leap off the cliff without hesitation, like a hundredth parachute jump.",
-    "topics": ["awakening", "insight"],
-    "stages": [],
-    "subjects": ["four paths", "stream entry"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:07:30",
-    "end": "1:08:56",
-    "kind": "teaching",
-    "label": "His concern about the harm the dark night idea does",
-    "summary": "He says he has long wanted to say these things, is concerned for the people suffering unnecessarily, and will try to speak out against the phenomenon, thanking Juno for the opportunity.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "1:08:56",
-    "end": "1:17:13",
-    "kind": "question_and_answer",
-    "label": "Daniel's question: after-death benefits of awakening",
-    "summary": "Reading Daniel's question and thought experiment of four isolated people, he says with certainty that awakening reduces suffering beyond the individual, that everything one does, says, thinks or feels affects everything else, and that each sotāpanna or arahant adds to the total awakened understanding in the universe and stood on the shoulders of all who realized it before.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["after death", "interconnectedness", "sotāpanna", "arahant", "dependent origination"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:17:13",
-    "end": "1:24:05",
-    "kind": "question_and_answer",
-    "label": "Mind and matter as one; the present contains the whole past",
-    "summary": "He argues that mind and physicality are two ways of looking at the same thing, that as the physical present contains the entire geological and biological past so each person's mental experience is a localized expression of all past mental experience, and that an inclination to seek deeper understanding puts you in resonance with everyone who has had it.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["interconnectedness", "mind and matter", "neural correlates of consciousness", "resonance"],
-    "confidence": "medium",
-    "note": "Continues the answer to Daniel; the split is where he turns to the mental and physical universes."
-  },
-  {
-    "start": "1:24:05",
-    "end": "1:28:19",
-    "kind": "question_and_answer",
-    "label": "Rahul: where to learn the rest of the eightfold path",
-    "summary": "Asked what a practitioner who has only followed TMI should do to understand the eightfold path, he points to the suttas, rich but hard to digest, and to teachers, who can only teach as far as they themselves have realized, so every explanation should be taken as relative and evolving.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Eightfold Path", "suttas", "right understanding", "teachers"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:28:19",
-    "end": "1:32:20",
-    "kind": "question_and_answer",
-    "label": "Resonance with those who understood: the legacy of insight",
-    "summary": "He says the richest source is not texts or teachers but the sympathetic resonance your own practice brings with everyone who has understood before, and, returning to Daniel's question, that whatever understanding or insight you reach remains as a legacy for all who come after to draw on.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["sympathetic resonance", "interconnectedness", "Akashic records", "legacy of awakening"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:32:20",
-    "end": "1:36:01",
-    "kind": "question_and_answer",
-    "label": "A participant's experience: TMI as a firm foundation",
-    "summary": "A participant describes returning to TMI repeatedly as a firm foundation, not being frightened by dark night talk because joy, tranquility and equanimity from stable attention protect against the shock, not rushing the stages, and knowing what to expect when purification returned around Stage Seven.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["The Mind Illuminated"],
-    "confidence": "medium",
-    "note": "This is a participant speaking, not Culadasa, and the captions are poor here."
-  },
-  {
-    "start": "1:36:01",
-    "end": "1:38:27",
-    "kind": "teaching",
-    "label": "Why TMI carries guidance beyond meditation",
-    "summary": "He says he wrote The Mind Illuminated before the dark night became what it is, but knowing that meditation without the other parts of the eightfold path causes problems he included guidance throughout, for an audience used to the magical thinking that practice alone produces the result.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["The Mind Illuminated", "Eightfold Path", "right understanding"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:38:27",
-    "end": "1:41:30",
-    "kind": "teaching",
-    "label": "TMI becomes a book about insight and awakening; books to come",
-    "summary": "He says that by Stage Seven the book is really about insight and by Stage Nine about awakening, that he plans a Dharma book on right understanding and another on insight and the stages of awakening, and that TMI was out of date the moment it went to print yet will always be useful.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["The Mind Illuminated", "planned books", "right understanding", "śamatha-vipassanā"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:41:30",
-    "end": "1:42:04",
-    "kind": "housekeeping",
-    "label": "Closing and goodbyes",
-    "summary": "He asks whether anyone has anything else, wishes everyone well and says he will see them in two weeks.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:28",
+  "kind": "housekeeping",
+  "label": "Opening, a held question on the pandemic, waiting for Juno",
+  "summary": "Culadasa asks for questions, a participant raises the pandemic's effect on mental health (set aside and not returned to), and he waits for Juno, who posted a question on the dark night, to come online.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:28",
+  "end": "0:12:56",
+  "kind": "question_and_answer",
+  "label": "Juno's question: the \"dark night\" as a toxic meme",
+  "summary": "Reading Juno's question on the dark night, he says Willoughby Britton's research identified a real adverse effect in some Western meditators, but the idea was then taken out of context, attached to the term dark night and made an expected, essential part of the path of insight, which it never was, so that people now throw themselves into crisis or look for it to validate their progress.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "Willoughby Britton",
+   "adverse effects of meditation",
+   "pragmatic dharma"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "dark-night"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:56",
+  "end": "0:15:41",
+  "kind": "question_and_answer",
+  "label": "Not found in 2,500 years of tradition",
+  "summary": "He says the traditions show no widespread phenomenon of this kind, only rare, specific conditions such as Zen sickness and lung with known causes and remedies, and that Britton never claimed everyone goes through it, so it is something particular to modern Western meditators.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "Zen sickness",
+   "lung",
+   "Willoughby Britton"
+  ],
+  "confidence": "medium",
+  "note": "The turn from the meme to the historical record is gradual; the start is where he says 'let's go back to the context'.",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [],
+  "cont": true
+ },
+ {
+  "start": "0:15:41",
+  "end": "0:21:42",
+  "kind": "question_and_answer",
+  "label": "Mahasi's noting method versus Buddhaghosa on knowledge of fear",
+  "summary": "He traces the phenomenon to the Mahasi noting method that came to the West, arguing that Buddhaghosa's Visuddhimagga describes knowledge of the fearfulness of misperceived things, not the experience of fear itself, that Mahasi turned this into felt terror and disenchantment, and that the West then stretched it into months or years of depression and anxiety.",
+  "topics": [
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "Mahasi Sayadaw",
+   "Buddhaghosa",
+   "Visuddhimagga",
+   "knowledge of fear",
+   "disenchantment"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:21:42",
+  "end": "0:24:02",
+  "kind": "question_and_answer",
+  "label": "What really happens: a bucket of cold water",
+  "summary": "He says he never saw the popularized phenomenon in his own experience or in the traditions; what is real is the brief shock of having your view of the world turned upside down, like a bucket of cold water, with disenchantment that you are at once grateful for.",
+  "topics": [
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "shock of realization",
+   "disenchantment"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:24:02",
+  "end": "0:28:34",
+  "kind": "question_and_answer",
+  "label": "Why some get stuck: clinging to self; rolling up the mat",
+  "summary": "He explains that the more serious cases come from still clinging fiercely to self, with desire and aversion kicking in, because the practice has not, as the whole eightfold path would, progressively loosened that attachment, and he compares this with the 'rolling up the mat' stage among Mahasi practitioners in the East.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "attachment to self",
+   "Eightfold Path",
+   "rolling up the mat",
+   "desire and aversion",
+   "Mahasi Sayadaw"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:28:34",
+  "end": "0:33:24",
+  "kind": "question_and_answer",
+  "label": "The original dark night of John of the Cross",
+  "summary": "He describes the dark night in Christian mysticism as John of the Cross losing the felt presence of God the lover, a poignant search that leads to the realization of non-duality, illustrated by the footprints-in-the-sand parable and the writing of Bernadette Roberts.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "John of the Cross",
+   "Teresa of Avila",
+   "Bernadette Roberts",
+   "non-duality",
+   "Christian mysticism"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:33:24",
+  "end": "0:36:22",
+  "kind": "question_and_answer",
+  "label": "A side effect of meditation-only practice, not of the path",
+  "summary": "He says the modern dark night is nothing like John's and is a side effect of inadequate preparation, since it is an eightfold path and not a threefold one, and that Western students of every tradition want to skip everything except the meditation technique.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "Eightfold Path",
+   "Mahasi method",
+   "Western meditators"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:36:22",
+  "end": "0:43:31",
+  "kind": "question_and_answer",
+  "label": "Why following TMI's instructions avoids the dark night",
+  "summary": "Asked why TMI practitioners should fare differently, he says the book teaches from the start that you are not in control of your mind and can only form intentions, undermines the 'I' as doer and perceiver, and gives the mindful review to weaken desire and aversion, and he recounts writing it aware of the gaps in Western practice and of Willoughby Britton's own experience.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "The Mind Illuminated",
+   "intention",
+   "no-self",
+   "mindful review",
+   "Willoughby Britton"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:43:31",
+  "end": "0:48:39",
+  "kind": "question_and_answer",
+  "label": "Advice for someone already in a dark night",
+  "summary": "He advises getting grounded again with śamatha practice, getting psychological therapy for the past traumas that surface rather than working through it alone, and then going back to review how the mind works through the stages that any practice passes through, adding that far fewer people would experience it had they not been primed to.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "śamatha",
+   "psychological therapy",
+   "trauma",
+   "stability of attention"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "dark-night"
+  ]
+ },
+ {
+  "start": "0:48:39",
+  "end": "0:50:30",
+  "kind": "question_and_answer",
+  "label": "Real adverse effects: forewarned is forearmed",
+  "summary": "On the real adverse effects, he says that knowing the potential problems, where they come from and how the Buddha's system was set up to preclude them lets you apply the remedy, ideally from the first day on the cushion, though it is never too late.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "adverse effects of meditation"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:50:30",
+  "end": "0:52:50",
+  "kind": "question_and_answer",
+  "label": "A better term: the shock of realization",
+  "summary": "Asked for a better name, he rejects Shinzen Young's 'pit of the void' as also melodramatic and proposes 'the shock of realization', a bucket-of-cold-water shock that is intense but brief, as in the parables of leaping off a cliff from a tiger and finding you can fly.",
+  "topics": [
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "shock of realization",
+   "pit of the void",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:52:50",
+  "end": "0:55:38",
+  "kind": "question_and_answer",
+  "label": "One term for many different experiences",
+  "summary": "Another participant points out that 'dark night' is applied to several different, only partly overlapping phenomena, including the ñāṇas of the progress of insight, which he says is inevitable once it is made an essential part of the path, and Juno closes by saying people already suffering need to be disabused of the idea that they must go through it.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "progress of insight",
+   "ñāṇas"
+  ],
+  "confidence": "medium",
+  "note": "Most of this stretch is spoken by participants rather than by Culadasa.",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:55:38",
+  "end": "1:02:18",
+  "kind": "question_and_answer",
+  "label": "What adversity is normal: purifications and the shock of insight",
+  "summary": "Asked what difficulty a TMI practitioner should expect, he distinguishes purifications, which can be traumatic and prolonged but are all to the good and long precede insight, from the shock of insight, in which every assumption you lived by (self, separateness, control) is overturned, a shock that is quickly followed by relief if you arrive equipped to build a new understanding.",
+  "topics": [
+   "purification",
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "anattā",
+   "dukkha",
+   "emptiness",
+   "interconnectedness",
+   "shock of realization"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification",
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:02:18",
+  "end": "1:05:34",
+  "kind": "question_and_answer",
+  "label": "The scaffolding for new understanding: the whole eightfold path",
+  "summary": "Asked whether the scaffolding is conceptual, he says right understanding is conceptual and essential, that it must then change perception, intentions, speech, action and livelihood, and that practicing only effort, samādhi and sati without the other five parts of the path gets you into trouble.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "Eightfold Path",
+   "right understanding",
+   "right intention",
+   "metacognitive awareness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:05:34",
+  "end": "1:07:30",
+  "kind": "question_and_answer",
+  "label": "Four paths, each with its own shock",
+  "summary": "He says understanding deepens exponentially across the four paths and each brings a corresponding shock, but having been through it before you leap off the cliff without hesitation, like a hundredth parachute jump.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "four paths",
+   "stream entry"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "awakening"
+  ]
+ },
+ {
+  "start": "1:07:30",
+  "end": "1:08:56",
+  "kind": "teaching",
+  "label": "His concern about the harm the dark night idea does",
+  "summary": "He says he has long wanted to say these things, is concerned for the people suffering unnecessarily, and will try to speak out against the phenomenon, thanking Juno for the opportunity.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:56",
+  "end": "1:17:13",
+  "kind": "question_and_answer",
+  "label": "Daniel's question: after-death benefits of awakening",
+  "summary": "Reading Daniel's question and thought experiment of four isolated people, he says with certainty that awakening reduces suffering beyond the individual, that everything one does, says, thinks or feels affects everything else, and that each sotāpanna or arahant adds to the total awakened understanding in the universe and stood on the shoulders of all who realized it before.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "after death",
+   "interconnectedness",
+   "sotāpanna",
+   "arahant",
+   "dependent origination"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:17:13",
+  "end": "1:24:05",
+  "kind": "question_and_answer",
+  "label": "Mind and matter as one; the present contains the whole past",
+  "summary": "He argues that mind and physicality are two ways of looking at the same thing, that as the physical present contains the entire geological and biological past so each person's mental experience is a localized expression of all past mental experience, and that an inclination to seek deeper understanding puts you in resonance with everyone who has had it.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "interconnectedness",
+   "mind and matter",
+   "neural correlates of consciousness",
+   "resonance"
+  ],
+  "confidence": "medium",
+  "note": "Continues the answer to Daniel; the split is where he turns to the mental and physical universes.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:24:05",
+  "end": "1:28:19",
+  "kind": "question_and_answer",
+  "label": "Rahul: where to learn the rest of the eightfold path",
+  "summary": "Asked what a practitioner who has only followed TMI should do to understand the eightfold path, he points to the suttas, rich but hard to digest, and to teachers, who can only teach as far as they themselves have realized, so every explanation should be taken as relative and evolving.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Eightfold Path",
+   "suttas",
+   "right understanding",
+   "teachers"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:28:19",
+  "end": "1:32:20",
+  "kind": "question_and_answer",
+  "label": "Resonance with those who understood: the legacy of insight",
+  "summary": "He says the richest source is not texts or teachers but the sympathetic resonance your own practice brings with everyone who has understood before, and, returning to Daniel's question, that whatever understanding or insight you reach remains as a legacy for all who come after to draw on.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "sympathetic resonance",
+   "interconnectedness",
+   "Akashic records",
+   "legacy of awakening"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:32:20",
+  "end": "1:36:01",
+  "kind": "question_and_answer",
+  "label": "A participant's experience: TMI as a firm foundation",
+  "summary": "A participant describes returning to TMI repeatedly as a firm foundation, not being frightened by dark night talk because joy, tranquility and equanimity from stable attention protect against the shock, not rushing the stages, and knowing what to expect when purification returned around Stage Seven.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "The Mind Illuminated"
+  ],
+  "confidence": "medium",
+  "note": "This is a participant speaking, not Culadasa, and the captions are poor here.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:36:01",
+  "end": "1:39:48",
+  "kind": "teaching",
+  "label": "Why TMI carries guidance beyond meditation",
+  "summary": "He says he wrote The Mind Illuminated before the dark night became what it is, but knowing that meditation without the other parts of the eightfold path causes problems he included guidance throughout, for an audience used to the magical thinking that practice alone produces the result.",
+  "topics": [
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "The Mind Illuminated",
+   "Eightfold Path",
+   "right understanding"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:39:48",
+  "end": "1:41:30",
+  "kind": "teaching",
+  "label": "TMI becomes a book about insight and awakening; books to come",
+  "summary": "He says that by Stage Seven the book is really about insight and by Stage Nine about awakening, that he plans a Dharma book on right understanding and another on insight and the stages of awakening, and that TMI was out of date the moment it went to print yet will always be useful.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "The Mind Illuminated",
+   "planned books",
+   "right understanding",
+   "śamatha-vipassanā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:41:30",
+  "end": "1:42:04",
+  "kind": "housekeeping",
+  "label": "Closing and goodbyes",
+  "summary": "He asks whether anyone has anything else, wishes everyone well and says he will see them in two weeks.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

@@ -1,169 +1,338 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:17",
-    "kind": "housekeeping",
-    "label": "Greetings and where the catch-up questions resume",
-    "summary": "He greets the group and works out with the moderator which question was the last one answered at the previous session, so this one begins with Federico's.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:01:17",
-    "end": "0:12:26",
-    "kind": "question_and_answer",
-    "label": "Rigpa in Dzogchen: the clear light of the mind",
-    "summary": "Asked how he understands rigpa, he says consciousness is a special case of a universal process of information exchange between entities, and that rigpa, the clear light of the mind, is the direct recognition in deep meditation that there is only the knowing, without knower or known, and that this primordial awareness is universal rather than personal, a view he says some modern physics is converging on.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["rigpa", "Dzogchen", "clear light of the mind", "consciousness as information exchange", "Mahāmudrā"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:26",
-    "end": "0:24:57",
-    "kind": "question_and_answer",
-    "label": "How his model of Ultimate Reality came about",
-    "summary": "Asked how his training and sources led to his model of Ultimate Reality, he recounts being a seeker from fifteen through science, a Catholic seminary, psychedelics, Vedanta and Transcendental Meditation to Buddhism, and says he always gave primacy to experience and then synthesised it with neuroscience, the Pāli suttas and the Mahāyāna sūtras, in the eclectic spirit of his teachers' teacher Namgyal Rinpoche.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Ultimate Reality", "neuroscience", "Namgyal Rinpoche", "Mahāyāna sūtras", "Laṅkāvatāra Sūtra"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:24:57",
-    "end": "0:27:53",
-    "kind": "question_and_answer",
-    "label": "True wisdom is knowing that you don't know",
-    "summary": "He says the most important thing he learned is that true wisdom is knowing you don't know, that the fourth path is a beginning rather than an end, that the more you know the more you know you don't know, and that his models are only inferences about Ultimate Reality within the limits of his own mind and knowledge.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["wisdom", "models of Ultimate Reality", "four path model"],
-    "confidence": "medium",
-    "note": "The turn from how his understanding developed to the limits of knowing happens within one sentence, so the start could be placed a line earlier."
-  },
-  {
-    "start": "0:27:53",
-    "end": "0:30:32",
-    "kind": "question_and_answer",
-    "label": "Experiences interpreted as past lives",
-    "summary": "Going through the questioner's list, he says he has had experiences of others' thoughts, feelings and memories but that they are not past lives of one self like beads on a string; rather everything that ever existed still exists in the past and leaves its mark, and he accessed what he had resonance with, as when wiser minds seem to speak through him while teaching.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["past lives", "shared consciousness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:30:32",
-    "end": "0:31:53",
-    "kind": "question_and_answer",
-    "label": "Non-dualism: mind and matter are one stuff",
-    "summary": "He calls himself a non-dualist: there is no matter and no mind but one stuff from which all things arise and to which they return, experienced as mind from the inside and as matter from the outside.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["non-dualism", "mind and matter"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:31:53",
-    "end": "0:35:41",
-    "kind": "question_and_answer",
-    "label": "The unconditioned ground of being: Nirvana and suchness",
-    "summary": "He says Nirvana has been reified into a thing when the word means extinction, as of a candle flame, and that the Buddha spoke of several kinds, including the cessation of all mental formations and the cessation of craving and suffering; consciousness always arises and passes with its object, and of the names for the unconditioned ground he prefers suchness, as in Tathāgata.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Nirvana", "suchness", "Tathāgata", "cessation", "emptiness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:35:41",
-    "end": "0:39:32",
-    "kind": "question_and_answer",
-    "label": "Love as the direction of the universe",
-    "summary": "Returning to universal information exchange, he traces the universe from radiant energy to particles, atoms, molecules and the most communal of species, and says love, like consciousness and awareness, is the familiar expression of a universal phenomenon, so the direction of the universe can be described as increasing love.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["love", "information exchange", "history of the universe"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:39:32",
-    "end": "0:48:41",
-    "kind": "question_and_answer",
-    "label": "Why no reincarnation: rebirth of the illusion of self",
-    "summary": "Asked the source of his view that there is no reincarnation, he says he realised repeatedly that there is nothing there to be reincarnated and that the Buddha taught no self and used rebirth for the mind's construct of self; what continues are the qualities of wisdom and ignorance as pools in the whole that new minds resonate with, more like genetic information passed to many children than a person reborn.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["reincarnation", "rebirth", "anattā", "no self", "Sāti the fisherman's son"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:41",
-    "end": "0:55:10",
-    "kind": "question_and_answer",
-    "label": "Nihilism, depression and feelings of meaninglessness",
-    "summary": "To someone whose nihilistic views bring depression and thoughts of taking their own life, he says both nihilism and depression are self-centred and the most powerful way out is to get out of yourself: serve others, reduce suffering and create joy, turn love and compassion to nature if people are too hard, and discover the meaning that is already there, alongside the therapy being sought.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["nihilism", "depression", "meaninglessness", "service to others", "compassion"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:55:10",
-    "end": "1:00:34",
-    "kind": "question_and_answer",
-    "label": "Faint breath sensations at the nose; using the abdomen",
-    "summary": "To a meditator who can feel the breath at the nostrils for only part of the exhale, he says that is promising and there is nothing wrong with using the sensations, rather than the concept of movement, at the abdomen; people habitually filter out sensations at the nose, and sensitivity there will probably come later, for instance when returning to the nose after the body scanning of Stages Five and Six.",
-    "topics": [],
-    "stages": [1],
-    "subjects": ["breath at the nose", "breath at the abdomen", "meditation object", "body scanning", "sensations versus concepts"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:00:34",
-    "end": "1:06:42",
-    "kind": "question_and_answer",
-    "label": "Mind no longer reacting with desire and aversion",
-    "summary": "To someone who finds, after insights on retreat, that the mind no longer reacts with desire and aversion and feels strange about it, he explains the Buddha's distinction between pain and mind-made suffering and the simile of the second arrow, defines craving as resistance to what is, wanting things to be different than they are, and encourages investigating the experience and continuing to practise.",
-    "topics": ["craving", "pain"],
-    "stages": [],
-    "subjects": ["dukkha", "second arrow", "desire and aversion", "resistance to what is"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:06:42",
-    "end": "1:07:46",
-    "kind": "housekeeping",
-    "label": "Listed questions finished; invitation to ask more",
-    "summary": "He reads out a stray chat message, notes that the listed questions are finished in good time and invites feedback or further questions, and the moderator mentions some left over from the previous Q&A.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "1:07:46",
-    "end": "1:15:12",
-    "kind": "question_and_answer",
-    "label": "Gratitude and the mandala prayer",
-    "summary": "Asked to speak about gratitude after a Thanksgiving meditation, he calls it wonderfully powerful and goes line by line through the mandala prayer he used as a blessing, widening its imagery from the earth to the planet's variety to the universe, and says that seeing beyond what is wrong to the wonder of what is, while wishing all beings free of suffering, is a deeply spiritual act.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["gratitude", "mandala prayer", "appreciation", "suchness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:15:12",
-    "end": "1:16:18",
-    "kind": "housekeeping",
-    "label": "No questions left; closing and next week's Q&A",
-    "summary": "After goodbyes with the questioner, the moderator says the only two questions left have already been answered elsewhere, so they call the catch-up done and he says he hopes to see everyone next week for the November Q&A.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "The turn to looking for older questions begins in the last two words of the 1:15:12 line, so this chapter opens with the questioner's closing thanks."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:17",
+  "kind": "housekeeping",
+  "label": "Greetings and where the catch-up questions resume",
+  "summary": "He greets the group and works out with the moderator which question was the last one answered at the previous session, so this one begins with Federico's.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:01:17",
+  "end": "0:12:26",
+  "kind": "question_and_answer",
+  "label": "Rigpa in Dzogchen: the clear light of the mind",
+  "summary": "Asked how he understands rigpa, he says consciousness is a special case of a universal process of information exchange between entities, and that rigpa, the clear light of the mind, is the direct recognition in deep meditation that there is only the knowing, without knower or known, and that this primordial awareness is universal rather than personal, a view he says some modern physics is converging on.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "rigpa",
+   "Dzogchen",
+   "clear light of the mind",
+   "consciousness as information exchange",
+   "Mahāmudrā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:26",
+  "end": "0:24:57",
+  "kind": "question_and_answer",
+  "label": "How his model of Ultimate Reality came about",
+  "summary": "Asked how his training and sources led to his model of Ultimate Reality, he recounts being a seeker from fifteen through science, a Catholic seminary, psychedelics, Vedanta and Transcendental Meditation to Buddhism, and says he always gave primacy to experience and then synthesised it with neuroscience, the Pāli suttas and the Mahāyāna sūtras, in the eclectic spirit of his teachers' teacher Namgyal Rinpoche.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Ultimate Reality",
+   "neuroscience",
+   "Namgyal Rinpoche",
+   "Mahāyāna sūtras",
+   "Laṅkāvatāra Sūtra"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:24:57",
+  "end": "0:27:53",
+  "kind": "question_and_answer",
+  "label": "True wisdom is knowing that you don't know",
+  "summary": "He says the most important thing he learned is that true wisdom is knowing you don't know, that the fourth path is a beginning rather than an end, that the more you know the more you know you don't know, and that his models are only inferences about Ultimate Reality within the limits of his own mind and knowledge.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "wisdom",
+   "models of Ultimate Reality",
+   "four path model"
+  ],
+  "confidence": "medium",
+  "note": "The turn from how his understanding developed to the limits of knowing happens within one sentence, so the start could be placed a line earlier.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:27:53",
+  "end": "0:30:32",
+  "kind": "question_and_answer",
+  "label": "Experiences interpreted as past lives",
+  "summary": "Going through the questioner's list, he says he has had experiences of others' thoughts, feelings and memories but that they are not past lives of one self like beads on a string; rather everything that ever existed still exists in the past and leaves its mark, and he accessed what he had resonance with, as when wiser minds seem to speak through him while teaching.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "past lives",
+   "shared consciousness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:30:32",
+  "end": "0:31:53",
+  "kind": "question_and_answer",
+  "label": "Non-dualism: mind and matter are one stuff",
+  "summary": "He calls himself a non-dualist: there is no matter and no mind but one stuff from which all things arise and to which they return, experienced as mind from the inside and as matter from the outside.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "non-dualism",
+   "mind and matter"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:31:53",
+  "end": "0:35:41",
+  "kind": "question_and_answer",
+  "label": "The unconditioned ground of being: Nirvana and suchness",
+  "summary": "He says Nirvana has been reified into a thing when the word means extinction, as of a candle flame, and that the Buddha spoke of several kinds, including the cessation of all mental formations and the cessation of craving and suffering; consciousness always arises and passes with its object, and of the names for the unconditioned ground he prefers suchness, as in Tathāgata.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Nirvana",
+   "suchness",
+   "Tathāgata",
+   "cessation",
+   "emptiness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:35:41",
+  "end": "0:39:32",
+  "kind": "question_and_answer",
+  "label": "Love as the direction of the universe",
+  "summary": "Returning to universal information exchange, he traces the universe from radiant energy to particles, atoms, molecules and the most communal of species, and says love, like consciousness and awareness, is the familiar expression of a universal phenomenon, so the direction of the universe can be described as increasing love.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "love",
+   "information exchange",
+   "history of the universe"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:39:32",
+  "end": "0:48:41",
+  "kind": "question_and_answer",
+  "label": "Why no reincarnation: rebirth of the illusion of self",
+  "summary": "Asked the source of his view that there is no reincarnation, he says he realised repeatedly that there is nothing there to be reincarnated and that the Buddha taught no self and used rebirth for the mind's construct of self; what continues are the qualities of wisdom and ignorance as pools in the whole that new minds resonate with, more like genetic information passed to many children than a person reborn.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "reincarnation",
+   "rebirth",
+   "anattā",
+   "no self",
+   "Sāti the fisherman's son"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:41",
+  "end": "0:55:10",
+  "kind": "question_and_answer",
+  "label": "Nihilism, depression and feelings of meaninglessness",
+  "summary": "To someone whose nihilistic views bring depression and thoughts of taking their own life, he says both nihilism and depression are self-centred and the most powerful way out is to get out of yourself: serve others, reduce suffering and create joy, turn love and compassion to nature if people are too hard, and discover the meaning that is already there, alongside the therapy being sought.",
+  "topics": [
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "nihilism",
+   "depression",
+   "meaninglessness",
+   "service to others",
+   "compassion"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:55:10",
+  "end": "1:00:34",
+  "kind": "question_and_answer",
+  "label": "Faint breath sensations at the nose; using the abdomen",
+  "summary": "To a meditator who can feel the breath at the nostrils for only part of the exhale, he says that is promising and there is nothing wrong with using the sensations, rather than the concept of movement, at the abdomen; people habitually filter out sensations at the nose, and sensitivity there will probably come later, for instance when returning to the nose after the body scanning of Stages Five and Six.",
+  "topics": [],
+  "stages": [
+   1
+  ],
+  "subjects": [
+   "breath at the nose",
+   "breath at the abdomen",
+   "meditation object",
+   "body scanning",
+   "sensations versus concepts"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   1
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:00:34",
+  "end": "1:06:42",
+  "kind": "question_and_answer",
+  "label": "Mind no longer reacting with desire and aversion",
+  "summary": "To someone who finds, after insights on retreat, that the mind no longer reacts with desire and aversion and feels strange about it, he explains the Buddha's distinction between pain and mind-made suffering and the simile of the second arrow, defines craving as resistance to what is, wanting things to be different than they are, and encourages investigating the experience and continuing to practise.",
+  "topics": [
+   "craving",
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "dukkha",
+   "second arrow",
+   "desire and aversion",
+   "resistance to what is"
+  ],
+  "confidence": "high",
+  "main": [
+   "craving"
+  ],
+  "main_one": [
+   "pain"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "craving"
+  ],
+  "entry_one": [
+   "pain"
+  ]
+ },
+ {
+  "start": "1:06:42",
+  "end": "1:07:46",
+  "kind": "housekeeping",
+  "label": "Listed questions finished; invitation to ask more",
+  "summary": "He reads out a stray chat message, notes that the listed questions are finished in good time and invites feedback or further questions, and the moderator mentions some left over from the previous Q&A.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:07:46",
+  "end": "1:15:12",
+  "kind": "question_and_answer",
+  "label": "Gratitude and the mandala prayer",
+  "summary": "Asked to speak about gratitude after a Thanksgiving meditation, he calls it wonderfully powerful and goes line by line through the mandala prayer he used as a blessing, widening its imagery from the earth to the planet's variety to the universe, and says that seeing beyond what is wrong to the wonder of what is, while wishing all beings free of suffering, is a deeply spiritual act.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "gratitude",
+   "mandala prayer",
+   "appreciation",
+   "suchness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:15:12",
+  "end": "1:16:18",
+  "kind": "housekeeping",
+  "label": "No questions left; closing and next week's Q&A",
+  "summary": "After goodbyes with the questioner, the moderator says the only two questions left have already been answered elsewhere, so they call the catch-up done and he says he hopes to see everyone next week for the November Q&A.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "The turn to looking for older questions begins in the last two words of the 1:15:12 line, so this chapter opens with the questioner's closing thanks.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

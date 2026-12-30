@@ -1,47 +1,108 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:15",
-    "kind": "teaching",
-    "label": "Understanding emptiness intellectually lessens attachment and builds equanimity",
-    "summary": "Even a conceptual understanding of the emptiness of things and of self makes you less driven by desire and aversion, and less attachment and more equanimity feed each other.",
-    "topics": ["equanimity"],
-    "stages": [],
-    "subjects": ["emptiness", "attachment", "non-self"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:01:15",
-    "end": "0:04:49",
-    "kind": "question_and_answer",
-    "label": "Can you define equanimity?",
-    "summary": "Equanimity is non-reactivity to the pleasant, unpleasant or neutral feeling of experience: non-desire, non-aversion and acceptance of what is, without losing the ability to see what could be changed, and it deepens with insight into the three characteristics.",
-    "topics": ["equanimity"],
-    "stages": [],
-    "subjects": ["non-reactivity", "desire and aversion", "feeling tone", "acceptance", "three characteristics"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:04:49",
-    "end": "0:05:41",
-    "kind": "question_and_answer",
-    "label": "The role of the mind: penetrating its own illusions",
-    "summary": "The same mind that creates the illusions can penetrate them and, at least briefly, stop creating them so that things are seen as they are, which is why we train it in meditation and exercise it in wisdom.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["illusion", "wisdom", "mind training"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:05:41",
-    "end": "0:07:46",
-    "kind": "question_and_answer",
-    "label": "Virtue and the perfections recondition the mind",
-    "summary": "Because what the mind does in any moment results from past conditioning, practising virtue (non-harming, restraint in speech, sexual conduct and taking what is not ours) changes how the mind functions so it is less compulsively controlled by desire and aversion.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["virtue", "perfections", "conditioning", "right speech", "desire and aversion"],
-    "confidence": "medium",
-    "note": "This continues the answer on the role of the mind; the turn to conditioning and virtue is at 0:05:41."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:15",
+  "kind": "teaching",
+  "label": "Understanding emptiness intellectually lessens attachment and builds equanimity",
+  "summary": "Even a conceptual understanding of the emptiness of things and of self makes you less driven by desire and aversion, and less attachment and more equanimity feed each other.",
+  "topics": [
+   "insight",
+   "equanimity"
+  ],
+  "stages": [],
+  "subjects": [
+   "emptiness",
+   "attachment",
+   "non-self"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "insight",
+   "equanimity"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:01:15",
+  "end": "0:04:49",
+  "kind": "question_and_answer",
+  "label": "Can you define equanimity?",
+  "summary": "Equanimity is non-reactivity to the pleasant, unpleasant or neutral feeling of experience: non-desire, non-aversion and acceptance of what is, without losing the ability to see what could be changed, and it deepens with insight into the three characteristics.",
+  "topics": [
+   "equanimity",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "non-reactivity",
+   "desire and aversion",
+   "feeling tone",
+   "acceptance",
+   "three characteristics"
+  ],
+  "confidence": "high",
+  "main": [
+   "equanimity"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "equanimity"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:04:49",
+  "end": "0:05:41",
+  "kind": "question_and_answer",
+  "label": "The role of the mind: penetrating its own illusions",
+  "summary": "The same mind that creates the illusions can penetrate them and, at least briefly, stop creating them so that things are seen as they are, which is why we train it in meditation and exercise it in wisdom.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "illusion",
+   "wisdom",
+   "mind training"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:41",
+  "end": "0:07:46",
+  "kind": "question_and_answer",
+  "label": "Virtue and the perfections recondition the mind",
+  "summary": "Because what the mind does in any moment results from past conditioning, practising virtue (non-harming, restraint in speech, sexual conduct and taking what is not ours) changes how the mind functions so it is less compulsively controlled by desire and aversion.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "virtue",
+   "perfections",
+   "conditioning",
+   "right speech",
+   "desire and aversion"
+  ],
+  "confidence": "medium",
+  "note": "This continues the answer on the role of the mind; the turn to conditioning and virtue is at 0:05:41.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

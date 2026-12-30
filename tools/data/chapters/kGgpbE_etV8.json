@@ -1,195 +1,447 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:05:34",
-    "kind": "question_and_answer",
-    "label": "Shinzen Young's claim: one day of enlightened living",
-    "summary": "After a brief greeting he agrees with Shinzen Young that one day of awakened living beats twenty years of worldly success, adding that he would only want the years in order to keep doing the work of awakening, and that an unawakened mind cannot really imagine the difference.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["Shinzen Young", "value of enlightenment", "motivation to meditate", "worldly success"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:05:34",
-    "end": "0:13:16",
-    "kind": "question_and_answer",
-    "label": "Racing heart and dissolving senses after jhāna: see a doctor",
-    "summary": "To a written report of dissolving senses, spinning, a pounding heart and days of palpitations after a long jhāna, he says this is not normal and not unassimilated insight, describes it as sounding like hypoxia from an apnea event, and urges seeing a cardiologist and a primary care physician.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["heart palpitations", "sleep apnea", "hypoxia and hypercapnia", "medical advice"],
-    "confidence": "high",
-    "note": "The start includes about half a minute of checking whether the questioner is present before the question is read."
-  },
-  {
-    "start": "0:13:16",
-    "end": "0:22:57",
-    "kind": "question_and_answer",
-    "label": "Facial tension and pain from striving in meditation",
-    "summary": "For a meditator whose face tightens painfully whenever attention becomes exclusive, he identifies disguised efforting and striving as the cause and advises starting again from Stage Two in a relaxed way, only holding the intention to follow the instructions, watching for tension and looking for joy; the questioner also describes a lifelong neurological condition that meditation seems to be helping.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["striving", "muscle tension", "intention", "relaxation", "retained primitive reflexes"],
-    "confidence": "medium",
-    "note": "The words about being glad someone liked the retreat (0:22:37-0:22:57) may already be addressed to the next questioner."
-  },
-  {
-    "start": "0:22:57",
-    "end": "0:30:37",
-    "kind": "question_and_answer",
-    "label": "Chanting and mantras as an adjunct to meditation",
-    "summary": "He says chanting is a good adjunct that can give glimpses of no-self and interconnectedness, as in flow states, but should not replace meditation time, because the aim is a permanent shift in perception through insight and not temporary states.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["chanting", "mantra", "no-self", "interconnectedness", "flow states"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:30:37",
-    "end": "0:38:57",
-    "kind": "question_and_answer",
-    "label": "Surrender, acceptance and letting go across the stages",
-    "summary": "He treats surrender, acceptance, letting go and non-resistance as one family of terms for a non-doing, important from the earliest stages onward, and says surrender in particular means giving up the sense of being an agent, which matters most where insight confronts clinging to self.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["surrender", "acceptance", "letting go", "non-doing", "sense of agency"],
-    "confidence": "medium",
-    "note": "Starts with about thirty seconds of a show of hands before the question is read at 0:31:08."
-  },
-  {
-    "start": "0:38:57",
-    "end": "0:43:25",
-    "kind": "question_and_answer",
-    "label": "Surrendering to pleasant and unpleasant experiences alike",
-    "summary": "He says surrendering to unpleasant experience removes the mind-made suffering of resistance, the second arrow, while surrendering to pleasant experience lets it be enjoyed fully without the craving and clinging that mute it.",
-    "topics": ["craving", "pain"],
-    "stages": [],
-    "subjects": ["surrender", "second arrow", "second noble truth", "dukkha", "clinging"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:43:25",
-    "end": "0:48:49",
-    "kind": "question_and_answer",
-    "label": "Taking refuge as surrender to a greater power",
-    "summary": "On a follow-up about refuge in the Buddha, Dhamma and Sangha, he likens it to the twelve-step surrender to a higher power: trusting that people have awakened by their own efforts, that the method works, and that community and spiritual friends strengthen faith and confidence.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["taking refuge", "Buddha, Dhamma and Sangha", "twelve-step programs", "faith", "kalyāṇamitta"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:49",
-    "end": "0:52:34",
-    "kind": "question_and_answer",
-    "label": "Stage Five body scan: is the abdomen step needed?",
-    "summary": "He says going straight from the nostrils into the body scan is not a problem; the abdomen, chest and upper arms only serve to keep the breath cycle in awareness and to ease into finding breath sensations in unfamiliar places.",
-    "topics": [],
-    "stages": [5],
-    "subjects": ["body scan", "breath sensations", "abdomen"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:52:34",
-    "end": "0:59:23",
-    "kind": "question_and_answer",
-    "label": "How insight changes personality, tastes and relationships",
-    "summary": "He says insight and stream entry bring shifts in personality and preferences: unwholesome reactions fall away, sometimes abruptly and sometimes gradually, harmless quirks tend to become exaggerated, and values, pastimes and what one shares with friends change.",
-    "topics": ["insight", "awakening"],
-    "stages": [],
-    "subjects": ["personality", "stream entry", "Bill Hamilton", "Ken Wilber", "relationships"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:59:23",
-    "end": "1:03:20",
-    "kind": "question_and_answer",
-    "label": "Resistance to insight, unpurified trauma and the dark night",
-    "summary": "Asked to explain his earlier remark, he says parts of the mind system resisting insight usually show as a vague, short-lived anxiety, but when past traumas and inner conflicts have not been purified they are triggered together as insight is assimilated, which is what people call the dark night.",
-    "topics": ["dark-night", "purification", "insight"],
-    "stages": [],
-    "subjects": ["sub-minds", "trauma", "resistance to insight", "St John of the Cross"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:03:20",
-    "end": "1:09:07",
-    "kind": "question_and_answer",
-    "label": "Insight experiences versus matured insight; cessation",
-    "summary": "He distinguishes a temporary insight experience, however powerful, from the matured and integrated insight that is a permanent and unmistakable shift, and warns that a cessation is neither proof of stream entry nor required for it.",
-    "topics": ["insight", "awakening"],
-    "stages": [],
-    "subjects": ["insight experiences", "stream entry", "cessation", "path attainment", "pure consciousness experience"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:09:07",
-    "end": "1:17:25",
-    "kind": "question_and_answer",
-    "label": "Does formal meditation matter less after stream entry?",
-    "summary": "He corrects a misreading of his teaching on returning to the world, says formal practice remains very important for the higher paths, recounts how his own practice lapsed in the afterglow of stream entry until suffering became evident again, and recommends the practices of The Mind Illuminated for the capacities still needed.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["stream entry", "formal meditation", "return to the marketplace", "higher paths", "shamanism"],
-    "confidence": "medium",
-    "note": "Starts with a few seconds of looking for the question; the written question is read from the end of the 1:09:20 line."
-  },
-  {
-    "start": "1:17:25",
-    "end": "1:18:35",
-    "kind": "question_and_answer",
-    "label": "Ketogenic diet, fasting and the ability to meditate",
-    "summary": "He says the ketogenic diet he follows as part of his own medical treatment noticeably raises mental energy, which helps meditation, and suggests giving it a try.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["ketogenic diet", "intermittent fasting", "mental energy"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:18:35",
-    "end": "1:22:20",
-    "kind": "question_and_answer",
-    "label": "Lost motivation for sitting practice after insights",
-    "summary": "To a meditator whose insights have eased suffering but who has lost motivation to sit, he says the benefits come from the practice and recommends developing metacognitive introspective awareness, sati-sampajañña, along with samādhi and vipassanā, to see that connection and deepen the insights.",
-    "topics": ["metacognition"],
-    "stages": [],
-    "subjects": ["motivation to meditate", "sati-sampajañña", "samādhi", "vipassanā"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:22:20",
-    "end": "1:29:32",
-    "kind": "question_and_answer",
-    "label": "The Buddha on sensual pleasures and pīti and sukha",
-    "summary": "Working through a Majjhima Nikāya passage in the same question, he explains that even a stream enterer can be drawn back to sensual pleasures until they know the joy and happiness the mind generates from within, pīti and sukha, and the tranquility and equanimity beyond, and he encourages open awareness in daily life, finding pleasure in it, and working for the jhānas.",
-    "topics": ["piti", "craving"],
-    "stages": [],
-    "subjects": ["sensual pleasures", "Majjhima Nikāya", "sukha", "noble disciple", "open awareness"],
-    "confidence": "medium",
-    "note": "Same written question as the previous chapter; the split is where he turns to the sutta passage quoted in it."
-  },
-  {
-    "start": "1:29:32",
-    "end": "1:31:41",
-    "kind": "question_and_answer",
-    "label": "What if every being stopped clinging at once?",
-    "summary": "After noting one question held over for next time, he muses that if everyone were suddenly enlightened the craving-driven economy would collapse into confusion, and that compassionate people would then sort things out into a better society.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["clinging", "consumerism", "compassion", "society"],
-    "confidence": "medium",
-    "note": "The question itself is read from the end of the 1:29:42 line; the first seconds are about the questions not reached."
-  },
-  {
-    "start": "1:31:41",
-    "end": "1:32:41",
-    "kind": "housekeeping",
-    "label": "Closing remarks, next session and a blessing",
-    "summary": "He thanks everyone, says the one remaining question will be taken at the start of the next session, and closes with a wish that all be well, happy and free from suffering.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:05:34",
+  "kind": "question_and_answer",
+  "label": "Shinzen Young's claim: one day of enlightened living",
+  "summary": "After a brief greeting he agrees with Shinzen Young that one day of awakened living beats twenty years of worldly success, adding that he would only want the years in order to keep doing the work of awakening, and that an unawakened mind cannot really imagine the difference.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "Shinzen Young",
+   "value of enlightenment",
+   "motivation to meditate",
+   "worldly success"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:34",
+  "end": "0:13:16",
+  "kind": "question_and_answer",
+  "label": "Racing heart and dissolving senses after jhāna: see a doctor",
+  "summary": "To a written report of dissolving senses, spinning, a pounding heart and days of palpitations after a long jhāna, he says this is not normal and not unassimilated insight, describes it as sounding like hypoxia from an apnea event, and urges seeing a cardiologist and a primary care physician.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "heart palpitations",
+   "sleep apnea",
+   "hypoxia and hypercapnia",
+   "medical advice"
+  ],
+  "confidence": "high",
+  "note": "The start includes about half a minute of checking whether the questioner is present before the question is read.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:13:16",
+  "end": "0:22:57",
+  "kind": "question_and_answer",
+  "label": "Facial tension and pain from striving in meditation",
+  "summary": "For a meditator whose face tightens painfully whenever attention becomes exclusive, he identifies disguised efforting and striving as the cause and advises starting again from Stage Two in a relaxed way, only holding the intention to follow the instructions, watching for tension and looking for joy; the questioner also describes a lifelong neurological condition that meditation seems to be helping.",
+  "topics": [
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "striving",
+   "muscle tension",
+   "intention",
+   "relaxation",
+   "retained primitive reflexes"
+  ],
+  "confidence": "medium",
+  "note": "The words about being glad someone liked the retreat (0:22:37-0:22:57) may already be addressed to the next questioner.",
+  "main": [],
+  "main_one": [
+   "pain"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:22:57",
+  "end": "0:30:37",
+  "kind": "question_and_answer",
+  "label": "Chanting and mantras as an adjunct to meditation",
+  "summary": "He says chanting is a good adjunct that can give glimpses of no-self and interconnectedness, as in flow states, but should not replace meditation time, because the aim is a permanent shift in perception through insight and not temporary states.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "chanting",
+   "mantra",
+   "no-self",
+   "interconnectedness",
+   "flow states"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:30:37",
+  "end": "0:38:57",
+  "kind": "question_and_answer",
+  "label": "Surrender, acceptance and letting go across the stages",
+  "summary": "He treats surrender, acceptance, letting go and non-resistance as one family of terms for a non-doing, important from the earliest stages onward, and says surrender in particular means giving up the sense of being an agent, which matters most where insight confronts clinging to self.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "surrender",
+   "acceptance",
+   "letting go",
+   "non-doing",
+   "sense of agency"
+  ],
+  "confidence": "medium",
+  "note": "Starts with about thirty seconds of a show of hands before the question is read at 0:31:08.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:38:57",
+  "end": "0:43:25",
+  "kind": "question_and_answer",
+  "label": "Surrendering to pleasant and unpleasant experiences alike",
+  "summary": "He says surrendering to unpleasant experience removes the mind-made suffering of resistance, the second arrow, while surrendering to pleasant experience lets it be enjoyed fully without the craving and clinging that mute it.",
+  "topics": [
+   "craving",
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "surrender",
+   "second arrow",
+   "second noble truth",
+   "dukkha",
+   "clinging"
+  ],
+  "confidence": "high",
+  "main": [
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "craving"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:43:25",
+  "end": "0:48:49",
+  "kind": "question_and_answer",
+  "label": "Taking refuge as surrender to a greater power",
+  "summary": "On a follow-up about refuge in the Buddha, Dhamma and Sangha, he likens it to the twelve-step surrender to a higher power: trusting that people have awakened by their own efforts, that the method works, and that community and spiritual friends strengthen faith and confidence.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "taking refuge",
+   "Buddha, Dhamma and Sangha",
+   "twelve-step programs",
+   "faith",
+   "kalyāṇamitta"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:49",
+  "end": "0:52:34",
+  "kind": "question_and_answer",
+  "label": "Stage Five body scan: is the abdomen step needed?",
+  "summary": "He says going straight from the nostrils into the body scan is not a problem; the abdomen, chest and upper arms only serve to keep the breath cycle in awareness and to ease into finding breath sensations in unfamiliar places.",
+  "topics": [],
+  "stages": [
+   5
+  ],
+  "subjects": [
+   "body scan",
+   "breath sensations",
+   "abdomen"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   5
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:52:34",
+  "end": "0:59:23",
+  "kind": "question_and_answer",
+  "label": "How insight changes personality, tastes and relationships",
+  "summary": "He says insight and stream entry bring shifts in personality and preferences: unwholesome reactions fall away, sometimes abruptly and sometimes gradually, harmless quirks tend to become exaggerated, and values, pastimes and what one shares with friends change.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "personality",
+   "stream entry",
+   "Bill Hamilton",
+   "Ken Wilber",
+   "relationships"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:59:23",
+  "end": "1:03:20",
+  "kind": "question_and_answer",
+  "label": "Resistance to insight, unpurified trauma and the dark night",
+  "summary": "Asked to explain his earlier remark, he says parts of the mind system resisting insight usually show as a vague, short-lived anxiety, but when past traumas and inner conflicts have not been purified they are triggered together as insight is assimilated, which is what people call the dark night.",
+  "topics": [
+   "purification",
+   "insight",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "sub-minds",
+   "trauma",
+   "resistance to insight",
+   "St John of the Cross"
+  ],
+  "confidence": "high",
+  "main": [
+   "dark-night"
+  ],
+  "main_one": [
+   "purification"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "dark-night"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:20",
+  "end": "1:09:07",
+  "kind": "question_and_answer",
+  "label": "Insight experiences versus matured insight; cessation",
+  "summary": "He distinguishes a temporary insight experience, however powerful, from the matured and integrated insight that is a permanent and unmistakable shift, and warns that a cessation is neither proof of stream entry nor required for it.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "insight experiences",
+   "stream entry",
+   "cessation",
+   "path attainment",
+   "pure consciousness experience"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "insight"
+  ]
+ },
+ {
+  "start": "1:09:07",
+  "end": "1:17:25",
+  "kind": "question_and_answer",
+  "label": "Does formal meditation matter less after stream entry?",
+  "summary": "He corrects a misreading of his teaching on returning to the world, says formal practice remains very important for the higher paths, recounts how his own practice lapsed in the afterglow of stream entry until suffering became evident again, and recommends the practices of The Mind Illuminated for the capacities still needed.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "stream entry",
+   "formal meditation",
+   "return to the marketplace",
+   "higher paths",
+   "shamanism"
+  ],
+  "confidence": "medium",
+  "note": "Starts with a few seconds of looking for the question; the written question is read from the end of the 1:09:20 line.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:17:25",
+  "end": "1:18:35",
+  "kind": "question_and_answer",
+  "label": "Ketogenic diet, fasting and the ability to meditate",
+  "summary": "He says the ketogenic diet he follows as part of his own medical treatment noticeably raises mental energy, which helps meditation, and suggests giving it a try.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "ketogenic diet",
+   "intermittent fasting",
+   "mental energy"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:18:35",
+  "end": "1:22:20",
+  "kind": "question_and_answer",
+  "label": "Lost motivation for sitting practice after insights",
+  "summary": "To a meditator whose insights have eased suffering but who has lost motivation to sit, he says the benefits come from the practice and recommends developing metacognitive introspective awareness, sati-sampajañña, along with samādhi and vipassanā, to see that connection and deepen the insights.",
+  "topics": [
+   "metacognition",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "motivation to meditate",
+   "sati-sampajañña",
+   "samādhi",
+   "vipassanā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:22:20",
+  "end": "1:29:32",
+  "kind": "question_and_answer",
+  "label": "The Buddha on sensual pleasures and pīti and sukha",
+  "summary": "Working through a Majjhima Nikāya passage in the same question, he explains that even a stream enterer can be drawn back to sensual pleasures until they know the joy and happiness the mind generates from within, pīti and sukha, and the tranquility and equanimity beyond, and he encourages open awareness in daily life, finding pleasure in it, and working for the jhānas.",
+  "topics": [
+   "piti",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "sensual pleasures",
+   "Majjhima Nikāya",
+   "sukha",
+   "noble disciple",
+   "open awareness"
+  ],
+  "confidence": "medium",
+  "note": "Same written question as the previous chapter; the split is where he turns to the sutta passage quoted in it.",
+  "main": [
+   "piti"
+  ],
+  "main_one": [
+   "craving"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:29:32",
+  "end": "1:31:41",
+  "kind": "question_and_answer",
+  "label": "What if every being stopped clinging at once?",
+  "summary": "After noting one question held over for next time, he muses that if everyone were suddenly enlightened the craving-driven economy would collapse into confusion, and that compassionate people would then sort things out into a better society.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "clinging",
+   "consumerism",
+   "compassion",
+   "society"
+  ],
+  "confidence": "medium",
+  "note": "The question itself is read from the end of the 1:29:42 line; the first seconds are about the questions not reached.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:31:41",
+  "end": "1:32:41",
+  "kind": "housekeeping",
+  "label": "Closing remarks, next session and a blessing",
+  "summary": "He thanks everyone, says the one remaining question will be taken at the start of the next session, and closes with a wish that all be well, happy and free from suffering.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

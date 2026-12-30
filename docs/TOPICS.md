@@ -30,7 +30,7 @@ python3 tools/build_redesign.py 2
   - the audio titles and descriptions;
   - the book index, which gives the pages for the matching book term (2015 first edition).
 - **Counting.** In a video, mentions less than 25 seconds apart are one moment. Rows are listed most mentions first.
-- **The video to start with** (from 29 Dec 2026). Chosen from the chapters, as set out in `docs/CHAPTERS.md`: the stretch on
+- **The video to start with** (from 29 Dec 2026). Chosen from the chapters (three readings from 30 Dec 2026), as set out in `docs/CHAPTERS.md`: the stretch on
   the topic where he names it in the most minutes, with two other places to start. The first rule, still used if a
   topic has no chapter: if a talk's title names the topic and the talk mentions it at least five times, it is that talk (most mentions first). Otherwise it is the video or AMA recording with the most mentions, every one counted, within any ten minutes. It starts ten seconds before them, and the page says the choice is provisional.
 - **The book.** The pages of every book index term that matches the topic, together, numbered pages only (not the contents).

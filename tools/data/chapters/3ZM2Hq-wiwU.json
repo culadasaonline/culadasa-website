@@ -1,245 +1,551 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:07:19",
-    "kind": "housekeeping",
-    "label": "Greetings, sound check and plan for the session",
-    "summary": "He greets the people joining, checks the sound, waits for others and explains that he will work through the questions left over from last time in the order he has them.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:07:19",
-    "end": "0:19:01",
-    "kind": "question_and_answer",
-    "label": "Why people get stuck between second and third path",
-    "summary": "Using the image of hikers crossing a trackless desert from a landmark, he says many who claim second path are either not really there or lack the compass of powerful metacognitive introspective awareness, and that the pragmatic Dharma movement tends to mistake states for the traits that define a path.",
-    "topics": ["awakening", "metacognition"],
-    "stages": [],
-    "subjects": ["second path", "third path", "metacognitive introspective awareness", "state versus trait", "pragmatic Dharma"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:19:01",
-    "end": "0:27:33",
-    "kind": "question_and_answer",
-    "label": "Mind and brain: the non-dual view",
-    "summary": "Asked about his Scientific American statement that mind is the brain experienced from the inside, he explains that he is a non-dualist rather than a materialist or idealist: mind and matter are two appearances of one stuff, experienced from inside and from outside, which the non-dual experience itself makes clear.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["non-dualism", "mind and brain", "Cartesian dualism", "materialism", "suchness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:27:33",
-    "end": "0:34:41",
-    "kind": "question_and_answer",
-    "label": "The five insights: three characteristics, dependent arising, emptiness",
-    "summary": "He explains that to the insights into impermanence, no-self and suffering he adds interconnectedness (pratītyasamutpāda) and emptiness, because they are inherent in the other three and all five are aspects of seeing beyond conventional reality toward ultimate truth.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["three characteristics", "pratītyasamutpāda", "emptiness", "Huayan", "ultimate truth"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:34:41",
-    "end": "0:39:07",
-    "kind": "question_and_answer",
-    "label": "Meditating yourself to sleep and lucid dreaming",
-    "summary": "He recommends staying mindful while falling asleep, resting attention on bodily sensations while watching the mind go dull, says it will not harm daily practice because the intention differs with the context, that it brings mindfulness into waking and lucid dreams, and that he sees no reason it would affect epilepsy.",
-    "topics": ["mindfulness"],
-    "stages": [],
-    "subjects": ["falling asleep", "lucid dreaming", "hypnagogic state", "hypnopompic state", "epilepsy"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:39:07",
-    "end": "0:41:00",
-    "kind": "question_and_answer",
-    "label": "Balancing attention and awareness after emphasising awareness",
-    "summary": "To a student who had been told to put nearly everything into awareness because she could not notice her thoughts, he says that once that problem is gone she should find the balance and then increase attention without losing awareness and awareness without losing clarity of attention.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["repressed thoughts"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:41:00",
-    "end": "0:45:13",
-    "kind": "question_and_answer",
-    "label": "Intention and unification of mind around insight",
-    "summary": "He says forming intentions is the most powerful, perhaps the only, thing the mind does, that the mind first unifies around the intention to practise and later around insights, and that an insight stops fading once it spreads through the mind-system and the mind unifies around it.",
-    "topics": ["unification", "insight"],
-    "stages": [],
-    "subjects": ["intention", "agency", "maturation of insight"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:45:13",
-    "end": "0:48:47",
-    "kind": "question_and_answer",
-    "label": "Bodhicitta and Śāntideva's Way of the Bodhisattva",
-    "summary": "He says bodhicitta arises only with at least a minimal realisation of no-self and matures as impermanence and emptiness are applied to the illusion of a separate self, so that it is a manifestation of deep insight into pratītyasamutpāda, which transforms how Śāntideva's text reads.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["bodhicitta", "Śāntideva", "Way of the Bodhisattva", "pratītyasamutpāda", "emptiness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:47",
-    "end": "0:59:18",
-    "kind": "question_and_answer",
-    "label": "How insight shatters the three-point worldview; pitfalls",
-    "summary": "He explains how impermanence, emptiness and pratītyasamutpāda undo the views of being a separate self in a world of other whose happiness and suffering come from that interaction, using the first two Noble Truths and 'suffering equals pain times resistance', and names the pitfall of mistaking intellectual interpretations for true insight.",
-    "topics": ["insight", "craving", "pain"],
-    "stages": [],
-    "subjects": ["emptiness", "pratītyasamutpāda", "dukkha", "Noble Truths", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:59:18",
-    "end": "1:03:53",
-    "kind": "question_and_answer",
-    "label": "Morality, the Eightfold Path and awakening",
-    "summary": "He says someone might reach stream entry without deliberately practising the Eightfold Path but will have done something similar, that second path becomes less and less likely without it, and that half the path is mindfulness applied to the intentions behind thought, speech, action and livelihood.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["Noble Eightfold Path", "virtue", "intention", "karma", "stream entry"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:03:53",
-    "end": "1:10:16",
-    "kind": "question_and_answer",
-    "label": "Advaita self-inquiry, awareness of awareness and the witness",
-    "summary": "He says self-inquiry is essentially the same as finding the still point and experiencing the witness, the mind observing the mind, and that the weakness of Advaita teaching is that it does not train the stable attention and introspective awareness needed to do it.",
-    "topics": [],
-    "stages": [7],
-    "subjects": ["Advaita Vedanta", "self-inquiry", "awareness of awareness", "the witness", "Nisargadatta Maharaj"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:10:16",
-    "end": "1:22:59",
-    "kind": "question_and_answer",
-    "label": "The clear light, consciousness and information exchange",
-    "summary": "He says information exchange is the very stuff of the universe, that consciousness and love are special cases of it, that the clear light is this all-pervading suchness, and that the Buddha taught consciousness arises and passes with its object and is not an ultimate.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["clear light", "information exchange", "consciousness", "suchness", "hard problem of consciousness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:22:59",
-    "end": "1:34:05",
-    "kind": "question_and_answer",
-    "label": "Persistent dullness in Stages Three and Four",
-    "summary": "He advises welcoming dullness as an opportunity, recognising that energy dropping back after an antidote is sinking and means the antidote was too weak, standing up as soon as dullness appears and sitting again to use the alert window to learn its onset, watching dullness while falling asleep, and letting frustration be.",
-    "topics": ["dullness"],
-    "stages": [3, 4],
-    "subjects": ["antidotes to dullness", "sinking", "standing meditation", "frustration"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:34:05",
-    "end": "1:37:05",
-    "kind": "question_and_answer",
-    "label": "Is every pain or illness something to purify?",
-    "summary": "He answers many but not every: sickness and death belong to the kind of beings we are, as the Buddha said of karma, yet his own illness has shown him submerged personalities from childhood that need to be integrated.",
-    "topics": ["purification"],
-    "stages": [],
-    "subjects": ["illness", "karma", "submerged personalities"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:37:05",
-    "end": "1:38:03",
-    "kind": "question_and_answer",
-    "label": "Which modern teachers inspire you? He declines",
-    "summary": "He declines to answer, saying it is not a fair question to ask him on a public forum.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "1:38:03",
-    "end": "1:39:06",
-    "kind": "housekeeping",
-    "label": "Checking who is present; taking attendees' questions first",
-    "summary": "He finds that the next questioners are absent and asks whether anyone present still has a question on the list.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "The move from his list to Steve's spoken question is gradual, so the end is approximate."
-  },
-  {
-    "start": "1:39:06",
-    "end": "1:44:39",
-    "kind": "question_and_answer",
-    "label": "Strengthening introspective awareness against sudden distractions",
-    "summary": "To a student who cannot see distractions coming, he says to practise according to what is happening by returning to the Stage Three and Four methods of labelling and checking in, because the more energised mind of the later stages also energises the distractions that seize attention without warning.",
-    "topics": ["distraction", "metacognition"],
-    "stages": [3, 4],
-    "subjects": ["introspective awareness", "labelling", "checking in", "gross distraction"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:44:39",
-    "end": "1:49:46",
-    "kind": "question_and_answer",
-    "label": "Longer sits and long walking meditations",
-    "summary": "He says to sit or walk for as long as it stays productive, push the boundary a few minutes and stop at the point of diminishing returns rather than sitting longer for its own sake, and to fit the style of walking meditation to the attention and awareness present that day.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["length of sits", "walking meditation", "diminishing returns"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:49:46",
-    "end": "1:53:27",
-    "kind": "question_and_answer",
-    "label": "Depression and obsessive thoughts: mettā and purification",
-    "summary": "He says it is always wise to include mettā and to focus on the positive in negative states, but suspects the depression and recurring thoughts are material surfacing to be purified and recommends treating them as a purification even if a life event triggered them.",
-    "topics": ["metta", "purification"],
-    "stages": [],
-    "subjects": ["depression", "obsessive thoughts"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:53:27",
-    "end": "1:54:46",
-    "kind": "question_and_answer",
-    "label": "Where to read on the neuroscience of attention and awareness",
-    "summary": "He suggests searching the literature on brain networks for the dorsal and ventral attentional networks, noting that neuroscience has not yet framed them as two distinct modes of perception as he does.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["dorsal attention network", "ventral attention network", "brain networks"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:54:46",
-    "end": "1:56:54",
-    "kind": "question_and_answer",
-    "label": "Meditation and the default mode network",
-    "summary": "He calls the claim that meditation reduces default mode network activity bunkum, saying meditation changes it, that the self-talk mode is largely culturally determined, and that the network is not the villain meditation writers make it.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["default mode network", "task-positive network", "self-talk"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:56:54",
-    "end": "2:00:29",
-    "kind": "question_and_answer",
-    "label": "His health, next book, supporting Dharma Treasure; closing",
-    "summary": "He says his health remains a struggle but seems to be levelling out, that the next book is waiting while Dharma Treasure takes over a retreat centre, and asks people to support Dharma Treasure and the teachers he is training, then closes the session.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Culadasa's health", "next book", "Dharma Treasure", "teacher training"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:07:19",
+  "kind": "housekeeping",
+  "label": "Greetings, sound check and plan for the session",
+  "summary": "He greets the people joining, checks the sound, waits for others and explains that he will work through the questions left over from last time in the order he has them.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:07:19",
+  "end": "0:19:01",
+  "kind": "question_and_answer",
+  "label": "Why people get stuck between second and third path",
+  "summary": "Using the image of hikers crossing a trackless desert from a landmark, he says many who claim second path are either not really there or lack the compass of powerful metacognitive introspective awareness, and that the pragmatic Dharma movement tends to mistake states for the traits that define a path.",
+  "topics": [
+   "metacognition",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "second path",
+   "third path",
+   "metacognitive introspective awareness",
+   "state versus trait",
+   "pragmatic Dharma"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:19:01",
+  "end": "0:27:33",
+  "kind": "question_and_answer",
+  "label": "Mind and brain: the non-dual view",
+  "summary": "Asked about his Scientific American statement that mind is the brain experienced from the inside, he explains that he is a non-dualist rather than a materialist or idealist: mind and matter are two appearances of one stuff, experienced from inside and from outside, which the non-dual experience itself makes clear.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "non-dualism",
+   "mind and brain",
+   "Cartesian dualism",
+   "materialism",
+   "suchness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:27:33",
+  "end": "0:34:41",
+  "kind": "question_and_answer",
+  "label": "The five insights: three characteristics, dependent arising, emptiness",
+  "summary": "He explains that to the insights into impermanence, no-self and suffering he adds interconnectedness (pratītyasamutpāda) and emptiness, because they are inherent in the other three and all five are aspects of seeing beyond conventional reality toward ultimate truth.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "three characteristics",
+   "pratītyasamutpāda",
+   "emptiness",
+   "Huayan",
+   "ultimate truth"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "insight"
+  ]
+ },
+ {
+  "start": "0:34:41",
+  "end": "0:39:07",
+  "kind": "question_and_answer",
+  "label": "Meditating yourself to sleep and lucid dreaming",
+  "summary": "He recommends staying mindful while falling asleep, resting attention on bodily sensations while watching the mind go dull, says it will not harm daily practice because the intention differs with the context, that it brings mindfulness into waking and lucid dreams, and that he sees no reason it would affect epilepsy.",
+  "topics": [
+   "dullness",
+   "mindfulness"
+  ],
+  "stages": [],
+  "subjects": [
+   "falling asleep",
+   "lucid dreaming",
+   "hypnagogic state",
+   "hypnopompic state",
+   "epilepsy"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:39:07",
+  "end": "0:41:00",
+  "kind": "question_and_answer",
+  "label": "Balancing attention and awareness after emphasising awareness",
+  "summary": "To a student who had been told to put nearly everything into awareness because she could not notice her thoughts, he says that once that problem is gone she should find the balance and then increase attention without losing awareness and awareness without losing clarity of attention.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "repressed thoughts"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:00",
+  "end": "0:45:13",
+  "kind": "question_and_answer",
+  "label": "Intention and unification of mind around insight",
+  "summary": "He says forming intentions is the most powerful, perhaps the only, thing the mind does, that the mind first unifies around the intention to practise and later around insights, and that an insight stops fading once it spreads through the mind-system and the mind unifies around it.",
+  "topics": [
+   "unification",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "intention",
+   "agency",
+   "maturation of insight"
+  ],
+  "confidence": "high",
+  "main": [
+   "unification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "unification"
+  ]
+ },
+ {
+  "start": "0:45:13",
+  "end": "0:48:47",
+  "kind": "question_and_answer",
+  "label": "Bodhicitta and Śāntideva's Way of the Bodhisattva",
+  "summary": "He says bodhicitta arises only with at least a minimal realisation of no-self and matures as impermanence and emptiness are applied to the illusion of a separate self, so that it is a manifestation of deep insight into pratītyasamutpāda, which transforms how Śāntideva's text reads.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "bodhicitta",
+   "Śāntideva",
+   "Way of the Bodhisattva",
+   "pratītyasamutpāda",
+   "emptiness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:47",
+  "end": "0:59:18",
+  "kind": "question_and_answer",
+  "label": "How insight shatters the three-point worldview; pitfalls",
+  "summary": "He explains how impermanence, emptiness and pratītyasamutpāda undo the views of being a separate self in a world of other whose happiness and suffering come from that interaction, using the first two Noble Truths and 'suffering equals pain times resistance', and names the pitfall of mistaking intellectual interpretations for true insight.",
+  "topics": [
+   "insight",
+   "craving",
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "emptiness",
+   "pratītyasamutpāda",
+   "dukkha",
+   "Noble Truths",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [
+   "craving"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:59:18",
+  "end": "1:03:53",
+  "kind": "question_and_answer",
+  "label": "Morality, the Eightfold Path and awakening",
+  "summary": "He says someone might reach stream entry without deliberately practising the Eightfold Path but will have done something similar, that second path becomes less and less likely without it, and that half the path is mindfulness applied to the intentions behind thought, speech, action and livelihood.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "Noble Eightfold Path",
+   "virtue",
+   "intention",
+   "karma",
+   "stream entry"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:53",
+  "end": "1:10:16",
+  "kind": "question_and_answer",
+  "label": "Advaita self-inquiry, awareness of awareness and the witness",
+  "summary": "He says self-inquiry is essentially the same as finding the still point and experiencing the witness, the mind observing the mind, and that the weakness of Advaita teaching is that it does not train the stable attention and introspective awareness needed to do it.",
+  "topics": [],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "Advaita Vedanta",
+   "self-inquiry",
+   "awareness of awareness",
+   "the witness",
+   "Nisargadatta Maharaj"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:10:16",
+  "end": "1:22:59",
+  "kind": "question_and_answer",
+  "label": "The clear light, consciousness and information exchange",
+  "summary": "He says information exchange is the very stuff of the universe, that consciousness and love are special cases of it, that the clear light is this all-pervading suchness, and that the Buddha taught consciousness arises and passes with its object and is not an ultimate.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "clear light",
+   "information exchange",
+   "consciousness",
+   "suchness",
+   "hard problem of consciousness"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:22:59",
+  "end": "1:34:05",
+  "kind": "question_and_answer",
+  "label": "Persistent dullness in Stages Three and Four",
+  "summary": "He advises welcoming dullness as an opportunity, recognising that energy dropping back after an antidote is sinking and means the antidote was too weak, standing up as soon as dullness appears and sitting again to use the alert window to learn its onset, watching dullness while falling asleep, and letting frustration be.",
+  "topics": [
+   "dullness"
+  ],
+  "stages": [
+   3,
+   4,
+   5
+  ],
+  "subjects": [
+   "antidotes to dullness",
+   "sinking",
+   "standing meditation",
+   "frustration"
+  ],
+  "confidence": "high",
+  "main": [
+   "dullness"
+  ],
+  "main_one": [],
+  "stages_main": [
+   4
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "dullness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:34:05",
+  "end": "1:37:05",
+  "kind": "question_and_answer",
+  "label": "Is every pain or illness something to purify?",
+  "summary": "He answers many but not every: sickness and death belong to the kind of beings we are, as the Buddha said of karma, yet his own illness has shown him submerged personalities from childhood that need to be integrated.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [],
+  "subjects": [
+   "illness",
+   "karma",
+   "submerged personalities"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:37:05",
+  "end": "1:38:03",
+  "kind": "question_and_answer",
+  "label": "Which modern teachers inspire you? He declines",
+  "summary": "He declines to answer, saying it is not a fair question to ask him on a public forum.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:38:03",
+  "end": "1:39:06",
+  "kind": "housekeeping",
+  "label": "Checking who is present; taking attendees' questions first",
+  "summary": "He finds that the next questioners are absent and asks whether anyone present still has a question on the list.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "The move from his list to Steve's spoken question is gradual, so the end is approximate.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:39:06",
+  "end": "1:44:39",
+  "kind": "question_and_answer",
+  "label": "Strengthening introspective awareness against sudden distractions",
+  "summary": "To a student who cannot see distractions coming, he says to practise according to what is happening by returning to the Stage Three and Four methods of labelling and checking in, because the more energised mind of the later stages also energises the distractions that seize attention without warning.",
+  "topics": [
+   "distraction",
+   "metacognition"
+  ],
+  "stages": [
+   3,
+   4
+  ],
+  "subjects": [
+   "introspective awareness",
+   "labelling",
+   "checking in",
+   "gross distraction"
+  ],
+  "confidence": "high",
+  "main": [
+   "distraction"
+  ],
+  "main_one": [
+   "metacognition"
+  ],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:44:39",
+  "end": "1:49:46",
+  "kind": "question_and_answer",
+  "label": "Longer sits and long walking meditations",
+  "summary": "He says to sit or walk for as long as it stays productive, push the boundary a few minutes and stop at the point of diminishing returns rather than sitting longer for its own sake, and to fit the style of walking meditation to the attention and awareness present that day.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "length of sits",
+   "walking meditation",
+   "diminishing returns"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:49:46",
+  "end": "1:53:27",
+  "kind": "question_and_answer",
+  "label": "Depression and obsessive thoughts: mettā and purification",
+  "summary": "He says it is always wise to include mettā and to focus on the positive in negative states, but suspects the depression and recurring thoughts are material surfacing to be purified and recommends treating them as a purification even if a life event triggered them.",
+  "topics": [
+   "purification",
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "depression",
+   "obsessive thoughts"
+  ],
+  "confidence": "high",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:53:27",
+  "end": "1:54:46",
+  "kind": "question_and_answer",
+  "label": "Where to read on the neuroscience of attention and awareness",
+  "summary": "He suggests searching the literature on brain networks for the dorsal and ventral attentional networks, noting that neuroscience has not yet framed them as two distinct modes of perception as he does.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "dorsal attention network",
+   "ventral attention network",
+   "brain networks"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:54:46",
+  "end": "1:56:54",
+  "kind": "question_and_answer",
+  "label": "Meditation and the default mode network",
+  "summary": "He calls the claim that meditation reduces default mode network activity bunkum, saying meditation changes it, that the self-talk mode is largely culturally determined, and that the network is not the villain meditation writers make it.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "default mode network",
+   "task-positive network",
+   "self-talk"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:56:54",
+  "end": "2:00:29",
+  "kind": "question_and_answer",
+  "label": "His health, next book, supporting Dharma Treasure; closing",
+  "summary": "He says his health remains a struggle but seems to be levelling out, that the next book is waiting while Dharma Treasure takes over a retreat centre, and asks people to support Dharma Treasure and the teachers he is training, then closes the session.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Culadasa's health",
+   "next book",
+   "Dharma Treasure",
+   "teacher training"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

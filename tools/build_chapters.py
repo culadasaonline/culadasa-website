@@ -24,7 +24,8 @@ import sys, json, html, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / 'redesign' / 'data'
-SRC = ROOT / 'tools' / 'data' / 'chapters'
+SRC = ROOT / 'tools' / 'data' / 'chapters'           # what the site uses: the three readings combined by tools/chapters_merge.py
+FIRST = ROOT / 'tools' / 'data' / 'chapters_r1'      # the first reading, which the later readings number their chapters by
 TOPICS = ['dullness', 'mind-wandering', 'distraction', 'forgetting', 'attention-and-awareness', 'metacognition', 'mindfulness',
           'mind-system', 'unification', 'purification', 'piti', 'jhana', 'insight', 'awakening', 'dark-night', 'equanimity',
           'metta', 'craving', 'pain', 'daily-life']
@@ -128,7 +129,7 @@ def review_prepare(folder):
     folder = pathlib.Path(folder)
     n = 0
     for v in videos():
-        f = SRC / f"{v['id']}.json"
+        f = FIRST / f"{v['id']}.json"
         if not f.exists():
             continue
         starts = {sec(c['start']): i + 1 for i, c in enumerate(json.loads(f.read_text()))}
@@ -155,7 +156,7 @@ def review_check(which, only=None):
     for v in videos():
         if only and v['id'] != only:
             continue
-        first = json.loads((SRC / f"{v['id']}.json").read_text())
+        first = json.loads((FIRST / f"{v['id']}.json").read_text())
         f = src / f"{v['id']}.json"
         if not f.exists():
             bad[v['id']] = ['missing']
@@ -200,6 +201,7 @@ def collect():
     done, bad = check()
     out = {i: [{'s': sec(c['start']), 'e': sec(c['end']), 'kind': c['kind'], 'label': c['label'], 'summary': c['summary'],
                 'topics': c['topics'], 'stages': c['stages'], 'subjects': c['subjects'], 'conf': c['confidence'],
+                **{k: c[k] for k in ('main', 'main_one', 'stages_main', 'stages_main_one', 'entry', 'entry_one', 'cont') if c.get(k)},
                 **({'note': c['note']} if c.get('note') else {})} for c in ch] for i, ch in done.items()}
     (D / 'chapters.json').write_text(json.dumps({'videos': out}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print('wrote', D / 'chapters.json', sum(len(x) for x in out.values()), 'chapters in', len(out), 'videos')

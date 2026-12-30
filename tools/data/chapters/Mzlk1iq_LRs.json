@@ -1,59 +1,138 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:56",
-    "kind": "question_and_answer",
-    "label": "Early benefits of meditation: calmer and less reactive",
-    "summary": "Asked what shifts a beginner can expect, he says the first thing people and their families notice is that they are calmer and less reactive, which is what MBSR research picks up, though it is not the primary purpose of meditation.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["benefits of meditation", "reactivity", "MBSR"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:01:56",
-    "end": "0:04:02",
-    "kind": "question_and_answer",
-    "label": "The magic of mindfulness: more choices, changing patterns",
-    "summary": "As a person becomes more mindful they become self-aware enough to see they need not react as usual, make better choices, and then recognise and change whole patterns of conditioned behaviour, which he calls the beginning of the magic of mindfulness.",
-    "topics": ["mindfulness", "daily-life"],
-    "stages": [],
-    "subjects": ["magic of mindfulness", "self-awareness", "conditioning", "patterns of behaviour"],
-    "confidence": "medium",
-    "note": "The interviewer's question is garbled in the captions; the end is where he turns from behaviour in daily life to material coming up in meditation, partway through the 0:04:02 line."
-  },
-  {
-    "start": "0:04:02",
-    "end": "0:05:00",
-    "kind": "question_and_answer",
-    "label": "Conditioning and past trauma coming up in meditation",
-    "summary": "In meditation the sources of one's conditioning, such as psychological trauma and conflicting value systems, come up and are seen clearly, and by sitting with them mindfully they lose their power to drive behaviour.",
-    "topics": ["purification"],
-    "stages": [],
-    "subjects": ["conditioning", "psychological trauma", "conflicting value systems"],
-    "confidence": "medium",
-    "note": "Continues the same answer; the turn to material arising in meditation falls in the last words of the 0:04:02 line."
-  },
-  {
-    "start": "0:05:00",
-    "end": "0:07:26",
-    "kind": "question_and_answer",
-    "label": "How meditation and Western psychotherapy interact",
-    "summary": "Meditation is an effective therapy for the 'everyday crazy' who would never see a therapist and has to clear up old material to develop, but it is not a substitute for therapy for people with severe problems, for whom the two together are complementary.",
-    "topics": ["purification"],
-    "stages": [],
-    "subjects": ["psychotherapy", "meditation and therapy", "neurosis", "trauma"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:07:26",
-    "end": "0:12:17",
-    "kind": "question_and_answer",
-    "label": "Where meditation goes beyond therapy: awakening",
-    "summary": "Meditation goes beyond 'normal crazy' to the root conditioning, the delusion of being a separate self whose happiness depends on the world, which drives craving and suffering; awakening is the insight that wipes this away, leaving a person naturally happy and compassionate.",
-    "topics": ["awakening", "insight", "craving"],
-    "stages": [],
-    "subjects": ["separate self", "delusion", "suffering", "interconnectedness", "compassion"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:56",
+  "kind": "question_and_answer",
+  "label": "Early benefits of meditation: calmer and less reactive",
+  "summary": "Asked what shifts a beginner can expect, he says the first thing people and their families notice is that they are calmer and less reactive, which is what MBSR research picks up, though it is not the primary purpose of meditation.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "benefits of meditation",
+   "reactivity",
+   "MBSR"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:01:56",
+  "end": "0:04:02",
+  "kind": "question_and_answer",
+  "label": "The magic of mindfulness: more choices, changing patterns",
+  "summary": "As a person becomes more mindful they become self-aware enough to see they need not react as usual, make better choices, and then recognise and change whole patterns of conditioned behaviour, which he calls the beginning of the magic of mindfulness.",
+  "topics": [
+   "mindfulness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "magic of mindfulness",
+   "self-awareness",
+   "conditioning",
+   "patterns of behaviour"
+  ],
+  "confidence": "medium",
+  "note": "The interviewer's question is garbled in the captions; the end is where he turns from behaviour in daily life to material coming up in meditation, partway through the 0:04:02 line.",
+  "main": [
+   "mindfulness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "mindfulness"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:04:02",
+  "end": "0:05:00",
+  "kind": "question_and_answer",
+  "label": "Conditioning and past trauma coming up in meditation",
+  "summary": "In meditation the sources of one's conditioning, such as psychological trauma and conflicting value systems, come up and are seen clearly, and by sitting with them mindfully they lose their power to drive behaviour.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [],
+  "subjects": [
+   "conditioning",
+   "psychological trauma",
+   "conflicting value systems"
+  ],
+  "confidence": "medium",
+  "note": "Continues the same answer; the turn to material arising in meditation falls in the last words of the 0:04:02 line.",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "purification"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:00",
+  "end": "0:07:26",
+  "kind": "question_and_answer",
+  "label": "How meditation and Western psychotherapy interact",
+  "summary": "Meditation is an effective therapy for the 'everyday crazy' who would never see a therapist and has to clear up old material to develop, but it is not a substitute for therapy for people with severe problems, for whom the two together are complementary.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [],
+  "subjects": [
+   "psychotherapy",
+   "meditation and therapy",
+   "neurosis",
+   "trauma"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "purification"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:07:26",
+  "end": "0:12:17",
+  "kind": "question_and_answer",
+  "label": "Where meditation goes beyond therapy: awakening",
+  "summary": "Meditation goes beyond 'normal crazy' to the root conditioning, the delusion of being a separate self whose happiness depends on the world, which drives craving and suffering; awakening is the insight that wipes this away, leaving a person naturally happy and compassionate.",
+  "topics": [
+   "insight",
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "separate self",
+   "delusion",
+   "suffering",
+   "interconnectedness",
+   "compassion"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "awakening"
+  ],
+  "entry_one": []
+ }
 ]

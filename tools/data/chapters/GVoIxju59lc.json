@@ -1,48 +1,129 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:03:47",
-    "kind": "teaching",
-    "label": "Long mind-wandering: discover it sooner, return to the present",
-    "summary": "When wandering lasts a long time the problem to solve is discovering it more quickly, by treating each recovery as one more checked off and reinforcing the awareness that brings you back to the here and now, while not trying to stop thoughts or distractions but only returning attention to the meditation object.",
-    "topics": ["mind-wandering"],
-    "stages": [2],
-    "subjects": ["present moment", "positive reinforcement", "continuity of attention", "not stopping thoughts"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:03:47",
-    "end": "0:05:17",
-    "kind": "teaching",
-    "label": "Why you forget the meditation object",
-    "summary": "Using his fingertips as the breath, he shows that attention can dart away to other things in awareness and come back, and that forgetting happens only when something captures attention long enough to outlast the short-term memory of what you are doing and why.",
-    "topics": ["forgetting", "attention-and-awareness"],
-    "stages": [3],
-    "subjects": ["peripheral awareness", "short-term memory", "competing objects"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:05:17",
-    "end": "0:08:07",
-    "kind": "teaching",
-    "label": "When forgetting is brief, recognize the thought that abducted you",
-    "summary": "After long wandering there is no point tracing back what caused it, but once forgetting is short it becomes valuable to recognize the thought that took you away, like the face of an abductor, so that when it comes again, attractive or seemingly important, you notice the mind's reaction and gently return to the meditation object.",
-    "topics": ["forgetting", "distraction"],
-    "stages": [3],
-    "subjects": ["abductor analogy", "attractive thoughts", "familiar thoughts"],
-    "confidence": "medium",
-    "note": "This continues the subject of forgetting; the split is where he turns from its cause to what to do once it is brief."
-  },
-  {
-    "start": "0:08:07",
-    "end": "0:08:53",
-    "kind": "teaching",
-    "label": "Training introspective awareness",
-    "summary": "He says you are training introspective awareness, which lets you know that the mind has wandered, that focus is becoming diffuse or that you are at risk of losing the meditation object; the clip ends here.",
-    "topics": ["metacognition"],
-    "stages": [3],
-    "subjects": ["introspective awareness"],
-    "confidence": "medium",
-    "note": "The subject begins in the last words of the 0:08:07 line and the clip cuts off under a minute later."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:03:47",
+  "kind": "teaching",
+  "label": "Long mind-wandering: discover it sooner, return to the present",
+  "summary": "When wandering lasts a long time the problem to solve is discovering it more quickly, by treating each recovery as one more checked off and reinforcing the awareness that brings you back to the here and now, while not trying to stop thoughts or distractions but only returning attention to the meditation object.",
+  "topics": [
+   "mind-wandering"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "present moment",
+   "positive reinforcement",
+   "continuity of attention",
+   "not stopping thoughts"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-wandering"
+  ],
+  "main_one": [],
+  "stages_main": [
+   2
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "mind-wandering",
+   "stage-2"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:03:47",
+  "end": "0:05:17",
+  "kind": "teaching",
+  "label": "Why you forget the meditation object",
+  "summary": "Using his fingertips as the breath, he shows that attention can dart away to other things in awareness and come back, and that forgetting happens only when something captures attention long enough to outlast the short-term memory of what you are doing and why.",
+  "topics": [
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [
+   3
+  ],
+  "subjects": [
+   "peripheral awareness",
+   "short-term memory",
+   "competing objects"
+  ],
+  "confidence": "high",
+  "main": [
+   "forgetting"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "forgetting"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:17",
+  "end": "0:08:07",
+  "kind": "teaching",
+  "label": "When forgetting is brief, recognize the thought that abducted you",
+  "summary": "After long wandering there is no point tracing back what caused it, but once forgetting is short it becomes valuable to recognize the thought that took you away, like the face of an abductor, so that when it comes again, attractive or seemingly important, you notice the mind's reaction and gently return to the meditation object.",
+  "topics": [
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [
+   3
+  ],
+  "subjects": [
+   "abductor analogy",
+   "attractive thoughts",
+   "familiar thoughts"
+  ],
+  "confidence": "medium",
+  "note": "This continues the subject of forgetting; the split is where he turns from its cause to what to do once it is brief.",
+  "main": [
+   "forgetting"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [],
+  "cont": true
+ },
+ {
+  "start": "0:08:07",
+  "end": "0:08:53",
+  "kind": "teaching",
+  "label": "Training introspective awareness",
+  "summary": "He says you are training introspective awareness, which lets you know that the mind has wandered, that focus is becoming diffuse or that you are at risk of losing the meditation object; the clip ends here.",
+  "topics": [
+   "metacognition"
+  ],
+  "stages": [
+   3
+  ],
+  "subjects": [
+   "introspective awareness"
+  ],
+  "confidence": "medium",
+  "note": "The subject begins in the last words of the 0:08:07 line and the clip cuts off under a minute later.",
+  "main": [
+   "metacognition"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "metacognition"
+  ]
+ }
 ]

@@ -1,124 +1,289 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:14:29",
-    "kind": "question_and_answer",
-    "label": "Setting the conditions for jhāna: jhāna factors and access",
-    "summary": "Asked what helped him set the conditions for jhāna, he explains access concentration through the jhāna factors: the hindrances subdued (no movement of attention), directed and sustained attention (which rules out dullness), and joy and pleasure arising from unification, after which one simply enters a flow state, whose depth depends on the depth of concentration in access.",
-    "topics": ["jhana"],
-    "stages": [6, 7],
-    "subjects": ["access concentration", "jhāna factors", "hindrances", "directed and sustained attention", "flow state"],
-    "confidence": "medium",
-    "note": "The opening seconds of looking through the questions are folded in; the end is where he passes from the jhāna factors to the Buddha's use of the word, which is a gradual turn inside one answer."
-  },
-  {
-    "start": "0:14:29",
-    "end": "0:17:58",
-    "kind": "teaching",
-    "label": "How broadly the Buddha used the word jhāna; flow",
-    "summary": "He says the suttas use jhāna for a wide range of absorption, from what would be stable Stage 6 meditation to the deep states the much later Visuddhimagga and Vimuttimagga restrict it to, and that Leigh Brasington's lighter jhānas and Csikszentmihalyi's account of flow were his keys to understanding jhāna as a flow state.",
-    "topics": ["jhana"],
-    "stages": [],
-    "subjects": ["flow state", "suttas", "Visuddhimagga", "Leigh Brasington", "Mihaly Csikszentmihalyi"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:17:58",
-    "end": "0:28:23",
-    "kind": "question_and_answer",
-    "label": "Peripheral awareness in access concentration and jhāna",
-    "summary": "Asked what can be said about awareness in access and jhāna, he argues from the earlier and later strata of the suttas that powerful awareness (sati) was always assumed in directed and sustained attention, since true samādhi comes not from dullness but from introspective awareness catching and correcting any movement of attention, just as the mind is sharp and alert in a real flow state.",
-    "topics": ["jhana", "attention-and-awareness", "mindfulness"],
-    "stages": [],
-    "subjects": ["sati", "samādhi", "access concentration", "early suttas", "flow state"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:28:23",
-    "end": "0:42:57",
-    "kind": "question_and_answer",
-    "label": "How the meditation object is refined entering jhāna",
-    "summary": "Confirming that the object in jhāna is no longer the original sensation, he describes how in access it is refined: the whole body felt as one minimally processed sensation, the bare hedonic quality (vedanā) abstracted from pleasant sensations in the pleasure jhāna, and the brain-generated illumination of the luminous jhāna, and says that watching this filtering come on gives a direct glimpse of how the mind works.",
-    "topics": ["jhana"],
-    "stages": [6, 7, 8],
-    "subjects": ["whole-body jhāna", "pleasure jhāna", "luminous jhāna", "vedanā", "access concentration"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:42:57",
-    "end": "0:50:46",
-    "kind": "question_and_answer",
-    "label": "Nimitta in other sense modalities; mental counterpart of breath",
-    "summary": "Asked whether the nimitta occurs in modalities other than the visual, he describes the jhāna he was first trained in, on the mental counterpart of the breath (the mind's model of the breath cycle), and says the inner sound and whatever pacification of the senses leaves behind in any sense can likewise be taken as an object for very deep jhāna.",
-    "topics": ["jhana"],
-    "stages": [8],
-    "subjects": ["nimitta", "mental counterpart of the breath", "inner sound (nāda)", "pacification of the senses", "illumination phenomenon"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:50:46",
-    "end": "1:03:45",
-    "kind": "question_and_answer",
-    "label": "Setting boundaries from interconnectedness; form is emptiness",
-    "summary": "To a question on whether boundaries can be set from interconnectedness without re-entering duality, he says this is the heart of fourth path as a path of development: body and mind are like a whirlpool in a stream, a self-organizing process that must sustain itself, and one moves from alternating between suchness and the world of appearances to seeing appearances themselves as suchness, which he relates to the three natures of Yogācāra.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["fourth path", "suchness", "emptiness and form", "non-duality", "three natures (Yogācāra)"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:03:45",
-    "end": "1:07:27",
-    "kind": "question_and_answer",
-    "label": "Where to take practice from here: off the cushion",
-    "summary": "Asked how to approach sits that are now expansive, empty and still, he says he cannot give a definitive answer but is himself trying to reach the same level while not sitting, describes this as being in the place of \"I am that\" where \"I\" is only a point of view, and says his own progress has come as plateaus followed by a new vista that then directs the practice.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["I am that", "suchness", "fourth path"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:07:27",
-    "end": "1:08:24",
-    "kind": "housekeeping",
-    "label": "A third question deferred; invitation for more questions",
-    "summary": "He puts off a technical question from someone who is absent, hoping to arrange another session, and invites the others present to ask anything they like.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "1:08:24",
-    "end": "1:11:55",
-    "kind": "question_and_answer",
-    "label": "The Wim Hof method in relation to meditation practice",
-    "summary": "Asked about the usefulness of the Wim Hof method for TMI and Dharma practice, he says he has not pursued it far himself but sees it as a boost to the energy and clarity of the mind that should conduce to more powerful practice, and mentions a skilled meditator friend whom it seems to have drawn away from sitting.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Wim Hof method"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:11:55",
-    "end": "1:21:32",
-    "kind": "question_and_answer",
-    "label": "Whole-body breath: telling attention from awareness",
-    "summary": "A meditator with ADHD doing Stage 6 whole-body breathing cannot tell whether attention is alternating or encompassing the body; he lays out three possibilities and advises not worrying about sweeping attention but holding the whole body within a much larger awareness, building up expanded attention segment by segment as in the Stage 5 body scan and going straight back after any interruption.",
-    "topics": ["attention-and-awareness"],
-    "stages": [5, 6],
-    "subjects": ["whole-body breathing", "body scanning", "scope of attention", "ADHD"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:21:32",
-    "end": "1:22:07",
-    "kind": "housekeeping",
-    "label": "Thanks and goodbyes",
-    "summary": "He thanks everyone, mentions another session the next morning with a different group, and says goodbye.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:14:29",
+  "kind": "question_and_answer",
+  "label": "Setting the conditions for jhāna: jhāna factors and access",
+  "summary": "Asked what helped him set the conditions for jhāna, he explains access concentration through the jhāna factors: the hindrances subdued (no movement of attention), directed and sustained attention (which rules out dullness), and joy and pleasure arising from unification, after which one simply enters a flow state, whose depth depends on the depth of concentration in access.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [
+   6,
+   7
+  ],
+  "subjects": [
+   "access concentration",
+   "jhāna factors",
+   "hindrances",
+   "directed and sustained attention",
+   "flow state"
+  ],
+  "confidence": "medium",
+  "note": "The opening seconds of looking through the questions are folded in; the end is where he passes from the jhāna factors to the Buddha's use of the word, which is a gradual turn inside one answer.",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "jhana"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:14:29",
+  "end": "0:17:58",
+  "kind": "teaching",
+  "label": "How broadly the Buddha used the word jhāna; flow",
+  "summary": "He says the suttas use jhāna for a wide range of absorption, from what would be stable Stage 6 meditation to the deep states the much later Visuddhimagga and Vimuttimagga restrict it to, and that Leigh Brasington's lighter jhānas and Csikszentmihalyi's account of flow were his keys to understanding jhāna as a flow state.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "flow state",
+   "suttas",
+   "Visuddhimagga",
+   "Leigh Brasington",
+   "Mihaly Csikszentmihalyi"
+  ],
+  "confidence": "medium",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:17:58",
+  "end": "0:28:23",
+  "kind": "question_and_answer",
+  "label": "Peripheral awareness in access concentration and jhāna",
+  "summary": "Asked what can be said about awareness in access and jhāna, he argues from the earlier and later strata of the suttas that powerful awareness (sati) was always assumed in directed and sustained attention, since true samādhi comes not from dullness but from introspective awareness catching and correcting any movement of attention, just as the mind is sharp and alert in a real flow state.",
+  "topics": [
+   "attention-and-awareness",
+   "mindfulness",
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "sati",
+   "samādhi",
+   "access concentration",
+   "early suttas",
+   "flow state"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness",
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:28:23",
+  "end": "0:42:57",
+  "kind": "question_and_answer",
+  "label": "How the meditation object is refined entering jhāna",
+  "summary": "Confirming that the object in jhāna is no longer the original sensation, he describes how in access it is refined: the whole body felt as one minimally processed sensation, the bare hedonic quality (vedanā) abstracted from pleasant sensations in the pleasure jhāna, and the brain-generated illumination of the luminous jhāna, and says that watching this filtering come on gives a direct glimpse of how the mind works.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [
+   6,
+   7,
+   8
+  ],
+  "subjects": [
+   "whole-body jhāna",
+   "pleasure jhāna",
+   "luminous jhāna",
+   "vedanā",
+   "access concentration"
+  ],
+  "confidence": "high",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:42:57",
+  "end": "0:50:46",
+  "kind": "question_and_answer",
+  "label": "Nimitta in other sense modalities; mental counterpart of breath",
+  "summary": "Asked whether the nimitta occurs in modalities other than the visual, he describes the jhāna he was first trained in, on the mental counterpart of the breath (the mind's model of the breath cycle), and says the inner sound and whatever pacification of the senses leaves behind in any sense can likewise be taken as an object for very deep jhāna.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "nimitta",
+   "mental counterpart of the breath",
+   "inner sound (nāda)",
+   "pacification of the senses",
+   "illumination phenomenon"
+  ],
+  "confidence": "high",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:50:46",
+  "end": "1:03:45",
+  "kind": "question_and_answer",
+  "label": "Setting boundaries from interconnectedness; form is emptiness",
+  "summary": "To a question on whether boundaries can be set from interconnectedness without re-entering duality, he says this is the heart of fourth path as a path of development: body and mind are like a whirlpool in a stream, a self-organizing process that must sustain itself, and one moves from alternating between suchness and the world of appearances to seeing appearances themselves as suchness, which he relates to the three natures of Yogācāra.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "fourth path",
+   "suchness",
+   "emptiness and form",
+   "non-duality",
+   "three natures (Yogācāra)"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:45",
+  "end": "1:07:27",
+  "kind": "question_and_answer",
+  "label": "Where to take practice from here: off the cushion",
+  "summary": "Asked how to approach sits that are now expansive, empty and still, he says he cannot give a definitive answer but is himself trying to reach the same level while not sitting, describes this as being in the place of \"I am that\" where \"I\" is only a point of view, and says his own progress has come as plateaus followed by a new vista that then directs the practice.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "I am that",
+   "suchness",
+   "fourth path"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:07:27",
+  "end": "1:08:24",
+  "kind": "housekeeping",
+  "label": "A third question deferred; invitation for more questions",
+  "summary": "He puts off a technical question from someone who is absent, hoping to arrange another session, and invites the others present to ask anything they like.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:24",
+  "end": "1:11:55",
+  "kind": "question_and_answer",
+  "label": "The Wim Hof method in relation to meditation practice",
+  "summary": "Asked about the usefulness of the Wim Hof method for TMI and Dharma practice, he says he has not pursued it far himself but sees it as a boost to the energy and clarity of the mind that should conduce to more powerful practice, and mentions a skilled meditator friend whom it seems to have drawn away from sitting.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Wim Hof method"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:11:55",
+  "end": "1:21:32",
+  "kind": "question_and_answer",
+  "label": "Whole-body breath: telling attention from awareness",
+  "summary": "A meditator with ADHD doing Stage 6 whole-body breathing cannot tell whether attention is alternating or encompassing the body; he lays out three possibilities and advises not worrying about sweeping attention but holding the whole body within a much larger awareness, building up expanded attention segment by segment as in the Stage 5 body scan and going straight back after any interruption.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [
+   5,
+   6
+  ],
+  "subjects": [
+   "whole-body breathing",
+   "body scanning",
+   "scope of attention",
+   "ADHD"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [
+   6
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:21:32",
+  "end": "1:22:07",
+  "kind": "housekeeping",
+  "label": "Thanks and goodbyes",
+  "summary": "He thanks everyone, mentions another session the next morning with a different group, and says goodbye.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

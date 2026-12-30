@@ -1,182 +1,392 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:10:39",
-    "kind": "question_and_answer",
-    "label": "Two kinds of dependent origination: sequential and mutual causality",
-    "summary": "Asked about the Theravada temporal reading of dependent origination versus the Mahayana dependent co-origination, he says the Buddha's main point was that nothing stands outside causality, that mutual causality is implied in the 'when this is, that is' formula, and that expanding cones of causes and effects, quantum entanglement and the limits of our senses all point to a total interdependence and interpenetration of everything, which is suchness.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["dependent arising", "mutual causality", "Huayan", "suchness", "Joanna Macy"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:10:39",
-    "end": "0:14:29",
-    "kind": "question_and_answer",
-    "label": "Non-linear time and the eternal present",
-    "summary": "The questioner connects the two readings to Dōgen and Nāgārjuna on non-linear time, and he replies that time is something the mind superimposes on experience, that he has experienced an eternal present containing all past and every possible future, and that his rational mind cannot conceptualise it; the questioner offers the word 'presencing'.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["non-linear time", "eternal present", "Dōgen", "Nāgārjuna"],
-    "confidence": "medium",
-    "note": "The follow-up on time grows out of the dependent origination answer; the boundary is where the questioner starts explaining why the question was asked."
-  },
-  {
-    "start": "0:14:29",
-    "end": "0:15:40",
-    "kind": "housekeeping",
-    "label": "Asking for unanswered questions from last month; unmuting",
-    "summary": "He asks those who have joined whether any of last month's unanswered questions are theirs, unmutes a participant and looks up that person's question.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:15:40",
-    "end": "0:23:57",
-    "kind": "question_and_answer",
-    "label": "Finding motivation to sit after depression",
-    "summary": "To a student stuck before Stage One with no motivation to sit after a long depression, he says depression crushes motivation and tends to be self-centred, and suggests drawing inspiration from spiritually developed people and talks, and above all practising for the benefit of others, a bodhicitta motivation, supplemented by actually serving people less fortunate.",
-    "topics": [],
-    "stages": [1],
-    "subjects": ["motivation", "depression", "bodhicitta", "establishing a practice"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:23:57",
-    "end": "0:25:00",
-    "kind": "housekeeping",
-    "label": "Choosing which question to take next",
-    "summary": "He asks for other posted but unanswered questions, worries that people left because he arrived late, and decides to take a new question from the chat.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:25:00",
-    "end": "0:39:33",
-    "kind": "question_and_answer",
-    "label": "Career change: telling aversion from the heart's true path",
-    "summary": "Asked how to tell simple aversion from a true calling when a career causes suffering, he says to use introspective mindfulness to learn the felt difference between the compulsion of desire and aversion and the sense of what is valuable and wholesome, then either find work consistent with those values, perhaps living on less, or transform the present job, and adds that committing to the Dharma clarifies such decisions.",
-    "topics": ["daily-life", "craving"],
-    "stages": [],
-    "subjects": ["career", "desire and aversion", "personal values", "introspective awareness", "sati-sampajañña"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:39:33",
-    "end": "0:41:51",
-    "kind": "housekeeping",
-    "label": "Late arrivals, apologies, finding the next leftover question",
-    "summary": "He greets people who have joined, apologises for arriving late, and works out with the host which long question from the March session was left unanswered.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:41:51",
-    "end": "0:50:00",
-    "kind": "question_and_answer",
-    "label": "Worldly life versus monastic life on the path to awakening",
-    "summary": "To a written question whether eradicating craving means abandoning worldly goals for a monastery, he says you must start where you are, that the Buddha had awakened lay followers such as Citta, and that the lay path is harder but more powerful, illustrated by the monk whose attainment did not survive a marketplace, a conversation with Geshe Dorjee, and monastically trained teachers who behave badly once in the West.",
-    "topics": ["daily-life", "awakening"],
-    "stages": [],
-    "subjects": ["lay practice", "monasticism", "Citta the householder", "Geshe Dorjee", "self-clinging"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:50:00",
-    "end": "0:53:48",
-    "kind": "question_and_answer",
-    "label": "Career and romantic attachment transformed by the Dharma",
-    "summary": "Returning to the question, he says a career need not be denied but can be made part of Dharma practice and driven by compassion, and that romantic love, ordinarily transactional and rooted in craving, can become loving-kindness, sympathetic joy and a vehicle for compassion, so the same activities are done without craving.",
-    "topics": ["daily-life", "craving"],
-    "stages": [],
-    "subjects": ["career", "romantic relationships", "compassion", "loving-kindness"],
-    "confidence": "medium",
-    "note": "Continuation of the same written question; split where he says 'back to your question' and turns from lay versus monastic to how worldly pursuits are transformed."
-  },
-  {
-    "start": "0:53:48",
-    "end": "0:58:15",
-    "kind": "question_and_answer",
-    "label": "Would an awakened being have a calling in life?",
-    "summary": "He says an awakened being's calling is an exercise of equanimity and compassion, as in the Serenity Prayer: do what you can, accept what you cannot, and know the difference; an arahant could be a writer, scientist, artist or even a CEO if that were the greatest contribution to others' well-being, and a calling can arise from compassion or from desire and aversion.",
-    "topics": ["daily-life", "awakening"],
-    "stages": [],
-    "subjects": ["calling in life", "compassion", "Serenity Prayer", "arahant"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:58:15",
-    "end": "1:01:43",
-    "kind": "question_and_answer",
-    "label": "Taṇhā and chanda: craving versus wholesome aspiration",
-    "summary": "Asked whether the motivation behind creative activity is ultimately craving, he distinguishes taṇhā, the compulsive thirst arising from self-clinging, from chanda, wholesome aspiration such as the bodhisattva's wish to awaken for all beings, and says inclinations toward and away are not in themselves craving and that awakening replaces taṇhā with chanda progressively through the paths.",
-    "topics": ["craving", "awakening"],
-    "stages": [],
-    "subjects": ["taṇhā", "chanda", "bodhisattva", "stream entry"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:01:43",
-    "end": "1:04:11",
-    "kind": "question_and_answer",
-    "label": "Would an arahant have sex? Preference without desire",
-    "summary": "He says awakening does not remove vedanā, pleasant, unpleasant and neutral, so the Buddha would choose ice cream over cat food, and an arahant in a relationship could enjoy sex and giving pleasure out of love and simple preference, without desire or unhealthy compulsion.",
-    "topics": ["craving", "awakening"],
-    "stages": [],
-    "subjects": ["vedanā", "arahant", "sexual desire", "preference"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:04:11",
-    "end": "1:06:39",
-    "kind": "question_and_answer",
-    "label": "Modern Western lifestyle and seeing through worldly goals",
-    "summary": "On reconciling a Western lifestyle that fetishises achievement, sex and fame with the Dharma, he says you see through these things and can still have them without caring for them, that modern life bombards us with attempts to elicit desire, and that recognising that all grasping leads to suffering is what matters, whereas hiding in a monastery leaves that understanding untested.",
-    "topics": ["craving", "daily-life"],
-    "stages": [],
-    "subjects": ["worldly goals", "grasping", "suffering", "modern culture"],
-    "confidence": "medium",
-    "note": "The end is where he stops reading this sub-question and says the rest of the written question is repetitive."
-  },
-  {
-    "start": "1:06:39",
-    "end": "1:10:34",
-    "kind": "question_and_answer",
-    "label": "Renunciation, the Buddha's engagement, withdrawal and re-engagement",
-    "summary": "He says the withdrawal the Buddha recommended is an easier path but not as easy as it seems, as the Vinaya's accounts of bickering show, that renunciation can become life-denying in a way the Buddha did not intend, and that the Buddha himself was fully engaged with the world, so a spiritual path needs both withdrawal to gain clear seeing and re-engagement.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["renunciation", "monasticism", "Vinaya", "engagement with the world"],
-    "confidence": "medium",
-    "note": "Starts at the line where he skims the remainder of the written question before taking up the Buddha's recommended lifestyle at about 1:07:05."
-  },
-  {
-    "start": "1:10:34",
-    "end": "1:11:41",
-    "kind": "question_and_answer",
-    "label": "Conflict between Western values and the Dharma",
-    "summary": "He says Western values are based on individualism, disregard how much success rests on cooperation and deny our genuinely altruistic side, and that capitalism could do much good but has been turned into something doing enormous harm.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Western values", "individualism", "altruism", "capitalism"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:11:41",
-    "end": "1:12:49",
-    "kind": "housekeeping",
-    "label": "Thanks and closing",
-    "summary": "He thanks the absent questioner, apologises again to those who may have come and gone because he was late, and says the next session is a week later in a different time slot.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:10:39",
+  "kind": "question_and_answer",
+  "label": "Two kinds of dependent origination: sequential and mutual causality",
+  "summary": "Asked about the Theravada temporal reading of dependent origination versus the Mahayana dependent co-origination, he says the Buddha's main point was that nothing stands outside causality, that mutual causality is implied in the 'when this is, that is' formula, and that expanding cones of causes and effects, quantum entanglement and the limits of our senses all point to a total interdependence and interpenetration of everything, which is suchness.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "dependent arising",
+   "mutual causality",
+   "Huayan",
+   "suchness",
+   "Joanna Macy"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:10:39",
+  "end": "0:14:29",
+  "kind": "question_and_answer",
+  "label": "Non-linear time and the eternal present",
+  "summary": "The questioner connects the two readings to Dōgen and Nāgārjuna on non-linear time, and he replies that time is something the mind superimposes on experience, that he has experienced an eternal present containing all past and every possible future, and that his rational mind cannot conceptualise it; the questioner offers the word 'presencing'.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "non-linear time",
+   "eternal present",
+   "Dōgen",
+   "Nāgārjuna"
+  ],
+  "confidence": "medium",
+  "note": "The follow-up on time grows out of the dependent origination answer; the boundary is where the questioner starts explaining why the question was asked.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:14:29",
+  "end": "0:15:40",
+  "kind": "housekeeping",
+  "label": "Asking for unanswered questions from last month; unmuting",
+  "summary": "He asks those who have joined whether any of last month's unanswered questions are theirs, unmutes a participant and looks up that person's question.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:15:40",
+  "end": "0:23:57",
+  "kind": "question_and_answer",
+  "label": "Finding motivation to sit after depression",
+  "summary": "To a student stuck before Stage One with no motivation to sit after a long depression, he says depression crushes motivation and tends to be self-centred, and suggests drawing inspiration from spiritually developed people and talks, and above all practising for the benefit of others, a bodhicitta motivation, supplemented by actually serving people less fortunate.",
+  "topics": [],
+  "stages": [
+   1
+  ],
+  "subjects": [
+   "motivation",
+   "depression",
+   "bodhicitta",
+   "establishing a practice"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   1
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:23:57",
+  "end": "0:25:00",
+  "kind": "housekeeping",
+  "label": "Choosing which question to take next",
+  "summary": "He asks for other posted but unanswered questions, worries that people left because he arrived late, and decides to take a new question from the chat.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:25:00",
+  "end": "0:39:33",
+  "kind": "question_and_answer",
+  "label": "Career change: telling aversion from the heart's true path",
+  "summary": "Asked how to tell simple aversion from a true calling when a career causes suffering, he says to use introspective mindfulness to learn the felt difference between the compulsion of desire and aversion and the sense of what is valuable and wholesome, then either find work consistent with those values, perhaps living on less, or transform the present job, and adds that committing to the Dharma clarifies such decisions.",
+  "topics": [
+   "craving",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "career",
+   "desire and aversion",
+   "personal values",
+   "introspective awareness",
+   "sati-sampajañña"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:39:33",
+  "end": "0:41:51",
+  "kind": "housekeeping",
+  "label": "Late arrivals, apologies, finding the next leftover question",
+  "summary": "He greets people who have joined, apologises for arriving late, and works out with the host which long question from the March session was left unanswered.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:51",
+  "end": "0:50:00",
+  "kind": "question_and_answer",
+  "label": "Worldly life versus monastic life on the path to awakening",
+  "summary": "To a written question whether eradicating craving means abandoning worldly goals for a monastery, he says you must start where you are, that the Buddha had awakened lay followers such as Citta, and that the lay path is harder but more powerful, illustrated by the monk whose attainment did not survive a marketplace, a conversation with Geshe Dorjee, and monastically trained teachers who behave badly once in the West.",
+  "topics": [
+   "awakening",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "lay practice",
+   "monasticism",
+   "Citta the householder",
+   "Geshe Dorjee",
+   "self-clinging"
+  ],
+  "confidence": "high",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "daily-life"
+  ]
+ },
+ {
+  "start": "0:50:00",
+  "end": "0:53:48",
+  "kind": "question_and_answer",
+  "label": "Career and romantic attachment transformed by the Dharma",
+  "summary": "Returning to the question, he says a career need not be denied but can be made part of Dharma practice and driven by compassion, and that romantic love, ordinarily transactional and rooted in craving, can become loving-kindness, sympathetic joy and a vehicle for compassion, so the same activities are done without craving.",
+  "topics": [
+   "craving",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "career",
+   "romantic relationships",
+   "compassion",
+   "loving-kindness"
+  ],
+  "confidence": "medium",
+  "note": "Continuation of the same written question; split where he says 'back to your question' and turns from lay versus monastic to how worldly pursuits are transformed.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:53:48",
+  "end": "0:58:15",
+  "kind": "question_and_answer",
+  "label": "Would an awakened being have a calling in life?",
+  "summary": "He says an awakened being's calling is an exercise of equanimity and compassion, as in the Serenity Prayer: do what you can, accept what you cannot, and know the difference; an arahant could be a writer, scientist, artist or even a CEO if that were the greatest contribution to others' well-being, and a calling can arise from compassion or from desire and aversion.",
+  "topics": [
+   "awakening",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "calling in life",
+   "compassion",
+   "Serenity Prayer",
+   "arahant"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "awakening",
+   "daily-life"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:58:15",
+  "end": "1:01:43",
+  "kind": "question_and_answer",
+  "label": "Taṇhā and chanda: craving versus wholesome aspiration",
+  "summary": "Asked whether the motivation behind creative activity is ultimately craving, he distinguishes taṇhā, the compulsive thirst arising from self-clinging, from chanda, wholesome aspiration such as the bodhisattva's wish to awaken for all beings, and says inclinations toward and away are not in themselves craving and that awakening replaces taṇhā with chanda progressively through the paths.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "taṇhā",
+   "chanda",
+   "bodhisattva",
+   "stream entry"
+  ],
+  "confidence": "high",
+  "main": [
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "craving"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:01:43",
+  "end": "1:04:11",
+  "kind": "question_and_answer",
+  "label": "Would an arahant have sex? Preference without desire",
+  "summary": "He says awakening does not remove vedanā, pleasant, unpleasant and neutral, so the Buddha would choose ice cream over cat food, and an arahant in a relationship could enjoy sex and giving pleasure out of love and simple preference, without desire or unhealthy compulsion.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "vedanā",
+   "arahant",
+   "sexual desire",
+   "preference"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "awakening",
+   "craving"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:04:11",
+  "end": "1:06:39",
+  "kind": "question_and_answer",
+  "label": "Modern Western lifestyle and seeing through worldly goals",
+  "summary": "On reconciling a Western lifestyle that fetishises achievement, sex and fame with the Dharma, he says you see through these things and can still have them without caring for them, that modern life bombards us with attempts to elicit desire, and that recognising that all grasping leads to suffering is what matters, whereas hiding in a monastery leaves that understanding untested.",
+  "topics": [
+   "craving",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "worldly goals",
+   "grasping",
+   "suffering",
+   "modern culture"
+  ],
+  "confidence": "medium",
+  "note": "The end is where he stops reading this sub-question and says the rest of the written question is repetitive.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:06:39",
+  "end": "1:10:34",
+  "kind": "question_and_answer",
+  "label": "Renunciation, the Buddha's engagement, withdrawal and re-engagement",
+  "summary": "He says the withdrawal the Buddha recommended is an easier path but not as easy as it seems, as the Vinaya's accounts of bickering show, that renunciation can become life-denying in a way the Buddha did not intend, and that the Buddha himself was fully engaged with the world, so a spiritual path needs both withdrawal to gain clear seeing and re-engagement.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "renunciation",
+   "monasticism",
+   "Vinaya",
+   "engagement with the world"
+  ],
+  "confidence": "medium",
+  "note": "Starts at the line where he skims the remainder of the written question before taking up the Buddha's recommended lifestyle at about 1:07:05.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:10:34",
+  "end": "1:11:41",
+  "kind": "question_and_answer",
+  "label": "Conflict between Western values and the Dharma",
+  "summary": "He says Western values are based on individualism, disregard how much success rests on cooperation and deny our genuinely altruistic side, and that capitalism could do much good but has been turned into something doing enormous harm.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Western values",
+   "individualism",
+   "altruism",
+   "capitalism"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:11:41",
+  "end": "1:12:49",
+  "kind": "housekeeping",
+  "label": "Thanks and closing",
+  "summary": "He thanks the absent questioner, apologises again to those who may have come and gone because he was late, and says the next session is a week later in a different time slot.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

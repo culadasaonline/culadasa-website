@@ -1,0 +1,160 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:04:04",
+    "kind": "question_and_answer",
+    "label": "Question: hypnagogia as a help toward jhāna",
+    "summary": "He reads a question from a lucid dreamer who finds hypnagogic images helpful for reaching bliss and jhāna, asks what the questioner means by \"deeper into meditation\", and the questioner describes switching from the hypnagogic feeling to the body so that the energy flow and rapture increase.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["hypnagogia", "lucid dreaming", "access concentration", "mental pliancy"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:04:04",
+    "end": "0:09:34",
+    "kind": "question_and_answer",
+    "label": "What a \"deep\" meditation state means",
+    "summary": "He says depth means a fuller, more coherent alert awareness of mind, body and environment together with attention that is stable, guided by awareness and able to penetrate like a microscope with higher-power lenses, while joy, pliancy and sensory changes are closer to side effects.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["depth of meditation", "perceptual clarity", "hypnagogia"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:09:34",
+    "end": "0:13:04",
+    "kind": "question_and_answer",
+    "label": "Hypnagogia as a tool for entering the jhānas",
+    "summary": "The questioner explains that he uses the soft, sleep-like energy of hypnagogia briefly to release the body and open into jhāna before returning to attention, and Culadasa replies that he knows of no such practice and that in his own experience hypnagogia has been the opposite of what he aims for in meditation.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["hypnagogia", "jhāna", "access concentration", "lucid dreaming"],
+    "confidence": "medium",
+    "note": "The exchange runs on continuously; the end is placed where he sums it up as a hack and turns to his concern about where it leads."
+  },
+  {
+    "start": "0:13:04",
+    "end": "0:19:24",
+    "kind": "question_and_answer",
+    "label": "Does the hack lead to the place of insight?",
+    "summary": "He says new hacks are welcome but asks whether this one reaches a state from which the workings of the mind can be examined, so that one sees the mind constructing its reality from causes and conditions and loses the illusion of an agent and experiencer making up a self; the questioner answers that it is only a practical tool for getting past local obstacles such as pain or tiredness.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["hypnagogia", "no-self", "causes and conditions", "purpose of meditation"],
+    "confidence": "medium",
+    "note": "The start could also be put at 0:13:46, where he states his main concern."
+  },
+  {
+    "start": "0:19:24",
+    "end": "0:25:09",
+    "kind": "question_and_answer",
+    "label": "Lucid dreaming, awakening, and a caveat on hypnagogia",
+    "summary": "He concludes that hypnagogia can serve this way only for a mind trained in lucid dreaming, calls lucid dreaming a direct analogue of awakening that arose spontaneously from his own meditation and deserves closer study, and adds a caveat to his usual teaching that hypnagogia is a sign of dullness.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["lucid dreaming", "hypnagogia", "awakening"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:25:09",
+    "end": "0:34:19",
+    "kind": "question_and_answer",
+    "label": "Fourth jhāna, overwhelming flow, and the formless jhānas",
+    "summary": "To a questioner who finds the energy flow so strong in fourth jhāna that the body disappears and the higher jhānas are hard to tell apart, he explains that the formless jhānas are one of several ways to use the fourth jhāna, that infinite space is the mind's spatial perspective falling away, and that another way is to explore the unconscious mind and its archetypes, which the questioner's lucid dreaming skill should make a grounding and productive practice.",
+    "topics": ["jhana"],
+    "stages": [],
+    "subjects": ["fourth jhāna", "formless jhānas", "infinite space", "archetypes", "unconscious mind"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:34:19",
+    "end": "0:36:10",
+    "kind": "question_and_answer",
+    "label": "Using emergence from jhāna to trigger insight",
+    "summary": "He advises holding the experience of the jhāna together with the experience of having come out of it and the memory of the pre-jhānic state as a trigger for insight, and points to Majjhima Nikāya 111, \"One by One\", on how Sāriputta used the jhānas to become an arahant.",
+    "topics": ["jhana", "insight"],
+    "stages": [],
+    "subjects": ["Majjhima Nikāya 111", "Anupada Sutta", "Sāriputta", "arahant"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:36:10",
+    "end": "0:50:36",
+    "kind": "question_and_answer",
+    "label": "Momentary attention, khaṇika samādhi and noting practices",
+    "summary": "Asked whether Shinzen Young's See Hear Feel develops attention or peripheral awareness, he distinguishes ordinary moving attention from true khaṇika samādhi, in which attention guided by awareness is fully absorbed wherever it lands as in Stage Eight, explains how labelling in noting practices interrupts engrossment, and says noting and TMI both develop attention and awareness with different emphasis and are complementary.",
+    "topics": ["attention-and-awareness"],
+    "stages": [8],
+    "subjects": ["khaṇika samādhi", "momentary concentration", "Shinzen Young", "See Hear Feel", "noting practice"],
+    "confidence": "high",
+    "note": "About forty seconds of finding and greeting the next questioner are included at the start."
+  },
+  {
+    "start": "0:50:36",
+    "end": "1:00:35",
+    "kind": "question_and_answer",
+    "label": "Is See Hear Feel like Mahāmudrā or Dzogchen?",
+    "summary": "He says they are alike only in the broad sense that the mind investigates itself: Mahāmudrā, which he calls meditation on the mind in TMI, needs well-developed śamatha, has awareness release attention whenever it coalesces on an object so that the two seem to merge and the whole mind is observed analytically, and leads to seeing that all phenomena, including what is labelled \"out\", are of the nature of mind and that mind itself is an empty construct.",
+    "topics": ["attention-and-awareness", "insight"],
+    "stages": [8],
+    "subjects": ["Mahāmudrā", "Dzogchen", "meditation on the mind", "śamatha", "nature of mind"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:00:35",
+    "end": "1:07:11",
+    "kind": "question_and_answer",
+    "label": "Donald Hoffman and the mind's models of reality",
+    "summary": "He agrees with Hoffman's analogy that our mental models are like a computer interface bearing little resemblance to what they represent: something exists beyond the individual mind, but all we can know is what the mind fabricates for the sake of survival, simplified to match the capacities of the organism, so that a human model is far better than a frog's without being even one per cent accurate.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Donald Hoffman", "interface theory of perception", "epistemology", "ontology", "evolution"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:07:11",
+    "end": "1:12:35",
+    "kind": "question_and_answer",
+    "label": "Interconnectedness: awakening as humanity's hope of survival",
+    "summary": "He says the damage humans are doing to the planet shows that our model of reality is inadequate, because we understand the interconnectedness of all life intellectually but do not perceive from it, and that an awakened society raised to perceive that way is the only hope of survival; the exchange ends on mindfulness in schools and on acting only where one can make things better.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["interconnectedness", "ecological crisis", "awakened society", "mindfulness in education"],
+    "confidence": "medium",
+    "note": "He moves from Hoffman to the ecological argument gradually; the start is put where he says \"Look at humans, though\"."
+  },
+  {
+    "start": "1:12:35",
+    "end": "1:16:41",
+    "kind": "question_and_answer",
+    "label": "A glossary of where TMI practices come from",
+    "summary": "To a suggestion in the chat that he compile a glossary of which traditions the TMI techniques come from, he says he would be willing and that it would be useful for comparing traditions, but his time and energy are limited, and he describes TMI as a framework based on how the mind works that draws methods from many sources.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["The Mind Illuminated", "sources of TMI techniques", "comparing practice traditions"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:16:41",
+    "end": "1:20:43",
+    "kind": "question_and_answer",
+    "label": "Progress on his two books and recent difficulties",
+    "summary": "Asked whether he is still writing, he says he has two books in progress but that a destructive event and a financial struggle have cost him about six months of work, that what he has learned in that time will go into the books, that his health is better than it has been in years, and that he hopes for a reconciliation.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["books in progress"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:20:43",
+    "end": "1:23:24",
+    "kind": "housekeeping",
+    "label": "Thanks to patrons, what Patreon funds, and goodbye",
+    "summary": "He thanks the Patreon supporters, explains that their contributions pay a research assistant who traces terms through the suttas and should later pay for editing, layout and printing, says these sessions are high points of his life, and closes with a word on finding a time for the next one.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Patreon"],
+    "confidence": "high"
+  }
+]

@@ -1,244 +1,500 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:57",
-    "kind": "housekeeping",
-    "label": "Finding the questions; greeting the first questioner",
-    "summary": "He checks that he is looking at the right list of questions, finds the first questioner absent and greets the next, who is joining from Abu Dhabi.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:57",
-    "end": "0:10:55",
-    "kind": "question_and_answer",
-    "label": "What prayer is, and praying for someone who has died",
-    "summary": "He says selfless prayer is like loving-kindness and the other brahmavihāra meditations, that because individual minds are not separate from mind as a whole it puts something positive into the wholeness that benefits everyone including a person who has died, and that praying to God is really praying to that suchness.",
-    "topics": ["metta"],
-    "stages": [],
-    "subjects": ["prayer", "brahmavihāras", "Yogācāra", "suchness", "death"],
-    "confidence": "high",
-    "note": "The answer ends at about 0:10:34; some twenty seconds of silence and music before the next question are included here."
-  },
-  {
-    "start": "0:10:55",
-    "end": "0:13:40",
-    "kind": "question_and_answer",
-    "label": "His two forthcoming books and future online courses",
-    "summary": "He cannot say when the two books will be released or whether a new online course will start, describes a period of disillusionment with long-time students that made him doubt teaching, and says others who clearly gained much have shifted his thinking.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["forthcoming books", "online courses", "future of his teaching"],
-    "confidence": "high",
-    "note": "The last twenty-odd seconds are him checking whether the absent first questioner has arrived."
-  },
-  {
-    "start": "0:13:40",
-    "end": "0:22:15",
-    "kind": "question_and_answer",
-    "label": "Meditating when energy is low from illness or tiredness",
-    "summary": "He advises resting rather than meditating when very tired in the first six stages, and when ill taking a broad easy focus such as being fully present in the body, then explains from the seventh interlude a second kind of mindfulness that depends on unification of mind, a larger audience for the contents of consciousness, which can stay high even when alertness is impaired.",
-    "topics": ["dullness", "mindfulness", "unification"],
-    "stages": [],
-    "subjects": ["illness", "shikantaza", "body awareness", "seventh interlude", "non-perceiving mind moments"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:22:15",
-    "end": "0:28:01",
-    "kind": "question_and_answer",
-    "label": "What to do at the moment of death",
-    "summary": "He supposes dying is not unlike falling asleep or being ill as parts of the brain shut down, recommends sustaining as much mindfulness as possible through unification of mind so as to be fully present, and adds that being surrounded by people one loves seems to bring greater clarity.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["moment of death", "dying", "near-death experiences", "unification of mind"],
-    "confidence": "medium",
-    "note": "The second part of the question begins in the last words of the 0:22:15 line, whose first half still finishes the previous answer."
-  },
-  {
-    "start": "0:28:01",
-    "end": "0:34:18",
-    "kind": "question_and_answer",
-    "label": "The 'dismissing' technique and pain: releasing the second arrow",
-    "summary": "Asked how a technique of locating an emotion's sensation in the central channel and dismissing it might work, he says it applies the same principles as Stage Four: separating the mind's resistance, the second arrow, from the physical pain so that the pain becomes just another sensation, as in Shinzen Young's suffering equals pain times resistance.",
-    "topics": ["pain"],
-    "stages": [4],
-    "subjects": ["dismissing technique", "second arrow", "resistance", "central channel", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:34:18",
-    "end": "0:38:25",
-    "kind": "question_and_answer",
-    "label": "Applying it to emotions: the emotion and story cycle",
-    "summary": "He says every emotion manifests in the body, that emotion and storytelling intensify each other in a cycle, and that accepting the physical sensations is the entryway to accepting the emotion and releasing what gave rise to it, so that the stories lose their power.",
-    "topics": ["purification"],
-    "stages": [4],
-    "subjects": ["emotions", "storytelling", "acceptance", "body sensations", "energy systems"],
-    "confidence": "high",
-    "note": "He turns from pain to emotions in the last words of the 0:34:18 line."
-  },
-  {
-    "start": "0:38:25",
-    "end": "0:39:29",
-    "kind": "housekeeping",
-    "label": "Sound problem with the questioner's microphone",
-    "summary": "There is a pause of about a minute while the questioner's sound is fixed.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "The captions are nearly empty here, so the exact start of the pause is uncertain."
-  },
-  {
-    "start": "0:39:29",
-    "end": "0:41:35",
-    "kind": "question_and_answer",
-    "label": "Why the releases come so quickly: a skill develops",
-    "summary": "The questioner reports large pain relief within a couple of days and being able to dismiss sensations in daily life, and he replies that this is a skill of clearly perceiving the mind's resistance to pain which develops until the second arrow is no longer generated.",
-    "topics": ["pain"],
-    "stages": [],
-    "subjects": ["dismissing technique", "second arrow", "resistance"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:41:35",
-    "end": "0:47:24",
-    "kind": "question_and_answer",
-    "label": "Don't dismiss the emotion: emotional intelligence and purification",
-    "summary": "Taking up Dor's point, he says what is to be dismissed is the mind's inappropriate reaction, the cyclic intensification, and not the emotion itself, which carries an older intelligence whose message can be learned, and that in a purification this brings clarity, understanding, forgiveness and compassion.",
-    "topics": ["purification"],
-    "stages": [4],
-    "subjects": ["emotional intelligence", "emotions", "forgiveness", "trauma"],
-    "confidence": "high",
-    "note": "He introduces Dor's point in the last words of the 0:41:35 line."
-  },
-  {
-    "start": "0:47:24",
-    "end": "0:49:31",
-    "kind": "question_and_answer",
-    "label": "Catching habitual reactions: disentangle before you integrate",
-    "summary": "The questioner describes dismissing habitual reactions as they rise and suggests the technique separates the cognitive pathway from the emotional charge of the amygdala, and he agrees that one has to disentangle before one can integrate.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["habitual reactions", "amygdala", "integration"],
-    "confidence": "medium",
-    "note": "Mostly the questioner speaking; it could also be read as part of the discussion that follows."
-  },
-  {
-    "start": "0:49:31",
-    "end": "0:55:18",
-    "kind": "question_and_answer",
-    "label": "Resistance to feeling the emotion, and the risk of bypassing",
-    "summary": "Dor suggests the resistance is to feeling emotions such as smallness or helplessness and that the work is accepting any emotion, and he adds that letting a reaction go without ever feeling, understanding and integrating it can be a kind of bypassing, whereas once its source is integrated the emotion has done its job.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["spiritual bypassing", "resistance", "helplessness", "integration", "emotions"],
-    "confidence": "medium",
-    "note": "Three voices overlap in the captions; the discussion tails off into thanks during the 0:55:18 line."
-  },
-  {
-    "start": "0:55:18",
-    "end": "0:56:50",
-    "kind": "housekeeping",
-    "label": "Thanks; a possible second edition of TMI; next questioner",
-    "summary": "He thanks the questioner, says a second edition of The Mind Illuminated might devote an interlude or chapter to this expansion of Stage Four, and calls the next questioners.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["second edition of The Mind Illuminated"],
-    "confidence": "medium",
-    "note": "The thanks begin partway through the 0:55:18 line, and the next question begins in the last words of the 0:56:50 line."
-  },
-  {
-    "start": "0:56:50",
-    "end": "1:02:57",
-    "kind": "question_and_answer",
-    "label": "The Wim Hof method and Tibetan tummo",
-    "summary": "He has only tried the breathing exercises for a few days but was very impressed, describes the cold showers and ice-water practices, compares the method to Tibetan tummo as control over the autonomic nervous system, and says he intends to follow it up.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Wim Hof method", "tummo", "breathing exercises", "cold exposure", "autonomic nervous system"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:02:57",
-    "end": "1:03:45",
-    "kind": "housekeeping",
-    "label": "Questions in the chat; calling the last questioner",
-    "summary": "He notices requests in the chat, including one to answer a question today and one about mahāmudrā, and checks that the last scheduled questioner is present.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high",
-    "note": "The question itself begins in the last words of the 1:03:45 line."
-  },
-  {
-    "start": "1:03:45",
-    "end": "1:10:50",
-    "kind": "question_and_answer",
-    "label": "Can mathematics and science bring the world to the Dharma?",
-    "summary": "Asked whether math and science could be a systematic gateway to the Dharma, he praises Donald Hoffman's work, says one of his projects is to present what the Buddha taught as self-evident through experience, reason and science, with systems theory the best way he found to express the First Noble Truth, and reflects that mathematics reveals aspects of reality the mind cannot conceptualize.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["mathematics", "science and the Dharma", "Donald Hoffman", "systems theory", "Pythagoras"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:10:50",
-    "end": "1:17:41",
-    "kind": "question_and_answer",
-    "label": "The Dharma's truths understood intellectually; a Dharma worldview",
-    "summary": "He says no-self is becoming the norm in philosophy and cognitive science, that nothing in the Dharma's fundamental truths cannot at least be understood intellectually, envisions children assimilating a worldview of interconnectedness, process and emptiness, and says his book will then point to the methods, including technologies such as ultrasound stimulation and psychoactive substances.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["no-self", "interconnectedness", "emptiness", "Jay Sanguinetti", "brain stimulation"],
-    "confidence": "medium",
-    "note": "Same answer as the previous chapter; the split is at his words 'now what your real question is'."
-  },
-  {
-    "start": "1:17:41",
-    "end": "1:24:01",
-    "kind": "question_and_answer",
-    "label": "Collective awakening, big data and consciousness hacking",
-    "summary": "The questioner proposes using data on social networks and social learning to design systematic teaching, and he responds that this points to working with the collective mind and to a collective awakening, a society awakened as a whole the way awakened sub-minds bring the unawakened along on the lower paths, and speaks of the consciousness hacking community.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["collective awakening", "collective mind", "consciousness hacking", "social physics", "big data"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:24:01",
-    "end": "1:24:46",
-    "kind": "housekeeping",
-    "label": "Missed questions; finding a question posted for Monday",
-    "summary": "He thanks the questioner, asks for a note to be made of the questions missed, and looks up a question posted for Monday that he was asked to address today.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "1:24:46",
-    "end": "1:32:50",
-    "kind": "question_and_answer",
-    "label": "Stillness, emptiness and where to go next",
-    "summary": "To a meditator sitting in complete stillness who has seen everything as empty, he says to recognise the subtle fabrications the mind still clings to and not to mistake negation for the end, contrasting the rangtong view with the shentong view that ultimate reality is empty of other-nature but not of self-nature, and Dor suggests using the still state for inquiry with questions such as what is missing.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["emptiness", "rangtong and shentong", "suchness", "nihilism", "inquiry"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:32:50",
-    "end": "1:33:42",
-    "kind": "housekeeping",
-    "label": "Closing thanks",
-    "summary": "He thanks Dor for putting things succinctly, thanks everyone for joining, and says the recording will be posted.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:57",
+  "kind": "housekeeping",
+  "label": "Finding the questions; greeting the first questioner",
+  "summary": "He checks that he is looking at the right list of questions, finds the first questioner absent and greets the next, who is joining from Abu Dhabi.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:57",
+  "end": "0:10:55",
+  "kind": "question_and_answer",
+  "label": "What prayer is, and praying for someone who has died",
+  "summary": "He says selfless prayer is like loving-kindness and the other brahmavihāra meditations, that because individual minds are not separate from mind as a whole it puts something positive into the wholeness that benefits everyone including a person who has died, and that praying to God is really praying to that suchness.",
+  "topics": [
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "prayer",
+   "brahmavihāras",
+   "Yogācāra",
+   "suchness",
+   "death"
+  ],
+  "confidence": "high",
+  "note": "The answer ends at about 0:10:34; some twenty seconds of silence and music before the next question are included here.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:10:55",
+  "end": "0:13:40",
+  "kind": "question_and_answer",
+  "label": "His two forthcoming books and future online courses",
+  "summary": "He cannot say when the two books will be released or whether a new online course will start, describes a period of disillusionment with long-time students that made him doubt teaching, and says others who clearly gained much have shifted his thinking.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "forthcoming books",
+   "online courses",
+   "future of his teaching"
+  ],
+  "confidence": "high",
+  "note": "The last twenty-odd seconds are him checking whether the absent first questioner has arrived.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:13:40",
+  "end": "0:22:15",
+  "kind": "question_and_answer",
+  "label": "Meditating when energy is low from illness or tiredness",
+  "summary": "He advises resting rather than meditating when very tired in the first six stages, and when ill taking a broad easy focus such as being fully present in the body, then explains from the seventh interlude a second kind of mindfulness that depends on unification of mind, a larger audience for the contents of consciousness, which can stay high even when alertness is impaired.",
+  "topics": [
+   "dullness",
+   "mindfulness",
+   "unification"
+  ],
+  "stages": [],
+  "subjects": [
+   "illness",
+   "shikantaza",
+   "body awareness",
+   "seventh interlude",
+   "non-perceiving mind moments"
+  ],
+  "confidence": "high",
+  "main": [
+   "dullness"
+  ],
+  "main_one": [
+   "mindfulness"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:22:15",
+  "end": "0:28:01",
+  "kind": "question_and_answer",
+  "label": "What to do at the moment of death",
+  "summary": "He supposes dying is not unlike falling asleep or being ill as parts of the brain shut down, recommends sustaining as much mindfulness as possible through unification of mind so as to be fully present, and adds that being surrounded by people one loves seems to bring greater clarity.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "moment of death",
+   "dying",
+   "near-death experiences",
+   "unification of mind"
+  ],
+  "confidence": "medium",
+  "note": "The second part of the question begins in the last words of the 0:22:15 line, whose first half still finishes the previous answer.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:28:01",
+  "end": "0:34:18",
+  "kind": "question_and_answer",
+  "label": "The 'dismissing' technique and pain: releasing the second arrow",
+  "summary": "Asked how a technique of locating an emotion's sensation in the central channel and dismissing it might work, he says it applies the same principles as Stage Four: separating the mind's resistance, the second arrow, from the physical pain so that the pain becomes just another sensation, as in Shinzen Young's suffering equals pain times resistance.",
+  "topics": [
+   "pain"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "dismissing technique",
+   "second arrow",
+   "resistance",
+   "central channel",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [
+   4
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:34:18",
+  "end": "0:38:25",
+  "kind": "question_and_answer",
+  "label": "Applying it to emotions: the emotion and story cycle",
+  "summary": "He says every emotion manifests in the body, that emotion and storytelling intensify each other in a cycle, and that accepting the physical sensations is the entryway to accepting the emotion and releasing what gave rise to it, so that the stories lose their power.",
+  "topics": [
+   "purification",
+   "pain"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "emotions",
+   "storytelling",
+   "acceptance",
+   "body sensations",
+   "energy systems"
+  ],
+  "confidence": "high",
+  "note": "He turns from pain to emotions in the last words of the 0:34:18 line.",
+  "main": [],
+  "main_one": [
+   "purification",
+   "pain"
+  ],
+  "stages_main": [
+   4
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:38:25",
+  "end": "0:39:29",
+  "kind": "housekeeping",
+  "label": "Sound problem with the questioner's microphone",
+  "summary": "There is a pause of about a minute while the questioner's sound is fixed.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "The captions are nearly empty here, so the exact start of the pause is uncertain.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:39:29",
+  "end": "0:41:35",
+  "kind": "question_and_answer",
+  "label": "Why the releases come so quickly: a skill develops",
+  "summary": "The questioner reports large pain relief within a couple of days and being able to dismiss sensations in daily life, and he replies that this is a skill of clearly perceiving the mind's resistance to pain which develops until the second arrow is no longer generated.",
+  "topics": [
+   "pain"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "dismissing technique",
+   "second arrow",
+   "resistance"
+  ],
+  "confidence": "high",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:35",
+  "end": "0:47:24",
+  "kind": "question_and_answer",
+  "label": "Don't dismiss the emotion: emotional intelligence and purification",
+  "summary": "Taking up Dor's point, he says what is to be dismissed is the mind's inappropriate reaction, the cyclic intensification, and not the emotion itself, which carries an older intelligence whose message can be learned, and that in a purification this brings clarity, understanding, forgiveness and compassion.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "emotional intelligence",
+   "emotions",
+   "forgiveness",
+   "trauma"
+  ],
+  "confidence": "high",
+  "note": "He introduces Dor's point in the last words of the 0:41:35 line.",
+  "main": [],
+  "main_one": [
+   "purification"
+  ],
+  "stages_main": [],
+  "stages_main_one": [
+   4
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:47:24",
+  "end": "0:49:31",
+  "kind": "question_and_answer",
+  "label": "Catching habitual reactions: disentangle before you integrate",
+  "summary": "The questioner describes dismissing habitual reactions as they rise and suggests the technique separates the cognitive pathway from the emotional charge of the amygdala, and he agrees that one has to disentangle before one can integrate.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "habitual reactions",
+   "amygdala",
+   "integration"
+  ],
+  "confidence": "medium",
+  "note": "Mostly the questioner speaking; it could also be read as part of the discussion that follows.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:49:31",
+  "end": "0:55:18",
+  "kind": "question_and_answer",
+  "label": "Resistance to feeling the emotion, and the risk of bypassing",
+  "summary": "Dor suggests the resistance is to feeling emotions such as smallness or helplessness and that the work is accepting any emotion, and he adds that letting a reaction go without ever feeling, understanding and integrating it can be a kind of bypassing, whereas once its source is integrated the emotion has done its job.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "spiritual bypassing",
+   "resistance",
+   "helplessness",
+   "integration",
+   "emotions"
+  ],
+  "confidence": "medium",
+  "note": "Three voices overlap in the captions; the discussion tails off into thanks during the 0:55:18 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:55:18",
+  "end": "0:56:50",
+  "kind": "housekeeping",
+  "label": "Thanks; a possible second edition of TMI; next questioner",
+  "summary": "He thanks the questioner, says a second edition of The Mind Illuminated might devote an interlude or chapter to this expansion of Stage Four, and calls the next questioners.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "second edition of The Mind Illuminated"
+  ],
+  "confidence": "medium",
+  "note": "The thanks begin partway through the 0:55:18 line, and the next question begins in the last words of the 0:56:50 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:56:50",
+  "end": "1:02:57",
+  "kind": "question_and_answer",
+  "label": "The Wim Hof method and Tibetan tummo",
+  "summary": "He has only tried the breathing exercises for a few days but was very impressed, describes the cold showers and ice-water practices, compares the method to Tibetan tummo as control over the autonomic nervous system, and says he intends to follow it up.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Wim Hof method",
+   "tummo",
+   "breathing exercises",
+   "cold exposure",
+   "autonomic nervous system"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:02:57",
+  "end": "1:03:45",
+  "kind": "housekeeping",
+  "label": "Questions in the chat; calling the last questioner",
+  "summary": "He notices requests in the chat, including one to answer a question today and one about mahāmudrā, and checks that the last scheduled questioner is present.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "note": "The question itself begins in the last words of the 1:03:45 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:45",
+  "end": "1:10:50",
+  "kind": "question_and_answer",
+  "label": "Can mathematics and science bring the world to the Dharma?",
+  "summary": "Asked whether math and science could be a systematic gateway to the Dharma, he praises Donald Hoffman's work, says one of his projects is to present what the Buddha taught as self-evident through experience, reason and science, with systems theory the best way he found to express the First Noble Truth, and reflects that mathematics reveals aspects of reality the mind cannot conceptualize.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "mathematics",
+   "science and the Dharma",
+   "Donald Hoffman",
+   "systems theory",
+   "Pythagoras"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:10:50",
+  "end": "1:17:41",
+  "kind": "question_and_answer",
+  "label": "The Dharma's truths understood intellectually; a Dharma worldview",
+  "summary": "He says no-self is becoming the norm in philosophy and cognitive science, that nothing in the Dharma's fundamental truths cannot at least be understood intellectually, envisions children assimilating a worldview of interconnectedness, process and emptiness, and says his book will then point to the methods, including technologies such as ultrasound stimulation and psychoactive substances.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "no-self",
+   "interconnectedness",
+   "emptiness",
+   "Jay Sanguinetti",
+   "brain stimulation"
+  ],
+  "confidence": "medium",
+  "note": "Same answer as the previous chapter; the split is at his words 'now what your real question is'.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:17:41",
+  "end": "1:24:01",
+  "kind": "question_and_answer",
+  "label": "Collective awakening, big data and consciousness hacking",
+  "summary": "The questioner proposes using data on social networks and social learning to design systematic teaching, and he responds that this points to working with the collective mind and to a collective awakening, a society awakened as a whole the way awakened sub-minds bring the unawakened along on the lower paths, and speaks of the consciousness hacking community.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "collective awakening",
+   "collective mind",
+   "consciousness hacking",
+   "social physics",
+   "big data"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:24:01",
+  "end": "1:24:46",
+  "kind": "housekeeping",
+  "label": "Missed questions; finding a question posted for Monday",
+  "summary": "He thanks the questioner, asks for a note to be made of the questions missed, and looks up a question posted for Monday that he was asked to address today.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:24:46",
+  "end": "1:32:50",
+  "kind": "question_and_answer",
+  "label": "Stillness, emptiness and where to go next",
+  "summary": "To a meditator sitting in complete stillness who has seen everything as empty, he says to recognise the subtle fabrications the mind still clings to and not to mistake negation for the end, contrasting the rangtong view with the shentong view that ultimate reality is empty of other-nature but not of self-nature, and Dor suggests using the still state for inquiry with questions such as what is missing.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "emptiness",
+   "rangtong and shentong",
+   "suchness",
+   "nihilism",
+   "inquiry"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:32:50",
+  "end": "1:33:42",
+  "kind": "housekeeping",
+  "label": "Closing thanks",
+  "summary": "He thanks Dor for putting things succinctly, thanks everyone for joining, and says the recording will be posted.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

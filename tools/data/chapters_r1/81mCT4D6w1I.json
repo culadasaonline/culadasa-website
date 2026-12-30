@@ -1,0 +1,191 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:00:37",
+    "kind": "housekeeping",
+    "label": "Opening: checking everyone can see the written questions",
+    "summary": "He decides to begin with the earliest submitted questions and checks that the participants can read along as he reads them out.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:00:37",
+    "end": "0:09:14",
+    "kind": "question_and_answer",
+    "label": "What \"everything is love\" means, given so much suffering",
+    "summary": "Asked how \"everything is love\" fits a world full of suffering, he says human love is one manifestation of a universal property of interaction, tied to consciousness as information exchange, and that even destructive events (exploding stars, wars, personal misfortune) ultimately lead to positive outcomes when seen from beyond a self-centred human perspective.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["everything is love", "love", "consciousness as information exchange"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:09:14",
+    "end": "0:13:57",
+    "kind": "digression",
+    "label": "Example: addiction, prohibition and childhood trauma",
+    "summary": "He uses alcohol and opioid addiction to illustrate the point: they ruin many lives, yet society is learning from the failure of prohibition and the war on drugs that addiction is rooted in earlier trauma, an understanding that will eventually spare many people suffering.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["addiction", "war on drugs", "childhood trauma"],
+    "confidence": "medium",
+    "note": "This is a long example inside the same answer rather than a full change of subject; he says himself that he got carried away, and returns at 0:13:57."
+  },
+  {
+    "start": "0:13:57",
+    "end": "0:19:46",
+    "kind": "question_and_answer",
+    "label": "Everything is love: suchness evolving, creativity, manifesting love",
+    "summary": "Returning to the question, he says all interactions seem to lead to positive outcomes as suchness evolves, illustrates creative interaction with the hydrogen atom as a conscious entity, and concludes that the wise response is to manifest love in all our actions through loving-kindness, compassion and sympathetic joy, joined after awakening by insight and equanimity.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["everything is love", "suchness", "consciousness as information exchange", "brahmavihāras"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:19:46",
+    "end": "0:35:13",
+    "kind": "question_and_answer",
+    "label": "The amount of suffering in the world: pain versus suffering",
+    "summary": "After the questioner raises animal and historical suffering and a participant comments on good and evil being a matter of perspective, he distinguishes pain, which is inevitable, from suffering, which the mind generates by resisting pain (Shinzen Young's suffering equals pain times resistance, the Buddha's second arrow), says humans suffer far more than animals because of their stories and papañca, and restates the first three noble truths as: pain is inevitable, suffering comes from craving, and dropping self-clinging frees us from it.",
+    "topics": ["pain", "craving"],
+    "stages": [],
+    "subjects": ["pain and suffering", "dukkha", "second arrow", "Four Noble Truths", "papañca"],
+    "confidence": "medium",
+    "note": "Started at the questioner's follow-up about the amount of suffering; he only takes it up himself at 0:20:41, and his own teaching on it begins after a participant's comment, at about 0:22:41."
+  },
+  {
+    "start": "0:35:13",
+    "end": "0:37:38",
+    "kind": "question_and_answer",
+    "label": "Chat comment: suffering and lack of awareness",
+    "summary": "Responding to a comment in the chat, he says he would rather put it that increased awareness, when it becomes predominant over the attention-rooted storytelling of the mind, inevitably leads to some decrease in suffering, a direct but complex correlation, whereas animals suffer less simply because they lack that elaboration.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["awareness", "papañca"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:37:38",
+    "end": "0:50:34",
+    "kind": "question_and_answer",
+    "label": "Reincarnation and escaping samsara: a distortion of the Buddha's teaching",
+    "summary": "Asked about schools that teach practice as an escape from endless reincarnation, he says the idea can motivate people to practise but distorts what the Buddha taught, which was the moment-to-moment rebirth of the fabricated self and the suffering that comes with it, that it reinforces belief in a self and so became a great obstacle to insight into no-self for his Asian-American students, and that later redaction of the suttas put the older Hindu idea back.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["reincarnation", "rebirth", "saṃsāra", "no-self", "Chinese Āgamas"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:50:34",
+    "end": "0:55:37",
+    "kind": "question_and_answer",
+    "label": "How much meditation maintains Stage 10 śamatha for a layperson",
+    "summary": "He says that, short of being very advanced on the path, continued meditation is always needed to keep śamatha resilient in lay life, that its stability depends on how well established it is and above all on the degree of insight, and that it is extremely rare to sustain Stage 10 śamatha outside formal practice without already having insight and at least stream entry.",
+    "topics": ["daily-life"],
+    "stages": [10],
+    "subjects": ["śamatha", "stream entry"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:55:37",
+    "end": "1:01:35",
+    "kind": "question_and_answer",
+    "label": "With insight deepening, is pushing into deep concentration necessary?",
+    "summary": "To a follow-up from someone content with deepening insight, he explains that only part of the mind-system has the insight so far and that other sub-minds, including ones formed in childhood and trauma, will later be drawn in and destabilise things in a way that is actually a deepening, after which another teacher advises treating a good period as a chance to play and explore with more and less concentration rather than always pushing for the deepest absorption.",
+    "topics": ["mind-system", "insight"],
+    "stages": [],
+    "subjects": ["sub-minds", "śamatha", "concentration"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:01:35",
+    "end": "1:02:14",
+    "kind": "housekeeping",
+    "label": "Checking who is present; turning to Juno's question",
+    "summary": "He asks for further comments, checks which questioners are present and finds that Juno is still on the call.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "1:02:14",
+    "end": "1:15:39",
+    "kind": "question_and_answer",
+    "label": "The place of prayer in Buddhism: prayer as intention",
+    "summary": "Asked whom a Buddhist prays to, he says sincere prayer is a powerfully held intention, the most powerful thing a self-organizing system can do and more effective the less it is rooted in self-clinging, that the Buddha redefined karma as intention and suchness can serve as the higher power, so prayer is and should be part of Buddhism and a manifestation of love; the questioner replies that mettā practice is a form of prayer and connects this with the mind as part of a larger system.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["prayer", "intention", "karma", "secular Buddhism", "suchness"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:15:39",
+    "end": "1:21:53",
+    "kind": "question_and_answer",
+    "label": "Accessing the wisdom of Dipa Ma and of those who have died",
+    "summary": "He says the entirety of the past is present in every moment, so Dipa Ma's life and wisdom remain accessible to anyone who resonates with them, which is what so-called past-life experiences really are and something he feels when answering questions as a teacher, and that holding within us the presence of someone we loved is how grief finally matures.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Dipa Ma", "past-life experiences", "non-duality of mind and matter", "interconnectedness", "grief"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:21:53",
+    "end": "1:24:03",
+    "kind": "question_and_answer",
+    "label": "Celebrating the return from mind-wandering after a dark thought",
+    "summary": "He reassures the questioner that the pleasure taken in waking up from mind-wandering is associated by the mind with the waking up, the most recent event, and not with whatever dark thought came before it.",
+    "topics": ["mind-wandering"],
+    "stages": [2],
+    "subjects": ["positive reinforcement"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:24:03",
+    "end": "1:31:10",
+    "kind": "question_and_answer",
+    "label": "Feeling good again during shadow work: do mettā",
+    "summary": "To someone who has forgotten how to feel good after long work on past traumas, he says each successful piece of shadow work should bring its own relief and joy, and above all recommends a lot of the mettā meditation from the appendix of The Mind Illuminated, which through repetition trains the mind-system to enter the state of the brahmavihāras more easily and stably, using intention, visualization and giving to others, even to those one feels aversion for.",
+    "topics": ["metta"],
+    "stages": [],
+    "subjects": ["shadow work", "trauma", "loving-kindness meditation", "brahmavihāras", "strange attractor"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:31:10",
+    "end": "1:32:05",
+    "kind": "housekeeping",
+    "label": "Finding a late question posted on Patreon",
+    "summary": "He begins to close, is told there is one more question, and refreshes the Patreon page to find it.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "1:32:05",
+    "end": "1:39:03",
+    "kind": "question_and_answer",
+    "label": "Following your heart, inner voice and intuition",
+    "summary": "He says intuition is a message from the deep unconscious that can mislead unless it rests on mindfulness and on wisdom that has been carried into one's intentions, describes how as a teacher he encourages students to trust their intuition more as their understanding matures, with the eightfold path as a reference when in doubt, and says analytical meditation is designed to develop a powerful and trustworthy intuition.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["intuition", "Noble Eightfold Path", "analytical meditation", "unconscious mind"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:39:03",
+    "end": "1:39:28",
+    "kind": "housekeeping",
+    "label": "Thanks and goodbye until the next session",
+    "summary": "He invites any last additions, thanks everyone and says he will see them in two weeks.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  }
+]

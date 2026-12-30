@@ -1,36 +1,96 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:13",
-    "kind": "teaching",
-    "label": "Two stages before uninterrupted continuity of attention",
-    "summary": "Before attention is continuous there is first a stage dominated by long mind-wandering and then one where forgetting the meditation object is only brief, and it is typical to move back and forth between the two from day to day.",
-    "topics": ["mind-wandering", "forgetting"],
-    "stages": [2, 3],
-    "subjects": ["continuity of attention", "meditation object"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:02:13",
-    "end": "0:04:59",
-    "kind": "teaching",
-    "label": "Don't judge your meditation: you train the mind, not force it",
-    "summary": "The worst thing is to judge your meditation by distraction or mind-wandering: meditation means mind training, like training an elephant, so anger and blame are useless and you should sit relaxed and happy, treating it as your own special time.",
-    "topics": ["mind-wandering"],
-    "stages": [2],
-    "subjects": ["mind training", "self-judgment", "relaxation"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:04:59",
-    "end": "0:07:45",
-    "kind": "teaching",
-    "label": "Why the mind leaves the breath for something more interesting",
-    "summary": "All your life the mind has unconsciously searched for whatever is more interesting, important or dangerous, so in sitting it either goes looking once the breath seems the same or is captured by a sudden sensation or thought, and this is normal and nothing to blame yourself for.",
-    "topics": ["distraction", "forgetting"],
-    "stages": [2, 3],
-    "subjects": ["unconscious mental processes", "meditation object"],
-    "confidence": "medium",
-    "note": "The turn from the relaxed attitude to how the mind normally behaves happens mid-line at 0:04:59."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:13",
+  "kind": "teaching",
+  "label": "Two stages before uninterrupted continuity of attention",
+  "summary": "Before attention is continuous there is first a stage dominated by long mind-wandering and then one where forgetting the meditation object is only brief, and it is typical to move back and forth between the two from day to day.",
+  "topics": [
+   "mind-wandering",
+   "forgetting"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "subjects": [
+   "continuity of attention",
+   "meditation object"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-wandering",
+   "forgetting"
+  ],
+  "main_one": [],
+  "stages_main": [
+   2,
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "mind-wandering"
+  ],
+  "entry_one": [
+   "forgetting"
+  ]
+ },
+ {
+  "start": "0:02:13",
+  "end": "0:04:59",
+  "kind": "teaching",
+  "label": "Don't judge your meditation: you train the mind, not force it",
+  "summary": "The worst thing is to judge your meditation by distraction or mind-wandering: meditation means mind training, like training an elephant, so anger and blame are useless and you should sit relaxed and happy, treating it as your own special time.",
+  "topics": [
+   "mind-wandering"
+  ],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "mind training",
+   "self-judgment",
+   "relaxation"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:04:59",
+  "end": "0:07:45",
+  "kind": "teaching",
+  "label": "Why the mind leaves the breath for something more interesting",
+  "summary": "All your life the mind has unconsciously searched for whatever is more interesting, important or dangerous, so in sitting it either goes looking once the breath seems the same or is captured by a sudden sensation or thought, and this is normal and nothing to blame yourself for.",
+  "topics": [
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "subjects": [
+   "unconscious mental processes",
+   "meditation object"
+  ],
+  "confidence": "medium",
+  "note": "The turn from the relaxed attitude to how the mind normally behaves happens mid-line at 0:04:59.",
+  "main": [
+   "distraction"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   2
+  ],
+  "entry": [
+   "distraction"
+  ],
+  "entry_one": []
+ }
 ]

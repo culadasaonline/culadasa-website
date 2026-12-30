@@ -1,182 +1,390 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:02:37",
-    "kind": "housekeeping",
-    "label": "Welcome and roll call of questioners",
-    "summary": "He welcomes the Patreon group with Ted and Andrea Lemon beside him, says he will answer the questions of those present first, and starts calling names from the list.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:02:37",
-    "end": "0:05:35",
-    "kind": "question_and_answer",
-    "label": "How is your health?",
-    "summary": "He reports that his stage four lung cancer is responding very well to Tagrisso, that the unhealed surgical incision is finally closing, which he credits partly to Andrea's use of Bill Bengston's healing method, and that he is tired but improving.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Culadasa's health", "lung cancer", "Bill Bengston"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:05:35",
-    "end": "0:06:57",
-    "kind": "question_and_answer",
-    "label": "Progress on the upcoming book",
-    "summary": "Less writing is getting done than he would like, but he is getting clearer on how to frame the book so that it reaches a wide audience who would be put off by anything recognisably Buddhist.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["upcoming book"],
-    "confidence": "medium",
-    "note": "The turn from health to the book is gradual between 0:05:35 and 0:05:50."
-  },
-  {
-    "start": "0:06:57",
-    "end": "0:10:48",
-    "kind": "question_and_answer",
-    "label": "Dharma Treasure takes over Cochise Stronghold retreat",
-    "summary": "Thanks to a donation Dharma Treasure is taking over Cochise Stronghold as a centre mainly for solo retreats with a few small group retreats a year and a monthly resident teacher, and he appeals for a person or couple to live there and run it.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Cochise Stronghold", "Dharma Treasure", "solo retreats", "resident teacher program", "Daniel Ingram"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:10:48",
-    "end": "0:12:24",
-    "kind": "question_and_answer",
-    "label": "Relationship with Tucson Community Meditation Center",
-    "summary": "Dharma Treasure teachers remain involved with TCMC, whose director Blake Barton is also interim executive director of Dharma Treasure, and he may take a more personal part there once he has more time.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Tucson Community Meditation Center", "Dharma Treasure", "Blake Barton"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:24",
-    "end": "0:24:44",
-    "kind": "question_and_answer",
-    "label": "Pīti, over-efforting and the transition to effortlessness",
-    "summary": "He says he does not tell anyone to build up pīti, which develops by itself with unification of mind, and that the only effort needed is to hold the intention for exclusive attention and metacognitive introspective awareness, relaxing whenever one catches oneself striving until effort can be dropped altogether; a teacher present adds a way of testing whether the mind is ready to release effort.",
-    "topics": ["piti"],
-    "stages": [7, 8],
-    "subjects": ["effortlessness", "releasing effort", "intention", "exclusive attention", "sukha"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:24:44",
-    "end": "0:27:48",
-    "kind": "question_and_answer",
-    "label": "TMI as an original integration of traditions",
-    "summary": "He confirms that The Mind Illuminated is an original integration of Theravada and Mahayana models of śamatha, and says its precedent is the eclectic, pragmatic approach of Namgyal Rinpoche and his students, since traditions rarely met before modern times.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Namgyal Rinpoche", "Asanga's nine mental abidings", "The Mind Illuminated", "Theravada", "Mahayana"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:27:48",
-    "end": "0:34:11",
-    "kind": "question_and_answer",
-    "label": "Effortlessness with whole-body breath in Stage Seven",
-    "summary": "Dropping effort while experiencing the whole body with the breath is fine and helpful up to a point, but Stage Seven aims at an effortlessness that does not depend on one mode of practice, so he should keep returning to the breath at the nose until effort can be released there.",
-    "topics": [],
-    "stages": [7],
-    "subjects": ["effortlessness", "experiencing the whole body with the breath", "exclusive attention"],
-    "confidence": "medium",
-    "note": "The answer ends at about 0:33:46; the last 25 seconds are him calling for an absent questioner before the next question starts."
-  },
-  {
-    "start": "0:34:11",
-    "end": "0:40:17",
-    "kind": "question_and_answer",
-    "label": "Śamatha, insight and progress through the paths",
-    "summary": "Someone at Stage Ten should reach insight and the paths quickly, because śamatha-vipassanā develops the full set of faculties, stable attention and the awareness the Buddha called sati, whereas methods that use hacks to reach momentary concentration leave people stuck for a long time after first or second path.",
-    "topics": ["insight", "awakening"],
-    "stages": [],
-    "subjects": ["śamatha-vipassanā", "path attainments", "sammā samādhi", "sammā sati", "khaṇika samādhi"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:40:17",
-    "end": "0:45:08",
-    "kind": "question_and_answer",
-    "label": "Spontaneous awakening and the case of Suzanne Segal",
-    "summary": "People do awaken spontaneously to stream entry and perhaps to second path, but he doubts anyone has spontaneously become an arahant, and on learning that Suzanne Segal died of a brain tumour he suggests her experience may have been its effect.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["spontaneous awakening", "stream entry", "Suzanne Segal", "Collision with the Infinite", "Jill Bolte Taylor"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:45:08",
-    "end": "0:56:36",
-    "kind": "question_and_answer",
-    "label": "Practising from second path towards third path",
-    "summary": "Second path is the ongoing recognition and overcoming of self-clinging and craving in ever subtler forms, refined on the cushion with the meditation on the mind and applied in daily life, ending in freedom from sense craving; he adds that no fetters fall at second path, and that first path matures through growing dissatisfaction and seeing that only states free of craving truly satisfy.",
-    "topics": ["craving", "awakening"],
-    "stages": [],
-    "subjects": ["second path", "third path", "self-clinging", "meditation on the mind", "ten fetters"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:56:36",
-    "end": "1:11:50",
-    "kind": "question_and_answer",
-    "label": "Thanissaro Bhikkhu, rebirth and no-self",
-    "summary": "He rejects the claim that belief in multi-life rebirth is needed as skillful means, argues that a firm belief in reincarnation is an obstacle to stream entry because anattā must be realised as no self, speculates about why Thanissaro holds his view, and says the rebirth the Buddha meant is the rebirth of the self as a mental fabrication.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["rebirth", "Thanissaro Bhikkhu", "anattā", "stream entry", "skillful means"],
-    "confidence": "medium",
-    "note": "The answer ends at about 1:11:12; the last 40 seconds are him calling for absent questioners before the next question starts."
-  },
-  {
-    "start": "1:11:50",
-    "end": "1:17:22",
-    "kind": "question_and_answer",
-    "label": "Meditation with schizophrenia and bipolar disorder",
-    "summary": "Meditation can help people with biological psychiatric conditions, as with a student who learned to hear her voices as part of her illness, but it is no cure, students must not change their medication, and some practices such as Tibetan tantra can trigger a psychotic break.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["schizophrenia", "bipolar disorder", "mental illness", "medication", "tantric practices"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:17:22",
-    "end": "1:21:47",
-    "kind": "teaching",
-    "label": "Purification: waking up, cleaning up and growing up",
-    "summary": "Everyone has neuroses and trauma, so purification is built into his method and therapy is appropriate when needed; he agrees with Ken Wilber that waking up is only a third of the work, says the pathological dark night comes from insight without cleaning up, and that even highly awakened teachers can keep blind spots hidden under the Dharma.",
-    "topics": ["purification", "dark-night"],
-    "stages": [],
-    "subjects": ["Ken Wilber", "cleaning up", "neurosis", "therapy", "blind spots"],
-    "confidence": "medium",
-    "note": "He moves from mental illness to neurosis and purification within the same answer; the line at 1:17:22 is where the more general point begins."
-  },
-  {
-    "start": "1:21:47",
-    "end": "1:27:39",
-    "kind": "question_and_answer",
-    "label": "Blind spots the Dharma can hide",
-    "summary": "Prompted by a Gabor Maté talk and work with a therapist, he found a part of himself from childhood that believed his well-being mattered less than other people's needs, which hid behind living the Dharma and which he links to his illnesses, and he wonders whether a similar blind spot explains Sasaki Roshi's conduct.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["blind spots", "Gabor Maté", "When the Body Says No", "compassion", "Sasaki Roshi"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:27:39",
-    "end": "1:28:47",
-    "kind": "housekeeping",
-    "label": "Closing remarks and goodbyes",
-    "summary": "He ends the session, says the remaining questions may get a catch-up session, apologises to Thanissaro for being outspoken, and thanks the patrons.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:02:37",
+  "kind": "housekeeping",
+  "label": "Welcome and roll call of questioners",
+  "summary": "He welcomes the Patreon group with Ted and Andrea Lemon beside him, says he will answer the questions of those present first, and starts calling names from the list.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:02:37",
+  "end": "0:05:35",
+  "kind": "question_and_answer",
+  "label": "How is your health?",
+  "summary": "He reports that his stage four lung cancer is responding very well to Tagrisso, that the unhealed surgical incision is finally closing, which he credits partly to Andrea's use of Bill Bengston's healing method, and that he is tired but improving.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Culadasa's health",
+   "lung cancer",
+   "Bill Bengston"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:35",
+  "end": "0:06:57",
+  "kind": "question_and_answer",
+  "label": "Progress on the upcoming book",
+  "summary": "Less writing is getting done than he would like, but he is getting clearer on how to frame the book so that it reaches a wide audience who would be put off by anything recognisably Buddhist.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "upcoming book"
+  ],
+  "confidence": "medium",
+  "note": "The turn from health to the book is gradual between 0:05:35 and 0:05:50.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:06:57",
+  "end": "0:10:48",
+  "kind": "question_and_answer",
+  "label": "Dharma Treasure takes over Cochise Stronghold retreat",
+  "summary": "Thanks to a donation Dharma Treasure is taking over Cochise Stronghold as a centre mainly for solo retreats with a few small group retreats a year and a monthly resident teacher, and he appeals for a person or couple to live there and run it.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Cochise Stronghold",
+   "Dharma Treasure",
+   "solo retreats",
+   "resident teacher program",
+   "Daniel Ingram"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:10:48",
+  "end": "0:12:24",
+  "kind": "question_and_answer",
+  "label": "Relationship with Tucson Community Meditation Center",
+  "summary": "Dharma Treasure teachers remain involved with TCMC, whose director Blake Barton is also interim executive director of Dharma Treasure, and he may take a more personal part there once he has more time.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Tucson Community Meditation Center",
+   "Dharma Treasure",
+   "Blake Barton"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:24",
+  "end": "0:24:44",
+  "kind": "question_and_answer",
+  "label": "Pīti, over-efforting and the transition to effortlessness",
+  "summary": "He says he does not tell anyone to build up pīti, which develops by itself with unification of mind, and that the only effort needed is to hold the intention for exclusive attention and metacognitive introspective awareness, relaxing whenever one catches oneself striving until effort can be dropped altogether; a teacher present adds a way of testing whether the mind is ready to release effort.",
+  "topics": [
+   "piti"
+  ],
+  "stages": [
+   7,
+   8
+  ],
+  "subjects": [
+   "effortlessness",
+   "releasing effort",
+   "intention",
+   "exclusive attention",
+   "sukha"
+  ],
+  "confidence": "high",
+  "main": [
+   "piti"
+  ],
+  "main_one": [],
+  "stages_main": [
+   7
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:24:44",
+  "end": "0:27:48",
+  "kind": "question_and_answer",
+  "label": "TMI as an original integration of traditions",
+  "summary": "He confirms that The Mind Illuminated is an original integration of Theravada and Mahayana models of śamatha, and says its precedent is the eclectic, pragmatic approach of Namgyal Rinpoche and his students, since traditions rarely met before modern times.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Namgyal Rinpoche",
+   "Asanga's nine mental abidings",
+   "The Mind Illuminated",
+   "Theravada",
+   "Mahayana"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:27:48",
+  "end": "0:34:11",
+  "kind": "question_and_answer",
+  "label": "Effortlessness with whole-body breath in Stage Seven",
+  "summary": "Dropping effort while experiencing the whole body with the breath is fine and helpful up to a point, but Stage Seven aims at an effortlessness that does not depend on one mode of practice, so he should keep returning to the breath at the nose until effort can be released there.",
+  "topics": [],
+  "stages": [
+   7
+  ],
+  "subjects": [
+   "effortlessness",
+   "experiencing the whole body with the breath",
+   "exclusive attention"
+  ],
+  "confidence": "medium",
+  "note": "The answer ends at about 0:33:46; the last 25 seconds are him calling for an absent questioner before the next question starts.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   7
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:34:11",
+  "end": "0:40:17",
+  "kind": "question_and_answer",
+  "label": "Śamatha, insight and progress through the paths",
+  "summary": "Someone at Stage Ten should reach insight and the paths quickly, because śamatha-vipassanā develops the full set of faculties, stable attention and the awareness the Buddha called sati, whereas methods that use hacks to reach momentary concentration leave people stuck for a long time after first or second path.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "śamatha-vipassanā",
+   "path attainments",
+   "sammā samādhi",
+   "sammā sati",
+   "khaṇika samādhi"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:40:17",
+  "end": "0:45:08",
+  "kind": "question_and_answer",
+  "label": "Spontaneous awakening and the case of Suzanne Segal",
+  "summary": "People do awaken spontaneously to stream entry and perhaps to second path, but he doubts anyone has spontaneously become an arahant, and on learning that Suzanne Segal died of a brain tumour he suggests her experience may have been its effect.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "spontaneous awakening",
+   "stream entry",
+   "Suzanne Segal",
+   "Collision with the Infinite",
+   "Jill Bolte Taylor"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:45:08",
+  "end": "0:56:36",
+  "kind": "question_and_answer",
+  "label": "Practising from second path towards third path",
+  "summary": "Second path is the ongoing recognition and overcoming of self-clinging and craving in ever subtler forms, refined on the cushion with the meditation on the mind and applied in daily life, ending in freedom from sense craving; he adds that no fetters fall at second path, and that first path matures through growing dissatisfaction and seeing that only states free of craving truly satisfy.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "second path",
+   "third path",
+   "self-clinging",
+   "meditation on the mind",
+   "ten fetters"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening",
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:56:36",
+  "end": "1:11:50",
+  "kind": "question_and_answer",
+  "label": "Thanissaro Bhikkhu, rebirth and no-self",
+  "summary": "He rejects the claim that belief in multi-life rebirth is needed as skillful means, argues that a firm belief in reincarnation is an obstacle to stream entry because anattā must be realised as no self, speculates about why Thanissaro holds his view, and says the rebirth the Buddha meant is the rebirth of the self as a mental fabrication.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "rebirth",
+   "Thanissaro Bhikkhu",
+   "anattā",
+   "stream entry",
+   "skillful means"
+  ],
+  "confidence": "medium",
+  "note": "The answer ends at about 1:11:12; the last 40 seconds are him calling for absent questioners before the next question starts.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:11:50",
+  "end": "1:17:22",
+  "kind": "question_and_answer",
+  "label": "Meditation with schizophrenia and bipolar disorder",
+  "summary": "Meditation can help people with biological psychiatric conditions, as with a student who learned to hear her voices as part of her illness, but it is no cure, students must not change their medication, and some practices such as Tibetan tantra can trigger a psychotic break.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "schizophrenia",
+   "bipolar disorder",
+   "mental illness",
+   "medication",
+   "tantric practices"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:17:22",
+  "end": "1:21:47",
+  "kind": "question_and_answer",
+  "label": "Purification: waking up, cleaning up and growing up",
+  "summary": "Everyone has neuroses and trauma, so purification is built into his method and therapy is appropriate when needed; he agrees with Ken Wilber that waking up is only a third of the work, says the pathological dark night comes from insight without cleaning up, and that even highly awakened teachers can keep blind spots hidden under the Dharma.",
+  "topics": [
+   "purification",
+   "dark-night"
+  ],
+  "stages": [],
+  "subjects": [
+   "Ken Wilber",
+   "cleaning up",
+   "neurosis",
+   "therapy",
+   "blind spots"
+  ],
+  "confidence": "medium",
+  "note": "He moves from mental illness to neurosis and purification within the same answer; the line at 1:17:22 is where the more general point begins.",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "purification"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:21:47",
+  "end": "1:27:39",
+  "kind": "question_and_answer",
+  "label": "Blind spots the Dharma can hide",
+  "summary": "Prompted by a Gabor Maté talk and work with a therapist, he found a part of himself from childhood that believed his well-being mattered less than other people's needs, which hid behind living the Dharma and which he links to his illnesses, and he wonders whether a similar blind spot explains Sasaki Roshi's conduct.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "blind spots",
+   "Gabor Maté",
+   "When the Body Says No",
+   "compassion",
+   "Sasaki Roshi"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:27:39",
+  "end": "1:28:47",
+  "kind": "housekeeping",
+  "label": "Closing remarks and goodbyes",
+  "summary": "He ends the session, says the remaining questions may get a catch-up session, apologises to Thanissaro for being outspoken, and thanks the patrons.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

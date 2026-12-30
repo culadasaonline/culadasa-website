@@ -1,196 +1,445 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:54",
-    "kind": "housekeeping",
-    "label": "Sound check and who is present",
-    "summary": "He checks that he can hear people, finds the first questioner absent, and gets the group's agreement to answer the written questions of someone who could not attend.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:54",
-    "end": "0:09:31",
-    "kind": "question_and_answer",
-    "label": "Equanimity of the still point versus the fourth jhāna",
-    "summary": "Equanimity in fourth jhāna depends on the flow state, in which the mind shuts out whatever would disrupt it, and fades when the flow ends, whereas the still point's equanimity comes from reducing the sense of self to an agentless point of observation, a skill the mind learns so that it grows more robust over time.",
-    "topics": ["equanimity", "jhana"],
-    "stages": [8],
-    "subjects": ["still point", "fourth jhāna", "flow state", "witness", "Advaita Vedanta"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:09:31",
-    "end": "0:17:31",
-    "kind": "question_and_answer",
-    "label": "Obstructions to flow, non-duality and no sense of agent",
-    "summary": "Asked whether a dualistic outlook is what obstructs flow states, he says the greatly reduced sense of self is a characteristic of flow, as Csikszentmihalyi described and as he quotes in Stage Six, and is especially pronounced in jhāna, where it is as if it is doing itself and a sense of a doer arising will break the jhāna.",
-    "topics": ["jhana"],
-    "stages": [],
-    "subjects": ["flow state", "Csikszentmihalyi", "absorption", "non-duality", "sense of agency"],
-    "confidence": "medium",
-    "note": "The follow-up question is hard to make out in the captions and he never settles what 'obstruction' meant, so the subject is loosely defined."
-  },
-  {
-    "start": "0:17:31",
-    "end": "0:22:32",
-    "kind": "question_and_answer",
-    "label": "Can physical pliancy come gradually?",
-    "summary": "Physical pliancy can come gradually and counts before you can sit for hours, but more commonly you approach complete pacification several times, then get the hang of it and refine it, after which it is easy to enter and hard to end the sit.",
-    "topics": [],
-    "stages": [8],
-    "subjects": ["physical pliancy", "pacification of the senses", "bliss of physical pliancy"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:22:32",
-    "end": "0:31:04",
-    "kind": "question_and_answer",
-    "label": "Working with insight experiences of impermanence and emptiness",
-    "summary": "Brief moments of knowing impermanence and emptiness are insight experiences that become insight when they become the way you see things most of the time, and you help this by recollecting the experience of everything as flow and process at times when things look fixed, so that more of the mind shares it, until it extends to interconnectedness and the emptiness of self.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["impermanence", "emptiness", "insight experiences", "interconnectedness", "no-self"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:31:04",
-    "end": "0:35:10",
-    "kind": "question_and_answer",
-    "label": "Insight into suffering: flying or fear of death",
-    "summary": "For a prepared mind the insight into suffering is seeing that suffering is empty, made by the mind's resistance, like jumping off a cliff and finding you can fly, but where there is still strong craving and self-clinging the mind reacts as if facing its own death and neuroses and fear of loss can come up for a long time.",
-    "topics": ["insight", "dark-night"],
-    "stages": [],
-    "subjects": ["dukkha", "self-clinging", "fear of death", "emptiness of suffering"],
-    "confidence": "medium",
-    "note": "He slides from emptiness of self into insight into suffering without a clear break, and the questioner's reply begins in the last words of the 0:35:10 line."
-  },
-  {
-    "start": "0:35:10",
-    "end": "0:38:19",
-    "kind": "question_and_answer",
-    "label": "Insight off the cushion: two worlds, non-dualities",
-    "summary": "The questioner says the knowing carries into daily life and sometimes feels like walking in two worlds, and he agrees this is part of the process, describes it as a series of realizations of non-duality, repeats the advice to bring the insight to mind when it is weak, and praises her practice before realizing he has mistaken her for someone else.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["non-duality", "recollection of insight"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:38:19",
-    "end": "0:47:11",
-    "kind": "question_and_answer",
-    "label": "Vibrations in the body when not meditating",
-    "summary": "For vibratory and burning sensations felt outside meditation he advises letting them be there with strong clear awareness, watching the mind's reactions and what gives rise to them, since they let you experience the body differently from the model the mind has made of it, which is the essence of vipassanā.",
-    "topics": ["insight", "daily-life"],
-    "stages": [],
-    "subjects": ["energy sensations", "predictive processing", "vipassanā", "sati-sampajañña", "vedanā"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:47:11",
-    "end": "0:50:55",
-    "kind": "question_and_answer",
-    "label": "Core shamanism studied with Michael Harner",
-    "summary": "He studied core shamanism, the themes common to all shamanic cultures, with Michael Harner, including journeying and soul retrieval, and found it shows how the world you see is constructed by your mind and culture and that other realities, which young children are often aware of, are accessible.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["core shamanism", "Michael Harner", "shamanic journeying", "soul retrieval", "alternate realities"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:50:55",
-    "end": "0:56:30",
-    "kind": "question_and_answer",
-    "label": "Shamanic healing and soul retrieval for purifications",
-    "summary": "Shamanic practice could be a powerful way to deal with the psychological and emotional material that comes up as purifications in Stages Four and Seven, because soul retrieval is a ceremonial way of healing what powerful experiences have left in us or taken from us and integrating it back into ourselves.",
-    "topics": ["purification"],
-    "stages": [],
-    "subjects": ["shamanism", "soul retrieval", "psychological healing", "spirit guides"],
-    "confidence": "medium",
-    "note": "The second half of the question is taken up mid-line at 0:50:55 while he is still finishing the description of journeying."
-  },
-  {
-    "start": "0:56:30",
-    "end": "1:01:24",
-    "kind": "question_and_answer",
-    "label": "Waking up is not enough: cleaning up, growing up",
-    "summary": "Following Ken Wilber, he says Buddhist meditation leads to waking up without enough cleaning up and growing up, that The Mind Illuminated has you confront what comes up but meditation only cleans up what insight requires, and that the more awakened you are the less you notice what still needs purifying because dukkha no longer signals it.",
-    "topics": ["purification", "awakening"],
-    "stages": [],
-    "subjects": ["Ken Wilber", "waking up, cleaning up, growing up", "spiritual bypassing", "Saints and Psychopaths", "The Mind Illuminated"],
-    "confidence": "medium",
-    "note": "The turn to Wilber begins in the last three words of the 0:56:30 line; it grows out of the shamanism answer rather than breaking from it."
-  },
-  {
-    "start": "1:01:24",
-    "end": "1:03:39",
-    "kind": "question_and_answer",
-    "label": "Bringing shamanism into Buddhism: Tibetan Buddhism and Bön",
-    "summary": "He is inspired to look at bringing shamanism into spiritual paths but cautions it must be done in the right way, pointing to Tibetan Buddhism as a marriage of Buddhism and Bön that ended in a theocracy, and the questioner adds that Sufism is likewise a mixture of Islam and Central Asian shamanism.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["shamanism", "Tibetan Buddhism", "Bön", "tantric empowerment", "Sufism"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:03:39",
-    "end": "1:08:52",
-    "kind": "question_and_answer",
-    "label": "Default mode network: inner chatter, not a useless vestige",
-    "summary": "The default mode network produces the inner chatter that stops during a focused task, and rather than a useless vestige he sees it as a valuable part of the attentional network that, through our awareness deficit disorder and the domination of experience by attention, has lost its off switch, which meditation and the first stage of awakening quieten.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["default mode network", "task-positive network", "inner chatter", "awareness deficit disorder"],
-    "confidence": "medium",
-    "note": "The new question is introduced in the last words of the 1:03:39 line."
-  },
-  {
-    "start": "1:08:52",
-    "end": "1:13:40",
-    "kind": "digression",
-    "label": "Awakening as rebalancing left and right brain",
-    "summary": "He proposes that the essence of awakening is restoring the balance between awareness and attention, reflecting right- and left-brain processes as in McGilchrist, and that the left-brain dominance Harari dates to about 70,000 years ago is passed on by cultural memes as infant brains wire themselves, which practice undoes.",
-    "topics": ["awakening", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["Iain McGilchrist", "Yuval Noah Harari", "left and right hemispheres", "corpus callosum", "cultural memes"],
-    "confidence": "medium",
-    "note": "He moves into this within a sentence about inner silence, so the start could equally be 1:09:04."
-  },
-  {
-    "start": "1:13:40",
-    "end": "1:21:20",
-    "kind": "question_and_answer",
-    "label": "Using the default mode network to tell better stories",
-    "summary": "The default mode network's self-talk repeats the stories you live by, so the goal is not to get rid of it, since its disappearance is a side effect of awakening and not a cause, but to give it good material such as vows, compassion and mindful observation of your behaviour, much as the Buddha defined karma as intention that shapes you.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["default mode network", "self-talk", "Byron Katie", "karma as intention", "bodhisattva vows"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:21:20",
-    "end": "1:23:11",
-    "kind": "question_and_answer",
-    "label": "Affirmations and mantras work the same way",
-    "summary": "He adds that repeating affirmations and chanting mantras, as in Tibetan deity practice, are related to this, a mantra being more powerful when you know its meaning.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["affirmations", "mantra", "Tibetan Buddhism", "generation stage", "deity practice"],
-    "confidence": "medium"
-  },
-  {
-    "start": "1:23:11",
-    "end": "1:35:44",
-    "kind": "question_and_answer",
-    "label": "Cessation, nirodha, nibbāna and consciousness becoming unestablished",
-    "summary": "Asked about Anālayo's statement that consciousness becomes unestablished, he explains nirodha and nibbāna as cessation of something specified, from the extinction of craving and dukkha to the cessation of all mental formations and nirodha-samāpatti, and guesses that unestablished means consciousness not established in any sense of self, as in 'in the seeing only the seeing', before closing the session.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["nirodha", "nibbāna", "nirodha-samāpatti", "Anālayo", "parinibbāna"],
-    "confidence": "medium",
-    "note": "The first half minute is a roll call before the question is read at 1:23:45, and the last 20 seconds are his goodbye; both are too short to stand as chapters."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:54",
+  "kind": "housekeeping",
+  "label": "Sound check and who is present",
+  "summary": "He checks that he can hear people, finds the first questioner absent, and gets the group's agreement to answer the written questions of someone who could not attend.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:54",
+  "end": "0:09:31",
+  "kind": "question_and_answer",
+  "label": "Equanimity of the still point versus the fourth jhāna",
+  "summary": "Equanimity in fourth jhāna depends on the flow state, in which the mind shuts out whatever would disrupt it, and fades when the flow ends, whereas the still point's equanimity comes from reducing the sense of self to an agentless point of observation, a skill the mind learns so that it grows more robust over time.",
+  "topics": [
+   "jhana",
+   "equanimity"
+  ],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "still point",
+   "fourth jhāna",
+   "flow state",
+   "witness",
+   "Advaita Vedanta"
+  ],
+  "confidence": "high",
+  "main": [
+   "equanimity"
+  ],
+  "main_one": [
+   "jhana"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:09:31",
+  "end": "0:17:31",
+  "kind": "question_and_answer",
+  "label": "Obstructions to flow, non-duality and no sense of agent",
+  "summary": "Asked whether a dualistic outlook is what obstructs flow states, he says the greatly reduced sense of self is a characteristic of flow, as Csikszentmihalyi described and as he quotes in Stage Six, and is especially pronounced in jhāna, where it is as if it is doing itself and a sense of a doer arising will break the jhāna.",
+  "topics": [
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "flow state",
+   "Csikszentmihalyi",
+   "absorption",
+   "non-duality",
+   "sense of agency"
+  ],
+  "confidence": "medium",
+  "note": "The follow-up question is hard to make out in the captions and he never settles what 'obstruction' meant, so the subject is loosely defined.",
+  "main": [
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:17:31",
+  "end": "0:22:32",
+  "kind": "question_and_answer",
+  "label": "Can physical pliancy come gradually?",
+  "summary": "Physical pliancy can come gradually and counts before you can sit for hours, but more commonly you approach complete pacification several times, then get the hang of it and refine it, after which it is easy to enter and hard to end the sit.",
+  "topics": [],
+  "stages": [
+   8
+  ],
+  "subjects": [
+   "physical pliancy",
+   "pacification of the senses",
+   "bliss of physical pliancy"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [
+   8
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:22:32",
+  "end": "0:31:04",
+  "kind": "question_and_answer",
+  "label": "Working with insight experiences of impermanence and emptiness",
+  "summary": "Brief moments of knowing impermanence and emptiness are insight experiences that become insight when they become the way you see things most of the time, and you help this by recollecting the experience of everything as flow and process at times when things look fixed, so that more of the mind shares it, until it extends to interconnectedness and the emptiness of self.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "impermanence",
+   "emptiness",
+   "insight experiences",
+   "interconnectedness",
+   "no-self"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:31:04",
+  "end": "0:35:10",
+  "kind": "question_and_answer",
+  "label": "Insight into suffering: flying or fear of death",
+  "summary": "For a prepared mind the insight into suffering is seeing that suffering is empty, made by the mind's resistance, like jumping off a cliff and finding you can fly, but where there is still strong craving and self-clinging the mind reacts as if facing its own death and neuroses and fear of loss can come up for a long time.",
+  "topics": [
+   "insight",
+   "dark-night",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "dukkha",
+   "self-clinging",
+   "fear of death",
+   "emptiness of suffering"
+  ],
+  "confidence": "medium",
+  "note": "He slides from emptiness of self into insight into suffering without a clear break, and the questioner's reply begins in the last words of the 0:35:10 line.",
+  "main": [
+   "insight",
+   "dark-night"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "dark-night"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:35:10",
+  "end": "0:38:41",
+  "kind": "question_and_answer",
+  "label": "Insight off the cushion: two worlds, non-dualities",
+  "summary": "The questioner says the knowing carries into daily life and sometimes feels like walking in two worlds, and he agrees this is part of the process, describes it as a series of realizations of non-duality, repeats the advice to bring the insight to mind when it is weak, and praises her practice before realizing he has mistaken her for someone else.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "non-duality",
+   "recollection of insight"
+  ],
+  "confidence": "medium",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:38:41",
+  "end": "0:47:11",
+  "kind": "question_and_answer",
+  "label": "Vibrations in the body when not meditating",
+  "summary": "For vibratory and burning sensations felt outside meditation he advises letting them be there with strong clear awareness, watching the mind's reactions and what gives rise to them, since they let you experience the body differently from the model the mind has made of it, which is the essence of vipassanā.",
+  "topics": [
+   "piti",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "energy sensations",
+   "predictive processing",
+   "vipassanā",
+   "sati-sampajañña",
+   "vedanā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:47:11",
+  "end": "0:50:55",
+  "kind": "question_and_answer",
+  "label": "Core shamanism studied with Michael Harner",
+  "summary": "He studied core shamanism, the themes common to all shamanic cultures, with Michael Harner, including journeying and soul retrieval, and found it shows how the world you see is constructed by your mind and culture and that other realities, which young children are often aware of, are accessible.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "core shamanism",
+   "Michael Harner",
+   "shamanic journeying",
+   "soul retrieval",
+   "alternate realities"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:50:55",
+  "end": "0:56:30",
+  "kind": "question_and_answer",
+  "label": "Shamanic healing and soul retrieval for purifications",
+  "summary": "Shamanic practice could be a powerful way to deal with the psychological and emotional material that comes up as purifications in Stages Four and Seven, because soul retrieval is a ceremonial way of healing what powerful experiences have left in us or taken from us and integrating it back into ourselves.",
+  "topics": [
+   "purification"
+  ],
+  "stages": [],
+  "subjects": [
+   "shamanism",
+   "soul retrieval",
+   "psychological healing",
+   "spirit guides"
+  ],
+  "confidence": "medium",
+  "note": "The second half of the question is taken up mid-line at 0:50:55 while he is still finishing the description of journeying.",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:56:30",
+  "end": "1:01:24",
+  "kind": "question_and_answer",
+  "label": "Waking up is not enough: cleaning up, growing up",
+  "summary": "Following Ken Wilber, he says Buddhist meditation leads to waking up without enough cleaning up and growing up, that The Mind Illuminated has you confront what comes up but meditation only cleans up what insight requires, and that the more awakened you are the less you notice what still needs purifying because dukkha no longer signals it.",
+  "topics": [
+   "purification",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "Ken Wilber",
+   "waking up, cleaning up, growing up",
+   "spiritual bypassing",
+   "Saints and Psychopaths",
+   "The Mind Illuminated"
+  ],
+  "confidence": "medium",
+  "note": "The turn to Wilber begins in the last three words of the 0:56:30 line; it grows out of the shamanism answer rather than breaking from it.",
+  "main": [
+   "purification"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:01:24",
+  "end": "1:03:39",
+  "kind": "question_and_answer",
+  "label": "Bringing shamanism into Buddhism: Tibetan Buddhism and Bön",
+  "summary": "He is inspired to look at bringing shamanism into spiritual paths but cautions it must be done in the right way, pointing to Tibetan Buddhism as a marriage of Buddhism and Bön that ended in a theocracy, and the questioner adds that Sufism is likewise a mixture of Islam and Central Asian shamanism.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "shamanism",
+   "Tibetan Buddhism",
+   "Bön",
+   "tantric empowerment",
+   "Sufism"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:39",
+  "end": "1:08:52",
+  "kind": "question_and_answer",
+  "label": "Default mode network: inner chatter, not a useless vestige",
+  "summary": "The default mode network produces the inner chatter that stops during a focused task, and rather than a useless vestige he sees it as a valuable part of the attentional network that, through our awareness deficit disorder and the domination of experience by attention, has lost its off switch, which meditation and the first stage of awakening quieten.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "default mode network",
+   "task-positive network",
+   "inner chatter",
+   "awareness deficit disorder"
+  ],
+  "confidence": "medium",
+  "note": "The new question is introduced in the last words of the 1:03:39 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:52",
+  "end": "1:13:40",
+  "kind": "digression",
+  "label": "Awakening as rebalancing left and right brain",
+  "summary": "He proposes that the essence of awakening is restoring the balance between awareness and attention, reflecting right- and left-brain processes as in McGilchrist, and that the left-brain dominance Harari dates to about 70,000 years ago is passed on by cultural memes as infant brains wire themselves, which practice undoes.",
+  "topics": [
+   "attention-and-awareness",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "Iain McGilchrist",
+   "Yuval Noah Harari",
+   "left and right hemispheres",
+   "corpus callosum",
+   "cultural memes"
+  ],
+  "confidence": "medium",
+  "note": "He moves into this within a sentence about inner silence, so the start could equally be 1:09:04.",
+  "main": [],
+  "main_one": [
+   "attention-and-awareness"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:13:40",
+  "end": "1:21:20",
+  "kind": "question_and_answer",
+  "label": "Using the default mode network to tell better stories",
+  "summary": "The default mode network's self-talk repeats the stories you live by, so the goal is not to get rid of it, since its disappearance is a side effect of awakening and not a cause, but to give it good material such as vows, compassion and mindful observation of your behaviour, much as the Buddha defined karma as intention that shapes you.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "default mode network",
+   "self-talk",
+   "Byron Katie",
+   "karma as intention",
+   "bodhisattva vows"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:21:20",
+  "end": "1:23:45",
+  "kind": "question_and_answer",
+  "label": "Affirmations and mantras work the same way",
+  "summary": "He adds that repeating affirmations and chanting mantras, as in Tibetan deity practice, are related to this, a mantra being more powerful when you know its meaning.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "affirmations",
+   "mantra",
+   "Tibetan Buddhism",
+   "generation stage",
+   "deity practice"
+  ],
+  "confidence": "medium",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:23:45",
+  "end": "1:35:44",
+  "kind": "question_and_answer",
+  "label": "Cessation, nirodha, nibbāna and consciousness becoming unestablished",
+  "summary": "Asked about Anālayo's statement that consciousness becomes unestablished, he explains nirodha and nibbāna as cessation of something specified, from the extinction of craving and dukkha to the cessation of all mental formations and nirodha-samāpatti, and guesses that unestablished means consciousness not established in any sense of self, as in 'in the seeing only the seeing', before closing the session.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "nirodha",
+   "nibbāna",
+   "nirodha-samāpatti",
+   "Anālayo",
+   "parinibbāna"
+  ],
+  "confidence": "medium",
+  "note": "The first half minute is a roll call before the question is read at 1:23:45, and the last 20 seconds are his goodbye; both are too short to stand as chapters.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

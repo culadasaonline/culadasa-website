@@ -1,92 +1,208 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:05:10",
-    "kind": "question_and_answer",
-    "label": "How do you know if something is true?",
-    "summary": "We each construct a worldview from sensory input and what others teach us, and truth reveals itself when experience contradicts that view, as in adolescence; the deeper the change demanded the more we resist it, which is why meditation matters, and an insight begins with an insight experience that shows our way of understanding does not work.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["truth", "worldview", "insight experience", "adolescence"],
-    "confidence": "medium",
-    "note": "He turns from truth in general to 'how do you know an insight is true' at 0:04:26, but stays on it for under a minute before reading from a slide, so it is kept in this chapter."
-  },
-  {
-    "start": "0:05:10",
-    "end": "0:09:17",
-    "kind": "digression",
-    "label": "Impatience and frustration: relax, look for the joy, observe",
-    "summary": "Reading what seems to be a slide he then calls not relevant, he says the mind is a collective of processes whose disharmony breeds impatience and frustration, and gives the formula of relaxing, looking for the joy, observing without reacting, and letting everything come, be and go so that the unconscious parts of the mind can reprogram the worldview.",
-    "topics": [],
-    "stages": [2],
-    "subjects": ["impatience", "frustration", "relax, look for the joy, observe", "let it come, let it be, let it go", "acceptance"],
-    "confidence": "medium",
-    "note": "The slide material seems to begin mid-sentence around 0:05:10 with no clear break from the previous point about the mind being a composite."
-  },
-  {
-    "start": "0:09:17",
-    "end": "0:12:59",
-    "kind": "teaching",
-    "label": "Mundane and supramundane insights and how to validate them",
-    "summary": "He distinguishes mundane insights, tested by whether things work better afterwards, from supramundane insights that undo the delusion of being a separate self in a world of self-existent objects, which are confirmed when they lastingly change perception and match what the Buddha or Ramana Maharshi described.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["mundane insight", "supramundane insight", "delusion of a separate self", "oneness", "Ramana Maharshi"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:12:59",
-    "end": "0:16:30",
-    "kind": "teaching",
-    "label": "Maturing an insight experience; stream entry and the seven-times returner",
-    "summary": "An insight experience fades into a remembered peak experience unless you keep recalling it and seeing that way until it matures, and with the ultimate insight of no separate self, which is stream entry, the most important thing is to repeat the experience soon and often, since parts of the mind have not yet got the message, which is what 'seven-times returner' means.",
-    "topics": ["insight", "awakening"],
-    "stages": [],
-    "subjects": ["insight experience", "peak experience", "stream entry", "path of seeing (darśana-mārga)", "seven-times returner"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:16:30",
-    "end": "0:17:12",
-    "kind": "housekeeping",
-    "label": "Whether to take a break; finding the next question",
-    "summary": "He proposes a break, sees many raised hands, says a break will come shortly and that people may step out, and looks for the next questioner.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:17:12",
-    "end": "0:21:40",
-    "kind": "question_and_answer",
-    "label": "Walking meditation in a beautiful place: sensations or seeing?",
-    "summary": "A student who mostly does walking meditation asks whether to stay with the walking sensations or turn to the awe-inspiring view, where she gets lost in thought, and he replies that walking in beauty generates joy and builds stable attention and extrospective awareness which she should now carry into sitting practice, where strong introspective awareness can develop.",
-    "topics": ["attention-and-awareness"],
-    "stages": [],
-    "subjects": ["walking meditation", "joy", "extrospective awareness", "introspective awareness", "sitting practice"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:21:40",
-    "end": "0:23:37",
-    "kind": "digression",
-    "label": "Life always presents insight experiences; what mindfulness does",
-    "summary": "Everyone, meditator or not, has experiences that reveal their view of reality to be wrong but glosses over them, and powerful mindfulness developed in meditation lets you recognise and stay with them without analysing, and also makes insight experiences stronger and more likely in daily life.",
-    "topics": ["insight", "mindfulness"],
-    "stages": [],
-    "subjects": ["insight experience", "delusion"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:23:37",
-    "end": "0:27:02",
-    "kind": "question_and_answer",
-    "label": "Back to walking: follow the nudge, don't get caught",
-    "summary": "Returning to her question, he says to take what walking has given her into sitting, to stay with the walking sensations because she has not yet trained herself to take in the visual field without being caught by thoughts, and not to get caught up in pleasant experiences along the way, since the purpose is awakening and matured insight becomes a place to live from even in pain, illness and grief.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["walking meditation", "object of attention", "getting caught by thoughts", "awakening"],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:05:10",
+  "kind": "question_and_answer",
+  "label": "How do you know if something is true?",
+  "summary": "We each construct a worldview from sensory input and what others teach us, and truth reveals itself when experience contradicts that view, as in adolescence; the deeper the change demanded the more we resist it, which is why meditation matters, and an insight begins with an insight experience that shows our way of understanding does not work.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "truth",
+   "worldview",
+   "insight experience",
+   "adolescence"
+  ],
+  "confidence": "medium",
+  "note": "He turns from truth in general to 'how do you know an insight is true' at 0:04:26, but stays on it for under a minute before reading from a slide, so it is kept in this chapter.",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:10",
+  "end": "0:09:17",
+  "kind": "digression",
+  "label": "Impatience and frustration: relax, look for the joy, observe",
+  "summary": "Reading what seems to be a slide he then calls not relevant, he says the mind is a collective of processes whose disharmony breeds impatience and frustration, and gives the formula of relaxing, looking for the joy, observing without reacting, and letting everything come, be and go so that the unconscious parts of the mind can reprogram the worldview.",
+  "topics": [],
+  "stages": [
+   2
+  ],
+  "subjects": [
+   "impatience",
+   "frustration",
+   "relax, look for the joy, observe",
+   "let it come, let it be, let it go",
+   "acceptance"
+  ],
+  "confidence": "medium",
+  "note": "The slide material seems to begin mid-sentence around 0:05:10 with no clear break from the previous point about the mind being a composite.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [
+   2
+  ],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:09:17",
+  "end": "0:12:59",
+  "kind": "teaching",
+  "label": "Mundane and supramundane insights and how to validate them",
+  "summary": "He distinguishes mundane insights, tested by whether things work better afterwards, from supramundane insights that undo the delusion of being a separate self in a world of self-existent objects, which are confirmed when they lastingly change perception and match what the Buddha or Ramana Maharshi described.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "mundane insight",
+   "supramundane insight",
+   "delusion of a separate self",
+   "oneness",
+   "Ramana Maharshi"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:12:59",
+  "end": "0:16:30",
+  "kind": "teaching",
+  "label": "Maturing an insight experience; stream entry and the seven-times returner",
+  "summary": "An insight experience fades into a remembered peak experience unless you keep recalling it and seeing that way until it matures, and with the ultimate insight of no separate self, which is stream entry, the most important thing is to repeat the experience soon and often, since parts of the mind have not yet got the message, which is what 'seven-times returner' means.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "insight experience",
+   "peak experience",
+   "stream entry",
+   "path of seeing (darśana-mārga)",
+   "seven-times returner"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight",
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [
+   "awakening"
+  ]
+ },
+ {
+  "start": "0:16:30",
+  "end": "0:17:12",
+  "kind": "housekeeping",
+  "label": "Whether to take a break; finding the next question",
+  "summary": "He proposes a break, sees many raised hands, says a break will come shortly and that people may step out, and looks for the next questioner.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:17:12",
+  "end": "0:21:40",
+  "kind": "question_and_answer",
+  "label": "Walking meditation in a beautiful place: sensations or seeing?",
+  "summary": "A student who mostly does walking meditation asks whether to stay with the walking sensations or turn to the awe-inspiring view, where she gets lost in thought, and he replies that walking in beauty generates joy and builds stable attention and extrospective awareness which she should now carry into sitting practice, where strong introspective awareness can develop.",
+  "topics": [
+   "attention-and-awareness"
+  ],
+  "stages": [],
+  "subjects": [
+   "walking meditation",
+   "joy",
+   "extrospective awareness",
+   "introspective awareness",
+   "sitting practice"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:21:40",
+  "end": "0:23:37",
+  "kind": "teaching",
+  "label": "Life always presents insight experiences; what mindfulness does",
+  "summary": "Everyone, meditator or not, has experiences that reveal their view of reality to be wrong but glosses over them, and powerful mindfulness developed in meditation lets you recognise and stay with them without analysing, and also makes insight experiences stronger and more likely in daily life.",
+  "topics": [
+   "mindfulness",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "insight experience",
+   "delusion"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:23:37",
+  "end": "0:27:02",
+  "kind": "question_and_answer",
+  "label": "Back to walking: follow the nudge, don't get caught",
+  "summary": "Returning to her question, he says to take what walking has given her into sitting, to stay with the walking sensations because she has not yet trained herself to take in the visual field without being caught by thoughts, and not to get caught up in pleasant experiences along the way, since the purpose is awakening and matured insight becomes a place to live from even in pain, illness and grief.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "walking meditation",
+   "object of attention",
+   "getting caught by thoughts",
+   "awakening"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

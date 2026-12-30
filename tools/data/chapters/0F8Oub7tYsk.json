@@ -1,59 +1,127 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:01:31",
-    "kind": "teaching",
-    "label": "Seeing what really is, beyond annihilation and eternal self",
-    "summary": "He says what really is is neither a self that is annihilated at death nor a permanent self that goes on, that we cannot see it because the mind keeps regenerating the illusion, and quotes William Blake on cleansing the doors of perception.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["annihilationism", "eternalism", "illusion of self", "William Blake", "doors of perception"],
-    "confidence": "medium",
-    "note": "The recording opens mid-sentence, so the subject began before the clip."
-  },
-  {
-    "start": "0:01:31",
-    "end": "0:03:39",
-    "kind": "teaching",
-    "label": "Suffering and the end of suffering; Nirvana extinguishes craving",
-    "summary": "He says the Buddha taught suffering and the end of suffering, reads a passage on abandoning lust, hate and delusion, and explains that Nirvana means the extinction of craving, which must be overcome both because it causes suffering and because it sustains the delusions that hide the liberating ultimate truth.",
-    "topics": ["craving"],
-    "stages": [],
-    "subjects": ["Nirvana", "First Noble Truth", "suffering", "lust, hate and delusion", "ultimate truth"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:03:39",
-    "end": "0:05:35",
-    "kind": "teaching",
-    "label": "Not annihilation: the unborn, unmade, unformed",
-    "summary": "He says that although the goal is described in negative terms, the self that never existed cannot be annihilated and what is sought is positive, and reads the Buddha's words that because there is an unborn, unmade and unformed, an escape is possible for what is born, made and formed.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["the unborn", "the unconditioned", "Nirvana", "annihilation", "not-self"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:05:35",
-    "end": "0:08:15",
-    "kind": "teaching",
-    "label": "Self, desire and aversion evolved, and can be overcome",
-    "summary": "He says the illusion of self and the desire and aversion it generates are not accidents or punishment for past lives but evolved mechanisms that helped us survive, that they do not exist to make us happy and stand in the way of happiness, and that the wonderful news is they can be overcome.",
-    "topics": ["craving"],
-    "stages": [],
-    "subjects": ["evolution", "illusion of self", "desire and aversion", "sense of self"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:08:15",
-    "end": "0:09:46",
-    "kind": "teaching",
-    "label": "Beyond happiness: the thirst for truth",
-    "summary": "He says being freed from suffering and finding contentment is a reward in itself, but as thinking beings, Homo sapiens, a part of us still asks why and what is truth and thirsts for understanding.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["happiness", "truth", "Homo sapiens", "understanding"],
-    "confidence": "medium",
-    "note": "He turns from overcoming desire and aversion to the wish to know within one sentence, and the clip ends mid-sentence."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:01:31",
+  "kind": "teaching",
+  "label": "Seeing what really is, beyond annihilation and eternal self",
+  "summary": "He says what really is is neither a self that is annihilated at death nor a permanent self that goes on, that we cannot see it because the mind keeps regenerating the illusion, and quotes William Blake on cleansing the doors of perception.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "annihilationism",
+   "eternalism",
+   "illusion of self",
+   "William Blake",
+   "doors of perception"
+  ],
+  "confidence": "medium",
+  "note": "The recording opens mid-sentence, so the subject began before the clip.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:01:31",
+  "end": "0:03:39",
+  "kind": "teaching",
+  "label": "Suffering and the end of suffering; Nirvana extinguishes craving",
+  "summary": "He says the Buddha taught suffering and the end of suffering, reads a passage on abandoning lust, hate and delusion, and explains that Nirvana means the extinction of craving, which must be overcome both because it causes suffering and because it sustains the delusions that hide the liberating ultimate truth.",
+  "topics": [
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "Nirvana",
+   "First Noble Truth",
+   "suffering",
+   "lust, hate and delusion",
+   "ultimate truth"
+  ],
+  "confidence": "high",
+  "main": [
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "craving"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:03:39",
+  "end": "0:05:35",
+  "kind": "teaching",
+  "label": "Not annihilation: the unborn, unmade, unformed",
+  "summary": "He says that although the goal is described in negative terms, the self that never existed cannot be annihilated and what is sought is positive, and reads the Buddha's words that because there is an unborn, unmade and unformed, an escape is possible for what is born, made and formed.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "the unborn",
+   "the unconditioned",
+   "Nirvana",
+   "annihilation",
+   "not-self"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:05:35",
+  "end": "0:08:15",
+  "kind": "teaching",
+  "label": "Self, desire and aversion evolved, and can be overcome",
+  "summary": "He says the illusion of self and the desire and aversion it generates are not accidents or punishment for past lives but evolved mechanisms that helped us survive, that they do not exist to make us happy and stand in the way of happiness, and that the wonderful news is they can be overcome.",
+  "topics": [
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "evolution",
+   "illusion of self",
+   "desire and aversion",
+   "sense of self"
+  ],
+  "confidence": "high",
+  "main": [
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:08:15",
+  "end": "0:09:46",
+  "kind": "teaching",
+  "label": "Beyond happiness: the thirst for truth",
+  "summary": "He says being freed from suffering and finding contentment is a reward in itself, but as thinking beings, Homo sapiens, a part of us still asks why and what is truth and thirsts for understanding.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "happiness",
+   "truth",
+   "Homo sapiens",
+   "understanding"
+  ],
+  "confidence": "medium",
+  "note": "He turns from overcoming desire and aversion to the wish to know within one sentence, and the clip ends mid-sentence.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

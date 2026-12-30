@@ -1,48 +1,86 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:53",
-    "kind": "housekeeping",
-    "label": "The interviewer introduces herself and the series",
-    "summary": "The interviewer, a student of Culadasa for about three years who came to him through The Mind Illuminated and joined a teacher training program, says she proposed this interview series to him a few months earlier.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["My Journey interview series", "teacher training"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:53",
-    "end": "0:03:50",
-    "kind": "teaching",
-    "label": "Books on spiritual journeys that inspired the series",
-    "summary": "She recommends lives of the Buddha and his disciples, which are hard to separate from myth, and contemporary accounts by or about Ayya Khema, the masters in Jack Kornfield's Living Dharma, David Smith's A Record of Awakening and Dipa Ma, and asks viewers for further suggestions.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["hagiography", "Ayya Khema", "Dipa Ma", "Living Dharma", "A Record of Awakening"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:03:50",
-    "end": "0:07:01",
-    "kind": "teaching",
-    "label": "Why and how Culadasa's life story will be told",
-    "summary": "Because people come to the Dharma through suffering and wrongly imagine teachers as near-perfect gurus, the interviews let John Yates tell how he became Culadasa, warts and all, connecting his life to his practice, followed by general questions on awakening, mental illness, sexual desire, death and illness.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["Culadasa's life story", "John Yates", "suffering", "teachers as human beings"],
-    "confidence": "high",
-    "note": "The turn from the books to the purpose ('anyway overall the point') falls in the last words of the 0:03:50 line."
-  },
-  {
-    "start": "0:07:01",
-    "end": "0:08:44",
-    "kind": "housekeeping",
-    "label": "Apologies for the production, thanks and closing",
-    "summary": "She apologizes for her technical skill and inexperience as an interviewer, explains that the early videos are more narrative because his practice had not yet begun, thanks him for his candor and closes with a dedication.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high",
-    "note": "The apology begins in the last words of the 0:07:01 line, after the list of question topics."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:53",
+  "kind": "housekeeping",
+  "label": "The interviewer introduces herself and the series",
+  "summary": "The interviewer, a student of Culadasa for about three years who came to him through The Mind Illuminated and joined a teacher training program, says she proposed this interview series to him a few months earlier.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "My Journey interview series",
+   "teacher training"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:53",
+  "end": "0:03:50",
+  "kind": "teaching",
+  "label": "Books on spiritual journeys that inspired the series",
+  "summary": "She recommends lives of the Buddha and his disciples, which are hard to separate from myth, and contemporary accounts by or about Ayya Khema, the masters in Jack Kornfield's Living Dharma, David Smith's A Record of Awakening and Dipa Ma, and asks viewers for further suggestions.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "hagiography",
+   "Ayya Khema",
+   "Dipa Ma",
+   "Living Dharma",
+   "A Record of Awakening"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:03:50",
+  "end": "0:07:01",
+  "kind": "housekeeping",
+  "label": "Why and how Culadasa's life story will be told",
+  "summary": "Because people come to the Dharma through suffering and wrongly imagine teachers as near-perfect gurus, the interviews let John Yates tell how he became Culadasa, warts and all, connecting his life to his practice, followed by general questions on awakening, mental illness, sexual desire, death and illness.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "Culadasa's life story",
+   "John Yates",
+   "suffering",
+   "teachers as human beings"
+  ],
+  "confidence": "high",
+  "note": "The turn from the books to the purpose ('anyway overall the point') falls in the last words of the 0:03:50 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:07:01",
+  "end": "0:08:44",
+  "kind": "housekeeping",
+  "label": "Apologies for the production, thanks and closing",
+  "summary": "She apologizes for her technical skill and inexperience as an interviewer, explains that the early videos are more narrative because his practice had not yet begun, thanks him for his candor and closes with a dedication.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "note": "The apology begins in the last words of the 0:07:01 line, after the list of question topics.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

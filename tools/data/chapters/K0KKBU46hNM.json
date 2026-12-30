@@ -1,225 +1,483 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:06:07",
-    "kind": "question_and_answer",
-    "label": "Are retreats necessary, and how they fit lay practice",
-    "summary": "Reading out a written question, he says retreats are a necessary part of the Dharma, but that a layperson's core is a regular daily practice interacting with daily life, built up with longer sits, two sits a day at different times, one fuller practice day a week, and whatever retreats of any length can be fitted in.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["retreats", "lay practice", "length of sits", "two sits a day", "upāsaka observance day"],
-    "confidence": "high",
-    "note": "The recording opens with him already reading the question; the turn to lay versus monastic practice at 0:06:07 is a shift of emphasis inside the same answer."
-  },
-  {
-    "start": "0:06:07",
-    "end": "0:11:00",
-    "kind": "question_and_answer",
-    "label": "Lay versus monastic practice: the return to the marketplace",
-    "summary": "He contrasts busy monastics who barely get to meditate with those living in near-constant retreat, and says a layperson is forced to integrate the world with practice as they go, which is harder but more powerful, whereas the monk or hermit must still return to the marketplace, as in the ox-herding and elephant pictures and the story of the bhikkhu at the crossroads.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["lay practice", "monastic practice", "return to the marketplace", "ox-herding pictures", "elephant diagram"],
-    "confidence": "medium"
-  },
-  {
-    "start": "0:11:00",
-    "end": "0:13:54",
-    "kind": "question_and_answer",
-    "label": "Participant: online retreats at home and practice in motion",
-    "summary": "A participant adds that with retreat centres closed, home retreats with an online component, as Shinzen Young has been running, give the chance to keep a technique going through laundry, cooking and limited contact with family, somewhere between full seclusion and the marketplace.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["online retreats", "home retreat", "practice in motion", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:13:54",
-    "end": "0:21:39",
-    "kind": "question_and_answer",
-    "label": "Working with other teachers' frameworks alongside TMI",
-    "summary": "Asked about feeling off balance when a retreat based on Rob Burbea's teachings used different words and concepts from TMI, he says TMI's vocabulary and developmental sequence, built on Asaṅga's nine stages with methods taken from many teachers, work as a universal translator for other teachings, and that he encourages hearing other approaches because their different emphases can be just what is needed.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["other teachers and frameworks", "Rob Burbea", "Seeing That Frees", "Asaṅga's nine stages", "TMI as universal translator"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:21:39",
-    "end": "0:26:56",
-    "kind": "teaching",
-    "label": "Online and solo home retreats will outlast COVID",
-    "summary": "Returning to retreats, he predicts online group retreats will continue after COVID because they are more accessible, grants that sitting in one room with others has its own power, and describes students doing solo retreats in a cabin, a basement room and a cleared guest bedroom while he gives them short meditation interviews several times a week.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["online retreats", "solo retreat", "home retreat", "meditation interviews"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:26:56",
-    "end": "0:32:48",
-    "kind": "housekeeping",
-    "label": "Upcoming online retreats; listing retreats on Patreon and Reddit",
-    "summary": "Latecomers are welcomed, a participant announces online retreats with Brad Warner and with Ajahn Sona of Birken Forest Monastery and suggests he might lead one himself, and he proposes a Patreon page where members can post retreats, in addition to the TMI Reddit group.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["online retreats", "Brad Warner", "Ajahn Sona", "Birken Forest Monastery", "Patreon page"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:32:48",
-    "end": "0:36:39",
-    "kind": "question_and_answer",
-    "label": "Participant: the discomfort of a new teaching is natural",
-    "summary": "A participant says the uncertain 'grasping and groping' with an unfamiliar teaching is a natural part of the process, that on retreat one can alternate between a familiar practice and the new edge, and that teachers such as Rob Burbea show the same things as TMI from a usefully different side.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["other teachers and frameworks", "Rob Burbea", "Shinzen Young"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:36:39",
-    "end": "0:41:03",
-    "kind": "question_and_answer",
-    "label": "Building your own core practice before mixing in others",
-    "summary": "A participant argues that everyone must build a personal core practice, like their own house, before trying other methods or else they are constantly destabilised, and Culadasa agrees that putting on someone else's verbalised system can help shape what you do but should never be made your core.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["personal practice", "other teachers and frameworks"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:41:03",
-    "end": "0:44:29",
-    "kind": "teaching",
-    "label": "Treat conflicting teachings as a scientist treats anomalies",
-    "summary": "Drawing on his background in science, he says a good scientist holds every view as no more than a hypothesis and gets excited rather than frustrated when things do not match, because one either finds the other work faulty or learns something that changes the prevailing view, and the same holds for conflicting teachings in meditation and the Dharma.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["scientific attitude", "hypothesis and theory", "conflicting teachings", "non-clinging to views"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:44:29",
-    "end": "0:47:55",
-    "kind": "question_and_answer",
-    "label": "Participant: confusion from reading about too many practices",
-    "summary": "The earlier questioner describes how a month of reading Rob Burbea shifted his interest from sitting to theory until he spent whole sits not knowing which of thirty practices to do, and thanks the group for the encouragement to recentre on a base practice and a clear intention; a lull follows in which Culadasa invites a new topic.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["other teachers and frameworks", "Rob Burbea", "Seeing That Frees", "intention"],
-    "confidence": "medium",
-    "note": "The sharing ends at about 0:47:04; the silence and his half-minute invitation for a new topic (0:47:25 to 0:47:55) are included here rather than made a separate chapter."
-  },
-  {
-    "start": "0:47:55",
-    "end": "0:55:44",
-    "kind": "question_and_answer",
-    "label": "Losing jhāna after a life change: a wider coalition",
-    "summary": "To a meditator who had reached jhāna after rereading Stage Six and then lost it when his daughter was born, he explains jhāna as a flow state of a unified coalition of sub-minds, and says life changes bring untrained sub-minds into the coalition so that one practises at an earlier stage for a while, after which the jhānas return better than before and later setbacks are smaller.",
-    "topics": ["jhana", "mind-system"],
-    "stages": [],
-    "subjects": ["flow state", "sub-minds", "access concentration", "plateau", "going back to earlier stages"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:55:44",
-    "end": "1:01:38",
-    "kind": "question_and_answer",
-    "label": "Emotionally charged thoughts too alluring to resist",
-    "summary": "Asked what to do when desire-laden thoughts and images are too seductive to pull away from, he says neither resist nor succumb but allow without indulging, acknowledging the thing as part of you while the rest of the mind declines to jump on the same train, and adds that second path practice makes it obvious that craving, whether desire or aversion, carries its own pleasure.",
-    "topics": ["craving", "distraction"],
-    "stages": [],
-    "subjects": ["desire", "aversion", "allowing without indulging", "second path", "craving for craving"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:01:38",
-    "end": "1:06:03",
-    "kind": "question_and_answer",
-    "label": "Part indulging, part watching: think 'we' instead of 'I'",
-    "summary": "To the follow-up on whether to stay with the watching half or draw the indulging minds over, he says all of these with growing skill, as you would stay with a friend who is overreacting without buying in, and offers the trick of turning self-talk from 'I' into 'we' so that the parts of the mind are not confused with each other or beaten up.",
-    "topics": ["mind-system"],
-    "stages": [],
-    "subjects": ["'we' instead of 'I' self-talk", "sub-minds", "identification", "self-compassion"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:06:03",
-    "end": "1:10:54",
-    "kind": "question_and_answer",
-    "label": "Participant: sitting on through an obsession until it dissolves",
-    "summary": "A participant says that when an obsessive desire, aversion or pain takes over a sit it is often worth quietly continuing without a timer for an hour or more, because on reaching access concentration it can vanish in minutes and show that the hindrances can be overcome; the previous questioner replies that he stopped at his 45-minute bell the night before.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["hindrances", "obsessive thoughts", "sitting without a timer", "access concentration"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:10:54",
-    "end": "1:13:55",
-    "kind": "question_and_answer",
-    "label": "Sitting through versus light effort: play around",
-    "summary": "Asked how to reconcile sitting through difficulty with the finding that his meditation only works with very little effort, he says to play around with effort and every other variable, including whether to sit through or save it for next time, and to stop when you reach the point of diminishing returns where everything only makes it worse.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["effort", "relaxation", "diminishing returns"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:13:55",
-    "end": "1:16:44",
-    "kind": "question_and_answer",
-    "label": "Participant: do not assume your default level of effort",
-    "summary": "A participant relays Michael Taft's point that each person's habitual level of effort comes from general conditioning and may not be what a meditation needs, so it should be examined and re-examined, and that a gentle, spacious approach is as legitimate as practising with one's hair on fire.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["effort", "Michael Taft", "gentle practice"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:16:44",
-    "end": "1:20:37",
-    "kind": "question_and_answer",
-    "label": "Retreat schedules: push through or follow the practice",
-    "summary": "A participant asks how playing with effort applies to a retreat's fixed schedule, and another answers from experience that she has both skipped scheduled sits to sit by a lake and let the practice guide solo retreats, and at other times found value in keeping a schedule or doing all-night sits.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["retreat schedule", "effort", "solo retreat"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:20:37",
-    "end": "1:25:50",
-    "kind": "question_and_answer",
-    "label": "Right effort and his retreat instructions: never stop meditating",
-    "summary": "After a participant separates the effort of sitting down for a set time from the effort of controlling attention, he says to integrate the two as right, joyful effort, and gives the retreat instructions he first received: be in a meditative state from waking to sleeping and treat the schedule as a guideline, staying with sitting or walking when it is productive but going to the hall when you would merely rather do something else.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["right effort", "joyful effort", "retreat instructions", "walking meditation", "self-indulgence"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:25:50",
-    "end": "1:30:37",
-    "kind": "question_and_answer",
-    "label": "Effort must be pleasurable: look for the joy",
-    "summary": "A participant compares meditation to training in cycling, where much effort only works if you take pleasure in it, and recalls ten-hour days on Goenka retreats; Culadasa agrees and says to look for the joy in whatever effort you make, since effort with joy is right effort and effort with only pain and sorrow is wrong effort and a sign to change tactics or recover.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["right effort", "joyful effort", "joy", "Goenka retreats", "sports training analogy"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:30:37",
-    "end": "1:32:48",
-    "kind": "question_and_answer",
-    "label": "Participant: pain as fertile practice; closing",
-    "summary": "A participant says the theme is making your life your practice and that moments of physical or emotional pain, once attention is skilful, reveal a seed of release that Shinzen Young calls the flavour of purification; Culadasa thanks everyone and closes until the next session in two weeks.",
-    "topics": ["pain"],
-    "stages": [],
-    "subjects": ["flavour of purification", "Shinzen Young", "life as practice"],
-    "confidence": "medium",
-    "note": "The closing thanks and goodbye from 1:32:26 are only about 20 seconds, so they are included here rather than made a separate chapter."
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:06:07",
+  "kind": "question_and_answer",
+  "label": "Are retreats necessary, and how they fit lay practice",
+  "summary": "Reading out a written question, he says retreats are a necessary part of the Dharma, but that a layperson's core is a regular daily practice interacting with daily life, built up with longer sits, two sits a day at different times, one fuller practice day a week, and whatever retreats of any length can be fitted in.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "retreats",
+   "lay practice",
+   "length of sits",
+   "two sits a day",
+   "upāsaka observance day"
+  ],
+  "confidence": "high",
+  "note": "The recording opens with him already reading the question; the turn to lay versus monastic practice at 0:06:07 is a shift of emphasis inside the same answer.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:06:07",
+  "end": "0:11:00",
+  "kind": "question_and_answer",
+  "label": "Lay versus monastic practice: the return to the marketplace",
+  "summary": "He contrasts busy monastics who barely get to meditate with those living in near-constant retreat, and says a layperson is forced to integrate the world with practice as they go, which is harder but more powerful, whereas the monk or hermit must still return to the marketplace, as in the ox-herding and elephant pictures and the story of the bhikkhu at the crossroads.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "lay practice",
+   "monastic practice",
+   "return to the marketplace",
+   "ox-herding pictures",
+   "elephant diagram"
+  ],
+  "confidence": "medium",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:11:00",
+  "end": "0:13:54",
+  "kind": "question_and_answer",
+  "label": "Participant: online retreats at home and practice in motion",
+  "summary": "A participant adds that with retreat centres closed, home retreats with an online component, as Shinzen Young has been running, give the chance to keep a technique going through laundry, cooking and limited contact with family, somewhere between full seclusion and the marketplace.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "online retreats",
+   "home retreat",
+   "practice in motion",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "daily-life"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:13:54",
+  "end": "0:21:39",
+  "kind": "question_and_answer",
+  "label": "Working with other teachers' frameworks alongside TMI",
+  "summary": "Asked about feeling off balance when a retreat based on Rob Burbea's teachings used different words and concepts from TMI, he says TMI's vocabulary and developmental sequence, built on Asaṅga's nine stages with methods taken from many teachers, work as a universal translator for other teachings, and that he encourages hearing other approaches because their different emphases can be just what is needed.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "other teachers and frameworks",
+   "Rob Burbea",
+   "Seeing That Frees",
+   "Asaṅga's nine stages",
+   "TMI as universal translator"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:21:39",
+  "end": "0:26:56",
+  "kind": "teaching",
+  "label": "Online and solo home retreats will outlast COVID",
+  "summary": "Returning to retreats, he predicts online group retreats will continue after COVID because they are more accessible, grants that sitting in one room with others has its own power, and describes students doing solo retreats in a cabin, a basement room and a cleared guest bedroom while he gives them short meditation interviews several times a week.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "online retreats",
+   "solo retreat",
+   "home retreat",
+   "meditation interviews"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:26:56",
+  "end": "0:32:48",
+  "kind": "housekeeping",
+  "label": "Upcoming online retreats; listing retreats on Patreon and Reddit",
+  "summary": "Latecomers are welcomed, a participant announces online retreats with Brad Warner and with Ajahn Sona of Birken Forest Monastery and suggests he might lead one himself, and he proposes a Patreon page where members can post retreats, in addition to the TMI Reddit group.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "online retreats",
+   "Brad Warner",
+   "Ajahn Sona",
+   "Birken Forest Monastery",
+   "Patreon page"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:32:48",
+  "end": "0:36:39",
+  "kind": "question_and_answer",
+  "label": "Participant: the discomfort of a new teaching is natural",
+  "summary": "A participant says the uncertain 'grasping and groping' with an unfamiliar teaching is a natural part of the process, that on retreat one can alternate between a familiar practice and the new edge, and that teachers such as Rob Burbea show the same things as TMI from a usefully different side.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "other teachers and frameworks",
+   "Rob Burbea",
+   "Shinzen Young"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:36:39",
+  "end": "0:41:03",
+  "kind": "question_and_answer",
+  "label": "Building your own core practice before mixing in others",
+  "summary": "A participant argues that everyone must build a personal core practice, like their own house, before trying other methods or else they are constantly destabilised, and Culadasa agrees that putting on someone else's verbalised system can help shape what you do but should never be made your core.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "personal practice",
+   "other teachers and frameworks"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:41:03",
+  "end": "0:44:29",
+  "kind": "teaching",
+  "label": "Treat conflicting teachings as a scientist treats anomalies",
+  "summary": "Drawing on his background in science, he says a good scientist holds every view as no more than a hypothesis and gets excited rather than frustrated when things do not match, because one either finds the other work faulty or learns something that changes the prevailing view, and the same holds for conflicting teachings in meditation and the Dharma.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "scientific attitude",
+   "hypothesis and theory",
+   "conflicting teachings",
+   "non-clinging to views"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:44:29",
+  "end": "0:47:55",
+  "kind": "question_and_answer",
+  "label": "Participant: confusion from reading about too many practices",
+  "summary": "The earlier questioner describes how a month of reading Rob Burbea shifted his interest from sitting to theory until he spent whole sits not knowing which of thirty practices to do, and thanks the group for the encouragement to recentre on a base practice and a clear intention; a lull follows in which Culadasa invites a new topic.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "other teachers and frameworks",
+   "Rob Burbea",
+   "Seeing That Frees",
+   "intention"
+  ],
+  "confidence": "medium",
+  "note": "The sharing ends at about 0:47:04; the silence and his half-minute invitation for a new topic (0:47:25 to 0:47:55) are included here rather than made a separate chapter.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:47:55",
+  "end": "0:55:44",
+  "kind": "question_and_answer",
+  "label": "Losing jhāna after a life change: a wider coalition",
+  "summary": "To a meditator who had reached jhāna after rereading Stage Six and then lost it when his daughter was born, he explains jhāna as a flow state of a unified coalition of sub-minds, and says life changes bring untrained sub-minds into the coalition so that one practises at an earlier stage for a while, after which the jhānas return better than before and later setbacks are smaller.",
+  "topics": [
+   "mind-system",
+   "unification",
+   "jhana"
+  ],
+  "stages": [],
+  "subjects": [
+   "flow state",
+   "sub-minds",
+   "access concentration",
+   "plateau",
+   "going back to earlier stages"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-system",
+   "jhana"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:55:44",
+  "end": "1:01:38",
+  "kind": "question_and_answer",
+  "label": "Emotionally charged thoughts too alluring to resist",
+  "summary": "Asked what to do when desire-laden thoughts and images are too seductive to pull away from, he says neither resist nor succumb but allow without indulging, acknowledging the thing as part of you while the rest of the mind declines to jump on the same train, and adds that second path practice makes it obvious that craving, whether desire or aversion, carries its own pleasure.",
+  "topics": [
+   "distraction",
+   "craving"
+  ],
+  "stages": [
+   4
+  ],
+  "subjects": [
+   "desire",
+   "aversion",
+   "allowing without indulging",
+   "second path",
+   "craving for craving"
+  ],
+  "confidence": "high",
+  "main": [
+   "distraction",
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:01:38",
+  "end": "1:06:03",
+  "kind": "question_and_answer",
+  "label": "Part indulging, part watching: think 'we' instead of 'I'",
+  "summary": "To the follow-up on whether to stay with the watching half or draw the indulging minds over, he says all of these with growing skill, as you would stay with a friend who is overreacting without buying in, and offers the trick of turning self-talk from 'I' into 'we' so that the parts of the mind are not confused with each other or beaten up.",
+  "topics": [
+   "distraction",
+   "mind-system"
+  ],
+  "stages": [],
+  "subjects": [
+   "'we' instead of 'I' self-talk",
+   "sub-minds",
+   "identification",
+   "self-compassion"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-system"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:06:03",
+  "end": "1:10:54",
+  "kind": "question_and_answer",
+  "label": "Participant: sitting on through an obsession until it dissolves",
+  "summary": "A participant says that when an obsessive desire, aversion or pain takes over a sit it is often worth quietly continuing without a timer for an hour or more, because on reaching access concentration it can vanish in minutes and show that the hindrances can be overcome; the previous questioner replies that he stopped at his 45-minute bell the night before.",
+  "topics": [
+   "distraction"
+  ],
+  "stages": [],
+  "subjects": [
+   "hindrances",
+   "obsessive thoughts",
+   "sitting without a timer",
+   "access concentration"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "distraction"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:10:54",
+  "end": "1:13:55",
+  "kind": "question_and_answer",
+  "label": "Sitting through versus light effort: play around",
+  "summary": "Asked how to reconcile sitting through difficulty with the finding that his meditation only works with very little effort, he says to play around with effort and every other variable, including whether to sit through or save it for next time, and to stop when you reach the point of diminishing returns where everything only makes it worse.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "effort",
+   "relaxation",
+   "diminishing returns"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:13:55",
+  "end": "1:16:44",
+  "kind": "question_and_answer",
+  "label": "Participant: do not assume your default level of effort",
+  "summary": "A participant relays Michael Taft's point that each person's habitual level of effort comes from general conditioning and may not be what a meditation needs, so it should be examined and re-examined, and that a gentle, spacious approach is as legitimate as practising with one's hair on fire.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "effort",
+   "Michael Taft",
+   "gentle practice"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": [],
+  "cont": true
+ },
+ {
+  "start": "1:16:44",
+  "end": "1:20:37",
+  "kind": "question_and_answer",
+  "label": "Retreat schedules: push through or follow the practice",
+  "summary": "A participant asks how playing with effort applies to a retreat's fixed schedule, and another answers from experience that she has both skipped scheduled sits to sit by a lake and let the practice guide solo retreats, and at other times found value in keeping a schedule or doing all-night sits.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "retreat schedule",
+   "effort",
+   "solo retreat"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:20:37",
+  "end": "1:25:50",
+  "kind": "question_and_answer",
+  "label": "Right effort and his retreat instructions: never stop meditating",
+  "summary": "After a participant separates the effort of sitting down for a set time from the effort of controlling attention, he says to integrate the two as right, joyful effort, and gives the retreat instructions he first received: be in a meditative state from waking to sleeping and treat the schedule as a guideline, staying with sitting or walking when it is productive but going to the hall when you would merely rather do something else.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "right effort",
+   "joyful effort",
+   "retreat instructions",
+   "walking meditation",
+   "self-indulgence"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:25:50",
+  "end": "1:30:37",
+  "kind": "question_and_answer",
+  "label": "Effort must be pleasurable: look for the joy",
+  "summary": "A participant compares meditation to training in cycling, where much effort only works if you take pleasure in it, and recalls ten-hour days on Goenka retreats; Culadasa agrees and says to look for the joy in whatever effort you make, since effort with joy is right effort and effort with only pain and sorrow is wrong effort and a sign to change tactics or recover.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "right effort",
+   "joyful effort",
+   "joy",
+   "Goenka retreats",
+   "sports training analogy"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:30:37",
+  "end": "1:32:48",
+  "kind": "question_and_answer",
+  "label": "Participant: pain as fertile practice; closing",
+  "summary": "A participant says the theme is making your life your practice and that moments of physical or emotional pain, once attention is skilful, reveal a seed of release that Shinzen Young calls the flavour of purification; Culadasa thanks everyone and closes until the next session in two weeks.",
+  "topics": [
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "flavour of purification",
+   "Shinzen Young",
+   "life as practice"
+  ],
+  "confidence": "medium",
+  "note": "The closing thanks and goodbye from 1:32:26 are only about 20 seconds, so they are included here rather than made a separate chapter.",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

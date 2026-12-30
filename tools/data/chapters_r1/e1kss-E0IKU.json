@@ -1,0 +1,193 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:04:45",
+    "kind": "question_and_answer",
+    "label": "Pīti body movements, energy blocks and purification",
+    "summary": "For prolonged, sometimes painful pīti movements around Stages Six and Seven he says most people only need to meditate through them, but strong ones may point to something needing purification, so make the movements and the sensations behind them the object as for pain in Stage Four, add an energy practice such as yoga or qigong outside sitting, and try moving attention through blocked energy currents.",
+    "topics": ["piti", "purification"],
+    "stages": [7],
+    "subjects": ["energy movements", "energy currents", "qigong", "yoga"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:04:45",
+    "end": "0:09:45",
+    "kind": "question_and_answer",
+    "label": "Mindfulness in daily life and working with craving",
+    "summary": "Developing mindfulness in daily life parallels the first four stages on the cushion, intending, forgetting and waking up again, helped by the mindful review practice, and when craving is noticed one examines it, its self-centred origins and the unsatisfying consequences of acting on it.",
+    "topics": ["mindfulness", "daily-life", "craving"],
+    "stages": [],
+    "subjects": ["mindful review", "clinging to self", "procrastination"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:09:45",
+    "end": "0:14:08",
+    "kind": "question_and_answer",
+    "label": "Can gross distraction and strong dullness occur together?",
+    "summary": "Yes, they often exist together and each predisposes to the other; they are only indirectly linked to an over-energized or over-calm mind, antidotes can overshoot into the opposite problem, and the thing to do is work on each directly as described for Stage Four.",
+    "topics": ["dullness", "distraction"],
+    "stages": [4],
+    "subjects": ["gross distraction", "strong dullness", "energized mind", "antidotes"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:14:08",
+    "end": "0:28:01",
+    "kind": "question_and_answer",
+    "label": "Progress of insight maps and the ten stages",
+    "summary": "The progress of insight is a map of insight as it unfolds in dry insight practice, and he correlates it with the ten stages: arising and passing away with Stage Six, equanimity towards formations with śamatha, and the dukkha ñāṇas as the discomfort of insight that a śamatha practitioner meets in milder form, concluding that knowing both maps is useful so long as one does not expect the stages exactly as described.",
+    "topics": ["insight", "dark-night"],
+    "stages": [],
+    "subjects": ["progress of insight", "dry insight", "śamatha", "dukkha ñāṇas", "Visuddhimagga"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:28:01",
+    "end": "0:30:39",
+    "kind": "question_and_answer",
+    "label": "How Stage Six corresponds to arising and passing away",
+    "summary": "Asked to clarify, he says the correspondence lies in the stability of attention and introspective awareness reached at Stage Six, where a fast, sharp mind sees things arise and pass away in peripheral awareness and in the acquired appearance of the breath, with the same acuity, brightness and clarity.",
+    "topics": [],
+    "stages": [6],
+    "subjects": ["arising and passing away", "acquired appearance", "subtle distraction", "progress of insight"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:30:39",
+    "end": "0:34:40",
+    "kind": "question_and_answer",
+    "label": "Jeffery Martin's four locations versus the four paths",
+    "summary": "To a question about Jeffery Martin's advice on choosing a location, he first says the locations do not map directly onto the four paths, because Martin's map is of states and experiences while the paths are permanent transformations from cognitive shifts at a deep intuitive level.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["Jeffery Martin", "Finders Course", "four locations", "four paths"],
+    "confidence": "medium",
+    "note": "The question runs to 0:32:17 and the answer continues into the next chapter; I split where he says the first part of the question is dealt with."
+  },
+  {
+    "start": "0:34:40",
+    "end": "0:39:48",
+    "kind": "question_and_answer",
+    "label": "Can someone at third or fourth path run a business?",
+    "summary": "He had not heard the advice to stop at location two and answers that the Buddha advised kings and managed a large Sangha, so someone at third or fourth path functions quite effectively in work and family, though motivations shift away from making money, and awakened beings are not emotional cripples.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["third and fourth path", "the Buddha", "Daniel Ingram", "arhat", "Jeffery Martin"],
+    "confidence": "medium",
+    "note": "Same question as the previous chapter; the start is where he turns to its second part."
+  },
+  {
+    "start": "0:39:48",
+    "end": "0:44:53",
+    "kind": "question_and_answer",
+    "label": "Losing motivation after a transition; states versus path attainment",
+    "summary": "A participant observes that old motivations stop working after a Finders Course transition, and he agrees that a rudderless period without the drive of craving is common at second path, then distinguishes people who reach those locations with years of Dharma practice and a real path attainment from those who have similar states without one.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["second path", "motivation", "path attainment", "Finders Course", "inner compass"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:44:53",
+    "end": "0:46:29",
+    "kind": "teaching",
+    "label": "Emotions at fourth path versus location four",
+    "summary": "Fourth path brings a complete shift in the relationship to emotions, often after a period when there seem to be none, and unlike the emotionless location four people fear, one gains a deeper, richer humanity and is no longer controlled by emotions.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["fourth path", "emotions", "location four"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:46:29",
+    "end": "0:53:20",
+    "kind": "question_and_answer",
+    "label": "Handling stress at work without over-investing",
+    "summary": "The aim is not to become emotionally over-invested or attached to views and goals but to gain objective distance from emotions, and above all to reflect afterwards on the event and its consequences, which informs the unconscious sub-minds and leaves an imprint for next time, as in the magic of mindfulness interlude.",
+    "topics": ["daily-life", "mindfulness"],
+    "stages": [],
+    "subjects": ["stress at work", "reflection", "attachment", "aversion", "magic of mindfulness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:53:20",
+    "end": "0:56:15",
+    "kind": "question_and_answer",
+    "label": "Smooth, uniform breath sensations and subtle dullness",
+    "summary": "To a Stage Five meditator he says to be very suspicious of smoothness if it is a blurring together of the distinct breath sensations, since that is the subtle dullness to be overcome, and that more powerful attention and awareness feel brighter, clearer and more vivid.",
+    "topics": ["dullness"],
+    "stages": [5],
+    "subjects": ["subtle dullness", "clarity and vividness", "brightness", "breath sensations"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:56:15",
+    "end": "0:57:42",
+    "kind": "question_and_answer",
+    "label": "Follow-up on sublocations; open to talking with Jeffery",
+    "summary": "A follow-up notes that Jeffery Martin also describes many sublocations of states within each location, and he replies that he would love to have a discussion with Jeffery for Finders Course people if someone sets it up.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Jeffery Martin", "Finders Course", "sublocations"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:57:42",
+    "end": "1:03:39",
+    "kind": "question_and_answer",
+    "label": "Awakening is knowledge, not a state one falls out of",
+    "summary": "Path attainments are essentially cognitive, a knowing that cannot be lost once the curtain is pulled back, though parts of the mind that have not yet made the shift can make it seem forgotten, whereas states such as a peak experience fall away unless insight penetrates to the unconscious sub-minds.",
+    "topics": ["awakening", "mind-system"],
+    "stages": [],
+    "subjects": ["path attainments", "cognitive shift", "peak experience", "unconscious sub-minds", "Wizard of Oz"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:03:39",
+    "end": "1:07:01",
+    "kind": "question_and_answer",
+    "label": "Neurological correlates of insight; mind and brain",
+    "summary": "States and the brain rewiring that follows insight can in principle both be measured, because every mental event has a neurological correlate, yet he is not a reductionist: mind and brain are two ways of looking at the same stuff that is neither matter nor mind.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["neurological correlates", "neuroscience", "mind and brain", "reductionism"],
+    "confidence": "medium",
+    "note": "Second part of the same question; the start is the line that ends with him turning to the part about neurological measurement."
+  },
+  {
+    "start": "1:07:01",
+    "end": "1:14:05",
+    "kind": "question_and_answer",
+    "label": "Pain and health conditions at work, off the cushion",
+    "summary": "Anchor the focus on the work task and let the pain be in awareness, and when overwhelmed step back briefly to look at the pain objectively as in Stage Four before letting it return to the background, expecting the same gradual improvement as on the cushion.",
+    "topics": ["pain", "daily-life", "attention-and-awareness"],
+    "stages": [4],
+    "subjects": ["health conditions", "second arrow", "identification", "objectivity"],
+    "confidence": "medium",
+    "note": "The first half minute is him checking the chat boxes; the question itself is read at 1:07:35."
+  },
+  {
+    "start": "1:14:05",
+    "end": "1:21:38",
+    "kind": "question_and_answer",
+    "label": "Bubbly vibrational breath sensations in Stages Four and Five",
+    "summary": "He reads the bubbly vibrations and shallow breath as a taste of later-stage experience, barely conceptualized moments of consciousness as in close following, and says it is fine to explore them but to stay on track with overcoming distraction and dullness, checking that peripheral awareness has not collapsed and keeping strong metacognitive introspective awareness.",
+    "topics": ["dullness", "attention-and-awareness"],
+    "stages": [5, 7],
+    "subjects": ["vibrational sensations", "acquired appearance", "close following", "non-conceptual sensation", "introspective awareness"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:21:38",
+    "end": "1:22:34",
+    "kind": "housekeeping",
+    "label": "Closing thanks to questioners and Patreon supporters",
+    "summary": "With the questions exhausted he thanks those who asked and listened and the Patreon contributors, and everyone says goodbye.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  }
+]

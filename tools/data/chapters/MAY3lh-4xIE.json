@@ -1,20 +1,30 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:04:24",
-    "kind": "teaching",
-    "label": "Attention and awareness, and mindfulness as their optimal use",
-    "summary": "He distinguishes attention, which selects and examines one object, from peripheral awareness, which takes in everything else as context, says meditation means stabilizing attention while keeping strong peripheral awareness, and explains that both draw on the same limited conscious power, so that increasing that power and using the two together optimally is mindfulness.",
-    "topics": [
-      "attention-and-awareness",
-      "mindfulness"
-    ],
-    "stages": [],
-    "subjects": [
-      "peripheral awareness",
-      "stable attention",
-      "conscious power"
-    ],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:04:24",
+  "kind": "teaching",
+  "label": "Attention and awareness, and mindfulness as their optimal use",
+  "summary": "He distinguishes attention, which selects and examines one object, from peripheral awareness, which takes in everything else as context, says meditation means stabilizing attention while keeping strong peripheral awareness, and explains that both draw on the same limited conscious power, so that increasing that power and using the two together optimally is mindfulness.",
+  "topics": [
+   "attention-and-awareness",
+   "mindfulness"
+  ],
+  "stages": [],
+  "subjects": [
+   "peripheral awareness",
+   "stable attention",
+   "conscious power"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "attention-and-awareness"
+  ],
+  "entry_one": []
+ }
 ]

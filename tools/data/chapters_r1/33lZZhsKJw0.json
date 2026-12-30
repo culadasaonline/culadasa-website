@@ -1,0 +1,47 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:03:19",
+    "kind": "teaching",
+    "label": "Meditation is mind training: don't judge, relax",
+    "summary": "Getting past forgetting and mind-wandering is where the good stuff begins, but judging your meditation by them is the worst thing you can do, because meditation is training the mind as you would train an animal, without force or anger and in a relaxed, happy mood about your own special time.",
+    "topics": ["mind-wandering"],
+    "stages": [2],
+    "subjects": ["mind training", "self-judgment", "relaxation", "animal training analogy"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:03:19",
+    "end": "0:06:11",
+    "kind": "teaching",
+    "label": "Why the mind naturally looks for something more interesting",
+    "summary": "All your life an unconscious process has kept looking for something more important, rewarding or dangerous than what you are attending to, so in meditation attention either goes searching when the breath seems the same as the last one or is captured by a sensation or thought that suddenly appears, and this is normal and not to be blamed.",
+    "topics": ["mind-wandering", "distraction"],
+    "stages": [2],
+    "subjects": ["unconscious mental processes", "spontaneous movements of attention"],
+    "confidence": "high",
+    "note": "The words 'now you're going to train your mind' that open this subject fall in the last third of the 0:03:19 line."
+  },
+  {
+    "start": "0:06:11",
+    "end": "0:08:17",
+    "kind": "teaching",
+    "label": "Positively reinforce waking up from mind-wandering",
+    "summary": "The mind's search for interesting objects cannot be quashed by negative reinforcement, so instead of getting angry you positively reinforce the unconscious process that notices the intention has been lost and wakes you up to the fact that the mind has wandered.",
+    "topics": ["mind-wandering"],
+    "stages": [2],
+    "subjects": ["positive reinforcement", "intention", "training the mind"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:08:17",
+    "end": "0:09:21",
+    "kind": "teaching",
+    "label": "Losing focus when higher-order consciousness is absent",
+    "summary": "He asks you to notice that you lose focus when you are observing the breath without knowing that you are observing it, and that with this higher order of consciousness you are much less vulnerable to a thought carrying the mind away; the clip ends here.",
+    "topics": ["metacognition"],
+    "stages": [2, 3],
+    "subjects": ["introspective awareness", "higher-order consciousness"],
+    "confidence": "high"
+  }
+]

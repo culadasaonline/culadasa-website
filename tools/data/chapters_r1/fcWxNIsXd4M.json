@@ -1,0 +1,37 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:02:39",
+    "kind": "teaching",
+    "label": "Non-self is the loss of separateness, not of me",
+    "summary": "What mystics mean by 'we're all one' is non-separateness: the self is a mental construct and a feeling of separateness, and as long as you believe in it you stay vulnerable to suffering and cannot uproot craving.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["non-self", "separateness", "oneness", "ultimate truth"],
+    "confidence": "medium",
+    "note": "The clip opens mid-sentence, and the move from self to thingness is gradual between 0:02:39 and 0:03:07."
+  },
+  {
+    "start": "0:02:39",
+    "end": "0:07:13",
+    "kind": "teaching",
+    "label": "There are no things, only process, and no separation",
+    "summary": "Thingness is fabricated by the mind: seeing the three characteristics brings renunciation, the real insight of impermanence is that there are no things, only process, and without separation there is oneness, which must be realised directly rather than held as an idea.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["emptiness", "three characteristics", "impermanence", "renunciation", "oneness"],
+    "confidence": "medium"
+  },
+  {
+    "start": "0:07:13",
+    "end": "0:09:48",
+    "kind": "teaching",
+    "label": "Dualistic consciousness (viññāṇa) is illusion; cleansing the doors of perception",
+    "summary": "Individual consciousness, viññāṇa or vijñāna, is dualistic and so illusory, and when the mind stops fabricating subject and object there is ñāṇa, direct knowledge of what is, which is Blake's cleansing of the doors of perception, against parts of the mind and brain that keep constructing a self and a world of things.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["viññāṇa", "ñāṇa", "duality", "William Blake", "doors of perception"],
+    "confidence": "medium",
+    "note": "The words introducing consciousness fall at the very end of the 0:07:13 line."
+  }
+]

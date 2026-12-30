@@ -1,0 +1,203 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:00:59",
+    "kind": "housekeeping",
+    "label": "Opening: questions from those present will be answered first",
+    "summary": "He explains that he will take the questions of the people who are present first and leave the others for a follow-up session, then turns to Michelle.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:00:59",
+    "end": "0:09:34",
+    "kind": "question_and_answer",
+    "label": "Working with guilt as a self-centred emotion",
+    "summary": "He agrees that guilt is self-centred and advises accepting that it arises from causes and conditions while cultivating regret, wholesome remorse and compassion in its place, and bringing mindfulness to it so that its sources come to the surface.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["guilt", "remorse", "regret", "compassion", "self-clinging"],
+    "confidence": "medium",
+    "note": "The questioner slides from guilt into her next question about emptiness around 0:09:34, and a few closing remarks on guilt fall just after that marker."
+  },
+  {
+    "start": "0:09:34",
+    "end": "0:17:58",
+    "kind": "question_and_answer",
+    "label": "Integrating the experience of emptiness into daily life",
+    "summary": "He says that seeing perceptions as constructs of the mind is an insight experience, that those constructs are still functionally useful and other people's suffering is still real, and that acting to relieve it where one can and accepting where one cannot is wisdom, with nothing missing when the sense of 'me' is absent.",
+    "topics": ["insight", "daily-life"],
+    "stages": [],
+    "subjects": ["emptiness", "perception", "mental constructs", "suffering", "sense of self"],
+    "confidence": "medium",
+    "note": "The captions drop about 20 seconds before 0:10:31, where the question is restated, so the start is placed where she first raises emptiness."
+  },
+  {
+    "start": "0:17:58",
+    "end": "0:27:00",
+    "kind": "question_and_answer",
+    "label": "Surrendering the sense of self: work of the four paths",
+    "summary": "He explains that the felt sense of a separate self cannot be attacked directly because craving and suffering keep reinforcing it, and describes how each of the four paths dismantles those linked cycles, from insight into the first three noble truths through overcoming worldly craving and existential dukkha until the sense of self no longer arises.",
+    "topics": ["awakening", "craving"],
+    "stages": [],
+    "subjects": ["four paths", "sense of self", "fetters", "self-clinging", "dukkha"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:27:00",
+    "end": "0:28:00",
+    "kind": "housekeeping",
+    "label": "Checking who is present: Karen, Bert, Andy",
+    "summary": "He finds that Karen and Bert are not present, leaves their questions for a follow-up, and finds Andy.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:28:00",
+    "end": "0:39:08",
+    "kind": "question_and_answer",
+    "label": "The four-step transition: is step one essential?",
+    "summary": "He says the first step is beneficial but not essential, being simply a way of coming into the present, and explains that the transition trains the distinction between attention and awareness and shows how attention moves intentionally and spontaneously as its scope is narrowed step by step while extrospective and introspective awareness are sustained.",
+    "topics": ["attention-and-awareness"],
+    "stages": [1],
+    "subjects": ["four-step transition", "extrospective awareness", "introspective awareness", "spontaneous movements of attention", "peripheral awareness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:39:08",
+    "end": "0:40:53",
+    "kind": "question_and_answer",
+    "label": "Being startled: a sign of weak peripheral awareness?",
+    "summary": "He says a startle response does not mean 'not enough' awareness before Stage Five, only that there was a bit of dullness and awareness was not yet powerful enough to process the sound before the startle occurred, something that is trained at Stage Five.",
+    "topics": ["dullness", "attention-and-awareness"],
+    "stages": [5],
+    "subjects": ["startle response", "peripheral awareness"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:40:53",
+    "end": "0:41:31",
+    "kind": "housekeeping",
+    "label": "Moving on to Gabrielle",
+    "summary": "He notes that Michelle's second question has already been answered and finds Gabrielle.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:41:31",
+    "end": "0:48:58",
+    "kind": "question_and_answer",
+    "label": "Suppressing thoughts versus letting them be",
+    "summary": "He says that suppressing thoughts only gives them more energy, so one lets them come, be and go by themselves while strengthening the intention to follow the breath sensations more closely, and that since there is no 'I' in charge of the mind the only thing one can actually do is hold that single intention.",
+    "topics": ["distraction"],
+    "stages": [4, 6],
+    "subjects": ["suppressing thoughts", "let it come, let it be, let it go", "intention", "subtle distraction", "gross distraction"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:48:58",
+    "end": "0:52:50",
+    "kind": "question_and_answer",
+    "label": "Noticing attention trying to do the job of awareness",
+    "summary": "He recommends using the four-step transition at the start of each sit to see clearly the distinction between attention and awareness and to notice attention chasing objects that awareness already knows, because awareness is primary and nothing can be attended to until it has arisen in awareness.",
+    "topics": ["attention-and-awareness"],
+    "stages": [],
+    "subjects": ["four-step transition", "intention"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:52:50",
+    "end": "1:01:18",
+    "kind": "question_and_answer",
+    "label": "Strengthening metacognitive introspective awareness at Stage Six",
+    "summary": "He says intention is the key: the intention to know as much as possible about what is going on in the mind as a whole, knowing that hearing, feeling and thinking are occurring rather than their content and why some objects stand out, which he describes as an extension of the introspective awareness trained in Stage Three.",
+    "topics": ["metacognition", "attention-and-awareness"],
+    "stages": [6],
+    "subjects": ["metacognitive introspective awareness", "introspective awareness", "alternating attention", "exclusive attention", "intention"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:01:18",
+    "end": "1:05:58",
+    "kind": "question_and_answer",
+    "label": "Stuck at Stage Six: alternate whole-body breathing and the nose",
+    "summary": "He suggests treating thoughts that are not caught as they arise as gross distractions, and alternating between whole-body breathing and the breath at the nose, switching each time just before exclusivity begins to fade, so as to stay one step ahead of the untrained attention and the unpacified discriminating mind.",
+    "topics": ["distraction"],
+    "stages": [6],
+    "subjects": ["whole-body breathing", "exclusive attention", "subtle distraction", "discriminating mind", "metacognitive introspective awareness"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:05:58",
+    "end": "1:06:40",
+    "kind": "housekeeping",
+    "label": "Finding Jeffrey, who is on audio only",
+    "summary": "He finds Jeffrey, who is present without video, and they exchange a joke about Jeffrey's profile photo.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "1:06:40",
+    "end": "1:17:41",
+    "kind": "question_and_answer",
+    "label": "Using the sound of silence (nada) as meditation object",
+    "summary": "He takes the 'sound of silence' to be the mind-generated inner sound of nada yoga and says it can serve as the meditation object provided attention is used in the vipassana way, getting as close as possible to the sensory edge of what is actually there, just as one attends to breath sensations rather than a concept of the breath; his connection drops for about half a minute partway through.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["sound of silence", "nada yoga", "vipassana", "sensory edge", "Ajahn Sumedho"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:17:41",
+    "end": "1:22:01",
+    "kind": "question_and_answer",
+    "label": "Body scan, the acquired sign and the sound breaking up",
+    "summary": "He says the Stage Five body scan approaches the same sensory edge and leads in Stage Six to the acquired sign, seeing individual sensations arise and pass away without concepts, and that the inner sound will likewise break up into a series of individual sounds, with stable attention, the seeing-through mode and strong metacognitive awareness together producing insight.",
+    "topics": ["insight"],
+    "stages": [5, 6],
+    "subjects": ["body scan", "acquired sign", "arising and passing away", "nada yoga", "upacara samadhi"],
+    "confidence": "medium",
+    "note": "The turn to the body scan comes in the last words of the 1:17:41 line, at the end of his summary of the previous point."
+  },
+  {
+    "start": "1:22:01",
+    "end": "1:28:00",
+    "kind": "question_and_answer",
+    "label": "ADHD: emphasising awareness over stability in Stage Four",
+    "summary": "He advises a meditator with ADHD to put the emphasis on introspective awareness and to accept gently that attention will not stay stable for long, since, as in Mahasi-style noting, vipassana and mindfulness can make the arising and passing away of the object fascinating enough to compensate for the lack of samadhi.",
+    "topics": ["distraction", "attention-and-awareness"],
+    "stages": [4],
+    "subjects": ["ADHD", "introspective awareness", "Mahasi noting", "samadhi", "arising and passing away"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:28:00",
+    "end": "1:32:49",
+    "kind": "question_and_answer",
+    "label": "When to move on: the purpose of each stage",
+    "summary": "He says to keep in mind the goal of each stage rather than how long attention stays put: the Stage Five body scan is done until the mind is consistently clearer and more powerful, Stage Six until there are regular intervals of stable attention however short, and then one works towards those intervals becoming effortless, so that in effect several stages are worked on at once.",
+    "topics": [],
+    "stages": [5, 6],
+    "subjects": ["body scan", "conscious power", "ADHD", "effortlessness"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:32:49",
+    "end": "1:34:38",
+    "kind": "housekeeping",
+    "label": "Closing thanks and weekend versus weekday scheduling",
+    "summary": "He thanks everyone, asks whether those present could also have come on a weekday, says session times will have to vary for different time zones and work schedules, and says goodbye.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  }
+]

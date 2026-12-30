@@ -1,0 +1,192 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:00:29",
+    "kind": "housekeeping",
+    "label": "Waiting for people to join before starting",
+    "summary": "He notes that the holidays may keep people away, waits a moment for others and starts the recording.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:00:29",
+    "end": "0:16:02",
+    "kind": "question_and_answer",
+    "label": "How to practice after first path for higher paths",
+    "summary": "Asked what to practice after stream entry, he says no step-by-step guidance exists but the ten fetters seen as a whole, the Four Noble Truths and the satipaṭṭhānas (mindfulness of feelings and of mental states) show how to work on attenuating desire and aversion for second path.",
+    "topics": ["awakening", "craving"],
+    "stages": [],
+    "subjects": ["ten fetters", "second path", "Four Noble Truths", "satipaṭṭhāna", "vedanā"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:16:02",
+    "end": "0:20:37",
+    "kind": "question_and_answer",
+    "label": "First path: too many methods, same principles apply",
+    "summary": "He says that for first path the problem is a surfeit of teachers each claiming the best way, so the same approach applies: understand the whole trajectory, the fetters and the Buddha's practices and choose what suits you.",
+    "topics": ["awakening"],
+    "stages": [],
+    "subjects": ["first path", "stream entry", "ten fetters", "choosing a practice", "suttas"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:20:37",
+    "end": "0:22:33",
+    "kind": "question_and_answer",
+    "label": "Progress on the book he is writing",
+    "summary": "He says impediments to the book on the higher paths are falling away, the material has been gestating and is clearer, and finishing his books is among the most important things left in his life.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["forthcoming book"],
+    "confidence": "medium",
+    "note": "The last 40 seconds, from 0:21:52, are an invitation for comments before the next question, too short to stand alone."
+  },
+  {
+    "start": "0:22:33",
+    "end": "0:26:53",
+    "kind": "question_and_answer",
+    "label": "Surrendering versus letting go of effort for effortlessness",
+    "summary": "He says surrender and letting go of striving are fundamentally the same process: releasing attachment to the self as doer and experiencer, and simply doing the practice with faith that it produces the result.",
+    "topics": [],
+    "stages": [7],
+    "subjects": ["surrender", "effortlessness", "letting go of striving", "self as doer", "no-self"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:26:53",
+    "end": "0:31:50",
+    "kind": "question_and_answer",
+    "label": "Stable attention is a means; the aim is awareness",
+    "summary": "Another participant and then he explain that one-pointed stable attention is not the underlying purpose but a means: once attention behaves, as in access concentration and first jhāna, metacognitive awareness can become the dominant mode, which is what the higher jhānas and Stages 8 to 10 are about.",
+    "topics": ["attention-and-awareness", "metacognition", "jhana"],
+    "stages": [6],
+    "subjects": ["one-pointed attention", "metacognitive awareness", "access concentration"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:31:50",
+    "end": "0:35:12",
+    "kind": "question_and_answer",
+    "label": "Should the idea of no doer be brought into practice",
+    "summary": "Asked whether to hold the no-self idea in mind while sitting, he says the conceptual framework is already in the mind and need not be brought in: do the practice and let it show you there is no doer, rather than looking for it.",
+    "topics": ["insight"],
+    "stages": [],
+    "subjects": ["no-self", "self as doer", "conceptual understanding"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:35:12",
+    "end": "0:37:11",
+    "kind": "question_and_answer",
+    "label": "Holding goals gently",
+    "summary": "He says to hold goals gently, since your present idea of the goal is at best a two-dimensional representation, and to let right understanding sit at the fringes of the mind while the practice turns it into realization.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["goals", "right understanding", "Eightfold Path"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:37:11",
+    "end": "0:38:38",
+    "kind": "question_and_answer",
+    "label": "Not bringing concepts up intentionally during insight practice",
+    "summary": "A participant reflects on the habit of thinking things through during insight practice, and he confirms that bringing concepts up intentionally is the fictional self trying to make it happen and only obscures the process.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["conceptual understanding", "self as doer"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:38:38",
+    "end": "0:42:21",
+    "kind": "question_and_answer",
+    "label": "When experience differs from what you expected; beginner's mind",
+    "summary": "He warns against judging an actual experience by a prior idea of the goal instead of revising the idea, and says the more certain you feel the more you are caught in falsehood, so keep a beginner's mind.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["beginner's mind", "attachment to views", "goals"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:42:21",
+    "end": "0:50:00",
+    "kind": "question_and_answer",
+    "label": "Ngöndro preliminary practices: are they worth doing",
+    "summary": "He says ngöndro practices are powerful because they train you to surrender and just do the practice, producing positive mental states conducive to the higher practices, but they are a means to an end and the pleasant state should not become an attachment.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["ngöndro", "preliminary practices", "prostrations", "mantra recitation", "surrender"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:50:00",
+    "end": "0:59:19",
+    "kind": "question_and_answer",
+    "label": "Is pīti like the agitation release in polyvagal theory",
+    "summary": "Asked whether pīti resembles the release of pent-up energy after a freeze response, he explains sympathetic and parasympathetic balance and says the processes are parallel but pīti involves many more levels of the nervous system, so one should not be reduced to the other.",
+    "topics": ["piti"],
+    "stages": [],
+    "subjects": ["polyvagal theory", "autonomic nervous system", "trauma", "sympathetic and parasympathetic arousal"],
+    "confidence": "high",
+    "note": "The chakra question answered in the next chapter is asked here, at 0:53:09, as the second half of the same question."
+  },
+  {
+    "start": "0:59:19",
+    "end": "1:02:10",
+    "kind": "question_and_answer",
+    "label": "Pīti compared with chakras, kundalini, chi and inner winds",
+    "summary": "He says pīti, the opening of chakras, kundalini, chi and the Tibetan winds and drops are the same phenomenon seen from different directions, and that those traditions work with it far more skilfully than the 'it will take care of itself' attitude toward pīti, which he thinks is a mistake.",
+    "topics": ["piti"],
+    "stages": [],
+    "subjects": ["chakras", "kundalini yoga", "chi", "inner winds and drops", "energy practices"],
+    "confidence": "high",
+    "note": "The last 20 seconds, from 1:01:51, are a pause and an invitation for further questions."
+  },
+  {
+    "start": "1:02:10",
+    "end": "1:04:44",
+    "kind": "question_and_answer",
+    "label": "How his health is",
+    "summary": "He says his health has recently improved in several ways, he can eat more real food and has more energy, but he does not understand why and is seeing several specialists about symptoms that may relate to his lung cancer and its treatment.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Culadasa's health", "lung cancer"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:04:44",
+    "end": "1:11:24",
+    "kind": "question_and_answer",
+    "label": "His experience of the Bio-Emotive Framework",
+    "summary": "He describes a session in which difficulty exhaling was traced to a pain he feared letting go of because it had fuelled his resolve, after which the breathing problem stopped, and says a skilled guide who steers you back to what is uncomfortable without leading is indispensable.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Bio-Emotive Framework", "therapy", "respiratory distress", "Wim Hof breathing"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:11:24",
+    "end": "1:13:32",
+    "kind": "question_and_answer",
+    "label": "Has he tried nirodha samāpatti",
+    "summary": "He says he still has not tried nirodha samāpatti, since several days in suspended animation is not something he can afford or risk now, and finishing the books is more beneficial.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["nirodha samāpatti", "fourth path"],
+    "confidence": "high"
+  },
+  {
+    "start": "1:13:32",
+    "end": "1:14:28",
+    "kind": "housekeeping",
+    "label": "New Year wishes and goodbyes",
+    "summary": "He wishes everyone a happy new year and the group exchanges good wishes and says goodbye.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  }
+]

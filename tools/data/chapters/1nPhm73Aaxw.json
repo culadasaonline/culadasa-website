@@ -1,215 +1,457 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:28",
-    "kind": "housekeeping",
-    "label": "Welcome and starting the recording",
-    "summary": "He greets the group, the recording is started, and he says there are a number of questions to go through.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:28",
-    "end": "0:13:49",
-    "kind": "question_and_answer",
-    "label": "The ālaya-vijñāna, storehouse consciousness, as universal information exchange",
-    "summary": "Reading a question on the Yogācāra storehouse consciousness, he sets aside the idea that it is a substance, describes consciousness as a universal process of information exchange, says mind and matter are two sides of one coin, and takes the ālaya to mean that every mental event remains embedded in the present just as physical history does, with emptiness as the caveat on any such description.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["ālaya-vijñāna", "Yogācāra", "consciousness as information exchange", "emptiness", "mind and matter"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:13:49",
-    "end": "0:23:22",
-    "kind": "question_and_answer",
-    "label": "Everything is a view; the self as a useful construct",
-    "summary": "On the second part of the question he agrees that all experience is a view built from the ālaya and that the self is a real but constructed thread of causal continuity, like an aeroplane whose every part was replaced on the journey, and says anattā means only that reifying this useful construct is a mistake.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["anattā", "views", "self as construct", "ālaya-vijñāna", "emptiness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:23:22",
-    "end": "0:28:19",
-    "kind": "question_and_answer",
-    "label": "The destruction of the body does not end what one was",
-    "summary": "He agrees that death only interrupts the thread of continuity, since everything a person was still exists and goes on having consequences, and adds that from his own experience he believes the wisdom of those who have lived can still be accessed in the ālaya.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["death", "ālaya-vijñāna", "continuity"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:28:19",
-    "end": "0:32:27",
-    "kind": "question_and_answer",
-    "label": "Questioner on views, lucid dreaming and staying lucid at death",
-    "summary": "The questioner says that every thought opens a view, that meditation aims at a state without views, and that his lucid dreaming suggests experience may not need a body, which is why the Tibetans stress keeping lucidity when dying.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["views", "lucid dreaming", "dream yoga", "death"],
-    "confidence": "medium",
-    "note": "The questioner speaks throughout and slides from lucidity at death to the 'perfect view' without a clear break, so the end is approximate."
-  },
-  {
-    "start": "0:32:27",
-    "end": "0:37:52",
-    "kind": "question_and_answer",
-    "label": "No perfect view; meditation frees us from attachment to views",
-    "summary": "He says a perfect view could only be the thing in itself, so an omniscient Buddha is supernatural nonsense, and that the value of reaching a place without views is to return knowing that views are only approximations to be held lightly and judged by how well they work.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["views", "perfect view", "thing in itself", "omniscience", "nirvana"],
-    "confidence": "medium",
-    "note": "The subject of a perfect view is raised by the questioner at the end of the 0:32:27 line and Culadasa's reply begins in the 0:32:39 line."
-  },
-  {
-    "start": "0:37:52",
-    "end": "0:42:02",
-    "kind": "question_and_answer",
-    "label": "What happens when you die: like going under anaesthesia",
-    "summary": "Taking up a question on what death is and what happens right after a fatal fall, he guesses it will be like anaesthesia, a concussion or falling asleep, where experience simply stops, though what one's idea of oneself was based on does not cease to exist.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["death", "loss of consciousness", "anaesthesia"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:42:02",
-    "end": "0:48:09",
-    "kind": "question_and_answer",
-    "label": "What reappears after death: delusions and cravings, or wisdom",
-    "summary": "He reads the sutta's 'reappears in accordance with aspirations' as delusion and craving, causal forces that join the common pool and are taken up by other beings, whereas an arhat leaves none to reappear and what continues is wisdom and compassion, as the Buddha's legacy shows.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["rebirth", "arhat", "delusion and craving", "ālaya-vijñāna", "Majjhima Nikāya"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:48:09",
-    "end": "0:50:39",
-    "kind": "question_and_answer",
-    "label": "Rebirth as an operation of mind; nibbāna as extinguishing",
-    "summary": "He says the cycle of rebirth is nothing but a mental construct, and that nibbāna means extinguishing, like blowing out a candle, so that what the Buddha has extinguished cannot be left behind.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["nibbāna", "rebirth", "emptiness", "arhat", "Fire Sermon"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:50:39",
-    "end": "0:53:53",
-    "kind": "question_and_answer",
-    "label": "Consequences of actions, thoughts and feelings continue to unfold",
-    "summary": "Asked whether the consequences of a person's actions are that person, he says every action has consequences that may grow rather than diminish, as in the butterfly effect, and that thoughts and emotions are actions too because they shape later speech and deeds.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["karma", "butterfly effect", "consequences of actions"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:53:53",
-    "end": "0:57:46",
-    "kind": "teaching",
-    "label": "This too is only a view; wise thoughts are not wisdom",
-    "summary": "He cautions that everything he has said is a conceptual framework to be held lightly, and that intellectual understanding changes nothing: only repeated direct experience that permanently changes perception frees a person from delusion and craving.",
-    "topics": ["insight"],
-    "stages": [],
-    "subjects": ["views", "intellectual understanding", "wisdom", "arhat", "delusion and craving"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:57:46",
-    "end": "1:01:33",
-    "kind": "question_and_answer",
-    "label": "Tibetan conscious dying practices: only their effect on the living matters",
-    "summary": "Asked whether one can influence someone after they have died, he says he does not know and need not, because such practices, like deity visualisation, matter only for the effect they have on the living, and all Buddhism is ultimately pragmatic.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["conscious dying", "Vajrayāna", "deity yoga", "pragmatism"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:01:33",
-    "end": "1:09:22",
-    "kind": "question_and_answer",
-    "label": "Stress, tension in the temples and inner narration: let it be",
-    "summary": "To a student who feels stress as pressure in the temples and narrates what he should be feeling while sitting, he explains that resistance is what makes tension persist, advises letting the tension, the narration and even the resistance be there without holding on, and warns that letting be in order to make something go away is not really letting it be.",
-    "topics": ["pain"],
-    "stages": [],
-    "subjects": ["stress", "tension headache", "resistance", "acceptance", "inner narration"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:09:22",
-    "end": "1:12:30",
-    "kind": "question_and_answer",
-    "label": "Peppering the day with short meditations",
-    "summary": "He calls short meditations through the day extremely valuable provided you understand what meditation is doing, anchoring attention and expanding awareness, and says this can be done with the breath at a traffic light or in a queue, or with whatever the task in hand is.",
-    "topics": ["daily-life", "attention-and-awareness"],
-    "stages": [],
-    "subjects": ["short meditations", "Shinzen Young", "peripheral awareness"],
-    "confidence": "high",
-    "note": "The question itself is read earlier, at 1:02:44 to 1:03:14, as part of the previous question; the answer begins late in the 1:09:22 line."
-  },
-  {
-    "start": "1:12:30",
-    "end": "1:14:16",
-    "kind": "housekeeping",
-    "label": "Looking for the next question on the Patreon page",
-    "summary": "He has trouble with his screen and with navigating the Patreon page, defers one question because its asker is absent, and finds the next one.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "1:14:16",
-    "end": "1:26:10",
-    "kind": "question_and_answer",
-    "label": "Effortlessly stable attention, effortless metacognitive awareness, and dullness",
-    "summary": "He says the key to effortlessness is whether effort is still needed, since both dropping it too soon and continuing it unnecessarily lead to dullness or distraction, distinguishes the energetic joy of Stage Seven from the tranquil clarity of Stage Nine, and advises that once attention is effortless she go on to the Stage Eight practices and simply stay metacognitively aware of any mild dullness instead of going back to the breath.",
-    "topics": ["dullness", "metacognition", "piti"],
-    "stages": [7, 8],
-    "subjects": ["effortlessness", "passaddhi", "pacification of the mind", "śamatha", "grades of pīti"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:26:10",
-    "end": "1:26:55",
-    "kind": "housekeeping",
-    "label": "Which questions are left",
-    "summary": "He reviews the remaining questions and decides to take one from a student who is not present.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "medium",
-    "note": "Short lead-in; the question itself is read from the start of the 1:26:55 line."
-  },
-  {
-    "start": "1:26:55",
-    "end": "1:33:58",
-    "kind": "question_and_answer",
-    "label": "The connecting technique: integrating awareness with attention",
-    "summary": "Answering whether connecting is a conceptual overlay meant to overload the technique, he says following refines attention while connecting strengthens awareness, so that breath lengths and their relation to mental states come to be known directly without analysis, as in the Satipaṭṭhāna Sutta, and that doing it with attention and concepts is clumsy and will never work.",
-    "topics": ["attention-and-awareness"],
-    "stages": [3, 5],
-    "subjects": ["connecting", "following", "Satipaṭṭhāna Sutta", "introspective awareness", "mental states (citta)"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:33:58",
-    "end": "1:34:34",
-    "kind": "housekeeping",
-    "label": "Closing and goodbyes",
-    "summary": "He hopes the absent questioner can join next time, says he needs a rest, thanks everyone and looks forward to the next session in two weeks.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:28",
+  "kind": "housekeeping",
+  "label": "Welcome and starting the recording",
+  "summary": "He greets the group, the recording is started, and he says there are a number of questions to go through.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:28",
+  "end": "0:13:49",
+  "kind": "question_and_answer",
+  "label": "The ālaya-vijñāna, storehouse consciousness, as universal information exchange",
+  "summary": "Reading a question on the Yogācāra storehouse consciousness, he sets aside the idea that it is a substance, describes consciousness as a universal process of information exchange, says mind and matter are two sides of one coin, and takes the ālaya to mean that every mental event remains embedded in the present just as physical history does, with emptiness as the caveat on any such description.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "ālaya-vijñāna",
+   "Yogācāra",
+   "consciousness as information exchange",
+   "emptiness",
+   "mind and matter"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:13:49",
+  "end": "0:23:22",
+  "kind": "question_and_answer",
+  "label": "Everything is a view; the self as a useful construct",
+  "summary": "On the second part of the question he agrees that all experience is a view built from the ālaya and that the self is a real but constructed thread of causal continuity, like an aeroplane whose every part was replaced on the journey, and says anattā means only that reifying this useful construct is a mistake.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "anattā",
+   "views",
+   "self as construct",
+   "ālaya-vijñāna",
+   "emptiness"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:23:22",
+  "end": "0:28:19",
+  "kind": "question_and_answer",
+  "label": "The destruction of the body does not end what one was",
+  "summary": "He agrees that death only interrupts the thread of continuity, since everything a person was still exists and goes on having consequences, and adds that from his own experience he believes the wisdom of those who have lived can still be accessed in the ālaya.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "death",
+   "ālaya-vijñāna",
+   "continuity"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:28:19",
+  "end": "0:32:27",
+  "kind": "question_and_answer",
+  "label": "Questioner on views, lucid dreaming and staying lucid at death",
+  "summary": "The questioner says that every thought opens a view, that meditation aims at a state without views, and that his lucid dreaming suggests experience may not need a body, which is why the Tibetans stress keeping lucidity when dying.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "views",
+   "lucid dreaming",
+   "dream yoga",
+   "death"
+  ],
+  "confidence": "medium",
+  "note": "The questioner speaks throughout and slides from lucidity at death to the 'perfect view' without a clear break, so the end is approximate.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:32:27",
+  "end": "0:37:52",
+  "kind": "question_and_answer",
+  "label": "No perfect view; meditation frees us from attachment to views",
+  "summary": "He says a perfect view could only be the thing in itself, so an omniscient Buddha is supernatural nonsense, and that the value of reaching a place without views is to return knowing that views are only approximations to be held lightly and judged by how well they work.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "views",
+   "perfect view",
+   "thing in itself",
+   "omniscience",
+   "nirvana"
+  ],
+  "confidence": "medium",
+  "note": "The subject of a perfect view is raised by the questioner at the end of the 0:32:27 line and Culadasa's reply begins in the 0:32:39 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:37:52",
+  "end": "0:42:02",
+  "kind": "question_and_answer",
+  "label": "What happens when you die: like going under anaesthesia",
+  "summary": "Taking up a question on what death is and what happens right after a fatal fall, he guesses it will be like anaesthesia, a concussion or falling asleep, where experience simply stops, though what one's idea of oneself was based on does not cease to exist.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "death",
+   "loss of consciousness",
+   "anaesthesia"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:42:02",
+  "end": "0:48:09",
+  "kind": "question_and_answer",
+  "label": "What reappears after death: delusions and cravings, or wisdom",
+  "summary": "He reads the sutta's 'reappears in accordance with aspirations' as delusion and craving, causal forces that join the common pool and are taken up by other beings, whereas an arhat leaves none to reappear and what continues is wisdom and compassion, as the Buddha's legacy shows.",
+  "topics": [
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "rebirth",
+   "arhat",
+   "delusion and craving",
+   "ālaya-vijñāna",
+   "Majjhima Nikāya"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:48:09",
+  "end": "0:50:39",
+  "kind": "question_and_answer",
+  "label": "Rebirth as an operation of mind; nibbāna as extinguishing",
+  "summary": "He says the cycle of rebirth is nothing but a mental construct, and that nibbāna means extinguishing, like blowing out a candle, so that what the Buddha has extinguished cannot be left behind.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "nibbāna",
+   "rebirth",
+   "emptiness",
+   "arhat",
+   "Fire Sermon"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:50:39",
+  "end": "0:53:53",
+  "kind": "question_and_answer",
+  "label": "Consequences of actions, thoughts and feelings continue to unfold",
+  "summary": "Asked whether the consequences of a person's actions are that person, he says every action has consequences that may grow rather than diminish, as in the butterfly effect, and that thoughts and emotions are actions too because they shape later speech and deeds.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "karma",
+   "butterfly effect",
+   "consequences of actions"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:53:53",
+  "end": "0:57:46",
+  "kind": "teaching",
+  "label": "This too is only a view; wise thoughts are not wisdom",
+  "summary": "He cautions that everything he has said is a conceptual framework to be held lightly, and that intellectual understanding changes nothing: only repeated direct experience that permanently changes perception frees a person from delusion and craving.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "views",
+   "intellectual understanding",
+   "wisdom",
+   "arhat",
+   "delusion and craving"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:57:46",
+  "end": "1:01:33",
+  "kind": "question_and_answer",
+  "label": "Tibetan conscious dying practices: only their effect on the living matters",
+  "summary": "Asked whether one can influence someone after they have died, he says he does not know and need not, because such practices, like deity visualisation, matter only for the effect they have on the living, and all Buddhism is ultimately pragmatic.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "conscious dying",
+   "Vajrayāna",
+   "deity yoga",
+   "pragmatism"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:01:33",
+  "end": "1:09:22",
+  "kind": "question_and_answer",
+  "label": "Stress, tension in the temples and inner narration: let it be",
+  "summary": "To a student who feels stress as pressure in the temples and narrates what he should be feeling while sitting, he explains that resistance is what makes tension persist, advises letting the tension, the narration and even the resistance be there without holding on, and warns that letting be in order to make something go away is not really letting it be.",
+  "topics": [
+   "pain"
+  ],
+  "stages": [],
+  "subjects": [
+   "stress",
+   "tension headache",
+   "resistance",
+   "acceptance",
+   "inner narration"
+  ],
+  "confidence": "high",
+  "main": [
+   "pain"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:09:22",
+  "end": "1:12:30",
+  "kind": "question_and_answer",
+  "label": "Peppering the day with short meditations",
+  "summary": "He calls short meditations through the day extremely valuable provided you understand what meditation is doing, anchoring attention and expanding awareness, and says this can be done with the breath at a traffic light or in a queue, or with whatever the task in hand is.",
+  "topics": [
+   "attention-and-awareness",
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "short meditations",
+   "Shinzen Young",
+   "peripheral awareness"
+  ],
+  "confidence": "high",
+  "note": "The question itself is read earlier, at 1:02:44 to 1:03:14, as part of the previous question; the answer begins late in the 1:09:22 line.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "daily-life"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:12:30",
+  "end": "1:14:16",
+  "kind": "housekeeping",
+  "label": "Looking for the next question on the Patreon page",
+  "summary": "He has trouble with his screen and with navigating the Patreon page, defers one question because its asker is absent, and finds the next one.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:14:16",
+  "end": "1:26:10",
+  "kind": "question_and_answer",
+  "label": "Effortlessly stable attention, effortless metacognitive awareness, and dullness",
+  "summary": "He says the key to effortlessness is whether effort is still needed, since both dropping it too soon and continuing it unnecessarily lead to dullness or distraction, distinguishes the energetic joy of Stage Seven from the tranquil clarity of Stage Nine, and advises that once attention is effortless she go on to the Stage Eight practices and simply stay metacognitively aware of any mild dullness instead of going back to the breath.",
+  "topics": [
+   "dullness",
+   "metacognition",
+   "piti"
+  ],
+  "stages": [
+   7,
+   8,
+   9
+  ],
+  "subjects": [
+   "effortlessness",
+   "passaddhi",
+   "pacification of the mind",
+   "śamatha",
+   "grades of pīti"
+  ],
+  "confidence": "high",
+  "main": [
+   "metacognition"
+  ],
+  "main_one": [
+   "dullness"
+  ],
+  "stages_main": [
+   7,
+   8
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:26:10",
+  "end": "1:26:55",
+  "kind": "housekeeping",
+  "label": "Which questions are left",
+  "summary": "He reviews the remaining questions and decides to take one from a student who is not present.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "medium",
+  "note": "Short lead-in; the question itself is read from the start of the 1:26:55 line.",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:26:55",
+  "end": "1:33:58",
+  "kind": "question_and_answer",
+  "label": "The connecting technique: integrating awareness with attention",
+  "summary": "Answering whether connecting is a conceptual overlay meant to overload the technique, he says following refines attention while connecting strengthens awareness, so that breath lengths and their relation to mental states come to be known directly without analysis, as in the Satipaṭṭhāna Sutta, and that doing it with attention and concepts is clumsy and will never work.",
+  "topics": [
+   "attention-and-awareness",
+   "metacognition"
+  ],
+  "stages": [
+   3,
+   5
+  ],
+  "subjects": [
+   "connecting",
+   "following",
+   "Satipaṭṭhāna Sutta",
+   "introspective awareness",
+   "mental states (citta)"
+  ],
+  "confidence": "high",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "main_one": [],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:33:58",
+  "end": "1:34:34",
+  "kind": "housekeeping",
+  "label": "Closing and goodbyes",
+  "summary": "He hopes the absent questioner can join next time, says he needs a rest, thanks everyone and looks forward to the next session in two weeks.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

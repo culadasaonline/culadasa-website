@@ -1,238 +1,567 @@
 [
-  {
-    "start": "0:00:00",
-    "end": "0:00:46",
-    "kind": "housekeeping",
-    "label": "Easter greeting and opening of the session",
-    "summary": "He wishes everyone a happy Easter and says there is a good selection of questions to get through.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  },
-  {
-    "start": "0:00:46",
-    "end": "0:08:07",
-    "kind": "question_and_answer",
-    "label": "Game plan for awakening from the later stages",
-    "summary": "Asked for a game plan to reach awakening within ten years from the adept stages, he says first path usually comes between Stages 8 and 10 and advises maximising formal insight practice while applying the same faculties to the phenomena of daily life, using the five insights as a framework.",
-    "topics": ["insight", "awakening"],
-    "stages": [8, 9, 10],
-    "subjects": ["five insights", "first path", "interconnectedness", "impermanence", "emptiness"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:08:07",
-    "end": "0:16:01",
-    "kind": "question_and_answer",
-    "label": "How the five insights reinforce each other toward stream entry",
-    "summary": "Asked whether to study the five insights one at a time, he says every phenomenon contains all five and that the insights become stable by mutually reinforcing one another, as with no-self supported by interconnectedness and impermanence, until they replace the old assumptions and spread through the mind system, which is stream entry.",
-    "topics": ["insight", "awakening"],
-    "stages": [],
-    "subjects": ["stream entry", "no-self", "five insights", "interconnectedness", "insight experiences"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:16:01",
-    "end": "0:17:44",
-    "kind": "question_and_answer",
-    "label": "Non-doing: investigating by intention, with no self in charge",
-    "summary": "He confirms that investigation happens by holding an intention rather than directing, because there is no self in charge of the mind, only a coalition of sub-minds holding an intention, and that allowing this opens one to insight into no-self.",
-    "topics": ["mind-system"],
-    "stages": [],
-    "subjects": ["non-doing", "intention", "no-self", "agency"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:17:44",
-    "end": "0:20:27",
-    "kind": "question_and_answer",
-    "label": "Is monk-like withdrawal from society a prerequisite for awakening",
-    "summary": "He says there is no prerequisite and little value in playing a monk-like role, but that when the Dharma is truly one's priority one naturally chooses Dharma reading and the company of spiritual friends, which only looks the same from outside.",
-    "topics": ["daily-life"],
-    "stages": [],
-    "subjects": ["kalyāṇa-mitta", "seclusion", "priorities"],
-    "confidence": "high",
-    "note": "The last 25 seconds are him calling for the next questioner, too short for a chapter of its own."
-  },
-  {
-    "start": "0:20:27",
-    "end": "0:26:39",
-    "kind": "question_and_answer",
-    "label": "Can mental fabrications be trusted",
-    "summary": "He agrees that everything arising in consciousness is fabricated by the mind, says what can be trusted is that these fabrications start out dysfunctional and can be refined so that they work better and cause less suffering, and likens the teachings to a raft left behind once the stream is crossed.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["mental fabrications", "ultimate reality", "simile of the raft", "faith", "suffering"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:26:39",
-    "end": "0:30:15",
-    "kind": "question_and_answer",
-    "label": "Making an intention strong enough to hold",
-    "summary": "He says an intention that is at first only verbal strengthens with repetition as more sub-minds are won over, and that savouring each success and keeping the benefits in mind recruits the rest of the mind system.",
-    "topics": ["mind-system"],
-    "stages": [],
-    "subjects": ["intention", "sub-minds", "positive reinforcement"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:30:15",
-    "end": "0:38:04",
-    "kind": "question_and_answer",
-    "label": "Slumping in a pleasant flow: posture or sustained dullness",
-    "summary": "To a meditator who slumps when absorbed in an easy flow with the breath, he says posture helps but is not essential, and that the description is a classic one of sustained dullness in which extrospective awareness collapses, so that automatic posture corrections stop and distractions fade.",
-    "topics": ["dullness"],
-    "stages": [4, 5],
-    "subjects": ["posture", "extrospective awareness", "flow"],
-    "confidence": "high",
-    "note": "The last half minute is him calling for the next questioner, too short for a chapter of its own."
-  },
-  {
-    "start": "0:38:04",
-    "end": "0:43:17",
-    "kind": "question_and_answer",
-    "label": "Mindfulness of vedanā: discerning and tracing feeling tone",
-    "summary": "He explains that in mindfulness of vedanā the neutral category shrinks as discernment grows, that a mental object and the one it triggers can have different vedanā, and that one learns to trace these backwards and then to see the flux of vedanā in real time.",
-    "topics": ["mindfulness"],
-    "stages": [],
-    "subjects": ["vedanā", "satipaṭṭhāna", "feeling tone"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:43:17",
-    "end": "0:45:24",
-    "kind": "question_and_answer",
-    "label": "Vedanā practice and the transition to second path",
-    "summary": "He says this practice is powerful preparation for second path, which comes when one sees experientially that the mental states consistently associated with pleasant vedanā are those freest of craving and self-clinging, after which desire and aversion are greatly attenuated.",
-    "topics": ["awakening", "craving"],
-    "stages": [],
-    "subjects": ["second path", "vedanā", "desire and aversion", "first path"],
-    "confidence": "medium",
-    "note": "He turns to second path in the last words of the line at 0:43:17, which opens with the close of the previous point."
-  },
-  {
-    "start": "0:45:24",
-    "end": "0:46:42",
-    "kind": "question_and_answer",
-    "label": "Is vedanā felt in the body or the mind",
-    "summary": "He answers that it can be either or both, and that the practice is to observe openly and without drawing conclusions until one understands why.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["vedanā"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:46:42",
-    "end": "0:52:36",
-    "kind": "question_and_answer",
-    "label": "Wandering, alternating attention, breath in background or foreground",
-    "summary": "He restricts the word wandering to attention moving from thing to thing after the breath is forgotten, and explains that the breath seems in the background or the foreground according to how many moments of attention alternate to gross distractions rather than stay on the breath.",
-    "topics": ["mind-wandering", "forgetting", "distraction"],
-    "stages": [2, 3, 4],
-    "subjects": ["alternating attention", "gross distraction", "moments of attention"],
-    "confidence": "high"
-  },
-  {
-    "start": "0:52:36",
-    "end": "1:00:13",
-    "kind": "question_and_answer",
-    "label": "Stage 2 and Stage 3: forgetting versus alternating attention",
-    "summary": "He says Stage 2 is concerned only with long periods of having completely forgotten the breath, while in Stage 3 one works between forgettings by noticing the breath slipping into the background, and that there is no hard line between forgetting and alternating attention, though losing the breath for half an in-breath is best treated as forgetting.",
-    "topics": ["forgetting", "mind-wandering", "distraction"],
-    "stages": [2, 3],
-    "subjects": ["alternating attention", "introspective awareness", "checking in", "labeling", "moments of consciousness"],
-    "confidence": "high",
-    "note": "The last 20 seconds are him opening the floor before the next speaker begins."
-  },
-  {
-    "start": "1:00:13",
-    "end": "1:02:47",
-    "kind": "question_and_answer",
-    "label": "Mind-wandering to subtle distraction as one continuum",
-    "summary": "He agrees with a participant that mind-wandering, forgetting, gross distraction and subtle distraction form a continuum of how many moments of consciousness are on the breath, defined somewhat arbitrarily as a working model, with the next step being attention that does not budge at Stage 6.",
-    "topics": ["distraction", "mind-wandering", "forgetting"],
-    "stages": [],
-    "subjects": ["subtle distraction", "gross distraction", "moments of consciousness"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:02:47",
-    "end": "1:03:52",
-    "kind": "question_and_answer",
-    "label": "Should one read ahead in The Mind Illuminated",
-    "summary": "He says yes, read ahead in less depth to see where you are headed, and in particular read the interlude on the moments of consciousness model.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["The Mind Illuminated", "moments of consciousness model", "reading ahead"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:03:52",
-    "end": "1:08:22",
-    "kind": "question_and_answer",
-    "label": "Can an awakened person work back to back without downtime",
-    "summary": "He says an awakened mind moves between tasks more cleanly because it carries less emotional baggage, the more so on the higher paths, but the body still has limits and an awakened person can still overload themselves, meeting the resulting discomfort without resistance once it is noticed.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["awakened teachers", "overwork", "paths of awakening"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:08:22",
-    "end": "1:14:26",
-    "kind": "question_and_answer",
-    "label": "Can an awakened person be blindsided: narrative and his own case",
-    "summary": "He says the useless storytelling and self-judgment of the unawakened fall away while practical narrative remains, and recounts how he was badly blindsided because he did not attend to longer-term narratives about what his board of directors and his wife were thinking and feeling.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["inner narrative", "blind spots", "storytelling"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:14:26",
-    "end": "1:19:00",
-    "kind": "question_and_answer",
-    "label": "Awakening does not reveal one's habitual patterns",
-    "summary": "He agrees that an awakened person can be out of touch with others' feelings, because habitual patterns shaped by one's history are invisible and awakening alone does not expose them, citing Ajahn Chah kicking his dog, though once they are pointed out an awakened mind deals with them far more effectively, and expecting perfection of teachers is unrealistic.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["habitual patterns", "Ajahn Chah", "spiritual teachers", "blind spots", "conditioning"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:19:00",
-    "end": "1:23:56",
-    "kind": "question_and_answer",
-    "label": "Empathy, sympathy and compassion distinguished",
-    "summary": "He defines empathy as feeling another's pain, sympathy as recognising it without feeling it, and compassion as the strong impulse to act, and says effective compassion needs just enough empathy to leave the mind clear, a balance that can be cultivated.",
-    "topics": [],
-    "stages": [],
-    "subjects": ["empathy", "sympathy", "compassion"],
-    "confidence": "high"
-  },
-  {
-    "start": "1:23:56",
-    "end": "1:26:50",
-    "kind": "question_and_answer",
-    "label": "Sensitivity to others and compassion grow with awakening",
-    "summary": "He says sensitivity to other people and compassion increase spontaneously with insight and awakening, because one is part of an interconnected whole like one hand helping the other, while empathy and sympathy vary.",
-    "topics": ["awakening"],
-    "stages": [],
-    "subjects": ["compassion", "interconnectedness", "sensitivity to others", "empathy", "no-self"],
-    "confidence": "medium",
-    "note": "The same exchange on empathy continues; split where the questioner restates the question as being in touch with people."
-  },
-  {
-    "start": "1:26:50",
-    "end": "1:27:40",
-    "kind": "housekeeping",
-    "label": "Closing and questions held over",
-    "summary": "He notes two questions from absent people that he will come back to, asks for anything further, and says goodbye until the session in two weeks.",
-    "topics": [],
-    "stages": [],
-    "subjects": [],
-    "confidence": "high"
-  }
+ {
+  "start": "0:00:00",
+  "end": "0:00:46",
+  "kind": "housekeeping",
+  "label": "Easter greeting and opening of the session",
+  "summary": "He wishes everyone a happy Easter and says there is a good selection of questions to get through.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:00:46",
+  "end": "0:08:07",
+  "kind": "question_and_answer",
+  "label": "Game plan for awakening from the later stages",
+  "summary": "Asked for a game plan to reach awakening within ten years from the adept stages, he says first path usually comes between Stages 8 and 10 and advises maximising formal insight practice while applying the same faculties to the phenomena of daily life, using the five insights as a framework.",
+  "topics": [
+   "insight",
+   "awakening",
+   "daily-life"
+  ],
+  "stages": [
+   8,
+   9,
+   10
+  ],
+  "subjects": [
+   "five insights",
+   "first path",
+   "interconnectedness",
+   "impermanence",
+   "emptiness"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight",
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [
+   "insight"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:08:07",
+  "end": "0:16:01",
+  "kind": "question_and_answer",
+  "label": "How the five insights reinforce each other toward stream entry",
+  "summary": "Asked whether to study the five insights one at a time, he says every phenomenon contains all five and that the insights become stable by mutually reinforcing one another, as with no-self supported by interconnectedness and impermanence, until they replace the old assumptions and spread through the mind system, which is stream entry.",
+  "topics": [
+   "insight",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "stream entry",
+   "no-self",
+   "five insights",
+   "interconnectedness",
+   "insight experiences"
+  ],
+  "confidence": "high",
+  "main": [
+   "insight"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:16:01",
+  "end": "0:17:44",
+  "kind": "question_and_answer",
+  "label": "Non-doing: investigating by intention, with no self in charge",
+  "summary": "He confirms that investigation happens by holding an intention rather than directing, because there is no self in charge of the mind, only a coalition of sub-minds holding an intention, and that allowing this opens one to insight into no-self.",
+  "topics": [
+   "mind-system",
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "non-doing",
+   "intention",
+   "no-self",
+   "agency"
+  ],
+  "confidence": "high",
+  "main": [
+   "mind-system"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:17:44",
+  "end": "0:20:27",
+  "kind": "question_and_answer",
+  "label": "Is monk-like withdrawal from society a prerequisite for awakening",
+  "summary": "He says there is no prerequisite and little value in playing a monk-like role, but that when the Dharma is truly one's priority one naturally chooses Dharma reading and the company of spiritual friends, which only looks the same from outside.",
+  "topics": [
+   "daily-life"
+  ],
+  "stages": [],
+  "subjects": [
+   "kalyāṇa-mitta",
+   "seclusion",
+   "priorities"
+  ],
+  "confidence": "high",
+  "note": "The last 25 seconds are him calling for the next questioner, too short for a chapter of its own.",
+  "main": [
+   "daily-life"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:20:27",
+  "end": "0:26:39",
+  "kind": "question_and_answer",
+  "label": "Can mental fabrications be trusted",
+  "summary": "He agrees that everything arising in consciousness is fabricated by the mind, says what can be trusted is that these fabrications start out dysfunctional and can be refined so that they work better and cause less suffering, and likens the teachings to a raft left behind once the stream is crossed.",
+  "topics": [
+   "insight"
+  ],
+  "stages": [],
+  "subjects": [
+   "mental fabrications",
+   "ultimate reality",
+   "simile of the raft",
+   "faith",
+   "suffering"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:26:39",
+  "end": "0:30:15",
+  "kind": "question_and_answer",
+  "label": "Making an intention strong enough to hold",
+  "summary": "He says an intention that is at first only verbal strengthens with repetition as more sub-minds are won over, and that savouring each success and keeping the benefits in mind recruits the rest of the mind system.",
+  "topics": [
+   "mind-system",
+   "unification"
+  ],
+  "stages": [],
+  "subjects": [
+   "intention",
+   "sub-minds",
+   "positive reinforcement"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "mind-system",
+   "unification"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:30:15",
+  "end": "0:38:04",
+  "kind": "question_and_answer",
+  "label": "Slumping in a pleasant flow: posture or sustained dullness",
+  "summary": "To a meditator who slumps when absorbed in an easy flow with the breath, he says posture helps but is not essential, and that the description is a classic one of sustained dullness in which extrospective awareness collapses, so that automatic posture corrections stop and distractions fade.",
+  "topics": [
+   "dullness",
+   "attention-and-awareness"
+  ],
+  "stages": [
+   4,
+   5
+  ],
+  "subjects": [
+   "posture",
+   "extrospective awareness",
+   "flow"
+  ],
+  "confidence": "high",
+  "note": "The last half minute is him calling for the next questioner, too short for a chapter of its own.",
+  "main": [
+   "dullness"
+  ],
+  "main_one": [],
+  "stages_main": [
+   5
+  ],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:38:04",
+  "end": "0:43:17",
+  "kind": "question_and_answer",
+  "label": "Mindfulness of vedanā: discerning and tracing feeling tone",
+  "summary": "He explains that in mindfulness of vedanā the neutral category shrinks as discernment grows, that a mental object and the one it triggers can have different vedanā, and that one learns to trace these backwards and then to see the flux of vedanā in real time.",
+  "topics": [
+   "mindfulness"
+  ],
+  "stages": [],
+  "subjects": [
+   "vedanā",
+   "satipaṭṭhāna",
+   "feeling tone"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [
+   "mindfulness"
+  ],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:43:17",
+  "end": "0:45:24",
+  "kind": "question_and_answer",
+  "label": "Vedanā practice and the transition to second path",
+  "summary": "He says this practice is powerful preparation for second path, which comes when one sees experientially that the mental states consistently associated with pleasant vedanā are those freest of craving and self-clinging, after which desire and aversion are greatly attenuated.",
+  "topics": [
+   "awakening",
+   "craving"
+  ],
+  "stages": [],
+  "subjects": [
+   "second path",
+   "vedanā",
+   "desire and aversion",
+   "first path"
+  ],
+  "confidence": "medium",
+  "note": "He turns to second path in the last words of the line at 0:43:17, which opens with the close of the previous point.",
+  "main": [
+   "awakening",
+   "craving"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:45:24",
+  "end": "0:46:42",
+  "kind": "question_and_answer",
+  "label": "Is vedanā felt in the body or the mind",
+  "summary": "He answers that it can be either or both, and that the practice is to observe openly and without drawing conclusions until one understands why.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "vedanā"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "0:46:42",
+  "end": "0:52:36",
+  "kind": "question_and_answer",
+  "label": "Wandering, alternating attention, breath in background or foreground",
+  "summary": "He restricts the word wandering to attention moving from thing to thing after the breath is forgotten, and explains that the breath seems in the background or the foreground according to how many moments of attention alternate to gross distractions rather than stay on the breath.",
+  "topics": [
+   "mind-wandering",
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [
+   2,
+   3,
+   4
+  ],
+  "subjects": [
+   "alternating attention",
+   "gross distraction",
+   "moments of attention"
+  ],
+  "confidence": "high",
+  "main": [
+   "distraction"
+  ],
+  "main_one": [
+   "mind-wandering"
+  ],
+  "stages_main": [
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "distraction"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "0:52:36",
+  "end": "1:00:13",
+  "kind": "question_and_answer",
+  "label": "Stage 2 and Stage 3: forgetting versus alternating attention",
+  "summary": "He says Stage 2 is concerned only with long periods of having completely forgotten the breath, while in Stage 3 one works between forgettings by noticing the breath slipping into the background, and that there is no hard line between forgetting and alternating attention, though losing the breath for half an in-breath is best treated as forgetting.",
+  "topics": [
+   "mind-wandering",
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [
+   2,
+   3
+  ],
+  "subjects": [
+   "alternating attention",
+   "introspective awareness",
+   "checking in",
+   "labeling",
+   "moments of consciousness"
+  ],
+  "confidence": "high",
+  "note": "The last 20 seconds are him opening the floor before the next speaker begins.",
+  "main": [
+   "mind-wandering",
+   "forgetting"
+  ],
+  "main_one": [],
+  "stages_main": [
+   2,
+   3
+  ],
+  "stages_main_one": [],
+  "entry": [
+   "forgetting",
+   "stage-3"
+  ],
+  "entry_one": []
+ },
+ {
+  "start": "1:00:13",
+  "end": "1:02:47",
+  "kind": "question_and_answer",
+  "label": "Mind-wandering to subtle distraction as one continuum",
+  "summary": "He agrees with a participant that mind-wandering, forgetting, gross distraction and subtle distraction form a continuum of how many moments of consciousness are on the breath, defined somewhat arbitrarily as a working model, with the next step being attention that does not budge at Stage 6.",
+  "topics": [
+   "mind-wandering",
+   "distraction",
+   "forgetting"
+  ],
+  "stages": [],
+  "subjects": [
+   "subtle distraction",
+   "gross distraction",
+   "moments of consciousness"
+  ],
+  "confidence": "high",
+  "main": [
+   "distraction"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:02:47",
+  "end": "1:03:52",
+  "kind": "question_and_answer",
+  "label": "Should one read ahead in The Mind Illuminated",
+  "summary": "He says yes, read ahead in less depth to see where you are headed, and in particular read the interlude on the moments of consciousness model.",
+  "topics": [],
+  "stages": [],
+  "subjects": [
+   "The Mind Illuminated",
+   "moments of consciousness model",
+   "reading ahead"
+  ],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:03:52",
+  "end": "1:08:22",
+  "kind": "question_and_answer",
+  "label": "Can an awakened person work back to back without downtime",
+  "summary": "He says an awakened mind moves between tasks more cleanly because it carries less emotional baggage, the more so on the higher paths, but the body still has limits and an awakened person can still overload themselves, meeting the resulting discomfort without resistance once it is noticed.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "awakened teachers",
+   "overwork",
+   "paths of awakening"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:08:22",
+  "end": "1:14:26",
+  "kind": "question_and_answer",
+  "label": "Can an awakened person be blindsided: narrative and his own case",
+  "summary": "He says the useless storytelling and self-judgment of the unawakened fall away while practical narrative remains, and recounts how he was badly blindsided because he did not attend to longer-term narratives about what his board of directors and his wife were thinking and feeling.",
+  "topics": [
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "inner narrative",
+   "blind spots",
+   "storytelling"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:14:26",
+  "end": "1:19:00",
+  "kind": "question_and_answer",
+  "label": "Awakening does not reveal one's habitual patterns",
+  "summary": "He agrees that an awakened person can be out of touch with others' feelings, because habitual patterns shaped by one's history are invisible and awakening alone does not expose them, citing Ajahn Chah kicking his dog, though once they are pointed out an awakened mind deals with them far more effectively, and expecting perfection of teachers is unrealistic.",
+  "topics": [
+   "purification",
+   "awakening"
+  ],
+  "stages": [],
+  "subjects": [
+   "habitual patterns",
+   "Ajahn Chah",
+   "spiritual teachers",
+   "blind spots",
+   "conditioning"
+  ],
+  "confidence": "high",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:19:00",
+  "end": "1:23:56",
+  "kind": "question_and_answer",
+  "label": "Empathy, sympathy and compassion distinguished",
+  "summary": "He defines empathy as feeling another's pain, sympathy as recognising it without feeling it, and compassion as the strong impulse to act, and says effective compassion needs just enough empathy to leave the mind clear, a balance that can be cultivated.",
+  "topics": [
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "empathy",
+   "sympathy",
+   "compassion"
+  ],
+  "confidence": "high",
+  "main": [
+   "metta"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:23:56",
+  "end": "1:26:50",
+  "kind": "question_and_answer",
+  "label": "Sensitivity to others and compassion grow with awakening",
+  "summary": "He says sensitivity to other people and compassion increase spontaneously with insight and awakening, because one is part of an interconnected whole like one hand helping the other, while empathy and sympathy vary.",
+  "topics": [
+   "awakening",
+   "metta"
+  ],
+  "stages": [],
+  "subjects": [
+   "compassion",
+   "interconnectedness",
+   "sensitivity to others",
+   "empathy",
+   "no-self"
+  ],
+  "confidence": "medium",
+  "note": "The same exchange on empathy continues; split where the questioner restates the question as being in touch with people.",
+  "main": [
+   "awakening"
+  ],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ },
+ {
+  "start": "1:26:50",
+  "end": "1:27:40",
+  "kind": "housekeeping",
+  "label": "Closing and questions held over",
+  "summary": "He notes two questions from absent people that he will come back to, asks for anything further, and says goodbye until the session in two weeks.",
+  "topics": [],
+  "stages": [],
+  "subjects": [],
+  "confidence": "high",
+  "main": [],
+  "main_one": [],
+  "stages_main": [],
+  "stages_main_one": [],
+  "entry": [],
+  "entry_one": []
+ }
 ]

@@ -1,0 +1,170 @@
+[
+  {
+    "start": "0:00:00",
+    "end": "0:02:10",
+    "kind": "housekeeping",
+    "label": "Greetings and how the questions will be taken",
+    "summary": "He greets people as they join and explains that he will answer submitted questions from those present first, then the others, with a follow-up session if many are left over.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:02:10",
+    "end": "0:11:14",
+    "kind": "question_and_answer",
+    "label": "Fire kasina practice: is it useful alongside TMI?",
+    "summary": "Asked about Daniel Ingram's fire kasina and trataka practice, he explains the retinal after-image mechanism and its place in the Visuddhimagga, says he is experimenting with it, and cautions that an object that is easy to attend to does not train attention to follow intention, so its value beyond being fun is not yet known.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["fire kasina", "Daniel Ingram", "trataka", "Visuddhimagga", "nimitta"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:11:14",
+    "end": "0:13:49",
+    "kind": "housekeeping",
+    "label": "Fixing his microphone volume",
+    "summary": "Participants tell him his audio is clipping and talk him through lowering the microphone volume until it improves.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "high"
+  },
+  {
+    "start": "0:13:49",
+    "end": "0:18:22",
+    "kind": "question_and_answer",
+    "label": "Flame meditation, peripheral awareness and the two hemispheres",
+    "summary": "A long-time flame meditator, citing Iain McGilchrist's divided brain, asks whether attention and peripheral awareness are part of his fire kasina exploration; he says they are, and that the practice may let meditators explore levels of visual processing in ways that carry over to mindfulness in daily life.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["fire kasina", "peripheral awareness", "Iain McGilchrist", "visual processing", "left and right hemispheres"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:18:22",
+    "end": "0:19:33",
+    "kind": "question_and_answer",
+    "label": "Visual objects easier to focus on than tactile sensations",
+    "summary": "He agrees that visual objects are often easier to hold than tactile sensations because vision is the dominant sense, and confirms that this is not necessarily an advantage, before calling for the next questioner.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["visual meditation objects", "breath sensations"],
+    "confidence": "medium",
+    "note": "The addendum begins in the last words of the 0:18:22 line, and the end includes a few seconds of roll call for an absent questioner."
+  },
+  {
+    "start": "0:19:33",
+    "end": "0:23:09",
+    "kind": "question_and_answer",
+    "label": "What he kept from TM and Advaita Vedanta",
+    "summary": "He says two years of Advaita Vedanta from books taught him that a practice without detailed instruction is very hard to progress in, that TM planted a seed about awareness disappearing in highly focused states, and that what he values most in Buddhist practice is that it is systematic and detailed.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["Transcendental Meditation", "Advaita Vedanta", "Vivekananda Vedanta Society", "systematic instruction"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:23:09",
+    "end": "0:26:20",
+    "kind": "question_and_answer",
+    "label": "Supplemental practices outside regular TMI practice",
+    "summary": "He encourages exploring other practices using TMI as a framework, saying TMI students succeed quickly with Pa Auk-trained teachers and that Mahasi noting is best taken up after Stage Four, when it leads quickly to the knowledge of arising and passing away.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["TMI as a framework", "Pa Auk Sayadaw", "Mahasi noting", "knowledge of arising and passing away"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:26:20",
+    "end": "0:30:05",
+    "kind": "question_and_answer",
+    "label": "Using a higher-stage technique to bypass gross distraction",
+    "summary": "To a student who used whole-body subtle sensations at Stage Four to make distractions vanish, he says the advice to stop was good: a shortcut skips the training of the intention to notice and correct distractions, which would have to be done later without it.",
+    "topics": ["distraction"],
+    "stages": [4],
+    "subjects": ["gross distraction", "shortcuts in practice", "intention"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:30:05",
+    "end": "0:33:04",
+    "kind": "question_and_answer",
+    "label": "Body scan and whole-body breath in Stages Five and Six",
+    "summary": "He explains that the body scan and the whole-body breath are extensions of each other, the first serving to increase the conscious power of the mind and the second to develop exclusive attention, so finding breath sensations everywhere and widening the scope early does no harm.",
+    "topics": [],
+    "stages": [5, 6],
+    "subjects": ["body scan", "whole-body breath", "conscious power", "scope of attention", "exclusive attention"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:33:04",
+    "end": "0:42:06",
+    "kind": "question_and_answer",
+    "label": "How right effort and equanimity fit together",
+    "summary": "He distinguishes surrender, a way of cultivating equanimity, from true equanimity, which is non-reactivity with no desire or aversion arising, and says this does not conflict with acting to improve things, since one can see what is better without craving and act more effectively from acceptance.",
+    "topics": ["equanimity", "craving"],
+    "stages": [],
+    "subjects": ["right effort", "surrender", "upekkha", "tanha", "right intention"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:42:06",
+    "end": "0:45:09",
+    "kind": "question_and_answer",
+    "label": "Joy giving way to tranquility and equanimity",
+    "summary": "He says meditators move through the jhanas because each pleasure comes to seem unsatisfactory, so no one stays addicted to joy: piti matures into tranquility and the mind is naturally drawn on to equanimity, as the Buddha describes in the Sunnata suttas.",
+    "topics": ["jhana", "piti", "equanimity"],
+    "stages": [],
+    "subjects": ["sukha", "tranquility", "Sunnata Sutta"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:45:09",
+    "end": "0:48:25",
+    "kind": "question_and_answer",
+    "label": "Narcissistic thoughts: surrender plus thought replacement",
+    "summary": "When narcissistic thoughts arise he advises accepting them as the result of causes and conditions and dissociating from them without aversion, then bringing a more wholesome thought to the fore as in the Buddha's thought replacement; he cannot recall the sutta's name.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["thought replacement", "unwholesome thoughts", "surrender", "causes and conditions"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:48:25",
+    "end": "0:56:38",
+    "kind": "question_and_answer",
+    "label": "Why there is no hard problem of consciousness",
+    "summary": "He says his view came from insight and then proved explainable: consciousness is information exchange at the highest level of the mind, and the reflexivity given by stored information, memory, is what produces subjectivity, which he illustrates with the bat and with people who cannot form lasting memories.",
+    "topics": [],
+    "stages": [],
+    "subjects": ["hard problem of consciousness", "information exchange", "memory", "David Chalmers", "Thomas Nagel"],
+    "confidence": "high"
+  },
+  {
+    "start": "0:56:38",
+    "end": "0:57:46",
+    "kind": "housekeeping",
+    "label": "Out of time; follow-up session and roll call",
+    "summary": "An alarm tells him he must leave in three minutes, so he proposes a follow-up session in a week or two and checks which remaining questioners are present.",
+    "topics": [],
+    "stages": [],
+    "subjects": [],
+    "confidence": "medium",
+    "note": "The alarm interrupts in the last words of the 0:56:38 line, whose first words still finish the previous answer."
+  },
+  {
+    "start": "0:57:46",
+    "end": "1:01:02",
+    "kind": "question_and_answer",
+    "label": "Driving and daily tasks as meditation practice",
+    "summary": "He endorses practising while driving by keeping metacognitive awareness of where attention is while staying peripherally aware of everything else, says the same approach works for tasks like washing dishes, and points to the mindful review appendix as the more important daily-life practice, then says goodbye.",
+    "topics": ["daily-life", "metacognition"],
+    "stages": [],
+    "subjects": ["driving", "metacognitive introspective awareness", "peripheral awareness", "mindful review"],
+    "confidence": "medium",
+    "note": "The last 34 seconds, from 1:00:28, are his goodbye, kept here because it is too short to stand as its own chapter."
+  }
+]
