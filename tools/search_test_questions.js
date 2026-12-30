@@ -9,7 +9,7 @@ const QS = ['how do I deal with sleepiness','what should I do when my mind wande
   for (const q of QS) {
     await p.goto('http://localhost:8765/topics/?q=' + encodeURIComponent(q), { waitUntil: 'networkidle' });
     await p.waitForFunction(() => document.querySelectorAll('.rgroup').length && !/Still searching|Searching the video/.test(document.body.innerText), null, { timeout: 30000 }).catch(() => {});
-    out[q] = await p.evaluate(() => [...document.querySelectorAll('.rgroup')].filter(g => /video/i.test(g.dataset.name)).map(g => ({ g: g.dataset.name, top: [...g.querySelectorAll(':scope > .result')].slice(0, 2).map(r => ({ t: r.querySelector('.rr-name').textContent.slice(0, 60), s: [...r.querySelectorAll('.tstamp')].slice(0, 3).map(a => ({ href: a.getAttribute('href'), at: a.textContent, stay: (a.parentElement.querySelector('.stay') || {}).textContent || '' })) })) })));
+    out[q] = await p.evaluate(() => [{ status: document.querySelector('#search-status, [role=status]').textContent }].concat([...document.querySelectorAll('.rgroup')].filter(g => /video/i.test(g.dataset.name)).map(g => ({ g: g.dataset.name, top: [...g.querySelectorAll(':scope > .result')].slice(0, 2).map(r => ({ t: r.querySelector('.rr-name').textContent.slice(0, 60), s: [...r.querySelectorAll('.tstamp')].slice(0, 3).map(a => ({ href: a.getAttribute('href'), at: a.textContent, stay: (a.parentElement.querySelector('.stay') || {}).textContent || '' })) })) }))));
   }
   require('fs').writeFileSync(process.argv[2], JSON.stringify(out, null, 1)); console.log('errors', errs.length, errs.slice(0, 2));
   await b.close();

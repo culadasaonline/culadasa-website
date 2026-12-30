@@ -26,7 +26,8 @@
   var SYN = [['jhana', 'dhyana', 'jana', 'jhanna', 'janna'], ['metta', 'maitri', 'meta'], ['piti', 'priti', 'peeti'], ['sukha', 'suka', 'sukka'], ['dukkha', 'dukha', 'dukka'], ['samadhi', 'samadi'], ['nimitta', 'nimita'], ['upekkha', 'upeka', 'upekha'], ['sampajanna', 'sampajana'], ['nibbana', 'nirvana', 'nibana'], ['kamma', 'karma'], ['dhamma', 'dharma'],
     ['arahant', 'arhat'], ['anatta', 'anatman', 'anata'], ['dukkha', 'duhkha'], ['vipassana', 'vipashyana', 'vipasyana', 'vipasana'], ['samatha', 'shamatha', 'samata'],
     ['sotapanna', 'srotapanna'], ['sunnata', 'sunyata', 'shunyata'], ['khandha', 'skandha'], ['sutta', 'sutra'], ['bodhisatta', 'bodhisattva'],
-    ['tanha', 'trishna'], ['sankhara', 'samskara'], ['kilesa', 'klesha', 'klesa'], ['sila', 'shila'], ['panna', 'prajna'], ['avijja', 'avidya']];
+    ['tanha', 'trishna'], ['sankhara', 'samskara'], ['kilesa', 'klesha', 'klesa'], ['sila', 'shila'], ['panna', 'prajna'], ['avijja', 'avidya'],
+    ['practice', 'practise']];
   // After "stage" or "stages", a number and its word are the same ("stage 4" also finds "stage four", which is how the
   // video captions write it), but only there, so "one" elsewhere does not find every "1" (D, 26 Nov 2026)
   var NUMW = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
@@ -36,7 +37,34 @@
       var n = /^(10|[1-9])$/.test(w) ? +w : NUMW.indexOf(w) + 1;
       if (n >= 1 && n <= 10) return '(?:' + n + '|' + NUMW[n - 1] + ')';
     }
-    return alts(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    var e = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (alts(e) !== e) return alts(e);
+    return forms(w) || e;
+  }
+  // Other forms of a word find each other (D, 30 Dec 2026): a searched word with an ending (wanders, wandering, wandered,
+  // emotions, bodies) is cut back to its base, and the base is matched with the regular endings. "Mind wanders" then
+  // finds "mind wandering", which is how he says it. A word without an ending is matched as before: it and whatever
+  // follows it in the same word. Words under five letters are left as typed. See docs/SEARCH_RANKING.md.
+  var ENDS = "(?:s|es|d|ed|ing|ings|'s)?(?![a-z0-9À-ɏḀ-ỿ])";
+  var NOFORM = {};
+  'during morning evening nothing something anything everything always perhaps besides sometimes towards series species means news'.split(' ').forEach(function (w) { NOFORM[w] = 1; });
+  function forms(w) {
+    if (w.length < 5 || !/^[a-z]+$/.test(w) || NOFORM[w]) return null;
+    var m, b, dbl = false, L = '[a-z0-9À-ɏḀ-ỿ]';
+    // a word ending in e (meditate): as before, it and whatever follows it in the same word; also its -ing form.
+    // Not -ion: "meditation" is another word, and "meditate" would find every one of them.
+    if ((m = /^(.{4,}[^aeiou])e$/.exec(w))) return m[1] + '(?:e' + L + '*|ings?(?!' + L + '))';
+    if ((m = /^(.{2,}[^aeiou])ies$/.exec(w))) return m[1] + '(?:y|ie)' + ENDS;
+    if ((m = /^(.{3,})ings?$/.exec(w))) b = m[1];
+    else if ((m = /^(.{3,})ed$/.exec(w)) && !/eed$/.test(w)) b = m[1];
+    else if ((m = /^(.{3,}(?:s|x|z|ch|sh))es$/.exec(w))) b = m[1];
+    else if ((m = /^(.{3,})s$/.exec(w)) && !/(?:ss|us|is)$/.test(w)) b = m[1];
+    else return null;
+    if (/([bdgmnprt])\1$/.test(b)) { b = b.slice(0, -1); dbl = true; }           // sitting: sit
+    var known = alts(b);
+    if (known !== b) return known + ENDS;                                       // jhanas: jhana and its other spellings
+    var last = b.slice(-1);
+    return b + (/[aeiou][bdgmnprt]$/.test(b) ? '(?:' + last + ')?' : '') + (dbl ? '' : 'e?') + ENDS;
   }
   function alts(w) { for (var i = 0; i < SYN.length; i++) if (SYN[i].indexOf(w) >= 0) return '(?:' + SYN[i].join('|') + ')'; return w; }
   // The Mind Illuminated (D, 25 Nov 2026): the book is not on this site. Its index gives, for any word, the pages it is on;
@@ -85,20 +113,66 @@
   var STOP = {};
   ('a an the and or but of to in on at for with from by as is are was were be been am it its this that these those what which ' +
    'how why when where who whom do does did doing i you he she we they me my your his her our their can could would should ' +
-   'will about if not no so there here than then just very into out up any some all more most such have has had').split(' ').forEach(function (w) { STOP[w] = 1; });
-  function nearMatcher(q) {
+   'will about if not no so there here than then just very into out up any some all more most such have has had ' +
+   'while during each every between also much many them us keep get got really').split(' ').forEach(function (w) { STOP[w] = 1; });
+  // miss = 1 (D, 30 Dec 2026): a place counts when all but one of the words are close together. Used for videos only,
+  // when no video has them all; with three words or more. The word left out is never the rarest one (the one said
+  // least often in the texts given as corpus): in "pain in my knees while sitting" that is "knees", and a place with
+  // only "pain" and "sitting" is not about the question.
+  function nearMatcher(q, miss, corpus) {
     var all = fold(q).split(/\s+/).filter(Boolean), words = all.filter(function (w) { return !STOP[w.replace(/['’]/g, '')]; });
     if (!words.length) words = all;
     if (words.length < 2) { var one = matcher(words.join(' ')); one.words = words; return words.length ? one : null; }
     var res = words.map(function (w, i, arr) { return new RegExp(wordRe(arr, i) + "[a-z0-9À-ɏḀ-ỿ]*", 'g'); });
-    var W = 200;
+    var W = 200, need = words.length - (miss && words.length >= 3 ? miss : 0);
+    function nearest(L, at) {            // the hit in L nearest to position at, if within W: the lists are in text order
+      var lo = 0, hi = L.length - 1, best = null;
+      while (lo < hi) { var mid = (lo + hi) >> 1; if (L[mid][0] < at) lo = mid + 1; else hi = mid; }
+      [L[lo - 1], L[lo]].forEach(function (h) { if (h && Math.abs(h[0] - at) <= W && (!best || Math.abs(h[0] - at) < Math.abs(best[0] - at))) best = h; });
+      return best;
+    }
+    var must = -1;
+    if (need < words.length && corpus) {
+      var tot = words.map(function () { return 0; });
+      corpus.forEach(function (t) { res.forEach(function (r, i) { var m; r.lastIndex = 0; while ((m = r.exec(t))) { if (m[0] === '') { r.lastIndex++; continue; } if (!isLetter(t[m.index - 1])) tot[i]++; } }); });
+      tot.forEach(function (n, i) { if (must < 0 || n < tot[must]) must = i; });
+    }
     var f = function (text, folded) {
       var lists = [];
       for (var i = 0; i < res.length; i++) {
         var l = [], m; res[i].lastIndex = 0;
         while ((m = res[i].exec(folded))) { if (m[0] === '') { res[i].lastIndex++; continue; } if (!isLetter(folded[m.index - 1])) l.push([m.index, m.index + m[0].length]); }
-        if (!l.length) return [];
+        if (!l.length && (need === res.length || i === must)) return [];
         lists.push(l);
+      }
+      if (need < res.length) {
+        // every way of leaving one word out: the places where the rest are all close together, each place once
+        var wins = [];
+        for (var k = 0; k < lists.length; k++) {
+          if (k === must) continue;
+          var sub = lists.filter(function (_, x) { return x !== k; });
+          if (!sub.every(function (L) { return L.length; })) continue;
+          sub.sort(function (a, b) { return a.length - b.length; });
+          sub[0].forEach(function (a) {
+            var win = [a];
+            for (var j = 1; j < sub.length; j++) { var h = nearest(sub[j], a[0]); if (!h) return; win.push(h); }
+            var extra = lists[k].length ? nearest(lists[k], a[0]) : null;      // the word left out, when it is there too
+            if (extra) win.push(extra);
+            wins.push(win);
+          });
+        }
+        var lo_ = function (w) { return Math.min.apply(null, w.map(function (h) { return h[0]; })); };
+        wins.sort(function (a, b) { return lo_(a) - lo_(b); });
+        var out = [], n = 0, end = -1;
+        wins.forEach(function (w) {
+          if (lo_(w) < end) return;
+          n++; end = Math.max.apply(null, w.map(function (h) { return h[1]; }));
+          out = out.concat(w);
+        });
+        out.sort(function (a, b) { return a[0] - b[0]; });
+        out = out.filter(function (h, i) { return !i || h[0] !== out[i - 1][0]; });
+        out.count = n;
+        return n ? out : [];
       }
       lists.sort(function (a, b) { return a.length - b.length; });   // walk the rarest word
       var flat = [], count = 0, lastEnd = -1;
@@ -123,6 +197,8 @@
       return count ? flat : [];
     };
     f.words = words;
+    f.need = need;
+    f.must = must < 0 ? null : words[must];
     return f;
   }
   function snippet(text, hits, at) {
@@ -161,13 +237,13 @@
       if (PINS[i.url] || PINS[i.title]) i.score += 1000;
     });
   }
-  function collect(find) {
+  function collect(find, onlyVideos) {
     var items = [];
-    DATA.docs.forEach(function (d) {
+    if (!onlyVideos) DATA.docs.forEach(function (d) {
       var hits = find(d.text, d.f);
       if (hits.length) items.push({ kind: TYPE_OF[d.type], label: d.type === 'Q&A' ? 'AMA' : d.type, title: d.title, url: d.url, n: cnt(hits), len: d.text.length, credit: d.credit, snips: snippets(d.text, hits, 3), titleHit: find(d.title, fold(d.title)).length > 0 });
     });
-    DATA.qna.forEach(function (s) {
+    if (!onlyVideos) DATA.qna.forEach(function (s) {
       var list = [], n = 0, len = 0;
       s.items.forEach(function (it) { len += it.text.length; var h = find(it.text, it.f); if (h.length) { n += cnt(h); list.push({ it: it, hits: h }); } });
       if (n) items.push({ kind: 'ama', label: 'AMA', title: s.title, url: s.video ? vpage(s.video) : s.url, n: n, len: len, qa: list, titleHit: find(s.title, fold(s.title)).length > 0 });
@@ -175,7 +251,7 @@
     // Video transcripts (YouTube's automatic captions, Pāli terms corrected): each result links into the video at the moment it is said.
     var wantVideo = !selected().length || SEL.video || SEL.ama;
     if (wantVideo && !TR) loadTranscripts();
-    if (TR) {
+    if (TR && (wantVideo || onlyVideos)) {
       var byVid = {};
       items.forEach(function (i) { var m = /[?&]v=([\w-]{11})/.exec(i.url || ''); if (m && i.kind === 'video') byVid[m[1]] = i; });
       // AMA session recordings count as AMA sessions: the title opens the session on the AMA page, the times open the video (D, 25 Nov 2026)
@@ -216,6 +292,18 @@
     var qm = clean.replace(/[^\p{L}\p{N}\s'’\-]/gu, ' ').replace(/\s+/g, ' ').trim() || clean;
     var items = collect(matcher(qm)), near = null;
     if (!items.length && qm.split(' ').length > 1) { near = nearMatcher(qm); if (near) items = collect(near); }
+    // A question of several words that finds no video (D, 30 Dec 2026): the videos are searched again for all its words
+    // close together, and if no video has them all, for all but one of them. Those videos are marked, and the line
+    // above the results says which rule found them. See docs/SEARCH_RANKING.md.
+    var vnear = null, isVid = function (i) { return i.kind === 'video' || i.kind === 'ama'; };
+    if (TR && (!selected().length || SEL.video || SEL.ama) && qm.split(' ').length > 1 && !items.some(isVid)) {
+      var nm = near || nearMatcher(qm), more = [];
+      if (nm && nm.words.length > 1) {
+        if (!near) more = collect(nm, true);
+        if (!more.length && nm.words.length >= 3) { nm = nearMatcher(qm, 1, TR.map(function (v) { return v.f; })); more = collect(nm, true); }
+        if (more.length) { vnear = nm; more.forEach(function (i) { i.vnear = true; }); items = items.concat(more); }
+      }
+    }
     var wantBook = !selected().length || SEL.book;
     if (wantBook && !BOOK) loadBook();
     if (BOOK) { var bi = bookItem(qm); if (bi) items.push(bi); }
@@ -226,8 +314,15 @@
     var counts = { all: items.length }; items.forEach(function (i) { counts[i.kind] = (counts[i.kind] || 0) + 1; });
     drawFilters(counts);
     var on = selected(), shown = on.length ? items.filter(function (i) { return SEL[i.kind]; }) : items;
-    var total = shown.reduce(function (s, i) { return s + i.n; }, 0);
-    statusEl.textContent = (near && shown.length ? 'The exact words “' + clean + '” are not in the teachings, so these are passages where ' + near.words.map(function (w) { return '“' + w + '”'; }).join(', ') + ' all appear close together. ' : '') + (shown.length ? ((wantVideo && !TR) || (wantBook && !BOOK) ? 'Still searching… ' : '') + total + (near ? ' place' + (total === 1 ? '' : 's') : ' mention' + (total === 1 ? '' : 's') + ' of “' + clean + '”') + ' in ' + shown.length + ' source' + (shown.length === 1 ? '' : 's') + ' ' + scopeText() + ', most relevant first.'
+    var extraShown = shown.filter(function (i) { return i.vnear; }), mainShown = shown.filter(function (i) { return !i.vnear; });
+    var total = mainShown.reduce(function (s, i) { return s + i.n; }, 0);
+    var quoted = function (ws) { return ws.map(function (w) { return '“' + w + '”'; }).join(', '); };
+    var extraText = !extraShown.length ? '' : ' Videos: none has ' + (vnear.need === vnear.words.length ? 'the exact words' : 'all the words close together') + ', so ' +
+      (extraShown.length === 1 ? 'this is the one' : 'these are the ' + extraShown.length) + ' where ' +
+      (vnear.need === vnear.words.length ? quoted(vnear.words) + ' all appear close together.'
+        : (function (rest) { return '“' + vnear.must + '” is said close to ' + (rest.length === 2 ? rest.map(function (w) { return '“' + w + '”'; }).join(' or ') : 'all but one of ' + quoted(rest)) + '.'; })(vnear.words.filter(function (w) { return w !== vnear.must; })));
+    if (extraShown.length && !mainShown.length) statusEl.textContent = 'The exact words “' + clean + '” are not in the teachings.' + extraText;
+    else statusEl.textContent = (near && shown.length ? 'The exact words “' + clean + '” are not in the teachings, so these are passages ' + (near.words.length === 1 ? 'with “' + near.words[0] + '”. ' : 'where ' + near.words.map(function (w) { return '“' + w + '”'; }).join(', ') + ' all appear close together. ') : '') + (shown.length ? ((wantVideo && !TR) || (wantBook && !BOOK) ? 'Still searching… ' : '') + total + (near ? ' place' + (total === 1 ? '' : 's') : ' mention' + (total === 1 ? '' : 's') + ' of “' + clean + '”') + ' in ' + mainShown.length + ' source' + (mainShown.length === 1 ? '' : 's') + ' ' + scopeText() + ', most relevant first.' + extraText
       : ((wantVideo && !TR) || (wantBook && !BOOK) ? 'Searching the video transcripts and the book… ' : '') + 'No mentions of “' + clean + '” ' + scopeText() + '.' + (on.length && items.length ? ' Press Clear to see ' + items.length + ' source' + (items.length === 1 ? '' : 's') + ' across the site.' : ' Try a shorter or different word.'));
     // Nested results (D, 25 Nov 2026): one section per kind, the same kinds as the lozenges, in the order videos, AMA sessions,
     // writings, audio, the book. Each shows its three strongest results; its title or "See all" opens the rest, and
@@ -245,7 +340,7 @@
         ? '<ol class="qlist">' + i.qa.slice(0, 6).map(function (x) { return '<li><a class="t" href="' + esc(ytToPage(x.it.url)) + '" aria-label="Play from ' + esc(x.it.t) + '">' + esc(x.it.t) + '</a> <span class="qsnip">' + snippet(x.it.text, x.hits, 0) + '</span></li>'; }).join('') + '</ol>' + (i.qa.length > 6 ? '<p class="small muted">and ' + (i.qa.length - 6) + ' more questions in this video</p>' : '') + (said ? '<p class="small muted said">In the recording:</p>' + said : '')
         : (i.html || said);
       var key = i.kind + '|' + i.title, open = !!OPENROW[key];
-      var meta = i.n + (near ? (i.n === 1 ? ' place' : ' places') : (i.n === 1 ? ' mention' : ' mentions')) + (i.credit ? ' · ' + i.credit : '');
+      var meta = i.n + (near || i.vnear ? (i.n === 1 ? ' place' : ' places') : (i.n === 1 ? ' mention' : ' mentions')) + (i.credit ? ' · ' + i.credit : '');
       return '<article class="result rrow' + (i.kind === 'book' ? ' result-book' : '') + (open ? ' open' : '') + '" data-key="' + esc(key) + '">' +
         '<h3><button type="button" class="rr-title" aria-expanded="' + open + '"><span class="rr-name">' + esc(i.title) + '</span><span class="rr-meta">' + esc(meta) + '</span></button></h3>' +
         '<div class="rr-body">' + body + '<p class="rr-open">' + openLinks(i) + '</p></div></article>';

@@ -78,6 +78,76 @@ teacher".
   designed; the chapters changed where those parts begin and end (1,445 parts, 19 starts moved, 9 joined, 4 split).
 - No script errors in the thirty searches.
 
-Not changed: the search rule. Two changes would address the thirteen: matching the other forms of a word, and, when no
-video has every word, showing those with most of them. Both are for the owner to decide.
+The search rule was not changed for that test. Two changes would address the thirteen: matching the other forms of a
+word, and, when no video has every word, showing those with most of them. The owner asked for both the same day; see
+the next section.
+
+## Other forms of a word, and videos with most of the words (30 Dec 2026)
+
+Asked for by the owner on 30 Dec 2026 ("Build search fix") after the test above; the rules and numbers below were chosen
+by Claude the same day. Code: `redesign/assets/topics.js` (`forms`, `nearMatcher`, and the block in `search` marked
+30 Dec 2026). Test: `tools/search_test_questions.js`.
+
+**1. Other forms of a word find each other.** A searched word of five letters or more that carries a regular ending is
+cut back to its base, and the base is matched with any of the regular endings:
+
+```
+endings matched:   (none)  s  es  d  ed  ing  ings  's
+wanders, wandering, wandered   ->  wander + ending        (so "mind wanders" finds "mind wandering")
+emotions -> emotion;  stages -> stage;  bodies -> body or bodie + ending
+sitting, forgetting            ->  sit, forget (the doubled letter optional) + ending
+meditating                     ->  meditat + optional e + ending
+a word ending in consonant + e (meditate)  ->  as before, plus its -ing form
+a word with no such ending (dullness, breath)  ->  as before: the word and whatever follows it in the same word
+not treated: words under five letters; during, morning, evening, nothing, something, anything, everything, always,
+             perhaps, besides, sometimes, towards, series, species, means, news; words ending -ss, -us, -is
+```
+
+- "-ion" is not an ending: "meditate" does not find "meditation", which is another word and is said about 1,500 times in the videos.
+- The Pāli and Sanskrit spellings still find each other, now with endings ("jhanas" finds jhāna, dhyāna).
+  "practice" and "practise" find each other.
+- Effect on one-word searches, counted in the video transcripts: "stages" 345 mentions before, 1,304 now (it finds
+  "stage"); "bodies" 12, now 778 ("body"); "emotions" 188, now 297; "meditate" 145, now 288; "craving" 575, now 588; "dullness", "dark night" and
+  "stage 4" unchanged.
+
+**2. More common words are ignored in a question:** while, during, each, every, between, also, much, many, them, us,
+keep, get, got, really (added to the list from 25 Nov).
+
+**3. Videos with most of the words.** Until now a question of several words either had its exact words somewhere on the
+site, or fell back, for everything at once, to "all the words close together" (within about 200 characters). Now, when
+that leaves no video and no AMA video:
+
+```
+a. the video transcripts are searched for all the words close together (when the rest of the site matched the exact words)
+b. if no video has them all, and there are three words or more: for all but one of the words close together.
+   The word left out is never the rarest one (the word said least often in the video transcripts).
+```
+
+- Why the rarest word must be there: in "pain in my knees while sitting" it is "knees". Without that rule the search
+  returned 12 videos, most of them with only "pain" and "sitting"; with it, 3, all with "knees".
+- These videos are ranked by the same formula as the rest. The line above the results says which rule found them, for
+  example: "Videos: none has all the words close together, so these are the 3 where “knees” is said close to “pain” or
+  “sitting”."
+- Writings, audio and the book are not widened this way.
+
+**Tested** with the same thirty questions, reading the transcript at the first place of the top video and the top AMA
+video:
+
+| | Before | After |
+|---|---|---|
+| No video or AMA video at all | 13 | 0 |
+| Every top place opens on the subject asked | 10 | 18 |
+| A top place matches the words but not the question | 7 | 12 |
+
+- The twelve: "how long should I meditate each day" (a questioner mentions his hour and a quarter a day), "how do I
+  know which stage I am in", "strong emotions coming up during meditation", "what is stream entry", "what is the
+  witness", "how to bring mindfulness into daily life", "dealing with fear during meditation", "should I use a mantra
+  or the breath", "can I meditate lying down", "what happens after awakening", "sexual desire and practice", "do I
+  need a teacher". In six of them the other of the two top places is on the subject.
+- These judgements are Claude's, from about forty seconds of transcript at each place.
+- Eight searches on desktop and iPhone 13 widths: no sideways scrolling, no script errors.
+
+**Known limits.** The search still matches words, not meaning: a question whose words he does not use ("which stage am
+I in") finds places where the words happen to sit together. Irregular forms (sat, felt, taught) are not matched.
+"practising" does not find "practicing".
 
