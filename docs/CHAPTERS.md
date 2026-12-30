@@ -161,7 +161,7 @@ the median (4 to 58).
   `tools/build_redesign.py`. Chosen by Claude, 29 Dec 2026.
 - **Start here.** Two of the six videos changed after reading their chapters. Step 2, "Prepare for each sit", showed a
   71-minute talk that opens on nāma and rūpa and never reaches the six preparations; it now shows his answer on
-  motivation, the first of the preparations, in the May 2020 Q&A from 40:31 (seven and a half minutes; 40:46 since the play points). No video
+  motivation, the first of the preparations, in the May 2020 Q&A from 40:31 (seven and a half minutes; 40:50 since the play points). No video
   teaches all six preparations; the handout beside it does. Step 7, "Ask your question", started the April 2018
   catch-up at 0:00, with seven minutes of greetings; it now starts at 7:19, the first question. The other four are
   short talks on one subject and start at the beginning. Chosen by Claude; the teachers approve Start here.
@@ -213,31 +213,46 @@ subject.
 The result is `tools/data/chapters_play.json`: for each chapter the words, their position in the transcript and the
 estimated second.
 
-**The second is an estimate.** The repository's transcripts have a time about every 11 seconds, not for every word.
-The second for a play point is worked out from where its words fall between the caption time before and the one after
-(`seconds()` in `tools/chapters_play.py`), and play starts 2 seconds before that (`PLAY_EARLY` in
-`tools/build_chapters.py`) so that his first word is not cut off. It can be a few seconds early or late. Exact times
-need the original caption files, which have a time for every word and are not in this repository.
+**The second is exact (30 Dec 2026, later the same day).** The transcripts in this repository have a time about
+every 11 seconds, so the second was first estimated from where the words fall between two of those times. D then asked
+for it to be checked against the original caption files, which carry a time for every word (`docs/TRANSCRIPTS.md`;
+the maintainers keep them outside this repository). `tools/chapters_play_times.py` reads the same file per video that
+made the transcript, rebuilds the transcript word by word with each word's time, and records for every play point the
+second at which its first word is said (`at`) and the silence before it (`after`).
 
-**What it changed.** The play point is later than the chapter's start by a median of 5.6 seconds: 5 seconds or more
-in 700 chapters, 15 or more in 163, 30 or more in 27 (the longest, 66).
+- All 99 files were read; each matched its recorded size to the byte. The rebuilt words are the transcript's words in
+  every video: 18 words differ, the "John"s corrected to jhāna by hand. A sample of the transcript's own time stamps
+  in every video agrees with the word times to within 2 seconds, or the script stops.
+- All 1,283 play points were timed. Each falls inside its chapter and after the play point before it.
+- **The estimates against the exact times:** median 0.8 seconds early; within 1 second in 727, within 2 in 1,072,
+  within 3 in 1,207; over 5 seconds out in 15, the largest 7.0. As published for a few hours with the estimates, 8
+  chapters started after his first word and 116 started 5 seconds or more before it.
+- **Rule now:** play starts 1 second before the first word, on the whole second below (`PLAY_EARLY` in
+  `tools/build_chapters.py`), so between 1 and 2 seconds before he begins. Chosen by Claude: a player starts on
+  whole seconds, and the first word after a pause is timed by YouTube to the start of its caption line, which can be
+  a little before the sound.
+- Before the first word there is a second or more of silence in 618 chapters and 3 seconds or more in 147.
+
+**What it changed.** The play point is later than the chapter's start in most chapters; with the exact times, 1,169
+of the 1,283 starts moved later than the estimate had them, 324 by 3 seconds or more, and 27 moved earlier.
 
 - **The video to start with, and the two other places to start**, on the thirty stage and topic pages, start at the
-  play point (`pick()` in `tools/chapter_pick.py`). 22 of the 90 moved 10 seconds or more later; the largest, 31
-  seconds (Dullness: past the end of the previous answer to "a question by …").
-- **Start here.** Step 2 starts at 40:46 instead of 40:31, step 7 at 7:27 instead of 7:19.
+  play point (`pick()` in `tools/chapter_pick.py`). Against the chapter starts used before, the largest move is 32
+  seconds (Dullness: past the end of the previous answer to "a question by …"). All 90 start 1 to 2 seconds before
+  his first word.
+- **Start here.** Step 2 starts at 40:50 instead of 40:31, step 7 at 7:26 instead of 7:19.
 - **Search.** A place in a video starts at the part's play point when the searched words are first said within 90
   seconds after it, so the listener hears the question from its first words (`places()` in
   `redesign/assets/topics.js`; `ch` in the published transcripts now carries start, end and play point).
 - **The full lists on stage and topic pages.** The first moment inside a chapter tagged with that stage or topic
   starts at the chapter's play point when that is at most 90 seconds before it (`SNAP` in `tools/build_redesign.py`).
 - **Every video played from its beginning** starts at the play point of its first chapter that is not housekeeping
-  (`first_play()`): 112 of the 138 video tiles on the site now carry a start. The latest is the May 2021 Q&A, 11:33,
+  (`first_play()`). The latest is the May 2021 Q&A, 11:34,
   after his update on his health and how questions will be taken. Where ten seconds or more are passed over, the
   video's own page says "Play starts at …, where he begins the first question or subject" and offers "Play from the
-  very beginning" (51 pages).
+  very beginning" (57 pages).
 
-90 seconds, 12 words and 2 seconds were chosen by Claude, 30 Dec 2026.
+90 seconds, 12 words and the 1-second lead were chosen by Claude, 30 Dec 2026.
 
 **Not changed.** The other moments in the full lists (they start where the words are said), the 441 question times
 in the AMA videos (made by a person; 282 are within 5 seconds of a play point), and the chapter boundaries themselves.
@@ -245,12 +260,13 @@ in the AMA videos (made by a person; 282 are within 5 seconds of a play point), 
 **Checks.** Format as above. Claude read the words at all 90 offered places: each opens on the question's lead-in,
 the question or the subject. Ten pages and four searches were opened at desktop width and on an iPhone 13: no
 sideways scroll, no script errors, the players carry the new starts, and "Play from the very beginning" starts at
-0:00. **Not checked:** the sound itself. This workspace cannot reach YouTube, so no start was listened to.
+0:00. D listened to the estimated starts and said they land right; the exact times were then applied. **Not
+checked by Claude:** the sound itself, since this workspace cannot reach YouTube; the word times are YouTube's own.
 
 ## Known limits
 
 - The source is YouTube's automatic captions: no punctuation, no speaker names, misheard Pāli.
-- Chapter boundaries are caption markers, about 11 seconds apart. Play points are estimated between two markers and can be a few seconds early or late (see "Where to press play in each chapter").
+- Chapter boundaries are caption markers, about 11 seconds apart. Play points are timed to the word from the caption files (see "Where to press play in each chapter"). Other links into a video (a mention in the full lists, a search result that is not at a play point) still start at the caption marker before the words, up to about 11 seconds before them.
 - The tags are three readers' judgement, all of them models, not the teachers'. The checks made on them are listed below.
 
 ## The run (29 Dec 2026)

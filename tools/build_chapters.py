@@ -198,15 +198,18 @@ def review_check(which, only=None):
 
 
 PLAY = ROOT / 'tools' / 'data' / 'chapters_play.json'   # where to press play in each chapter (tools/chapters_play.py)
-PLAY_EARLY = 2      # seconds before the estimated moment, so his first word is not cut off
+PLAY_EARLY = 1      # seconds before his first word, when its exact time is known (tools/chapters_play_times.py)
+PLAY_EARLY_EST = 2  # seconds before the estimated moment, when it is not
 
 
 def play_points():
     """video id -> chapter number -> the second at which to start playing: the words at which he begins the question or
-    the subject (D, 30 Dec 2026). Housekeeping chapters have none."""
+    the subject (D, 30 Dec 2026). Housekeeping chapters have none. A player starts on a whole second, so with the
+    exact time ("at") play starts between one and two seconds before his first word."""
     if not PLAY.exists():
         return {}
-    return {vid: {int(n): max(0, int(x['est'] - PLAY_EARLY)) for n, x in chs.items()} for vid, chs in json.loads(PLAY.read_text()).items()}
+    start = lambda x: max(0, int(x['at'] - PLAY_EARLY)) if 'at' in x else max(0, int(x['est'] - PLAY_EARLY_EST))
+    return {vid: {int(n): start(x) for n, x in chs.items()} for vid, chs in json.loads(PLAY.read_text()).items()}
 
 
 def collect():
