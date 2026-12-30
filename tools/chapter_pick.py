@@ -20,9 +20,26 @@ def fold(s):
     return ''.join(c for c in unicodedata.normalize('NFD', html.unescape(s).lower()) if not unicodedata.combining(c))
 
 
+_CH = None
+
+
 def chapters():
-    f = D / 'chapters.json'
-    return json.loads(f.read_text())['videos'] if f.exists() else {}
+    global _CH
+    if _CH is None:
+        f = D / 'chapters.json'
+        _CH = json.loads(f.read_text())['videos'] if f.exists() else {}
+    return _CH
+
+
+def run(chs, c, key, val):
+    """The first and last chapters of the unbroken run of chapters on the topic (or stage) that c is part of."""
+    i = a = b = chs.index(c)
+    on = lambda x: x['kind'] != 'housekeeping' and val in x[key]
+    while a > 0 and on(chs[a - 1]):
+        a -= 1
+    while b < len(chs) - 1 and on(chs[b + 1]):
+        b += 1
+    return chs[a], chs[b]
 
 
 def pick(key, val, times, names, title_of):
@@ -45,7 +62,12 @@ def pick(key, val, times, names, title_of):
         if vid in seen:
             continue
         seen.add(vid)
-        out.append({'id': vid, 'title': title_of(vid), 'start': c['s'], 'end': c['e'], 'mins': max(1, round(secs / 60)),
+        # He often goes on with the subject in the chapters either side (30 Dec 2026, found by reading the transcripts
+        # round the chosen chapters). How long he stays is measured to the end of that run of chapters. A video whose
+        # title names the topic is about it throughout, so it starts where the run starts, not at a chapter in its middle.
+        first, last = run(chapters()[vid], c, key, val)
+        start = first['s'] if names.search(fold(title_of(vid))) else c['s']
+        out.append({'id': vid, 'title': title_of(vid), 'start': start, 'end': last['e'], 'mins': max(1, round((last['e'] - start) / 60)),
                     'named': named, 'score': score})
         if len(out) == CHOICES:
             break

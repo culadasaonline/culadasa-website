@@ -78,7 +78,15 @@ a tie goes to the longer chapter; only chapters of 120 seconds or more; no house
 
 - "Named" means the same words as the mention counts: a topic's words in `tools/build_topic_pages.py`, a stage by
   number as in `docs/STAGES.md`.
-- The video starts at the chapter's start. The page says how long he stays on it: the chapter's length, to the minute.
+- The video starts at the chapter's start. The page says how long he stays on it, to the minute: from the start to the
+  end of the unbroken run of chapters tagged with the topic that the chosen chapter is part of (30 Dec 2026; before,
+  the chosen chapter's own length). A video whose title names the topic starts at the start of that run, not at a
+  chapter in its middle. Why: on 30 Dec Claude read the transcript round the start and end of the five chosen chapters
+  that come from talks. All five begin within about twenty seconds of where he takes the subject up, and three of the
+  ten boundaries fall mid-sentence. The reading showed that the talk "Culadasa discusses meditation and the 'Dark
+  Night'" is on the subject from 0:00 to 58:19 (15 of its 18 chapters), yet the page started at 26:09 and said he
+  stays on it for five minutes. It now starts at 0:00. Nineteen of the ninety choices changed their minutes; two
+  changed their start (the Dark Night talk, and "What is Equanimity?" from 1:15 to 0:00).
 - The next two chapters by score, each from a different video, are listed as "Other places to start".
 - The weights (2, 2, 1) and the two-minute floor were chosen by Claude on 29 Dec 2026 after reading the thirty first
   choices each version produced. Length alone was tried first and rejected: it chose narrow questions as the way in
@@ -88,7 +96,8 @@ a tie goes to the longer chapter; only chapters of 120 seconds or more; no house
 
 Before and after, for the thirty pages: with the old rule half the starts left the topic within 54 seconds by the word
 measure above; the first choices now are chapters of 10 minutes at the median (4 to 15), in which the topic is named in
-6 of the minutes at the median.
+6 of the minutes at the median. Measured to the end of the run of chapters on the topic (30 Dec), he stays 11 minutes at
+the median (4 to 58).
 
 ## Where else the chapters are used (29 Dec 2026)
 
@@ -97,7 +106,7 @@ measure above; the first choices now are chapters of 10 minutes at the median (4
   `data/transcripts.json` carries only the start and end of each part (`ch`), never the labels or summaries.
 - **The full lists on stage and topic pages** ("Where he talks about …"). Beside the first moment inside each chapter
   tagged with that stage or topic, the page says "He stays on this for about N minutes", N being the minutes from that
-  moment to the end of the chapter, shown when at least two remain. 759 of the 5,297 moments on the thirty pages carry
+  moment to the end of the run of chapters on it (as for the video to start with), shown when at least two remain. 798 of the 5,297 moments on the thirty pages carry
   it. The lists themselves, their order and their counts are unchanged. Code: `stay_marks()` in
   `tools/build_redesign.py`. Chosen by Claude, 29 Dec 2026.
 - **Start here.** Two of the six videos changed after reading their chapters. Step 2, "Prepare for each sit", showed a

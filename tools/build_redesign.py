@@ -604,13 +604,17 @@ def stay_marks(key, val):
     moment inside each chapter tagged with the stage or topic, when at least two minutes of the chapter remain."""
     def marks(vid, ms):
         out, used = {}, set()
-        chs = [c for c in _CHAPTERS.get(vid, []) if c['kind'] != 'housekeeping' and val in c[key]]
+        allc = _CHAPTERS.get(vid, [])
+        on = lambda c: c['kind'] != 'housekeeping' and val in c[key]
         for t, _ in ms:
-            for i, c in enumerate(chs):
-                if i not in used and c['s'] <= t < c['e']:
+            for i, c in enumerate(allc):
+                if i not in used and on(c) and c['s'] <= t < c['e']:
                     used.add(i)
-                    if c['e'] - t >= 120:
-                        out[t] = round((c['e'] - t) / 60)
+                    j = i   # he may go on with it in the chapters that follow: measured to the end of that run (30 Dec 2026)
+                    while j < len(allc) - 1 and on(allc[j + 1]):
+                        j += 1
+                    if allc[j]['e'] - t >= 120:
+                        out[t] = round((allc[j]['e'] - t) / 60)
         return out
     return marks
 
