@@ -228,8 +228,8 @@
   var K1 = 1.2, B = 0.4, TITLE_BOOST = 3, STAY_BOOST = 1, STAY_CAP = 10, PINS = window.CULADASA_PINS || {};
   var TUNE = window.CULADASA_TUNE || {};   // set only by tools/search_score.js, to compare settings
   var tune = function (k, d) { return TUNE[k] != null ? TUNE[k] : d; };
-  var SUBJ_BOOST = tune('boost', 3), SUBJ_FRAC = tune('frac', 0.8), SUBJ_MAX = tune('max', 5), SUBJ_MIN = tune('min', 1);
-  var SUBJ_WQ = tune('wq', 1), SUBJ_WS = tune('ws', 0.3), SUBJ_TAU = tune('tau', 0.6), SUBJ_PREC = tune('prec', 0.5), SUBJ_LIGHT = tune('light', 0.3), SUBJ_WO = tune('wo', 0.3), SUBJ_OPEN = tune('open', 700), SUBJ_CURVE = tune('curve', 0), SUBJ_TOP = SUBJ_WQ + SUBJ_WS + SUBJ_WO;
+  var SUBJ_BOOST = tune('boost', 10), SUBJ_FRAC = tune('frac', 0.5), SUBJ_MAX = tune('max', 5), SUBJ_MIN = tune('min', 1);
+  var SUBJ_WQ = tune('wq', 1), SUBJ_WS = tune('ws', 0.3), SUBJ_TAU = tune('tau', 0.4), SUBJ_PREC = tune('prec', 0.25), SUBJ_LIGHT = tune('light', 0.3);
   function rank(items) {
     var tot = {}, num = {};
     items.forEach(function (i) { var g = (GROUP[i.kind] || [9])[0]; if (i.len) { tot[g] = (tot[g] || 0) + i.len; num[g] = (num[g] || 0) + 1; } });
@@ -239,7 +239,7 @@
       i.score = n * (K1 + 1) / (n + K1 * norm);
       if (i.titleHit || (i.qa && i.qa.length)) i.score *= TITLE_BOOST;
       if (i.stay > 1) i.score *= 1 + STAY_BOOST * Math.min(i.stay, STAY_CAP) / STAY_CAP;
-      if (i.cs) i.score *= 1 + SUBJ_BOOST * (SUBJ_CURVE ? Math.pow(Math.max(0, i.cs - SUBJ_TAU) / (SUBJ_TOP - SUBJ_TAU), SUBJ_CURVE) : i.cs);
+      if (i.cs) i.score *= 1 + SUBJ_BOOST * i.cs;
       if (PINS[i.url] || PINS[i.title]) i.score += 1000;
     });
   }
@@ -490,25 +490,23 @@
       (v.ch || []).forEach(function (c, ci) {
         if (c[4] == null) return;
         if (c.f == null) { c.f = fold(c[4]); c.q = c[5] ? fold(c[5]).split('|').map(function (g) { return { f: g, n: g.split(' ').length }; }) : []; }
-        if (c.o == null) c.o = c[3] >= 0 ? v.f.substr(c[3], SUBJ_OPEN) : '';
-        var inS = res.map(function (r) { return has(r, c.f); }), inO = res.map(function (r) { return has(r, c.o); }), any = inS.slice();
+        var inS = res.map(function (r) { return has(r, c.f); }), any = inS.slice();
         var qs = c.q.map(function (g) { var h = res.map(function (r) { return has(r, g.f); }); h.forEach(function (x, i) { if (x) any[i] = true; }); return h; });
         any.forEach(function (x, i) { if (x) df[i]++; });
-        rows.push({ v: v, c: ci, inS: inS, inO: inO, qs: qs });
+        rows.push({ v: v, c: ci, inS: inS, qs: qs });
       });
     });
     if (!rows.length) return [];
     // a word of the question counts by its rarity among the parts; a general word ("deal", "need", "help") for SUBJ_LIGHT of that
     var N = rows.length, idf = df.map(function (n, i) { return Math.log(1 + (N - n + .5) / (n + .5)) * (LIGHT[words[i]] ? SUBJ_LIGHT : 1); }), tot = idf.reduce(function (a, b) { return a + b; }, 0), out = [];
     rows.forEach(function (r) {
-      var cov = 0, open = 0, best = 0;
+      var cov = 0, best = 0;
       r.inS.forEach(function (x, i) { if (x) cov += idf[i]; });
-      r.inO.forEach(function (x, i) { if (x) open += idf[i]; });
       r.qs.forEach(function (h, k) {
         var rec = 0, m = 0; h.forEach(function (x, i) { if (x) { rec += idf[i]; m++; } });
         if (m) best = Math.max(best, rec / tot * Math.pow(Math.min(1, m / r.v.ch[r.c].q[k].n), SUBJ_PREC));
       });
-      r.score = SUBJ_WQ * best + SUBJ_WS * cov / tot + SUBJ_WO * open / tot;
+      r.score = SUBJ_WQ * best + SUBJ_WS * cov / tot;
       if (r.score >= SUBJ_TAU) out.push(r);
     });
     out.sort(function (a, b) { return b.score - a.score || a.v.id.localeCompare(b.v.id) || a.c - b.c; });

@@ -37,7 +37,8 @@ digression of more than about a minute and a half). Each chapter has:
 
 The chapters are used behind the scenes to choose where a video starts and to say how long he stays on the subject.
 **The labels and summaries are not his words and are not shown on the site.** If they are ever shown, they need the
-teachers' check first, like the rest of the site's new text.
+teachers' check first, like the rest of the site's new text. From 30 Dec 2026 the search uses their words, published
+only as alphabetical word lists ("Search by subject" below), which shows a visitor nothing.
 
 ## How they were made
 
@@ -151,8 +152,13 @@ the median (4 to 58).
 ## Where else the chapters are used (29 Dec 2026)
 
 - **Search.** Which three places a video result shows, the note "Said in m of the next n minutes", and a higher place
-  for videos in which he keeps to the searched words. The rule is in `docs/SEARCH_RANKING.md`. The published
-  `data/transcripts.json` carries only the start and end of each part (`ch`), never the labels or summaries.
+  for videos in which he keeps to the searched words. The rule is in `docs/SEARCH_RANKING.md`. Until 30 Dec 2026 the
+  published `data/transcripts.json` carried only the start and end of each part (`ch`).
+- **Search by subject (30 Dec 2026).** The search also matches a question against what each part is about, so a
+  video comes up where he answers it in other words. For this each part's label, summary and subjects, and up to five
+  searches written for it (`tools/data/chapters_questions.json`), are published in `data/transcripts.json` as lists
+  of single words in alphabetical order. They are never published as sentences and never shown on a page. The rule,
+  the settings and the scores are in `docs/SEARCH_RANKING.md`, "Search by subject".
 - **The full lists on stage and topic pages** ("Where he talks about …"). Beside the first moment inside each chapter
   tagged with that stage or topic, the page says "He stays on this for about N minutes", N being the minutes from that
   moment to the end of the stretch on it (as for the video to start with), shown when at least two remain and the

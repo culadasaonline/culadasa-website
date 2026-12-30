@@ -1,6 +1,6 @@
 # New text checklist: Redesign 2
 
-Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4106 items. Tick each one once it has been read and approved, changed, or removed.
+Every piece of text in `redesign-2/` that does not appear word for word on the original site (the mirror in `site/`). 4111 items. Tick each one once it has been read and approved, changed, or removed.
 
 How the list was made: `tools/new_text_inventory.py` compares each heading, paragraph, list item, caption, button, page title, search description, image description and search-box hint with all the text of the original site. Original text that was edited also shows up here. Text that is the same on many pages is listed once, with a count. Line numbers are in the built page files and change when the site is rebuilt.
 
@@ -38,8 +38,8 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 | Learn › The ten stages | 18 |
 | Learn › The ten stages › stage pages | 423 |
 | Library › Videos › video pages | 660 |
-| Messages shown by the search and map scripts | 103 |
-| **Total** | **4106** |
+| Messages shown by the search and map scripts | 108 |
+| **Total** | **4111** |
 
 ## Every page: header, menu, newsletter box and footer (31)
 
@@ -8128,7 +8128,7 @@ Where the text came from, when it is not Claude's own writing: Q&A questions and
 - [ ] **Paragraph:** "On the ten stages pages: Stage One (1) · Stage Two (2) · Stage Three (1) · Stage Four (6) · Stage Five (4) · Stage Six (1) · Stage Seven (2) · Stage Eight (1)"  
   Library › Videos › video pages (`redesign-2/videos/zRa9I0ZkdKM/index.html` line 42), under "February 2019 Culadasa Patreon Q&A catch-up"
 
-## Messages shown by the search and map scripts (103)
+## Messages shown by the search and map scripts (108)
 
 These appear while using Topics search and the Teachers map; they are not in the page files.
 
@@ -8197,117 +8197,127 @@ These appear while using Topics search and the Teachers map; they are not in the
 - [ ] "while during each every between also much many them us keep get got really"  
   `redesign-2/assets/topics.js` line 117
 - [ ] "Said in"  
-  `redesign-2/assets/topics.js` line 268
+  `redesign-2/assets/topics.js` line 274
 - [ ] "of the next"  
-  `redesign-2/assets/topics.js` line 268
+  `redesign-2/assets/topics.js` line 274
 - [ ] "Type a word or a question, or choose one from the cloud."  
-  `redesign-2/assets/topics.js` line 288
+  `redesign-2/assets/topics.js` line 294
 - [ ] "Type at least two letters."  
-  `redesign-2/assets/topics.js` line 289
+  `redesign-2/assets/topics.js` line 295
 - [ ] "Videos: none has"  
-  `redesign-2/assets/topics.js` line 320
+  `redesign-2/assets/topics.js` line 328
 - [ ] "the exact words"  
-  `redesign-2/assets/topics.js` line 320
+  `redesign-2/assets/topics.js` line 328
 - [ ] "all the words close together"  
-  `redesign-2/assets/topics.js` line 320
+  `redesign-2/assets/topics.js` line 328
 - [ ] "this is the one"  
-  `redesign-2/assets/topics.js` line 321
+  `redesign-2/assets/topics.js` line 329
 - [ ] "these are the"  
-  `redesign-2/assets/topics.js` line 321
+  `redesign-2/assets/topics.js` line 329
 - [ ] "all appear close together."  
-  `redesign-2/assets/topics.js` line 322
+  `redesign-2/assets/topics.js` line 330
 - [ ] "” is said close to"  
-  `redesign-2/assets/topics.js` line 323
+  `redesign-2/assets/topics.js` line 331
 - [ ] "all but one of"  
-  `redesign-2/assets/topics.js` line 323
+  `redesign-2/assets/topics.js` line 331
+- [ ] "This video is"  
+  `redesign-2/assets/topics.js` line 333
+- [ ] "videos are"  
+  `redesign-2/assets/topics.js` line 333
+- [ ] "the closest in subject."  
+  `redesign-2/assets/topics.js` line 333
 - [ ] "The exact words “"  
-  `redesign-2/assets/topics.js` line 324
+  `redesign-2/assets/topics.js` line 334
 - [ ] "” are not in the teachings."  
-  `redesign-2/assets/topics.js` line 324
+  `redesign-2/assets/topics.js` line 334
 - [ ] "The exact words “"  
-  `redesign-2/assets/topics.js` line 325
+  `redesign-2/assets/topics.js` line 335
 - [ ] "” are not in the teachings, so these are passages"  
-  `redesign-2/assets/topics.js` line 325
+  `redesign-2/assets/topics.js` line 335
 - [ ] "all appear close together."  
-  `redesign-2/assets/topics.js` line 325
+  `redesign-2/assets/topics.js` line 335
 - [ ] "Still searching…"  
-  `redesign-2/assets/topics.js` line 325
+  `redesign-2/assets/topics.js` line 335
 - [ ] ", most relevant first."  
-  `redesign-2/assets/topics.js` line 325
+  `redesign-2/assets/topics.js` line 335
 - [ ] "Searching the video transcripts and the book…"  
-  `redesign-2/assets/topics.js` line 326
+  `redesign-2/assets/topics.js` line 336
 - [ ] "No mentions of “"  
-  `redesign-2/assets/topics.js` line 326
+  `redesign-2/assets/topics.js` line 336
 - [ ] "Press Clear to see"  
-  `redesign-2/assets/topics.js` line 326
+  `redesign-2/assets/topics.js` line 336
 - [ ] "across the site."  
-  `redesign-2/assets/topics.js` line 326
+  `redesign-2/assets/topics.js` line 336
 - [ ] "Try a shorter or different word."  
-  `redesign-2/assets/topics.js` line 326
+  `redesign-2/assets/topics.js` line 336
 - [ ] "Open the video page"  
-  `redesign-2/assets/topics.js` line 332
+  `redesign-2/assets/topics.js` line 342
 - [ ] "Open the video page"  
-  `redesign-2/assets/topics.js` line 332
+  `redesign-2/assets/topics.js` line 342
 - [ ] "Open the page"  
-  `redesign-2/assets/topics.js` line 332
+  `redesign-2/assets/topics.js` line 342
 - [ ] "Open the recording"  
-  `redesign-2/assets/topics.js` line 332
+  `redesign-2/assets/topics.js` line 342
 - [ ] "About the book"  
-  `redesign-2/assets/topics.js` line 332
+  `redesign-2/assets/topics.js` line 342
 - [ ] "">Open the video page:"  
-  `redesign-2/assets/topics.js` line 334
+  `redesign-2/assets/topics.js` line 344
 - [ ] "its questions and transcript"  
-  `redesign-2/assets/topics.js` line 334
+  `redesign-2/assets/topics.js` line 344
 - [ ] "its transcript"  
-  `redesign-2/assets/topics.js` line 334
+  `redesign-2/assets/topics.js` line 344
 - [ ] "more questions in this video"  
-  `redesign-2/assets/topics.js` line 340
+  `redesign-2/assets/topics.js` line 350
 - [ ] "In the recording:"  
-  `redesign-2/assets/topics.js` line 340
+  `redesign-2/assets/topics.js` line 350
 - [ ] "Select a title to see where it’s mentioned."  
-  `redesign-2/assets/topics.js` line 360
+  `redesign-2/assets/topics.js` line 370
 - [ ] "Show all"  
-  `redesign-2/assets/topics.js` line 365
+  `redesign-2/assets/topics.js` line 375
 - [ ] "Show fewer"  
-  `redesign-2/assets/topics.js` line 365
+  `redesign-2/assets/topics.js` line 375
 - [ ] "Establishing a practice"  
-  `redesign-2/assets/topics.js` line 372
-- [ ] "Overcoming mind-wandering"  
-  `redesign-2/assets/topics.js` line 372
-- [ ] "Overcoming forgetting"  
-  `redesign-2/assets/topics.js` line 372
-- [ ] "Overcoming gross distraction and strong dullness"  
-  `redesign-2/assets/topics.js` line 372
-- [ ] "Overcoming subtle dullness and increasing mindfulness"  
-  `redesign-2/assets/topics.js` line 373
-- [ ] "Subduing subtle distractions"  
-  `redesign-2/assets/topics.js` line 373
-- [ ] "Unifying the mind"  
-  `redesign-2/assets/topics.js` line 373
-- [ ] "Pacifying the senses"  
-  `redesign-2/assets/topics.js` line 373
-- [ ] "Calming the intensity of meditative joy"  
-  `redesign-2/assets/topics.js` line 374
-- [ ] "Tranquility and equanimity"  
-  `redesign-2/assets/topics.js` line 374
-- [ ] "On this site"  
   `redesign-2/assets/topics.js` line 382
+- [ ] "Overcoming mind-wandering"  
+  `redesign-2/assets/topics.js` line 382
+- [ ] "Overcoming forgetting"  
+  `redesign-2/assets/topics.js` line 382
+- [ ] "Overcoming gross distraction and strong dullness"  
+  `redesign-2/assets/topics.js` line 382
+- [ ] "Overcoming subtle dullness and increasing mindfulness"  
+  `redesign-2/assets/topics.js` line 383
+- [ ] "Subduing subtle distractions"  
+  `redesign-2/assets/topics.js` line 383
+- [ ] "Unifying the mind"  
+  `redesign-2/assets/topics.js` line 383
+- [ ] "Pacifying the senses"  
+  `redesign-2/assets/topics.js` line 383
+- [ ] "Calming the intensity of meditative joy"  
+  `redesign-2/assets/topics.js` line 384
+- [ ] "Tranquility and equanimity"  
+  `redesign-2/assets/topics.js` line 384
+- [ ] "On this site"  
+  `redesign-2/assets/topics.js` line 392
 - [ ] "- a video to start with, and all of Culadasa’s teachings on this stage →"  
-  `redesign-2/assets/topics.js` line 391
+  `redesign-2/assets/topics.js` line 401
 - [ ] "- a video to start with, and all of Culadasa’s teachings on the topic →"  
-  `redesign-2/assets/topics.js` line 395
+  `redesign-2/assets/topics.js` line 405
 - [ ] "ten-stages/"> The ten stages  - each stage with a video to start with, and all of Culadasa’s teachings on the stage →"  
-  `redesign-2/assets/topics.js` line 396
+  `redesign-2/assets/topics.js` line 406
+- [ ] "deal dealing know need needs use using feel feeling feels like okay ok best good better way ways make making makes help helps work works"  
+  `redesign-2/assets/topics.js` line 481
+- [ ] "stop going coming come comes thing things lot bit want wants try trying mean means happen happens happening take takes long right"  
+  `redesign-2/assets/topics.js` line 482
 - [ ] "The Mind Illuminated - in the book"  
-  `redesign-2/assets/topics.js` line 470
+  `redesign-2/assets/topics.js` line 569
 - [ ] "Not on this site: find it in your copy ·"  
-  `redesign-2/assets/topics.js` line 470
+  `redesign-2/assets/topics.js` line 569
 - [ ] "first edition, 2015"  
-  `redesign-2/assets/topics.js` line 470
+  `redesign-2/assets/topics.js` line 569
 - [ ] "places, by page:"  
-  `redesign-2/assets/topics.js` line 478
+  `redesign-2/assets/topics.js` line 577
 - [ ] "The teachings could not be loaded. Please reload the page."  
-  `redesign-2/assets/topics.js` line 574
+  `redesign-2/assets/topics.js` line 673
 - [ ] "sample teacher"  
   `redesign-2/assets/teachers.js` line 34
 - [ ] "teachers shown."  
