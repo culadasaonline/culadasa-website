@@ -12,6 +12,13 @@ Usage:
   python3 tools/build_chapters.py check [video id]   check every tools/data/chapters/<video id>.json (or that one) and
                                                      list problems
   python3 tools/build_chapters.py collect            check, then write redesign/data/chapters.json
+
+Second and third readings (D, 30 Dec 2026): two more readers, one of them a different model, each check every chapter's
+start against the transcript and tag every chapter without seeing the first reader's labels or tags. They follow
+tools/chapters_review_brief.md.
+  python3 tools/build_chapters.py review-prepare <folder>   write <folder>/<video id>/review.txt: the transcript with a
+                                                            line at each chapter's start, and nothing else of the first reading
+  python3 tools/build_chapters.py review-check <r2|r3> [video id]   check every tools/data/chapters_<r2|r3>/<video id>.json
 """
 import sys, json, html, pathlib
 
@@ -117,6 +124,78 @@ def check(only=None):
     return done, bad
 
 
+def review_prepare(folder):
+    folder = pathlib.Path(folder)
+    n = 0
+    for v in videos():
+        f = SRC / f"{v['id']}.json"
+        if not f.exists():
+            continue
+        starts = {sec(c['start']): i + 1 for i, c in enumerate(json.loads(f.read_text()))}
+        ls = lines_of(v)
+        starts[ls[0][0]] = starts.pop(0, 1) if 0 in starts and ls[0][0] != 0 else starts.get(ls[0][0], 1)
+        out = [f'TITLE: {html.unescape(v["title"])}', f'DATE: {v.get("date", "")}', f'LAST MARKER: {fmt(ls[-1][0])}',
+               f'CHAPTERS: {len(starts)}', '---']
+        for s_, w in ls:
+            if s_ in starts:
+                out.append(f'=== CHAPTER {starts[s_]} starts {fmt(s_ if starts[s_] > 1 else 0)} ===')
+            out.append(f'[{fmt(s_)}] {w}')
+        d = folder / v['id']
+        d.mkdir(parents=True, exist_ok=True)
+        (d / 'review.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
+        assert sum(1 for x in out if x.startswith('=== CHAPTER')) == len(json.loads(f.read_text())), v['id']
+        n += 1
+    print(n, 'review files written to', folder)
+
+
+def review_check(which, only=None):
+    """Problems in a second or third reading, by video id. Empty when all are valid."""
+    src = ROOT / 'tools' / 'data' / f'chapters_{which}'
+    bad, done = {}, 0
+    for v in videos():
+        if only and v['id'] != only:
+            continue
+        first = json.loads((SRC / f"{v['id']}.json").read_text())
+        f = src / f"{v['id']}.json"
+        if not f.exists():
+            bad[v['id']] = ['missing']
+            continue
+        errs = []
+        try:
+            r = json.loads(f.read_text())
+        except Exception as e:
+            bad[v['id']] = [f'does not parse: {e}']
+            continue
+        marks = {s for s, _ in lines_of(v)} | {0}
+        if [c.get('n') for c in r] != list(range(1, len(first) + 1)):
+            errs.append(f'chapters numbered {[c.get("n") for c in r][:6]}…, expected 1 to {len(first)}')
+        for c in r:
+            n = c.get('n')
+            for k in ('start', 'splits', 'kind', 'main', 'also', 'stages_main', 'stages_also', 'entry'):
+                if k not in c:
+                    errs.append(f'{n}: no {k}')
+            if c.get('start') not in ('ok', 'move', 'none'):
+                errs.append(f'{n}: start {c.get("start")!r}')
+            if c.get('start') == 'move' and (not c.get('start_at') or sec(c['start_at']) not in marks):
+                errs.append(f'{n}: start_at {c.get("start_at")!r} is not a marker')
+            for sp in c.get('splits') or []:
+                if not isinstance(sp, dict) or sec(sp.get('at', '0')) not in marks:
+                    errs.append(f'{n}: split {sp!r} is not at a marker')
+            if c.get('kind') not in KINDS:
+                errs.append(f'{n}: kind {c.get("kind")!r}')
+            for k in ('main', 'also'):
+                errs += [f'{n}: {k} {t!r}' for t in c.get(k) or [] if t not in TOPICS]
+            for k in ('stages_main', 'stages_also'):
+                errs += [f'{n}: {k} {t!r}' for t in c.get(k) or [] if t not in range(1, 11)]
+            ok_entry = set(c.get('main') or []) | {f'stage-{x}' for x in c.get('stages_main') or []}
+            errs += [f'{n}: entry {t!r} is not one of its main topics or stages' for t in c.get('entry') or [] if t not in ok_entry]
+        if errs:
+            bad[v['id']] = errs
+        else:
+            done += 1
+    return bad, done
+
+
 def collect():
     done, bad = check()
     out = {i: [{'s': sec(c['start']), 'e': sec(c['end']), 'kind': c['kind'], 'label': c['label'], 'summary': c['summary'],
@@ -130,6 +209,13 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'prepare' and len(sys.argv) > 2:
         prepare(sys.argv[2])
+    elif cmd == 'review-prepare' and len(sys.argv) > 2:
+        review_prepare(sys.argv[2])
+    elif cmd == 'review-check' and len(sys.argv) > 2:
+        bad, done = review_check(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+        for i, errs in bad.items():
+            print(i, '; '.join(errs[:6]) + (f' … and {len(errs) - 6} more' if len(errs) > 6 else ''))
+        print(done, 'valid,', len(bad), 'to fix')
     elif cmd == 'check':
         check(sys.argv[2] if len(sys.argv) > 2 else None)
     elif cmd == 'collect':
