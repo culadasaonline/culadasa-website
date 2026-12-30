@@ -1,0 +1,17 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": [], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About eye movements following attention; no listed topic fits."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["mind-system"], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Compares TMI and Buddhism with Advaita Vedanta and self-inquiry; no listed topic fits."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": ["mind-system", "attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mostly about analytical meditation and unconscious parallel processing in problem solving; jhāna is the question's angle."},
+{"n": 7, "start": "none", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": ["mind-system"], "stages_main": [], "stages_also": [], "entry": [], "note": "A listener's follow-up on the same question (jhāna and focused attention for problem solving); same subject continues."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "digression", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life", "mindfulness"], "also": ["craving", "metacognition"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About the breath becoming stilted under close examination; no listed topic fits well."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [5], "stages_also": [6], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving", "daily-life"], "also": ["mindfulness", "mind-system"], "stages_main": [], "stages_also": [], "entry": ["craving"]},
+{"n": 15, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

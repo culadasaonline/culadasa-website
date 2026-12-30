@@ -1,0 +1,23 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["metta"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": ["mindfulness", "unification"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Subject is how to meet the moment of death; no topic on the list covers it."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": [], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": ["pain"], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": [], "stages_main": [], "stages_also": [4], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": [], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["purification"], "stages_main": [], "stages_also": [4], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Wim Hof breathing and cold method; no topic on the list covers it."},
+{"n": 15, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 20, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 21, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

@@ -1,0 +1,17 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["craving", "pain"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about addiction, which has no topic of its own."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving"], "also": [], "stages_main": [], "stages_also": [], "entry": ["craving"]},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "digression", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening", "insight"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["craving", "daily-life"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about virtue and the precepts as tools for overcoming craving; no topic for virtue itself."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

@@ -1,0 +1,20 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Subject is guilt versus remorse and compassion; craving, mindfulness and Stage 4 purification are only touched on."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": ["awakening"], "note": "The prompting question (how to surrender fully to no-self) is at 0:18:10, so the start stands; the student's lead-in about having no sense of a 'me' begins earlier, at 0:16:55."},
+{"n": 5, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [1], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [5], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": [], "stages_main": [4], "stages_also": [6], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [1], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metacognition"], "also": [], "stages_main": [6], "stages_also": [], "entry": ["metacognition"]},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": [], "stages_main": [6], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Subject is the inner 'sound of silence' (nada) as a meditation object and using attention in the vipassana mode at the 'sensory edge'; none of the listed topics is its main subject. A connection drop at 1:14:33-1:15:15 is under a minute, so no split."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [5, 6], "entry": [], "note": "Same questioner and still the sound as object, but he turns to the Stage 5 body scan and the Stage 6 acquired sign here, so a separate chapter is defensible; could equally be joined to chapter 14."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["attention-and-awareness"], "stages_main": [4], "stages_also": [7], "entry": [], "note": "Practising with ADHD at Stage 4: emphasis on awareness over stability, with a comparison to Mahasi noting from about 1:25:48 that serves the same point."},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [5, 6], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

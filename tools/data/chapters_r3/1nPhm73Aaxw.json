@@ -1,0 +1,21 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Storehouse consciousness (alaya); no topic on the list fits."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening", "craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Stress, tension headaches and not resisting them; pain is the nearest topic."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 15, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metacognition", "dullness"], "also": ["piti"], "stages_main": [7, 8], "stages_also": [9], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["metacognition"], "stages_main": [3], "stages_also": [4, 5], "entry": [], "note": "The connecting technique; the questioner names stages three, four and five."},
+{"n": 19, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

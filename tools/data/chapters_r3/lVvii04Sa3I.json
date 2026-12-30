@@ -1,0 +1,19 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving", "mindfulness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Progress of his book, then an invitation for more questions."},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [7], "stages_also": [6], "entry": [], "note": "Surrender and letting go of striving; no topic fits exactly."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["jhana", "metacognition"], "stages_main": [], "stages_also": [7], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Whether to bring the idea of no-self into the sit."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "How to hold goals in practice."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Returns to chapter 7's point: observing rather than thinking about it."},
+{"n": 10, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Attachment to one's expectations of what the goal will be like."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Ngondro preliminary practices."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "His health."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["pain", "purification"], "stages_main": [], "stages_also": [], "entry": [], "note": "Bio-emotive therapy and releasing old emotional pain; therapy rather than meditation."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Nirodha samapatti: whether he has tried it; he does not explain it."},
+{"n": 17, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

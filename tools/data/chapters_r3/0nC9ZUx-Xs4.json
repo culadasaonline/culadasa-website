@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["distraction"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness", "metacognition"], "also": [], "stages_main": [], "stages_also": [6], "entry": ["attention-and-awareness"]},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [7, 8], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["dark-night"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dark-night"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": ["dark-night"]},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": [], "stages_main": [4], "stages_also": [], "entry": ["purification"]},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dark-night"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dark-night"], "also": ["purification", "insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dark-night"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 20, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

@@ -1,0 +1,6 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": ["forgetting"], "stages_main": [2], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": ["distraction", "forgetting"], "stages_main": [2], "stages_also": [], "entry": ["mind-wandering"]},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": [], "stages_main": [2], "stages_also": [], "entry": ["mind-wandering", "stage-2"]},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": ["metacognition"], "also": ["mind-wandering"], "stages_main": [2], "stages_also": [3], "entry": [], "note": "The recording cuts off shortly after this subject begins."}
+]

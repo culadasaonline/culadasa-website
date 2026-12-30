@@ -1,0 +1,45 @@
+[
+ {
+  "n": 1,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "insight"
+  ],
+  "also": [
+   "craving"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 2,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "insight"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [
+   "insight"
+  ]
+ },
+ {
+  "n": 3,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "insight"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ }
+]

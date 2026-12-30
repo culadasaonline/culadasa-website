@@ -1,0 +1,6 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": [], "stages_main": [2], "stages_also": [], "entry": ["mind-wandering", "stage-2"], "note": "Clip opens mid-sentence; the subject (waking up from mind-wandering and rewarding it instead of getting angry) is clear from 0:00:10."},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["metacognition"], "also": ["mind-wandering"], "stages_main": [2], "stages_also": [3], "entry": ["metacognition"], "note": "He calls it a 'higher level of consciousness' (knowing that you are observing the breath) and never uses the word metacognitive; the new aspect begins with 'not only that, another aspect of this', spoken across the 0:02:09/0:02:20 lines."},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": [], "stages_main": [2], "stages_also": [], "entry": ["mind-wandering", "stage-2"], "note": "From 0:08:02 to the end there is a 45-second aside on not trying to stop thoughts or distractions; too short to split."},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": ["forgetting"], "also": ["distraction"], "stages_main": [3], "stages_also": [], "entry": ["forgetting"], "note": "Only about a minute long; the clip ends mid-thought."}
+]

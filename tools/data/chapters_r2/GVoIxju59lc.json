@@ -1,0 +1,6 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": [], "stages_main": [2], "stages_also": [], "entry": ["mind-wandering", "stage-2"], "note": "From 0:03:04 to the end there is a 45-second aside on not trying to stop thoughts or distractions; too short to split."},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["forgetting"], "also": ["distraction"], "stages_main": [3], "stages_also": [], "entry": ["forgetting"]},
+{"n": 3, "start": "none", "splits": [], "kind": "teaching", "main": ["forgetting"], "also": ["distraction"], "stages_main": [3], "stages_also": [], "entry": [], "note": "Still forgetting: the sentence defining it runs across the 0:05:07 and 0:05:17 lines, and he goes straight on ('so when...') from what causes forgetting to noticing the thought that caused it. A student sent to forgetting should start at 0:03:47 and be told he stays on it until 0:08:07. If kept separate, the only change is from why it happens to how to work with it."},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": ["metacognition"], "also": [], "stages_main": [3], "stages_also": [], "entry": [], "note": "He says 'introspective awareness'; the turn to it comes about eight seconds into the 0:08:07 line. Under a minute before the clip cuts off, so not marked as an entry."}
+]

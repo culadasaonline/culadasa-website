@@ -1,0 +1,73 @@
+[
+ {
+  "n": 1,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "insight"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 2,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "craving"
+  ],
+  "also": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [
+   "craving"
+  ]
+ },
+ {
+  "n": 3,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [],
+  "also": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "On ultimate truth as positive, not annihilation (the unborn, unconditioned); no topic fits closely."
+ },
+ {
+  "n": 4,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "craving"
+  ],
+  "also": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 5,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "On the wish for truth beyond happiness; no topic fits."
+ }
+]

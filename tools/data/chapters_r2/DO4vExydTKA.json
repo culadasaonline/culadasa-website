@@ -1,0 +1,21 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [7], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": ["insight"], "stages_main": [], "stages_also": [7], "entry": [], "note": "Same answer to Jason continuing; kept as a chapter because he turns from the concentration/insight terminology to jhāna specifically (jhāna as an insight practice, vitakka-vicāra as attention)."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [7], "stages_also": [8], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["jhana"], "stages_main": [7], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": [], "stages_main": [], "stages_also": [4], "entry": [], "note": "Question is on hypnagogia, mindfulness while falling asleep and lucid dreaming; he turns it into a dullness question (pain medication, telling alert from dull states)."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Synaesthesia: the breath merging with the luminous phenomenon in Pa Auk jhāna practice, compared with LSD. Jhāna only in passing."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Misconceptions in Buddhadharma: a self that is reborn, then (from about 0:44:44) karma as intention. Treated as one subject; no listed topic fits."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["metacognition"], "stages_main": [8], "stages_also": [7], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "none", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": [], "note": "After a pause he goes on with the same answer on the history of jhāna and why it was lost (pre-Buddhist jhāna, jhāna with sati, vipassanā jhānas); no change of subject."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Short; the second part of Marcel's question (the place of jhāna in TMI)."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [1], "entry": [], "note": "Posture (chair, floor, lotus); dullness and pain are touched on only briefly."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

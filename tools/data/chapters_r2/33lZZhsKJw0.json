@@ -1,0 +1,6 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": [], "stages_main": [2], "stages_also": [], "entry": [], "note": "Mostly about attitude: meditation as training the mind, not forcing it, and not judging yourself for forgetting and mind-wandering. It does not explain mind-wandering itself, so no entry."},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["distraction"], "also": ["mind-wandering"], "stages_main": [2], "stages_also": [3], "entry": ["distraction"], "note": "The line at 0:03:19 opens with the tail of the previous sentence; the turn to why the mind jumps to other things comes about eight seconds in."},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": [], "stages_main": [2], "stages_also": [], "entry": ["mind-wandering", "stage-2"]},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": ["metacognition"], "also": [], "stages_main": [3], "stages_also": [2], "entry": [], "note": "He calls it a 'higher level of consciousness' (knowing that you are observing the breath). Only about a minute before the clip cuts off, so not marked as an entry."}
+]

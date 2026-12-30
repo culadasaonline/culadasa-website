@@ -1,0 +1,13 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [6], "entry": ["jhana"]},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Same broad subject as chapter 1 (jhāna), but turns from the conditions for entering it to how widely the Buddha used the word; kept as its own chapter."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana", "attention-and-awareness"], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Practice from an advanced non-dual state; awakening is the closest topic, though the word is not used here."},
+{"n": 8, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [6], "stages_also": [5], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

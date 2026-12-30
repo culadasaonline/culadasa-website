@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Still the left/right-brain answer; the turn here is to McGilchrist's emperor-and-emissary metaphor, a sub-topic rather than a new subject."},
+{"n": 5, "start": "ok", "splits": [], "kind": "teaching", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "teaching", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": ["attention-and-awareness"]},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness", "attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": ["mindfulness"]},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "teaching", "main": ["attention-and-awareness"], "also": ["metacognition"], "stages_main": [], "stages_also": [3], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [6, 8], "entry": [], "note": "Last 40 seconds (from 0:48:30) are a roll call for the next questioner; too short to split."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": ["attention-and-awareness", "daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "teaching", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["purification"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": ["unification"], "stages_main": [], "stages_also": [], "entry": [], "note": "He speaks of 'energy' from unification throughout and only names it pīti in the following chapters."},
+{"n": 16, "start": "ok", "splits": [], "kind": "teaching", "main": ["piti", "purification"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "A two-minute generalisation of the advice in chapter 15; borderline between a new chapter and a continuation."},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 20, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []}
+]

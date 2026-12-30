@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [1], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Feeling (vedana) versus emotion; no topic on the list fits."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Second part of the same questioner's question: how emotions are experienced through attention (egocentric, identified) versus awareness."},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness", "attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": ["mindfulness"]},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["mind-wandering"], "stages_main": [2], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "The realms of existence as metaphor; no topic on the list fits. The new question begins a few seconds into the line, after the close of the previous answer."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Follow-up on rebirth: what is reborn is the illusion of self, moment by moment."},
+{"n": 10, "start": "ok", "splits": [], "kind": "digression", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Why the suttas cannot be taken literally: later additions and removals, the eighteen early schools."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Returns from the digression: the Buddha reframing the common ideas of his time (awakening in this life, annihilation or continuation)."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Karma reframed as intention; craving and self-clinging come in for a minute or two, not enough to tag."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Diligence versus striving, intention, and letting go of the self as agent; no topic on the list fits. The last twenty seconds are a check on whether to carry on, too short to split."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening", "insight"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification", "awakening"], "also": ["dark-night"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [], "entry": ["piti"]},
+{"n": 17, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [6], "stages_also": [5], "entry": [], "note": "Body scanning in the U Ba Khin / Goenka tradition compared with the body scan of Stages 5 and 6."},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Mostly a participant's own account of teaching the MBSR body scan; Culadasa only thanks them and comments briefly."},
+{"n": 20, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

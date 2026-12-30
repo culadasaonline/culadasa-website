@@ -1,0 +1,241 @@
+[
+ {
+  "n": 1,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "awakening"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 2,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Medical: likely sleep apnea, not a meditation effect; jhana only mentioned as a possible trigger."
+ },
+ {
+  "n": 3,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "pain"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Facial tension and pain caused by striving."
+ },
+ {
+  "n": 4,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "insight"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Chanting as an adjunct to meditation; no-self and interconnectedness."
+ },
+ {
+  "n": 5,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [
+   "equanimity",
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Surrender, acceptance and letting go; no exact topic in the list."
+ },
+ {
+  "n": 6,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "craving"
+  ],
+  "also": [
+   "pain",
+   "equanimity"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [
+   "craving"
+  ]
+ },
+ {
+  "n": 7,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Taking refuge as surrender to a greater power; no matching topic."
+ },
+ {
+  "n": 8,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [
+   5
+  ],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 9,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "insight",
+   "awakening"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 10,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "dark-night",
+   "purification"
+  ],
+  "also": [
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [
+   "dark-night"
+  ]
+ },
+ {
+  "n": 11,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "insight",
+   "awakening"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [
+   "insight"
+  ]
+ },
+ {
+  "n": 12,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "awakening"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Whether formal meditation still matters after stream entry."
+ },
+ {
+  "n": 13,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Ketogenic diet and fasting."
+ },
+ {
+  "n": 14,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [
+   "metacognition",
+   "insight"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Lost motivation to meditate after insights."
+ },
+ {
+  "n": 15,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "craving",
+   "piti"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 16,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "awakening"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "Light hypothetical: what if everyone were enlightened."
+ },
+ {
+  "n": 17,
+  "start": "ok",
+  "splits": [],
+  "kind": "housekeeping",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ }
+]

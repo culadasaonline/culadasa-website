@@ -1,0 +1,18 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Dependent origination, mutual causality and interconnectedness; no listed topic fits."},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Follow-up by the same questioner, turning to non-linear time and the 'eternal present'; no listed topic fits."},
+{"n": 3, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [1], "stages_also": [], "entry": [], "note": "Motivation to sit after depression; he suggests practising for the benefit of others. Tagged Stage 1 because the obstacle is establishing a practice."},
+{"n": 5, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": [], "note": "Lay path versus monastic path to awakening. The aside on badly behaved monastic teachers (0:47:50 to 0:49:19) illustrates the same point, so no split."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving"], "also": [], "stages_main": [], "stages_also": [], "entry": ["craving"], "note": "Taṇhā versus chanda; entry for craving is a judgement call, since it is framed as an answer to one question."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Renunciation and engagement with the world, from the Buddha's own life; daily-life is the nearest topic."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About a minute on Western individualism and capitalism; no listed topic fits."},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

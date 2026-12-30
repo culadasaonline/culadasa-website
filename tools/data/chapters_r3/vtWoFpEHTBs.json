@@ -1,0 +1,10 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "How to know whether something is true; general worldview first, insight named directly only from about 0:04:03."},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["equanimity", "mind-system"], "stages_main": [], "stages_also": [2], "entry": [], "note": "Mainly about meeting frustration and resistance in meditation (relax, look for the joy, observe; let it come, let it be, let it go), which has no topic of its own."},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight", "awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about walking meditation and its place beside sitting practice, which has no topic of its own."},
+{"n": 7, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Returns to the walking meditation question of chapter 6."}
+]

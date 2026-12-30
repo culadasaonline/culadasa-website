@@ -1,0 +1,21 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": [], "stages_main": [], "stages_also": [2], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "move", "start_at": "0:15:48", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "The lines before this are greeting or housekeeping; the question itself starts here. About finding retreats and teachers; no topic fits."},
+{"n": 5, "start": "move", "start_at": "0:21:27", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [5], "stages_also": [6], "entry": [], "note": "The lines before this are greeting or housekeeping; the question itself starts here."},
+{"n": 6, "start": "move", "start_at": "0:30:11", "splits": [], "kind": "question_and_answer", "main": ["purification", "awakening"], "also": ["metta", "pain"], "stages_main": [], "stages_also": [], "entry": [], "note": "The lines before this are greeting or housekeeping; the question itself starts here."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight", "purification"], "also": ["dark-night"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": ["unification"], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 9, "start": "move", "start_at": "0:51:34", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [5], "stages_also": [4], "entry": [], "note": "The lines before this are greeting or housekeeping; the question itself starts here. About changes in how the breath sensations are perceived; no topic fits closely."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Non-dual view of information; no topic fits."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Artificial intelligence, consciousness and subjectivity; no topic fits."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Panpsychism; no topic fits."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "What experiencing rigpa means; insight is the nearest topic."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metacognition", "mind-system"], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["distraction"], "stages_main": [5, 6], "stages_also": [], "entry": [], "note": "Unpleasant tingling in whole-body breathing; unsure whether pīti or pain should be tagged, he names neither."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana", "metta"], "also": [], "stages_main": [6], "stages_also": [], "entry": []},
+{"n": 19, "start": "move", "start_at": "1:37:49", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "The lines before this only introduce the question. Do-not-resuscitate orders and harmlessness; no topic fits."}
+]

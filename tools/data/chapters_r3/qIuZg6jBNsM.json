@@ -1,0 +1,17 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Causality and dependent arising (Hume); no listed topic fits closely."},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Impermanence as process, understood intellectually versus experientially."},
+{"n": 4, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["attention-and-awareness", "mindfulness"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 6, "start": "none", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Other participants add to the same subject, practising while driving."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["distraction"], "stages_main": [], "stages_also": [2, 5], "entry": ["attention-and-awareness"]},
+{"n": 8, "start": "ok", "splits": [], "kind": "teaching", "main": ["daily-life"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [1, 2], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["mind-wandering", "distraction"], "stages_main": [], "stages_also": [2], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metacognition"], "also": [], "stages_main": [8], "stages_also": [], "entry": [], "note": "The still point and the witness."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Non-dual practice, relative and ultimate, Dongshan's Five Ranks; awakening is the nearest topic."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metacognition"], "also": [], "stages_main": [8], "stages_also": [], "entry": [], "note": "Other ways of approaching the still point."},
+{"n": 14, "start": "none", "splits": [], "kind": "question_and_answer", "main": ["metacognition"], "also": [], "stages_main": [8], "stages_also": [], "entry": [], "note": "Tom continues on the still point with the turning-wheel image."},
+{"n": 15, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

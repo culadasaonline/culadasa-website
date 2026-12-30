@@ -1,0 +1,251 @@
+[
+ {
+  "n": 1,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "piti",
+   "jhana"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 2,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 3,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "piti"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "About energy systems, chakras and the mind-body interface; tagged piti for its energy currents."
+ },
+ {
+  "n": 4,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 5,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 6,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 7,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 8,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 9,
+  "start": "ok",
+  "splits": [],
+  "kind": "housekeeping",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 10,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 11,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [
+   "purification"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 12,
+  "start": "ok",
+  "splits": [
+   {
+    "at": "0:52:25",
+    "why": "turns from the Goenka body-scanning question to the non-duality of mind and body"
+   }
+  ],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "The split is a judgement call: he uses mind-body non-duality to explain body scanning, but stays on it for over six minutes."
+ },
+ {
+  "n": 13,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "insight"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [
+   "insight"
+  ]
+ },
+ {
+  "n": 14,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 15,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [
+   "awakening"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 16,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [
+   "mindfulness"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 17,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [
+   "pain"
+  ],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [],
+  "note": "About over-efforting and muscle tension; no listed topic covers effort."
+ },
+ {
+  "n": 18,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ },
+ {
+  "n": 19,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "daily-life"
+  ],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": [
+   "daily-life"
+  ]
+ },
+ {
+  "n": 20,
+  "start": "ok",
+  "splits": [],
+  "kind": "housekeeping",
+  "main": [],
+  "also": [],
+  "stages_main": [],
+  "stages_also": [],
+  "entry": []
+ }
+]

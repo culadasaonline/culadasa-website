@@ -1,0 +1,16 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["jhana"], "stages_main": [], "stages_also": [], "entry": [], "note": "The subject is hypnagogia, which is not in the topic list."},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": ["dullness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Hypnagogia as a way into jhana; mostly the student speaking."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 5, "start": "move", "start_at": "0:20:06", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": [], "note": "The subject is lucid dreaming; the first 40 seconds sum up the previous chapter."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana", "insight"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "move", "start_at": "0:36:52", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["mindfulness"], "stages_main": [], "stages_also": [8], "entry": [], "note": "Mainly momentary attention (khanika samadhi) and noting practice."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly Mahamudra and Dzogchen compared with Shinzen Young's noting."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "move", "start_at": "1:17:04", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "His books in progress and personal circumstances."},
+{"n": 14, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

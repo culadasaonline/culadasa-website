@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti", "jhana"], "also": [], "stages_main": [], "stages_also": [7], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Short clarification of the previous day's technique for releasing emotional grasping; the questioner's turn begins in the last words of the 0:07:02 line."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["piti"], "stages_main": [], "stages_also": [], "entry": [], "note": "About chakras and energy systems as the meeting point of body and mind; tagged piti only for the energy currents. The last 35 seconds (from 0:11:35) are a roll call, too short to split."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["purification"], "stages_main": [], "stages_also": [], "entry": [], "note": "Psychedelics throughout; from about 0:48:06 to 0:50:34 he ties them to psychological purification (naming Stage 4) and calls purification essential to every path, hence the 'also' tag, which is borderline."},
+{"n": 12, "start": "ok", "splits": [{"at": "0:52:25", "why": "leaves the Goenka method for a long exposition of the non-duality of mind and matter (body as mental construct, mind as embodied)"}, {"at": "0:58:46", "why": "returns to the question: why emotions, conditioning and embodiment are missing from the suttas"}], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "The mind-and-matter passage (about six minutes) is offered as part of the answer, so the splits are a judgment call."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"], "note": "The question is about body scanning, but he answers by explaining in general what vipassana is and which insights it brings, so I marked it as an entry; the follow-up question begins about 10 seconds into the 1:00:17 line."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["pain"], "stages_main": [], "stages_also": [], "entry": [], "note": "About over-efforting showing up as painful muscle tension and how to let go; no listed topic fits well, 'pain' is the nearest. A second speaker adds posture advice from about 1:24:27; the last 40 seconds (from 1:26:40) are housekeeping, too short to split."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 20, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

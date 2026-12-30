@@ -1,0 +1,18 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [10], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Whether there is only consciousness, only mind, or non-dual mind and matter; no topic in the list fits."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": ["attention-and-awareness"], "stages_main": [9], "stages_also": [8], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [8], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": [], "stages_main": [], "stages_also": [], "entry": ["mind-system"], "note": "Why meditators move back and forth between stages, explained by which sub-minds have been trained."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight", "mind-system"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["mind-system"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-system"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Mostly systems theory in general; the mind as a self-organizing system is the part that fits the topic."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Lucid dreaming and dream yoga as a parallel to awakening."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Trauma and coping mechanisms, largely his own life story; 'pain' is meant as emotional pain."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": ["pain"], "stages_main": [], "stages_also": [], "entry": [], "note": "Purification, then therapy, conflict avoidance and personal boundaries, from his own experience."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight", "attention-and-awareness"], "stages_main": [8], "stages_also": [7], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

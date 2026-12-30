@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Spoken by a participant: retreat practice at home among daily chores."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Spoken by a participant."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "A participant's reflection on losing a base practice; ends in a short lull."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana", "mind-system"], "also": ["unification"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction", "craving"], "also": [], "stages_main": [], "stages_also": [4], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["distraction"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "teaching", "main": ["distraction"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Advice from a participant, not Culadasa: sitting through an obsessive desire, aversion or pain."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "none", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "A participant continues the subject of how much effort to make."},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Answered by a participant, not Culadasa."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Right effort as joyful effort; no topic on the list fits."},
+{"n": 20, "start": "ok", "splits": [], "kind": "teaching", "main": ["pain"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Spoken by a participant; closing words in the last few seconds."}
+]

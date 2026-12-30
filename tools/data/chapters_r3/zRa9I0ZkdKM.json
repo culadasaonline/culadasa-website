@@ -1,0 +1,20 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["metacognition"], "stages_main": [], "stages_also": [5], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [5, 6], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "digression", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": ["unification", "mind-system"], "stages_main": [4], "stages_also": [7], "entry": ["purification"]},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": [], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [{"at": "0:34:44", "why": "new question: chemical assistance in general (medication for anxiety, depression)"}], "kind": "question_and_answer", "main": ["dullness"], "also": [], "stages_main": [], "stages_also": [4], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "On the Bardo Thodol as metaphor; no listed topic fits."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Guided meditation compared with hypnosis; no listed topic fits."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Mostly a participant on Ericksonian hypnosis, then surrender and acceptance in meditation."},
+{"n": 12, "start": "ok", "splits": [], "kind": "digression", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "A participant's comment on hypnosis, non-dual states and healing; Culadasa barely speaks."},
+{"n": 13, "start": "ok", "splits": [], "kind": "digression", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness", "metacognition"], "also": ["mindfulness"], "stages_main": [], "stages_also": [8], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "On emptiness and the non-duality of being and non-being; insight is the nearest topic."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

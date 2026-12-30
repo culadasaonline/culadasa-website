@@ -1,0 +1,16 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly the upasaka ordination and vows; daily-life tagged because he defines them as making work and family life the practice."},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "teaching", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Biographical: the university/military research programme that lost its funding."},
+{"n": 8, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Biographical: designing the massage therapy college curriculum."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Asked which TMI stage he was in; he answers on learning practice by going back and forth between texts and experience, so no stage tag."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Biographical: teaching neuroscience."},
+{"n": 13, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Biographical: research foundation and the massage therapy profession."},
+{"n": 14, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

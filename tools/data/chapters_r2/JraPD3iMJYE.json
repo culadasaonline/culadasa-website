@@ -1,0 +1,11 @@
+[
+  {"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [],
+   "stages_main": [], "stages_also": [], "entry": [],
+   "note": "Clip opens mid-discussion: a student's remark on not-self and rebirth, then his reply that notions of reincarnation are provisional crutches. No listed topic fits well."},
+  {"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [],
+   "stages_main": [], "stages_also": [], "entry": [],
+   "note": "Reads the sutta on where the four elements cease and explains that material reality is mind-created."},
+  {"n": 3, "start": "none", "splits": [], "kind": "teaching", "main": [], "also": ["insight"],
+   "stages_main": [], "stages_also": [], "entry": [],
+   "note": "Borderline: the marker falls mid-quotation and he goes straight on explaining the sutta's answer (the consciousness that makes no showing), so I read it as the same subject as chapter 2. If a boundary is kept, it is where he turns from the verse to consciousness as the only reality, within this same line."}
+]

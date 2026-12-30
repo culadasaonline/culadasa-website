@@ -1,0 +1,18 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about happiness being in the journey and the present moment, not in reaching goals; no listed topic fits exactly."},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "teaching", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about how long to sit each day and keeping up momentum; no listed topic fits exactly."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "teaching", "main": ["awakening"], "also": [], "stages_main": [10], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

@@ -1,0 +1,7 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": [], "note": "Early benefits of meditation: calmer, less reactive."},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": ["mindfulness"]},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": ["mindfulness"], "stages_main": [], "stages_also": [4], "entry": ["purification"]},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["purification"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly how meditation and psychotherapy relate; no listed topic covers that."},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving", "insight"], "stages_main": [], "stages_also": [], "entry": ["awakening"]}
+]

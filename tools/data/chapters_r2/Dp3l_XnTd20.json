@@ -1,0 +1,23 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [1], "stages_also": [], "entry": [], "note": "Motivation to sit after a depression; advice is to meditate for others' benefit and set a short daily goal."},
+{"n": 2, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "none", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Starts mid-sentence with 'let me put this another way': the same answer to the same question (no going too deep, agency without an agent), restated; I would join it to chapter 6."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Question on dry insight versus samatha-vipassana; the chapter is a history of Buddhist modernism and the reinvention of meditation, which is on none of the listed topics."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "What vipassana means and why the Mahasi method was a gift; a borderline boundary, since it continues the history from chapter 10."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["jhana", "mindfulness", "attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": [], "note": "What samatha and vipassana consist of: stable attention, sati as introspective awareness, and investigation; no listed topic is clearly the main one."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Reading recommendations on the history, then a short clarifying question about dates from 1:02:08; I left it unsplit as a correction of a detail."},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 20, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification", "piti"], "also": [], "stages_main": [4], "stages_also": [], "entry": ["purification"]},
+{"n": 21, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

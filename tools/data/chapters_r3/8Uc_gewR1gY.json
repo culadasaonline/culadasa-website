@@ -1,0 +1,23 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight", "awakening"], "also": ["daily-life"], "stages_main": [], "stages_also": [8, 9, 10], "entry": ["insight"]},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening", "mind-system"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "About mental fabrication and whether it can be trusted; no listed topic fits closely."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["unification"], "also": ["mind-system"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": ["attention-and-awareness"], "stages_main": [5], "stages_also": [4], "entry": [], "note": "He calls it sustained dullness; the stage is not named, and it could be Stage 4 or 5."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About vedana (feeling tone), the second foundation of mindfulness."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving", "awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": [], "note": "About whether vedana is felt in the body or the mind."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["mind-wandering", "forgetting"], "stages_main": [3], "stages_also": [4], "entry": ["distraction"]},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["forgetting", "mind-wandering"], "also": ["distraction"], "stages_main": [2, 3], "stages_also": [], "entry": ["forgetting", "stage-3"]},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["mind-wandering", "forgetting"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Advice on reading ahead in the book."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["purification"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metta"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About empathy, sympathy and compassion; tagged as a brahmavihara, not loving-kindness practice itself."},
+{"n": 20, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["metta"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 21, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

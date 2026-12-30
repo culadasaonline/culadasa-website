@@ -1,0 +1,41 @@
+[
+ {
+  "n": 1,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "also": [
+   "metacognition",
+   "mind-wandering"
+  ],
+  "stages_main": [],
+  "stages_also": [
+   2
+  ],
+  "entry": [],
+  "note": "Opens with introspective awareness for about 40 seconds, then mostly directing attention and bringing it back."
+ },
+ {
+  "n": 2,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "attention-and-awareness"
+  ],
+  "also": [
+   "distraction"
+  ],
+  "stages_main": [
+   3
+  ],
+  "stages_also": [
+   2
+  ],
+  "entry": [],
+  "note": "About sustaining attention by following the breath."
+ }
+]

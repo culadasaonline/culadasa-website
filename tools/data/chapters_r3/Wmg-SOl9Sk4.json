@@ -1,0 +1,17 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": [], "note": "Subject is nirvana (nibbana) and its kinds, including cessation; awakening is the nearest listed topic."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification", "awakening"], "also": [], "stages_main": [], "stages_also": [4, 7], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": ["jhana"], "stages_main": [5], "stages_also": [4], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about using technology to speed awakening and an awakened society."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Drawing energy through the body, kundalini and chi; linked to piti explicitly only in the next chapter."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Follow-up question on the same energies, now asked about as piti."}
+]

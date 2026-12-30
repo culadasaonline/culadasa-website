@@ -1,0 +1,17 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": [], "stages_main": [4], "stages_also": [], "entry": [], "note": "Personal question (why no purification has come up at Stage 4), though he does say briefly what purification is and how to treat it; entry for purification is borderline."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Eye movements following attention during meditation; no listed topic fits."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Comparison of TMI and Buddhism with Advaita Vedanta and self-inquiry; no listed topic fits."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["jhana", "mind-system"], "stages_main": [], "stages_also": [], "entry": [], "note": "Question is about using jhāna for scientific problem solving; the answer is mostly about analytical meditation and unconscious parallel processing."},
+{"n": 7, "start": "none", "splits": [], "kind": "question_and_answer", "main": [], "also": ["jhana"], "stages_main": [], "stages_also": [], "entry": [], "note": "The original questioner clarifies their point and he carries on with the same subject (jhāna and focused attention for problem solving, Hawking example); a continuation of chapter 6 rather than a new subject."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": [], "note": "Whether meditation and awakening weaken memory; no listed topic is the main subject."},
+{"n": 10, "start": "ok", "splits": [], "kind": "digression", "main": [], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": [], "note": "Aside on whether awakening is linked to health problems."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life", "mindfulness"], "also": ["metacognition"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [3], "entry": [], "note": "Breath becoming stilted when examining its sensations closely; stage is not stated, Stage 3 (following the breath) is my best guess. Dullness is touched on for under a minute."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [5], "stages_also": [6], "entry": [], "note": "Comparison of Goenka body scanning with the Stage 5 body scan."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving", "daily-life"], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": ["craving"]},
+{"n": 15, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

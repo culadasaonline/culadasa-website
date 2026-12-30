@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["dark-night"], "stages_main": [], "stages_also": [], "entry": [], "note": "The dark night here is St John of the Cross's original meaning, which he contrasts with how the term is used now."},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "The danger of falling into solipsism or nihilism on any spiritual path; no topic fits closely."},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Samsara, nirvana and dualism in Theravada and Mahayana; no topic fits."},
+{"n": 6, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "The state of not knowing, and analysis in meditation."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["equanimity"], "also": ["dullness"], "stages_main": [], "stages_also": [9], "entry": []},
+{"n": 9, "start": "none", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": ["equanimity", "insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Another participant (Elizabeth) answers the same question as chapter 8: is this state dullness or finer perception?"},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness", "mind-wandering"], "also": ["attention-and-awareness", "distraction"], "stages_main": [3, 4], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["mind-system"], "stages_main": [], "stages_also": [], "entry": [], "note": "About moving between stages and completing a stage in general, not any one stage."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Cannabis, THC and CBD; dullness is mentioned as a side effect."},
+{"n": 13, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "A request to talk about stages 7 to 10, put off to a later session."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [6], "stages_also": [7], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [3, 6], "entry": [], "note": "The mental counterpart of the breath, and using following and connecting."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [6], "entry": [], "note": "Mostly another participant (Elizabeth) speaking."},
+{"n": 17, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["insight"], "stages_main": [5], "stages_also": [], "entry": [], "note": "The elements as a guide to body scanning."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [6], "entry": [], "note": "The mental counterpart of the breath."},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Participants on controlling the breath and the idea of the breath versus its sensations."},
+{"n": 20, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

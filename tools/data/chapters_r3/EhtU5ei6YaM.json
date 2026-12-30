@@ -1,0 +1,16 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening", "craving"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["metacognition"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening", "metacognition"], "stages_main": [], "stages_also": [6], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["dullness"], "stages_main": [5], "stages_also": [], "entry": [], "note": "Mainly about setting and holding intentions in Stage 5; no topic for intention in the list."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["piti"], "stages_main": [], "stages_also": [8, 9], "entry": [], "note": "Matches the 16 parts of the Anapanasati Sutta to the ten stages; no topic fits as the main one."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [1], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": ["attention-and-awareness", "metacognition"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": ["purification"], "stages_main": [], "stages_also": [8], "entry": [], "note": "About kriyas, involuntary movements and energy currents; he does not name piti."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["purification"], "stages_main": [], "stages_also": [], "entry": [], "note": "Whether a retreat suits someone with social anxiety; he suggests therapy alongside gentle practice."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["piti"], "stages_main": [], "stages_also": [], "entry": [], "note": "Yoga, qigong and other body-energy practices alongside the ten stages."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About intention and holding intentions; no topic for it in the list."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

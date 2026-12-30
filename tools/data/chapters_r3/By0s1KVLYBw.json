@@ -1,0 +1,20 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [7], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [7], "stages_also": [8], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "About the sense of self as a mental construct and causality; no topic on the list fits exactly."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "move", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "start_at": "0:25:53", "note": "Captions have a gap from about 0:25:10 to 0:25:53; the question on self, attention and awareness is not captured and the answer starts mid-sentence."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction", "dullness"], "also": [], "stages_main": [4, 5], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening", "metacognition"], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 12, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Fire kasina practice; no topic on the list fits."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life", "craving"], "also": [], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["jhana"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Sitting with a difficult emotion so that it passes, answered in terms of states of the mind-system."}
+]

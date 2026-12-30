@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [8], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness", "daily-life"], "also": [], "stages_main": [], "stages_also": [4], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": [], "stages_main": [], "stages_also": [], "entry": ["pain"]},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "How to hold the two preceding questions (states, suffering) without analysing them; no listed topic fits."},
+{"n": 8, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About verbal/symbolic thought and its uses; no listed topic fits."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [7], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "First ~20 seconds are an invitation to comment; the question itself begins at 1:08:29."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": [], "note": "About depression, tagged as emotional pain."},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["pain"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "About recurring depression, tagged as emotional pain."},
+{"n": 20, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

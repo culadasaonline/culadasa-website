@@ -1,0 +1,15 @@
+[
+  {"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [],
+   "stages_main": [], "stages_also": [], "entry": [],
+   "note": "Interview question on the first benefits of starting to meditate (calmer, less reactive, family notices; MBSR research). No listed topic fits as the main subject."},
+  {"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": ["daily-life"],
+   "stages_main": [], "stages_also": [], "entry": ["mindfulness"]},
+  {"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": [],
+   "stages_main": [], "stages_also": [], "entry": ["purification"],
+   "note": "Same answer as chapter 2, no new question; the turn to conditioning and trauma coming up in meditation falls in the 0:04:02 line. Just under a minute long, so joining it to chapter 2 would also be defensible."},
+  {"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": [],
+   "stages_main": [], "stages_also": [], "entry": [],
+   "note": "Subject is meditation compared with psychotherapy; purification is the nearest listed topic."},
+  {"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving", "insight"],
+   "stages_main": [], "stages_also": [], "entry": ["awakening"]}
+]

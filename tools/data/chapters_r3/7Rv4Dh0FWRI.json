@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "start": "ok",
+  "splits": [],
+  "kind": "teaching",
+  "main": [
+   "mind-wandering",
+   "forgetting"
+  ],
+  "also": [],
+  "stages_main": [
+   2,
+   3
+  ],
+  "stages_also": [],
+  "entry": [
+   "mind-wandering",
+   "forgetting"
+  ]
+ },
+ {
+  "n": 2,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [],
+  "also": [
+   "mind-wandering",
+   "forgetting"
+  ],
+  "stages_main": [],
+  "stages_also": [
+   2
+  ],
+  "entry": [],
+  "note": "Mainly about attitude: not judging yourself for distraction, training rather than forcing the mind, relaxed happiness."
+ },
+ {
+  "n": 3,
+  "start": "ok",
+  "splits": [],
+  "kind": "question_and_answer",
+  "main": [
+   "mind-wandering",
+   "distraction"
+  ],
+  "also": [
+   "forgetting"
+  ],
+  "stages_main": [
+   2
+  ],
+  "stages_also": [
+   3
+  ],
+  "entry": [
+   "mind-wandering",
+   "distraction"
+  ]
+ }
+]

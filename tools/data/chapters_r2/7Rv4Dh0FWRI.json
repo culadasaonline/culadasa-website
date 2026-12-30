@@ -1,0 +1,10 @@
+[
+ {"n": 1, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering", "forgetting"], "also": [],
+  "stages_main": [2, 3], "stages_also": [], "entry": ["mind-wandering"]},
+ {"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["mind-wandering"],
+  "stages_main": [], "stages_also": [2], "entry": [],
+  "note": "Subject is attitude: do not judge the sitting by distraction; meditation is training the mind, not forcing it. No listed topic fits as main."},
+ {"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["distraction"], "also": ["forgetting"],
+  "stages_main": [], "stages_also": [2, 3], "entry": ["distraction"],
+  "note": "The line at 0:04:59 opens with the tail of the previous point ('this is my time'); the turn to why the mind looks for something more interesting follows in the same line."}
+]

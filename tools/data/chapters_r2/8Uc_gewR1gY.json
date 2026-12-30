@@ -1,0 +1,23 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight", "awakening"], "also": ["daily-life"], "stages_main": [], "stages_also": [8, 9, 10], "entry": ["insight"]},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "About mental fabrications and whether they can be trusted; no listed topic fits exactly, insight is the nearest."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-system"], "also": ["unification"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": ["attention-and-awareness"], "stages_main": [5], "stages_also": [4], "entry": [], "note": "Question is about posture versus a pleasant flow; he diagnoses it as sustained (stable subtle) dullness."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mindfulness of vedanā (feeling tone), the second satipaṭṭhāna; vedanā is not a listed topic."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening", "craving"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Same answer as chapter 9, but he turns here (about 0:43:27) to how vedanā practice brings the move from first to second path."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction", "mind-wandering"], "also": ["forgetting"], "stages_main": [3], "stages_also": [2, 4], "entry": ["distraction"]},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["forgetting", "mind-wandering"], "also": ["distraction"], "stages_main": [2, 3], "stages_also": [], "entry": ["forgetting", "stage-3"]},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["mind-wandering", "forgetting"], "stages_main": [], "stages_also": [6], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["purification"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metta"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Empathy, sympathy and compassion; tagged metta as the brahmavihāra topic, though loving-kindness practice itself is not discussed."},
+{"n": 20, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["metta"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 21, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

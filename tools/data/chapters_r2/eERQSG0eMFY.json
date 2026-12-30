@@ -1,0 +1,15 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": [], "stages_main": [4, 5], "stages_also": [6], "entry": ["distraction"], "note": "Opens on the tail of an earlier exchange; the answer is broken up by his connection freezing."},
+{"n": 2, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": [], "stages_main": [6], "stages_also": [5], "entry": [], "note": "Resumes the answer of chapter 1 after the connection break; his words begin about 0:22:00."},
+{"n": 4, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [5], "stages_also": [6], "entry": [], "note": "Body scan: sensations unclear, start with a smaller area. No listed topic fits."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [3], "stages_also": [], "entry": [], "note": "Breath sensations at the nose as one location and finding the pause after the out-breath: following-the-breath technique (Stage 3), asked by someone practising around Stages 5-6. No listed topic fits."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [8], "stages_also": [9], "entry": [], "note": "His own experience of pacification of the senses: body outline, effervescence, inner light, inner sound, smell and taste."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti", "equanimity"], "also": [], "stages_main": [9], "stages_also": [8], "entry": [], "note": "Mostly the questioner describing joy thinning into peace and equanimity, with Culadasa agreeing."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["dullness"], "stages_main": [5], "stages_also": [4], "entry": [], "note": "Mainly about exhaustion from striving and efforting, which has no listed topic; the question itself is read from about 0:52:47."},
+{"n": 10, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti"], "also": [], "stages_main": [], "stages_also": [5, 6, 7], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [5], "stages_also": [6], "entry": [], "note": "Second half of the same answer: effort versus holding an intention, and the sense of an agent in control as an illusion."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Posture and slouching; no listed topic fits. The last 25 seconds are the goodbye, too short to split."}
+]

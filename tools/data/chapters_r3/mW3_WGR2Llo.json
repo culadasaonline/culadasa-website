@@ -1,0 +1,18 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Dependent origination and interconnectedness; no topic on the list fits."},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Non-linear time and the eternal present; no topic on the list fits."},
+{"n": 3, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [1], "stages_also": [], "entry": [], "note": "Motivation to sit after depression."},
+{"n": 5, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life", "awakening"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["awakening", "craving"], "stages_main": [], "stages_also": [], "entry": [], "note": "Same long question as chapter 8, but he turns from lay versus monastic life to career and romantic relationships."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving"], "also": ["awakening"], "stages_main": [], "stages_also": [], "entry": ["craving"]},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Renunciation versus engagement with the world."},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Western values, individualism and capitalism."},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

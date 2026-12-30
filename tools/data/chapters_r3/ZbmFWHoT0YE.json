@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"], "note": "Direct knowledge versus intellectual knowledge; he equates it with wisdom or insight."},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Wisdom is never complete, not even the Buddha's."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Whether scientific knowledge is needed for awakening."},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Returns to the idea of perfect, final wisdom; near the subject of chapter 2."},
+{"n": 5, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Another teacher speaks here, on science and contemplation as complements."},
+{"n": 6, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving"], "also": ["daily-life", "mindfulness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": [], "note": "The precepts as a practice of self-examination; no topic on the list fits exactly."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Right view and seeing people as causes and conditions."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": [], "note": "What the five precepts are; no topic on the list fits exactly."},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": ["craving"], "stages_main": [4], "stages_also": [], "entry": [], "note": "Mind automatically withdrawing from sensations because of past experience; unsure whether purification is main or also."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["purification", "equanimity", "craving"], "stages_main": [4], "stages_also": [], "entry": [], "note": "Being curious about, and equanimous with, aversion."},
+{"n": 13, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Death meditation; no topic on the list fits."},
+{"n": 15, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "How death meditation prepared him for his own diagnoses."},
+{"n": 16, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Garbled term, probably sambhogakaya; deity visualization and why he left it aside."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness", "mindfulness"], "also": ["metacognition"], "stages_main": [], "stages_also": [], "entry": [], "note": "Sati and samadhi as two independent dimensions."},
+{"n": 19, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mind-wandering"], "also": ["attention-and-awareness"], "stages_main": [8], "stages_also": [], "entry": [], "note": "Deliberate mind-wandering with awareness, a Stage 8 practice."},
+{"n": 20, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

@@ -1,0 +1,6 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "teaching", "main": ["mind-wandering"], "also": ["forgetting"], "stages_main": [2], "stages_also": [3], "entry": ["mind-wandering", "stage-2"]},
+{"n": 2, "start": "ok", "splits": [], "kind": "teaching", "main": ["forgetting"], "also": ["distraction"], "stages_main": [3], "stages_also": [], "entry": ["forgetting"]},
+{"n": 3, "start": "ok", "splits": [], "kind": "teaching", "main": ["forgetting"], "also": ["distraction"], "stages_main": [3], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "teaching", "main": ["metacognition"], "also": ["forgetting"], "stages_main": [3], "stages_also": [], "entry": ["metacognition"]}
+]

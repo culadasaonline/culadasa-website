@@ -1,0 +1,20 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Book recommendations to supplement TMI: systems thinking (Joanna Macy, Huayan / Indra's net, Capra). The mind as a system is mentioned only as background, so mind-system is not tagged."},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Sources for the developmental stage model (Asanga's nine stages) and a defence of its linearity; no single TMI stage is discussed."},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Same question as chapter 6; he turns to consciousness, subjectivity as short-term memory and the narrative self. The boundary is a shift of angle rather than a new question."},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Last 20 seconds (from 0:50:53) are housekeeping about an absent questioner; too short to split."},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["forgetting", "metacognition"], "stages_main": [3], "stages_also": [4], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["forgetting"], "also": ["distraction", "metacognition"], "stages_main": [3, 4], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Practising with a chronic medical condition (brain fog) and slow progress; his answer is about attitude and motivation, not about dullness or pain as such. The new question begins about 13 seconds into the first line."},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": [], "note": "Almost all spoken by participants, not Culadasa: one on working with fog and dullness through simple skills, then another (from 1:08:44) on practising with chronic pain; same question as chapter 11, so not split."},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [7], "stages_also": [], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

@@ -1,0 +1,22 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "teaching", "main": [], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": ["attention-and-awareness"]},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness", "mindfulness"], "also": [], "stages_main": [], "stages_also": [], "entry": ["mindfulness"]},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["mindfulness"], "also": ["attention-and-awareness"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness", "metacognition"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["purification"], "also": ["mindfulness", "attention-and-awareness", "daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["mindfulness", "purification"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 15, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["piti", "purification"], "stages_main": [], "stages_also": [], "entry": [], "note": "Managing surges of energy and the fatigue after them; he does not name piti until chapter 16."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti", "purification"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Practice as recursive rather than linear; no listed topic fits."},
+{"n": 18, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 19, "start": "ok", "splits": [], "kind": "teaching", "main": ["insight"], "also": [], "stages_main": [], "stages_also": [], "entry": ["insight"]},
+{"n": 20, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["purification", "awakening"], "stages_main": [], "stages_also": [], "entry": [], "note": "Pre-verbal emotional conditioning that insight and awakening do not automatically clear."}
+]

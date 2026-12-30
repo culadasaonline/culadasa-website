@@ -1,0 +1,16 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["distraction"], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["craving", "awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": ["craving"]},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Psychic powers (siddhis); no topic on the list fits."},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Whether siddhis have a practical use; no topic on the list fits."},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Still on siddhis, but a new participant's comment opens it (knowledge that comes as grace), so the start is kept."},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["unification"], "also": ["mind-system"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "His website, and the removal and saving of his recordings."},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["jhana"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "teaching", "main": ["jhana"], "also": ["daily-life", "mindfulness"], "stages_main": [10], "stages_also": [9], "entry": []},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["daily-life", "awakening"], "stages_main": [], "stages_also": [], "entry": [], "note": "Loss of autobiographical memory as attachment to self falls away; no topic on the list fits as the main one."},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Cleaning up, growing up and waking up: psychological development; no topic on the list fits."}
+]

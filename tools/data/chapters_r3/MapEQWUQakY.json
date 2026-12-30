@@ -1,0 +1,20 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["craving"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about guilt versus remorse and compassion; no listed topic matches."},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening", "craving"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 5, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": ["dullness"], "stages_main": [1], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness", "attention-and-awareness"], "also": [], "stages_main": [5], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": [], "stages_main": [6], "stages_also": [4], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["attention-and-awareness"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 11, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["metacognition"], "also": ["attention-and-awareness"], "stages_main": [6], "stages_also": [], "entry": ["metacognition"]},
+{"n": 12, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["metacognition"], "stages_main": [6], "stages_also": [4], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": [], "note": "Mainly about using the inner sound (nada) as meditation object; no listed topic matches."},
+{"n": 15, "start": "none", "splits": [], "kind": "question_and_answer", "main": [], "also": ["insight"], "stages_main": [5], "stages_also": [6], "entry": [], "note": "Still answering how to use the sound as object through the stages; the stage five body scan is a two-minute parallel before he returns to the sound, so it could arguably stand alone."},
+{"n": 16, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["distraction"], "also": ["metacognition"], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 17, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [5, 6], "stages_also": [4], "entry": []},
+{"n": 18, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]

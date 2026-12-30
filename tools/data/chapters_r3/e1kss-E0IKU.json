@@ -1,0 +1,19 @@
+[
+{"n": 1, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["piti", "purification"], "also": [], "stages_main": [], "stages_also": [4], "entry": []},
+{"n": 2, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life", "craving"], "also": ["mindfulness"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 3, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["dullness", "distraction"], "also": [], "stages_main": [4], "stages_also": [], "entry": []},
+{"n": 4, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": ["dark-night"], "stages_main": [], "stages_also": [6], "entry": []},
+{"n": 5, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["insight"], "also": [], "stages_main": [6], "stages_also": [], "entry": []},
+{"n": 6, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 7, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["daily-life"], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 8, "start": "ok", "splits": [{"at": "0:42:20", "why": "turns from loss of motivation after a transition back to how Jeffrey Martin's locations differ from path attainments"}], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 9, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 10, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["daily-life"], "also": ["mindfulness", "craving"], "stages_main": [], "stages_also": [], "entry": ["daily-life"]},
+{"n": 11, "start": "move", "start_at": "0:53:46", "splits": [], "kind": "question_and_answer", "main": ["dullness"], "also": [], "stages_main": [5], "stages_also": [], "entry": [], "note": "The marked start is the hunt for the question in the chat; the question is read out from 0:53:46."},
+{"n": 12, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []},
+{"n": 13, "start": "ok", "splits": [], "kind": "question_and_answer", "main": ["awakening"], "also": ["insight"], "stages_main": [], "stages_also": [], "entry": ["awakening"]},
+{"n": 14, "start": "ok", "splits": [], "kind": "question_and_answer", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": [], "note": "Mind and brain, neural correlates of insight; no listed topic fits."},
+{"n": 15, "start": "move", "start_at": "1:07:35", "splits": [], "kind": "question_and_answer", "main": ["pain", "daily-life"], "also": [], "stages_main": [], "stages_also": [4], "entry": ["pain"], "note": "The marked start is about 35 seconds of looking for questions; the question is read out from 1:07:35."},
+{"n": 16, "start": "move", "start_at": "1:14:24", "splits": [], "kind": "question_and_answer", "main": [], "also": ["dullness"], "stages_main": [5], "stages_also": [4, 7], "entry": [], "note": "Only just over fifteen seconds of waiting before the question is read out. Unusual sensations at the nose, with advice to stay on the tasks of stages 4 and 5."},
+{"n": 17, "start": "ok", "splits": [], "kind": "housekeeping", "main": [], "also": [], "stages_main": [], "stages_also": [], "entry": []}
+]
