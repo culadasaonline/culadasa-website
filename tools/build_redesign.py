@@ -248,6 +248,12 @@ def chapter_words(c):
     return ' '.join(sorted(w for w in re.findall(r"[^\W_]+(?:['’\-][^\W_]+)*", text.lower()) if w not in SEARCH_STOP))
 
 
+def question_words(q):
+    """One of the searches a part of a video is the right answer to (tools/data/chapters_questions.json), as its words in
+    alphabetical order with the common ones left out."""
+    return ' '.join(sorted(w for w in re.findall(r"[^\W_]+(?:['’\-][^\W_]+)*", q.lower()) if w.replace("'", '').replace('’', '') not in SEARCH_STOP))
+
+
 def video_tile(v, r, sub='', start=None):
     st = first_play(v['id']) if start is None else start
     return f'''<article class="video-card">
@@ -1705,8 +1711,10 @@ def build():
             for v_ in trj['videos']:
                 # start, end, play point; then, for the search by subject (D, 30 Dec 2026; docs/SEARCH_RANKING.md), where
                 # the play point is in the text, and the words of the part's label, summary and subjects
-                v_['ch'] = [[c_['s'], c_['e'], c_.get('p', c_['s']), c_.get('pos', -1), chapter_words(c_)]
-                            for c_ in ch_.get(v_['id'], []) if c_['kind'] != 'housekeeping']
+                qs_ = json.loads((ROOT / 'tools/data/chapters_questions.json').read_text()).get(v_['id'], {})
+                v_['ch'] = [[c_['s'], c_['e'], c_.get('p', c_['s']), c_.get('pos', -1), chapter_words(c_),
+                             '|'.join(x_ for x_ in (question_words(q_) for q_ in qs_.get(str(n_), [])) if x_)]
+                            for n_, c_ in enumerate(ch_.get(v_['id'], []), 1) if c_['kind'] != 'housekeeping']
             (OUT / 'data' / 'transcripts.json').write_text(json.dumps(trj, ensure_ascii=False, separators=(',', ':')))
         # search results for a handout open its page (which offers the original PDF too); the data's links are relative to
         # the one-level-deep pages that search from it (topics/, writings/)
