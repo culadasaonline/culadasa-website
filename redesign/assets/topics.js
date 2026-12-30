@@ -226,14 +226,20 @@
   // From 29 Dec 2026 a video in which he keeps to the searched words also counts for more: up to twice, for a part of the
   // video in which they are said in ten or more of its minutes (docs/SEARCH_RANKING.md, docs/CHAPTERS.md).
   var K1 = 1.2, B = 0.4, TITLE_BOOST = 3, STAY_BOOST = 1, STAY_CAP = 10, PINS = window.CULADASA_PINS || {};
+  var TUNE = window.CULADASA_TUNE || {};   // set only by tools/search_score.js, to compare settings
+  var tune = function (k, d) { return TUNE[k] != null ? TUNE[k] : d; };
+  var SUBJ_BOOST = tune('boost', 3), SUBJ_FRAC = tune('frac', 0.8), SUBJ_MAX = tune('max', 5), SUBJ_MIN = tune('min', 1);
+  var SUBJ_WQ = tune('wq', 1), SUBJ_WS = tune('ws', 0.3), SUBJ_TAU = tune('tau', 0.6), SUBJ_PREC = tune('prec', 0.5), SUBJ_LIGHT = tune('light', 0.3), SUBJ_WO = tune('wo', 0.3), SUBJ_OPEN = tune('open', 700), SUBJ_CURVE = tune('curve', 0), SUBJ_TOP = SUBJ_WQ + SUBJ_WS + SUBJ_WO;
   function rank(items) {
     var tot = {}, num = {};
     items.forEach(function (i) { var g = (GROUP[i.kind] || [9])[0]; if (i.len) { tot[g] = (tot[g] || 0) + i.len; num[g] = (num[g] || 0) + 1; } });
     items.forEach(function (i) {
       var g = (GROUP[i.kind] || [9])[0], avg = num[g] ? tot[g] / num[g] : 0, norm = i.len && avg ? 1 - B + B * i.len / avg : 1;
-      i.score = i.n * (K1 + 1) / (i.n + K1 * norm);
+      var n = i.n || (i.subj ? 1 : 0);
+      i.score = n * (K1 + 1) / (n + K1 * norm);
       if (i.titleHit || (i.qa && i.qa.length)) i.score *= TITLE_BOOST;
       if (i.stay > 1) i.score *= 1 + STAY_BOOST * Math.min(i.stay, STAY_CAP) / STAY_CAP;
+      if (i.cs) i.score *= 1 + SUBJ_BOOST * (SUBJ_CURVE ? Math.pow(Math.max(0, i.cs - SUBJ_TAU) / (SUBJ_TOP - SUBJ_TAU), SUBJ_CURVE) : i.cs);
       if (PINS[i.url] || PINS[i.title]) i.score += 1000;
     });
   }
@@ -267,16 +273,16 @@
           return '<a class="tstamp" href="' + vpage(v.id, x.t) + '" aria-label="Play from ' + hms(x.t) + '">' + hms(x.t) + '</a> ' + snippet(v.text, hits, x.k) +
             (x.m > 1 ? ' <span class="stay">Said in ' + x.m + ' of the next ' + x.n + ' minutes.</span>' : '');
         });
-        var first = vpage(v.id, pl[0].t);
+        var first = vpage(v.id, pl[0].t), plt = pl.map(function (x) { return x.t; });
         if (amaTitle[v.id]) {
           var a = amaItem[v.id];
-          if (a) { a.n += cnt(hits); a.len += v.text.length; a.snips = snips; a.first = first; a.stay = stay; }
-          else items.push({ kind: 'ama', label: 'AMA', title: amaTitle[v.id], url: vpage(v.id), n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, first: first, stay: stay, titleHit: find(amaTitle[v.id], fold(amaTitle[v.id])).length > 0 });
+          if (a) { a.n += cnt(hits); a.len += v.text.length; a.snips = snips; a.first = first; a.stay = stay; a.vid = v.id; a.plt = plt; }
+          else items.push({ kind: 'ama', label: 'AMA', title: amaTitle[v.id], url: vpage(v.id), n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, first: first, stay: stay, vid: v.id, plt: plt, titleHit: find(amaTitle[v.id], fold(amaTitle[v.id])).length > 0 });
           return;
         }
         var it = byVid[v.id];
-        if (it) { it.n += cnt(hits); it.len += v.text.length; it.snips = snips; it.label = 'Video'; it.url = first; it.stay = stay; }
-        else items.push({ kind: 'video', label: 'Video', title: v.title, url: first, n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, stay: stay, titleHit: find(v.title, fold(v.title)).length > 0 });
+        if (it) { it.n += cnt(hits); it.len += v.text.length; it.snips = snips; it.label = 'Video'; it.url = first; it.stay = stay; it.vid = v.id; it.plt = plt; }
+        else items.push({ kind: 'video', label: 'Video', title: v.title, url: first, n: cnt(hits), len: v.text.length, credit: 'Transcript', snips: snips, stay: stay, vid: v.id, plt: plt, titleHit: find(v.title, fold(v.title)).length > 0 });
       });
     }
     return items;
@@ -304,6 +310,7 @@
         if (more.length) { vnear = nm; more.forEach(function (i) { i.vnear = true; }); items = items.concat(more); }
       }
     }
+    if (TR && SUBJ_BOOST >= 0 && (!selected().length || SEL.video || SEL.ama)) addBySubject(items, qm);
     var wantBook = !selected().length || SEL.book;
     if (wantBook && !BOOK) loadBook();
     if (BOOK) { var bi = bookItem(qm); if (bi) items.push(bi); }
@@ -314,15 +321,18 @@
     var counts = { all: items.length }; items.forEach(function (i) { counts[i.kind] = (counts[i.kind] || 0) + 1; });
     drawFilters(counts);
     var on = selected(), shown = on.length ? items.filter(function (i) { return SEL[i.kind]; }) : items;
-    var extraShown = shown.filter(function (i) { return i.vnear; }), mainShown = shown.filter(function (i) { return !i.vnear; });
+    var extraShown = shown.filter(function (i) { return i.vnear; }), subjShown = shown.filter(function (i) { return i.subj && !i.vnear; });
+    var mainShown = shown.filter(function (i) { return !i.vnear && !i.subj; });
     var total = mainShown.reduce(function (s, i) { return s + i.n; }, 0);
     var quoted = function (ws) { return ws.map(function (w) { return '“' + w + '”'; }).join(', '); };
     var extraText = !extraShown.length ? '' : ' Videos: none has ' + (vnear.need === vnear.words.length ? 'the exact words' : 'all the words close together') + ', so ' +
       (extraShown.length === 1 ? 'this is the one' : 'these are the ' + extraShown.length) + ' where ' +
       (vnear.need === vnear.words.length ? quoted(vnear.words) + ' all appear close together.'
         : (function (rest) { return '“' + vnear.must + '” is said close to ' + (rest.length === 2 ? rest.map(function (w) { return '“' + w + '”'; }).join(' or ') : 'all but one of ' + quoted(rest)) + '.'; })(vnear.words.filter(function (w) { return w !== vnear.must; })));
-    if (extraShown.length && !mainShown.length) statusEl.textContent = 'The exact words “' + clean + '” are not in the teachings.' + extraText;
-    else statusEl.textContent = (near && shown.length ? 'The exact words “' + clean + '” are not in the teachings, so these are passages ' + (near.words.length === 1 ? 'with “' + near.words[0] + '”. ' : 'where ' + near.words.map(function (w) { return '“' + w + '”'; }).join(', ') + ' all appear close together. ') : '') + (shown.length ? ((wantVideo && !TR) || (wantBook && !BOOK) ? 'Still searching… ' : '') + total + (near ? ' place' + (total === 1 ? '' : 's') : ' mention' + (total === 1 ? '' : 's') + ' of “' + clean + '”') + ' in ' + mainShown.length + ' source' + (mainShown.length === 1 ? '' : 's') + ' ' + scopeText() + ', most relevant first.' + extraText
+    // videos found only by their subject are not counted as mentions; they get a line of their own only when nothing else was found
+    var subjText = !subjShown.length || mainShown.length || extraShown.length ? '' : ' ' + (subjShown.length === 1 ? 'This video is' : 'These ' + subjShown.length + ' videos are') + ' the closest in subject.';
+    if ((extraShown.length || subjShown.length) && !mainShown.length) statusEl.textContent = 'The exact words “' + clean + '” are not in the teachings.' + extraText + subjText;
+    else statusEl.textContent = (near && mainShown.length ? 'The exact words “' + clean + '” are not in the teachings, so these are passages ' + (near.words.length === 1 ? 'with “' + near.words[0] + '”. ' : 'where ' + near.words.map(function (w) { return '“' + w + '”'; }).join(', ') + ' all appear close together. ') : '') + (mainShown.length ? ((wantVideo && !TR) || (wantBook && !BOOK) ? 'Still searching… ' : '') + total + (near ? ' place' + (total === 1 ? '' : 's') : ' mention' + (total === 1 ? '' : 's') + ' of “' + clean + '”') + ' in ' + mainShown.length + ' source' + (mainShown.length === 1 ? '' : 's') + ' ' + scopeText() + ', most relevant first.' + extraText + subjText
       : ((wantVideo && !TR) || (wantBook && !BOOK) ? 'Searching the video transcripts and the book… ' : '') + 'No mentions of “' + clean + '” ' + scopeText() + '.' + (on.length && items.length ? ' Press Clear to see ' + items.length + ' source' + (items.length === 1 ? '' : 's') + ' across the site.' : ' Try a shorter or different word.'));
     // Nested results (D, 25 Nov 2026): one section per kind, the same kinds as the lozenges, in the order videos, AMA sessions,
     // writings, audio, the book. Each shows its three strongest results; its title or "See all" opens the rest, and
@@ -340,7 +350,7 @@
         ? '<ol class="qlist">' + i.qa.slice(0, 6).map(function (x) { return '<li><a class="t" href="' + esc(ytToPage(x.it.url)) + '" aria-label="Play from ' + esc(x.it.t) + '">' + esc(x.it.t) + '</a> <span class="qsnip">' + snippet(x.it.text, x.hits, 0) + '</span></li>'; }).join('') + '</ol>' + (i.qa.length > 6 ? '<p class="small muted">and ' + (i.qa.length - 6) + ' more questions in this video</p>' : '') + (said ? '<p class="small muted said">In the recording:</p>' + said : '')
         : (i.html || said);
       var key = i.kind + '|' + i.title, open = !!OPENROW[key];
-      var meta = i.n + (near || i.vnear ? (i.n === 1 ? ' place' : ' places') : (i.n === 1 ? ' mention' : ' mentions')) + (i.credit ? ' · ' + i.credit : '');
+      var meta = i.n ? i.n + (near || i.vnear ? (i.n === 1 ? ' place' : ' places') : (i.n === 1 ? ' mention' : ' mentions')) + (i.credit ? ' · ' + i.credit : '') : (i.credit || '');
       return '<article class="result rrow' + (i.kind === 'book' ? ' result-book' : '') + (open ? ' open' : '') + '" data-key="' + esc(key) + '">' +
         '<h3><button type="button" class="rr-title" aria-expanded="' + open + '"><span class="rr-name">' + esc(i.title) + '</span><span class="rr-meta">' + esc(meta) + '</span></button></h3>' +
         '<div class="rr-body">' + body + '<p class="rr-open">' + openLinks(i) + '</p></div></article>';
@@ -445,6 +455,97 @@
     }
     out.sort(function (a, b) { return b.m - a.m || a.t - b.t; });
     return out.slice(0, 3);
+  }
+  // Search by subject (D, 30 Dec 2026; docs/SEARCH_RANKING.md). A question is often asked in words he does not use
+  // ("sleepy" for his "dullness"), so the videos are also searched by what each part is about. For each part the data
+  // holds two lists of words, neither of them his words (docs/CHAPTERS.md): v.ch[c][4], the words of the part's label,
+  // summary and subjects from the chapter readings; and v.ch[c][5], the words of each search that the part was judged
+  // the right answer to (tools/data/chapters_questions.json), the searches separated by "|".
+  // Each word of the question (common ones left out) counts by its rarity among the parts. A part's score is
+  //   SUBJ_WQ x the best match with one of its searches  +  SUBJ_WS x the share of the question found in its summary words,
+  // where a match with a search is the share of the question found in it, times the square root of the share of the
+  // search's own words that the question has. Parts scoring SUBJ_TAU or more count; those within SUBJ_FRAC of the
+  // best, in at most SUBJ_MAX videos, are used.
+  // A word of the question matches itself and its regular endings here, not every longer word that begins with it:
+  // "count" must not find "counterpart".
+  function subjRe(arr, i) {
+    var w = arr[i], r = wordRe(arr, i), f = forms(w), m;
+    if (f && r === f) return r;
+    if (r === w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') && /^[a-z]+$/.test(w)) {
+      if ((m = /^(.+[^aeiou])y$/.exec(w))) return m[1] + '(?:y|ies|ied)(?![a-z0-9À-ɏḀ-ỿ])';        // body: bodies
+      if (/[^aeiou][aeiou][bdgmnprt]$/.test(w)) return w + '(?:' + w.slice(-1) + ')?' + ENDS;      // sit: sitting
+    }
+    return r + ENDS;
+  }
+  var LIGHT = {};
+  ('deal dealing know need needs use using feel feeling feels like okay ok best good better way ways make making makes help helps work works ' +
+   'stop going coming come comes thing things lot bit want wants try trying mean means happen happens happening take takes long right').split(' ').forEach(function (w) { LIGHT[w] = 1; });
+  function bySubject(qm) {
+    var words = fold(qm).split(/\s+/).filter(function (w) { return w && !STOP[w.replace(/['’]/g, '')]; });
+    if (words.length < SUBJ_MIN) return [];
+    var res = words.map(function (w, i, arr) { return new RegExp(subjRe(arr, i), 'g'); });
+    var has = function (r, f) { var m; r.lastIndex = 0; while ((m = r.exec(f))) { if (m[0] === '') { r.lastIndex++; continue; } if (!isLetter(f[m.index - 1])) return true; } return false; };
+    var rows = [], df = words.map(function () { return 0; });
+    TR.forEach(function (v) {
+      (v.ch || []).forEach(function (c, ci) {
+        if (c[4] == null) return;
+        if (c.f == null) { c.f = fold(c[4]); c.q = c[5] ? fold(c[5]).split('|').map(function (g) { return { f: g, n: g.split(' ').length }; }) : []; }
+        if (c.o == null) c.o = c[3] >= 0 ? v.f.substr(c[3], SUBJ_OPEN) : '';
+        var inS = res.map(function (r) { return has(r, c.f); }), inO = res.map(function (r) { return has(r, c.o); }), any = inS.slice();
+        var qs = c.q.map(function (g) { var h = res.map(function (r) { return has(r, g.f); }); h.forEach(function (x, i) { if (x) any[i] = true; }); return h; });
+        any.forEach(function (x, i) { if (x) df[i]++; });
+        rows.push({ v: v, c: ci, inS: inS, inO: inO, qs: qs });
+      });
+    });
+    if (!rows.length) return [];
+    // a word of the question counts by its rarity among the parts; a general word ("deal", "need", "help") for SUBJ_LIGHT of that
+    var N = rows.length, idf = df.map(function (n, i) { return Math.log(1 + (N - n + .5) / (n + .5)) * (LIGHT[words[i]] ? SUBJ_LIGHT : 1); }), tot = idf.reduce(function (a, b) { return a + b; }, 0), out = [];
+    rows.forEach(function (r) {
+      var cov = 0, open = 0, best = 0;
+      r.inS.forEach(function (x, i) { if (x) cov += idf[i]; });
+      r.inO.forEach(function (x, i) { if (x) open += idf[i]; });
+      r.qs.forEach(function (h, k) {
+        var rec = 0, m = 0; h.forEach(function (x, i) { if (x) { rec += idf[i]; m++; } });
+        if (m) best = Math.max(best, rec / tot * Math.pow(Math.min(1, m / r.v.ch[r.c].q[k].n), SUBJ_PREC));
+      });
+      r.score = SUBJ_WQ * best + SUBJ_WS * cov / tot + SUBJ_WO * open / tot;
+      if (r.score >= SUBJ_TAU) out.push(r);
+    });
+    out.sort(function (a, b) { return b.score - a.score || a.v.id.localeCompare(b.v.id) || a.c - b.c; });
+    return out;
+  }
+  if (TUNE.debug) window.CULADASA_SUBJECT = function (q) { return bySubject(q).slice(0, 6).map(function (r) { return [r.v.id, r.v.ch[r.c][2], +r.score.toFixed(3)]; }); };
+  function idOf(i) { var m; return i.vid || ((m = /\/videos\/([\w-]{11})\//.exec(i.url || '') || /[?&]v=([\w-]{11})/.exec(i.url || '')) ? m[1] : null); }
+  // The parts found by subject become places in their videos: first in the video's list, from the part's play point,
+  // with his words from there. A video with no mention of the searched words is added as a result of its own.
+  function addBySubject(items, qm) {
+    var found = bySubject(qm); if (!found.length) return;
+    var best = found[0].score, byVid = {}, amaTitle = {}, seen = {}, nv = 0;
+    items.forEach(function (i) { var id = (i.kind === 'video' || i.kind === 'ama') && idOf(i); if (id) byVid[id] = i; });
+    DATA.qna.forEach(function (q) { if (q.video) amaTitle[q.video] = q.title; });
+    found.forEach(function (r) {
+      if (r.score < SUBJ_FRAC * best) return;
+      var v = r.v, c = v.ch[r.c], id = v.id, t = c[2], it = byVid[id];
+      if (seen[id] === undefined) { if (nv >= SUBJ_MAX) return; nv++; seen[id] = 0; }
+      if (seen[id] >= 2) return;
+      var at = seen[id]++;   // the video's best part goes first, its second-best after it
+      if (!it) {
+        it = byVid[id] = { kind: amaTitle[id] ? 'ama' : 'video', label: amaTitle[id] ? 'AMA' : 'Video', title: amaTitle[id] || v.title, url: vpage(id, amaTitle[id] ? 0 : t),
+          n: 0, len: v.text.length, credit: 'Transcript', snips: [], plt: [], vid: id, subj: true, titleHit: false };
+        items.push(it);
+      }
+      it.snips = it.snips || []; it.plt = it.plt || [];
+      var k = it.plt.indexOf(t), html;
+      if (k >= 0) { html = it.snips[k]; it.snips.splice(k, 1); it.plt.splice(k, 1); }   // already a place: it keeps its marked words
+      else {
+        var pos = c[3] >= 0 ? c[3] : 0;
+        if (c[3] < 0) for (var m = 0; m < v.marks.length && v.marks[m][1] <= t; m++) pos = v.marks[m][0];
+        html = '<a class="tstamp" href="' + vpage(id, t) + '" aria-label="Play from ' + hms(t) + '">' + hms(t) + '</a> ' + esc(v.text.slice(pos, pos + 250).replace(/\s+/g, ' ')) + '…';
+      }
+      it.snips.splice(at, 0, html); it.plt.splice(at, 0, t);
+      it.snips = it.snips.slice(0, 3); it.plt = it.plt.slice(0, 3);
+      if (!at) { it.first = vpage(id, t); if (it.kind === 'video') it.url = it.first; it.cs = r.score; }
+    });
   }
   function loadBook() {
     if (bookLoading) return; bookLoading = true;

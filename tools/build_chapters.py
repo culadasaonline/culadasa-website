@@ -212,10 +212,19 @@ def play_points():
     return {vid: {int(n): start(x) for n, x in chs.items()} for vid, chs in json.loads(PLAY.read_text()).items()}
 
 
+def play_positions():
+    """video id -> chapter number -> where in the transcript's text the play point's first word is, so that the search
+    can show his words from there (30 Dec 2026)."""
+    if not PLAY.exists():
+        return {}
+    return {vid: {int(n): x['pos'] for n, x in chs.items() if 'pos' in x} for vid, chs in json.loads(PLAY.read_text()).items()}
+
+
 def collect():
     done, bad = check()
-    play = play_points()
+    play, ppos = play_points(), play_positions()
     out = {i: [{'s': sec(c['start']), 'e': sec(c['end']), **({'p': play[i][n]} if n in play.get(i, {}) else {}),
+                **({'pos': ppos[i][n]} if n in ppos.get(i, {}) else {}),
                 'kind': c['kind'], 'label': c['label'], 'summary': c['summary'],
                 'topics': c['topics'], 'stages': c['stages'], 'subjects': c['subjects'], 'conf': c['confidence'],
                 **{k: c[k] for k in ('main', 'main_one', 'stages_main', 'stages_main_one', 'entry', 'entry_one', 'cont') if c.get(k)},

@@ -236,6 +236,18 @@ def first_play(vid):
     return 0
 
 
+# the words the search leaves out of a question: the same list as STOP in redesign/assets/topics.js
+SEARCH_STOP = set("""a an the and or but of to in on at for with from by as is are was were be been am it its this that these those what which how why when where who whom do does did doing i you he she we they me my your his her our their can could would should will about if not no so there here than then just very into out up any some all more most such have has had while during each every between also much many them us keep get got really""".split())
+
+
+def chapter_words(c):
+    """The words that describe a part of a video, for the search by subject: its label twice, its summary and its
+    subjects, in alphabetical order. They are not his words and were written by a language model (docs/CHAPTERS.md),
+    so they are published only as a list of words to match a question against, never as sentences to read."""
+    text = ' '.join([c['label'], c['label'], c['summary']] + list(c.get('subjects') or []))
+    return ' '.join(sorted(w for w in re.findall(r"[^\W_]+(?:['’\-][^\W_]+)*", text.lower()) if w not in SEARCH_STOP))
+
+
 def video_tile(v, r, sub='', start=None):
     st = first_play(v['id']) if start is None else start
     return f'''<article class="video-card">
@@ -1691,7 +1703,10 @@ def build():
             ch_ = json.loads((D / 'chapters.json').read_text())['videos']
             trj = json.loads((D / 'transcripts.json').read_text())
             for v_ in trj['videos']:
-                v_['ch'] = [[c_['s'], c_['e'], c_.get('p', c_['s'])] for c_ in ch_.get(v_['id'], []) if c_['kind'] != 'housekeeping']   # start, end, play point
+                # start, end, play point; then, for the search by subject (D, 30 Dec 2026; docs/SEARCH_RANKING.md), where
+                # the play point is in the text, and the words of the part's label, summary and subjects
+                v_['ch'] = [[c_['s'], c_['e'], c_.get('p', c_['s']), c_.get('pos', -1), chapter_words(c_)]
+                            for c_ in ch_.get(v_['id'], []) if c_['kind'] != 'housekeeping']
             (OUT / 'data' / 'transcripts.json').write_text(json.dumps(trj, ensure_ascii=False, separators=(',', ':')))
         # search results for a handout open its page (which offers the original PDF too); the data's links are relative to
         # the one-level-deep pages that search from it (topics/, writings/)
